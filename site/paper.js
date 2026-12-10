@@ -1,6 +1,6 @@
 /* Builds an exam-style A4 PDF from the chosen questions (runs in the browser).
-   Paper 2 (mcq): questions flow down the page, answer key at the end.
-   Paper 4 and 6 (structured): each question starts on a new page and keeps its
+   Paper 1A (mcq): questions flow down the page, answer key at the end.
+   Paper 2 and 6 (structured): each question starts on a new page and keeps its
    original page breaks; mark schemes can be added at the end.
    Mixed tests (buildMixed): Section A multiple choice, then structured sections, numbered
    continuously, with one cover, then the answer key and mark schemes. */
@@ -10,7 +10,7 @@ window.PaperPDF = (() => {
   const PW = 210, PH = 297;           // A4 in mm
   const ML = 18, MR = 18, MT = 18, MB = 22;
   const NUMW = 13;                    // column for the question number
-  const GAP = 9;                      // space between Paper 2 questions
+  const GAP = 9;                      // space between Paper 1A questions
   const REF_H = 3.5;                  // extra space when printing references
   const MAX_W = PW - ML - MR - NUMW;
   const KEY_ROW = 6.5, KEY_TOP = 42;
@@ -140,7 +140,7 @@ window.PaperPDF = (() => {
            secs: [{ letter, kind: "mcq" | "structured", marks }] }.  A single paper has one entry in secs. */
   function coverBlocks(opts, p) {
     const physics = (opts.subject || "physics") === "physics";
-    const gravity = physics ? ["Take the weight of 1.0 kg to be 9.8 N (acceleration of free fall = 9.8 m/s²)."] : [];
+    const gravity = physics ? ["A clean copy of the physics data booklet is required for this paper."] : [];
     const n = p.n;
     if (!p.mixed) {
       const s = p.secs[0];
@@ -150,7 +150,7 @@ window.PaperPDF = (() => {
           instructions: [
             count,
             "For each question there are four possible answers, A, B, C and D. Choose the one you consider correct and write its letter clearly next to the question number.",
-            "Use a black or dark blue pen. You may use a calculator.",
+            "A calculator is required for this paper.",
             ...gravity,
           ],
           information: [
@@ -163,8 +163,7 @@ window.PaperPDF = (() => {
         instructions: [
           count,
           "Write your answers in the spaces provided on the question paper.",
-          "Use a black or dark blue pen. You may use an HB pencil for any diagrams or graphs.",
-          "You may use a calculator. You should show all your working and use appropriate units.",
+                    "A calculator is required. You should show all your working and use appropriate units.",
         ],
         information: [
           ...(s.marks ? [`The total mark for this paper is ${s.marks}.`] : []),
@@ -183,7 +182,7 @@ window.PaperPDF = (() => {
           "Choose the one you consider correct and write its letter clearly next to the question number."),
         ...(structured.length ? [`Section${structured.length === 1 ? "" : "s"} ${names(structured)}: write your answers in the spaces provided. ` +
           "Show all your working and use appropriate units."] : []),
-        "Use a black or dark blue pen. You may use an HB pencil for any diagrams or graphs. You may use a calculator.",
+        "A calculator is required for this paper.",
         ...gravity,
       ],
       information: [
@@ -206,7 +205,7 @@ window.PaperPDF = (() => {
     doc.setTextColor(0);
     doc.setFont("helvetica", "normal");
     doc.setFontSize(11);
-    doc.text(`Cambridge IGCSE ${opts.subjectName || "Physics"} ${opts.code || "0625"}`, ML, y);
+    doc.text(opts.subjectName || "IB Physics", ML, y);
     doc.text(opts.paperName || (mcq ? "Multiple choice" : "Alternative to practical"), PW - MR, y, { align: "right" });
     y += 4;
     doc.setLineWidth(0.6);
@@ -396,7 +395,7 @@ window.PaperPDF = (() => {
 
     const doc = new jsPDF({ unit: "mm", format: "a4", compress: true });
     opts.doc = doc;
-    doc.setProperties({ title: opts.title, creator: "IGCSE question bank" });
+    doc.setProperties({ title: opts.title, creator: "IB Physics question bank" });
     let first = true;
     if (opts.cover) {
       drawCover(doc, opts, questions, total);
@@ -502,7 +501,7 @@ window.PaperPDF = (() => {
     doc.setTextColor(0);
     doc.setFont("helvetica", "normal");
     doc.setFontSize(11);
-    doc.text(`Cambridge IGCSE ${opts.subjectName || "Physics"} ${opts.code || "0625"}`, ML, y);
+    doc.text(opts.subjectName || "IB Physics", ML, y);
     doc.text(opts.paperName || "Mixed test", PW - MR, y, { align: "right" });
     y += 4;
     doc.setLineWidth(0.6);
@@ -616,7 +615,7 @@ window.PaperPDF = (() => {
 
     const doc = new jsPDF({ unit: "mm", format: "a4", compress: true });
     opts.doc = doc;
-    doc.setProperties({ title: opts.title, creator: "IGCSE question bank" });
+    doc.setProperties({ title: opts.title, creator: "IB Physics question bank" });
     let first = true;
     if (opts.cover) { drawMixedCover(doc, { answerGrid: true, ...opts }, plan); first = false; }
     let pageNo = opts.cover ? 2 : 1;

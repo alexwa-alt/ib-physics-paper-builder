@@ -89,7 +89,7 @@ window.PaperWord = (() => {
         : { n: all.length, secs: [{ kind, marks: laid[0].marks }] });
       const out = [];
       out.push(para([
-        run(`Cambridge IGCSE ${opts.subjectName || "Physics"} ${opts.code || "0625"}`, { size: 22 }),
+        run(opts.subjectName || "IB Physics", { size: 22 }),
         run("\t", { size: 22 }),
         run(opts.paperName || (mixed ? "Mixed test" : kind === "mcq" ? "Multiple choice" : "Alternative to practical"), { size: 22 }),
       ], { tabStops: [{ type: D.TabStopType.RIGHT, position: contentW }], border: { bottom: line }, spacing: { before: 400, after: 300 } }));
@@ -270,7 +270,7 @@ window.PaperWord = (() => {
     }
 
     const doc = new D.Document({
-      creator: "IGCSE question bank",
+      creator: "IB Physics question bank",
       title: opts.title,
       styles: { default: { document: { run: { font: FONT, size: 21 } } } },
       numbering: { config: [{ reference: "bullets", levels: [{

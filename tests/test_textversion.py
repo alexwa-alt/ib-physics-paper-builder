@@ -46,7 +46,7 @@ def test_a_released_mcq_text_includes_its_table(monkeypatch):
     cfg = review_apply.load_config()
     monkeypatch.setattr(review_apply.render, "save", lambda draft, image, dpi=200: (100, 50))
     draft = {"id": "gen-9", "bank": "physics-p1a", "chapter": 1, "section": "1.1", "stem": "Which row is correct?",
-             "options": ["a", "b", "c", "d"], "answer": "B", "level": "extended", "subpoints": ["1.1.1"], "difficulty": 2,
+             "options": ["a", "b", "c", "d"], "answer": "B", "level": "hl", "subpoints": ["1.1.1"], "difficulty": 2,
              "table": [["quantity", "unit"], ["speed", "m/s"]], "working": "", "explanation": "x"}
     entry = review_apply.draw_entry(cfg, draft)
     assert "quantity | unit" in entry["tag"]["text"] and "speed | m/s" in entry["tag"]["text"]

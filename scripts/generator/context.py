@@ -113,15 +113,15 @@ def coverage(data, extra=()):
 
 def objectives_for(data, level):
     objs = data["objectives"]
-    if level == "core":
-        objs = [o for o in objs if o.get("level") == "core"]
+    if level == "sl":
+        objs = [o for o in objs if o.get("level") == "sl"]
     return objs
 
 
 def choose_targets(data, request, extra=(), rng=None):
     """The section and objectives for one batch.
 
-    request: {"section": "1.5" (optional), "subpoints": [...] (optional), "level": "core"|"extended"|"" }.
+    request: {"section": "1.5" (optional), "subpoints": [...] (optional), "level": "sl"|"hl"|"" }.
     Without a choice, the section whose objectives have the fewest questions per objective is chosen."""
     rng = rng or random.Random()
     level = request.get("level") or ""
@@ -178,7 +178,7 @@ def choose_targets(data, request, extra=(), rng=None):
             section = rng.choice(sorted(s for s, v in per.items() if sum(v) / len(v) <= low + 1))
         targets = [o for o in objs if o["section"] == section]
         if not targets:
-            raise NoData(f"No {'Core ' if level == 'core' else ''}objectives in section {section}")
+            raise NoData(f"No {'SL ' if level == 'sl' else ''}objectives in section {section}")
         rng.shuffle(targets)
         targets.sort(key=lambda o: counts[o["code"]])        # least covered first (stable: ties stay shuffled)
         targets = sorted(targets[:MAX_TARGETS], key=lambda o: [int(x) for x in re.findall(r"\d+", o["code"])])

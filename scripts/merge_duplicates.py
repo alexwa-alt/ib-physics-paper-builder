@@ -157,7 +157,7 @@ def merge(questions, tags, placements, groups):
             tags.pop(other_id, None)
             placements.pop(other_id, None)
         keep["refs"] = sorted(refs, key=lambda r: r["sn"])
-        keep["levels"] = sorted(levels)
+        keep["levels"] = sorted(levels, key=lambda l: ["sl", "hl"].index(l) if l in ("sl", "hl") else 9)
     return [q for q in questions if q["id"] not in removed], removed
 
 

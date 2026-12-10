@@ -1,4 +1,4 @@
-/* IGCSE question bank - browsing, filtering and paper building.
+/* IB Physics question bank - browsing, filtering and paper building.
 
    Staff mode (after the staff password, see vault.js and staff.js) adds two things:
    - reserved questions: AI-written questions kept encrypted for staff only, shown with the "Question pool" filter;
@@ -14,35 +14,27 @@
   // Used until the first extraction or tagging run writes data/manifest.json.
   const DEFAULT_MANIFEST = {
     subjects: [
-      { key: "biology", name: "Biology", code: "0610", syllabus: "data/biology/syllabus.json", banks: [
-        { key: "biology-p2", label: "Paper 2", long: "Multiple choice", kind: "mcq", data: "data/biology/p2" },
-        { key: "biology-p4", label: "Paper 4", long: "Theory", kind: "structured", focus: "theory", minutes_per_mark: 1, data: "data/biology/p4" },
-        { key: "biology-p6", label: "Paper 6", long: "Alternative to practical", kind: "structured", data: "data/biology/p6" }] },
-      { key: "chemistry", name: "Chemistry", code: "0620", syllabus: "data/chemistry/syllabus.json", banks: [
-        { key: "chemistry-p2", label: "Paper 2", long: "Multiple choice", kind: "mcq", data: "data/chemistry/p2" },
-        { key: "chemistry-p4", label: "Paper 4", long: "Theory", kind: "structured", focus: "theory", minutes_per_mark: 1, data: "data/chemistry/p4" },
-        { key: "chemistry-p6", label: "Paper 6", long: "Alternative to practical", kind: "structured", data: "data/chemistry/p6" }] },
-      { key: "physics", name: "Physics", code: "0625", syllabus: "data/syllabus.json", banks: [
-        { key: "physics-p2", label: "Paper 2", long: "Multiple choice", kind: "mcq", data: "data" },
-        { key: "physics-p4", label: "Paper 4", long: "Theory", kind: "structured", focus: "theory", minutes_per_mark: 1, data: "data/physics/p4" },
-        { key: "physics-p6", label: "Paper 6", long: "Alternative to practical", kind: "structured", data: "data/p6" }] },
+      { key: "physics", name: "IB Physics", code: "ibphys", syllabus: "data/syllabus.json", banks: [
+        { key: "physics-p1a", label: "Paper 1A", long: "Multiple choice", kind: "mcq", data: "data/p1a" },
+        { key: "physics-p1b", label: "Paper 1B", long: "Data-based questions", kind: "structured", minutes_per_mark: 1.5, data: "data/p1b" },
+        { key: "physics-p2", label: "Paper 2", long: "Structured questions", kind: "structured", focus: "theory", minutes_per_mark: 1.5, data: "data/p2" },
+        { key: "physics-p3", label: "Paper 3", long: "Experimental and option questions (2016-2024 syllabus only)", kind: "structured", minutes_per_mark: 1.7, data: "data/p3" }] },
     ],
     skills: {
-      readings: "Readings", tables: "Tables", graphs: "Graphs", calculations: "Calculations",
+      readings: "Readings", tables: "Tables", graphs: "Graphs", calculations: "Calculations", uncertainties: "Uncertainties",
       conclusions: "Conclusions", planning: "Planning", precautions: "Precautions and accuracy",
-      drawings: "Drawings", tests: "Tests and identification",
     },
     theory_types: {
       recall: "Knowledge and recall", explanation: "Describe and explain", calculation: "Calculations",
       data: "Data, graphs and diagrams", application: "Unfamiliar contexts",
     },
   };
-  // Papers saved before subjects existed keep their storage keys.
-  const LEGACY_STORE = { "physics-p2": "qb0625.paper.v1", "physics-p6": "qb0625.paper.p6.v1" };
-  const LEGACY_HASH = { p2: "physics-p2", p6: "physics-p6" };
-  const SUBJECT_ORDER = ["biology", "chemistry", "physics"];
+  // Storage keys of the Cambridge version (qb0625) are gone: nothing to migrate.
+  const LEGACY_STORE = {};
+  const LEGACY_HASH = {};
+  const SUBJECT_ORDER = ["physics"];
 
-  const SESSION_LABEL = { m: "Feb/Mar", s: "May/Jun", w: "Oct/Nov", ai: "AI-written",
+  const SESSION_LABEL = { may: "May", nov: "November", ai: "AI-written",
     gemini: "Gemini", claude: "Claude", unknown: "Unknown AI" };     // the last three: who wrote a draft
   const SHARE_KEY = "qbank.review.share";
   const TYPE_LABEL = {
@@ -70,10 +62,10 @@
     reviewLoaded: 0,            // when the drafts shown were loaded (Staff.loadedAt)
   };
   const isMCQ = () => state.bank.kind === "mcq";
-  // Tier (Core / Extended): always for multiple choice; for theory and practical banks only once some of their
-  // questions record a tier (Paper 4 has Extended and, from Paper 3, Core questions; Paper 6 has none).
+  // Level (SL / HL): always for multiple choice; for the other banks only once some of their questions record a
+  // level. A question carries "sl", "hl" or both (the same question set in an SL and an HL paper).
   const hasTiers = () => isMCQ() || state.questions.some((q) => q.allLevels.length);
-  const tierLabel = (levels) => levels.map((l) => (l === "core" ? "Core" : "Extended")).join(" + ");
+  const tierLabel = (levels) => levels.map((l) => (l === "sl" ? "SL" : "HL")).join(" + ");
   // True when a question passes a set of ticked tiers (none ticked = all). Questions with no tier always pass.
   const tierOK = (q, set) => !set.size || !q.allLevels.length || q.allLevels.some((l) => set.has(l));
   const isTheory = () => state.bank.focus === "theory";
@@ -103,8 +95,8 @@
   function storeKey() { return LEGACY_STORE[state.bank.key] || `qbank.paper.${state.bank.key}.v1`; }
 
   // ------------------------------------------------------------ mixed tests (state)
-  // A mixed test holds questions from several papers of one subject, in sections (Paper 2 multiple choice first,
-  // then Paper 4, then Paper 6), numbered straight through. While it is open, the paper panel shows the whole test
+  // A mixed test holds questions from several papers of one subject, in sections (Paper 1A multiple choice first,
+  // then Paper 2, then Paper 1B), numbered straight through. While it is open, the paper panel shows the whole test
   // and state.paper is the section of the paper being browsed, so adding, removing and reordering work as usual.
   // Saved per subject: {on, sections: {bankKey: [ids]}, title, cover, key, refs}. The papers' own saved
   // papers are left alone.
@@ -422,7 +414,7 @@
       </details>`;
     }).join("");
 
-    $("#f-levels").innerHTML = chip("levels", "core", "Core") + chip("levels", "extended", "Extended");
+    $("#f-levels").innerHTML = chip("levels", "sl", "SL") + chip("levels", "hl", "HL");
     const sessions = [...new Set(state.questions.flatMap((q) => q.sessions))].sort();
     $("#f-sessions").innerHTML = sessions.map((k) => chip("sessions", k, SESSION_LABEL[k] || k.toUpperCase())).join("");
     $("#f-types").innerHTML = Object.entries(kindLabels()).map(([k, v]) => chip("types", k, v)).join("");
@@ -585,7 +577,14 @@
   }
 
   // ------------------------------------------------------------ results
-  function refText(r) { return r.session === "ai" ? "AI-written question" : r.session === "draft" ? r.paper : `${r.paper} Q${r.q}`; }
+  /* "May 2025 SL Paper 1A TZ1 Q3". Older or AI-written references fall back to what they hold. */
+  function refText(r) {
+    if (r.session === "ai") return "AI-written question";
+    if (r.session === "draft") return r.paper;
+    if (!r.component || !SESSION_LABEL[r.session]) return `${r.paper} Q${r.q}`;
+    const tz = r.tz ? ` ${r.tz.replace(/^tz/i, "TZ")}` : "";
+    return `${SESSION_LABEL[r.session]} ${r.year} ${String(r.level || "").toUpperCase()} Paper ${r.component}${tz} Q${r.q}`.replace(/  +/g, " ");
+  }
 
   function imgTag(p, alt) {
     // Reserved questions' images are encrypted: hydrate() decrypts them once the tag is on the page.
@@ -812,7 +811,7 @@
     $("#p-summary").textContent = parts.length ? parts.join(", ") + "." : "";
     if (!$("#preview").hidden) renderPreview();
   }
-  const pdfSections = (secs) => secs.map((sec) => ({ kind: bankKind(sec.bank), name: sec.bank.long.replace(/ \(Extended\)$/, ""),
+  const pdfSections = (secs) => secs.map((sec) => ({ kind: bankKind(sec.bank), name: sec.bank.long,
                                                      questions: sec.questions }));
 
   function renderPaper() {
@@ -1067,7 +1066,7 @@
   }
 
   // ------------------------------------------------------------ Kahoot
-  // The multiple-choice questions a Kahoot quiz can be made from: Paper 2, or Section A of a mixed test.
+  // The multiple-choice questions a Kahoot quiz can be made from: Paper 1A, or Section A of a mixed test.
   function kahootItems() {
     if (inMixed()) {
       const first = mixedSections()[0];
@@ -1309,7 +1308,7 @@
   // Drafts shaped like questions, so the usual filters, sorting and paging work on them.
   function draftQuestion(d, order) {
     const day = +String(d.created || "").slice(0, 10).replace(/-/g, "") || 0;
-    const levels = d.parts ? [] : [d.level === "core" ? "core" : "extended"];
+    const levels = d.parts ? [] : [d.level === "sl" ? "sl" : "hl"];
     const text = d.parts ? [d.context, ...d.parts.map((p) => p.text), ...d.parts.flatMap((p) => p.mark_points || [])].join(" ")
       : [d.stem, ...(d.options || []), d.explanation].join(" ");
     const num = +(String(d.id).match(/(\d+)$/) || [0, 0])[1];
@@ -1598,7 +1597,7 @@
     return qs.slice().sort((a, b) => at(a) - at(b) || a.refs[0].sn - b.refs[0].sn);
   }
 
-  // Paper 2. Returns {ids} or {problem}.
+  // Paper 1A. Returns {ids} or {problem}.
   function chooseMCQ(pool, fmt) {
     const n = fmt.count;
     if (pool.length < n) {
@@ -1651,8 +1650,8 @@
     return { ids: bookOrder(chosen, fmt.sections).map((q) => q.id) };
   }
 
-  // Paper 4 and Paper 6: hit the mark total exactly if the filtered questions allow it, with as little repetition of
-  // topics (and, for Paper 6, practical skills) as possible. Many random tries; pick at random among the best few,
+  // Paper 2 and Paper 1B: hit the mark total exactly if the filtered questions allow it, with as little repetition of
+  // topics (and, for Paper 1B, practical skills) as possible. Many random tries; pick at random among the best few,
   // so pressing the button again gives a different paper.
   function chooseStructured(pool, fmt) {
     pool = pool.filter((q) => q.tag?.marks);
@@ -1744,20 +1743,20 @@
   }
 
   // ------------------------------------------------------------ building a paper
-  // One builder serves both ways in. What to build: Paper 2, Paper 4, Paper 6 or a balanced mix (the radios under
+  // One builder serves both ways in. What to build: Paper 1A, Paper 2, Paper 1B or a balanced mix (the radios under
   // "Add questions"). From which topics: all of them for a Full paper, the ticked ones for an End-of-unit test.
-  // How big: the official size for a Full paper (Paper 2: 40 questions, Paper 4: 80 marks, Paper 6: 40 marks), or
+  // How big: the official size for a Full paper (see timing.js), or
   // the target marks typed for a unit test. The time is never chosen: it follows from the marks (site/timing.js),
   // so a full paper gets exactly the official time. Both replace the paper, with an Undo.
-  //   Full paper: Paper 2 spreads the questions across every topic, roughly as often as each comes up in past
+  //   Full paper: Paper 1A spreads the questions across every topic, roughly as often as each comes up in past
   //     papers (at least one per topic); Papers 4 and 6 hit the marks exactly if the questions allow it, each from a
   //     different topic where possible.
   //   End-of-unit test: unittest.js shares the marks between the ticked sections and balances the rest.
-  //   Balanced mix: Section A 10 one-mark multiple-choice questions, Section B Paper 4 questions filling the
-  //     middle, Section C one long Paper 6 question last, opened as a mixed test.
+  //   Balanced mix: Section A 10 one-mark multiple-choice questions, Section B Paper 2 questions filling the
+  //     middle, Section C one long Paper 1B question last, opened as a mixed test.
   const MIX_MCQ = 10;                 // marks of multiple choice at the start of a balanced mix
-  const MIX_TOTAL = 80;               // marks of a balanced full paper
-  const MIX_MIN_STRUCTURED = 10;      // the least Paper 4 a balanced mix is worth building with
+  const MIX_TOTAL = 50;               // marks of a balanced full paper
+  const MIX_MIN_STRUCTURED = 10;      // the least Paper 2 a balanced mix is worth building with
   const plural = (n, w) => `${n} ${w}${n === 1 ? "" : "s"}`;
   const sizeWord = (b, n) => plural(n, b.kind === "mcq" ? "question" : "mark");
   const an = (n) => (/^(8|11|18)/.test(String(n)) && !/^(8|11|18)\d\d\d/.test(String(n)) ? "an" : "a");
@@ -1770,7 +1769,7 @@
   // What is being built: the AI tab builds a full paper or a unit test, so it behaves like one of those.
   const buildKind = () => (inAI() ? aiScope() : modeValue());
   const kindValue = () => document.querySelector("input[name=p-kind]:checked")?.value || "p2";
-  const KIND_LABEL = { p2: "Paper 2", p4: "Paper 4", p6: "Paper 6", mix: "Balanced mix" };
+  const KIND_LABEL = { p2: "Paper 1A", p4: "Paper 2", p6: "Paper 1B", mix: "Balanced mix" };
   const bankForKind = (k) => state.available.find((b) => (k === "p2" ? b.kind === "mcq"
     : b.kind !== "mcq" && b.focus === (k === "p4" ? "theory" : "practical")));
   const kindOfBank = (b) => (b.kind === "mcq" ? "p2" : b.focus === "theory" ? "p4" : "p6");
@@ -1903,7 +1902,7 @@
   }
 
   // ---- what the panel shows
-  // End-of-unit test: the marks asked for from each paper (Paper 2: questions). 0 = not in the test.
+  // End-of-unit test: the marks asked for from each paper (Paper 1A: questions). 0 = not in the test.
   const PAPER_KINDS = ["p2", "p4", "p6"];
   const stepEl = (k) => document.querySelector(`[data-ustep="${k}"]`);
   const unitSizes = () => Object.fromEntries(PAPER_KINDS.map((k) => [k, Math.max(0, Math.round(+stepEl(k)?.value || 0))]));
@@ -1946,9 +1945,9 @@
       const k = r.value, ok = k === "mix" ? canMix() : !!bankForKind(k);
       r.closest("label").hidden = !ok;
       r.disabled = !ok;
-      if (!ok) return;   // this subject has no such paper yet (e.g. Chemistry has only Paper 2): nothing to describe
+      if (!ok) return;   // this subject has no such paper yet (e.g. no data-based Paper 1B yet): nothing to describe
       r.closest("label").querySelector("small").textContent = k === "mix"
-        ? `(about ${MIX_TOTAL} marks: ${MIX_MCQ} multiple choice, Paper 4, one long Paper 6 question)` : `(${officialText(k)})`;
+        ? `(about ${MIX_TOTAL} marks: ${MIX_MCQ} multiple choice, Paper 2, one long Paper 1B question)` : `(${officialText(k)})`;
     });
     const checked = document.querySelector("input[name=p-kind]:checked");
     if (!checked || checked.disabled) document.querySelector("input[name=p-kind]:not(:disabled)").checked = true;
@@ -1962,8 +1961,8 @@
       p2: "Questions spread across every topic, roughly as often as each topic comes up in past papers.",
       p4: "Questions adding up to the marks, each from a different topic where possible.",
       p6: "Questions adding up to the marks, with a mix of topics and practical skills.",
-      mix: `Section A: ${MIX_MCQ} multiple-choice questions. Section B: Paper 4 questions filling the middle. ` +
-           "Section C: one long Paper 6 question last. It opens as a mixed test.",
+      mix: `Section A: ${MIX_MCQ} multiple-choice questions. Section B: Paper 2 questions filling the middle. ` +
+           "Section C: one long Paper 1B question last. It opens as a mixed test.",
     }[k];
     const bank = k === "mix" ? null : bankForKind(k);
     const where = k === "mix" ? " Topic filters are ignored: it draws on every topic."
@@ -1991,7 +1990,7 @@
     if (!state.bank || state.review || !treeKey) return;
     $("#u-unseen-wrap").hidden = !state.staff;
     const ticked = unitTicked().length, sizes = unitSizes(), p2 = bankForKind("p2");
-    // Tier: only when the multiple-choice or theory questions in play have both Core and Extended ones.
+    // Tier: only when the multiple-choice or theory questions in play have both SL and HL ones.
     let tiers = new Set();
     if (ticked) {
       const wasHidden = $("#u-tier-wrap").hidden;
@@ -2001,7 +2000,7 @@
       }
       $("#u-tier-wrap").hidden = wasHidden;
     }
-    $("#u-tier-wrap").hidden = !(tiers.has("core") && tiers.has("extended"));
+    $("#u-tier-wrap").hidden = !(tiers.has("sl") && tiers.has("hl"));
 
     const parts = [];
     let total = 0;
@@ -2037,7 +2036,7 @@
     if (!again || !unitRun || unitRun.sig !== sig) unitRun = { sig, used: new Set(), version: 0 };
   };
 
-  // Choose `size` (questions for Paper 2, marks otherwise) from the pool of one paper: the full-paper way (spread
+  // Choose `size` (questions for Paper 1A, marks otherwise) from the pool of one paper: the full-paper way (spread
   // across the syllabus, exact marks) or the unit-test way (unittest.js). Returns {ids, marks, ...} or {problem}.
   function chooseFor(bank, pool, size, full) {
     const sections = sectionsOf(bank);
@@ -2049,7 +2048,7 @@
       preferReserved: state.staff && $("#u-unseen").checked, avoid: avoidFor(bank.key) });
     return r.ids.length ? r : { ids: [], problem: "the matching questions have no marks yet (they are still being tagged)" };
   }
-  // The long Paper 6 question that ends a balanced mix: one of the longest in the pool, at most maxMarks.
+  // The long Paper 1B question that ends a balanced mix: one of the longest in the pool, at most maxMarks.
   function longQuestion(pool, avoid, maxMarks) {
     let tagged = pool.filter((q) => q.tag?.marks && q.tag.marks <= maxMarks);
     const fresh = tagged.filter((q) => !avoid?.has(q.id));
@@ -2499,8 +2498,8 @@
     paperChanged();
   }
 
-  // Full paper, Balanced mix: Section A, MIX_MCQ one-mark questions; Section C, one long Paper 6 question; Section B,
-  // Paper 4 for the rest (MIX_TOTAL marks in all), from the whole syllabus. Opens as a mixed test.
+  // Full paper, Balanced mix: Section A, MIX_MCQ one-mark questions; Section C, one long Paper 1B question; Section B,
+  // Paper 2 for the rest (MIX_TOTAL marks in all), from the whole syllabus. Opens as a mixed test.
   function buildMix() {
     const m = mixBanks(), target = MIX_TOTAL;
     // The Tier chips on the left apply here (the other filters are ignored for a balanced mix).
@@ -2514,7 +2513,7 @@
     const a = Math.min(MIX_MCQ, pools.p2.length);
     const six = longQuestion(pools.p6, null, target - a - MIX_MIN_STRUCTURED);
     if (!six) {
-      setAutoMsg("The Paper 6 questions that match have no marks yet (they are still being tagged).", "bad");
+      setAutoMsg("The Paper 1B questions that match have no marks yet (they are still being tagged).", "bad");
       return;
     }
     const c = six.tag.marks, bMarks = target - a - c;
@@ -2526,7 +2525,7 @@
     openMixed({ [m.p2.key]: A.ids, [m.p4.key]: B.ids, [m.p6.key]: [six.id] }, `${state.subject.name} balanced mix`);
     const total = A.marks + B.marks + c;
     let text = `Built a balanced mix, ${total} marks: Section A, ${plural(A.ids.length, "multiple-choice question")}; ` +
-      `Section B, ${B.marks} marks of Paper 4 in ${plural(B.ids.length, "question")}; Section C, one ${c}-mark Paper 6 question.`;
+      `Section B, ${B.marks} marks of Paper 2 in ${plural(B.ids.length, "question")}; Section C, one ${c}-mark Paper 1B question.`;
     if (total !== target) text += ` The questions can't make exactly ${target} marks, so this is the closest.`;
     setAutoMsg(text + " Questions you add now go into the test.", "good", true);
     refreshUnitBox();
@@ -2705,7 +2704,7 @@
     const hash = LEGACY_HASH[location.hash.slice(1)] || location.hash.slice(1);
     const fromHash = subjectOfBank(hash);
     if (fromHash) await chooseSubject(fromHash.key, hash);
-    else if (recall("qbank.subject") || recall("qb0625.bank")) await chooseSubject(recall("qbank.subject") || "physics");
+    else if (recall("qbank.subject")) await chooseSubject(recall("qbank.subject") || "physics");
     else showSplash(true);
     $("#close-splash").hidden = !state.subject;
     showMode();

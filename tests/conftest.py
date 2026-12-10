@@ -36,7 +36,7 @@ class FakeEngine:
 
 def mcq(stem="Which quantity is a vector?", options=("mass", "speed", "velocity", "energy"), answer="C",
         subpoints=("1.1.5",), working="", explanation="Velocity has a direction; mass, speed and energy do not.",
-        level="extended", difficulty=2, table=()):
+        level="hl", difficulty=2, table=()):
     return {"stem": stem, "options": list(options), "answer": answer, "subpoints": list(subpoints),
             "working": working, "explanation": explanation, "level": level, "difficulty": difficulty,
             "table": [list(r) for r in table]}
@@ -49,12 +49,12 @@ import pytest
 # A small made-up IB Physics Paper 1A bank, so the generator, fill, auto and review tests do not depend on real data
 # (which is IBO material and not stored in tests). Codes follow config.yaml: theme A = 1, so A.1 is section "1.1".
 IB_OBJECTIVES = [
-    ("1.1.1", "core", "Distinguish between distance and displacement, and between speed and velocity"),
-    ("1.1.2", "core", "Describe uniform and non-uniform motion using position-time and velocity-time graphs"),
-    ("1.1.3", "core", "Determine acceleration from the gradient of a velocity-time graph"),
-    ("1.1.4", "core", "Determine displacement from the area under a velocity-time graph"),
-    ("1.1.5", "extended", "Apply the equations of motion for constant acceleration"),
-    ("1.1.6", "extended", "Analyse projectile motion by resolving the velocity into components"),
+    ("1.1.1", "sl", "Distinguish between distance and displacement, and between speed and velocity"),
+    ("1.1.2", "sl", "Describe uniform and non-uniform motion using position-time and velocity-time graphs"),
+    ("1.1.3", "sl", "Determine acceleration from the gradient of a velocity-time graph"),
+    ("1.1.4", "sl", "Determine displacement from the area under a velocity-time graph"),
+    ("1.1.5", "hl", "Apply the equations of motion for constant acceleration"),
+    ("1.1.6", "hl", "Analyse projectile motion by resolving the velocity into components"),
 ]
 IB_SECTIONS = [{"code": "1.1", "title": "A.1 Kinematics", "chapter": 1}]
 
@@ -75,7 +75,7 @@ def ib_site(tmp_path, monkeypatch):
     questions, tags = [], {}
     for n, (qid, (text, subpoints, section)) in enumerate(texts.items(), 1):
         questions.append({"id": qid, "image": f"images/p1a/{n}.png", "w_mm": 100.0, "h_mm": 40.0, "chapter": int(section[0]),
-                          "section": section, "levels": ["extended"], "answer": "C",
+                          "section": section, "levels": ["hl"], "answer": "C",
                           "refs": [{"sn": n, "q": n, "paper": "ibphys_sl_2024may_qp_p1atz1", "session": "may", "year": 2024,
                                     "component": "1A", "level": "sl", "answer": "C"}]})
         tags[qid] = {"status": "done", "subpoints": subpoints, "section_ok": True, "suggested_section": None,

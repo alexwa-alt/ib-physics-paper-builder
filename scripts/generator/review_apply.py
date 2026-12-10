@@ -180,7 +180,7 @@ def draw_entry(cfg, draft):
     if draft.get("table"):       # the table's values are part of the question: the AI paper builder reads this text
         text += "\n" + "\n".join(" | ".join(str(c) for c in row) for row in draft["table"])
     text += "".join(f"\n{x} {o}" for x, o in zip("ABCD", draft["options"]))
-    level = draft.get("level") if draft.get("level") in ("core", "extended") else "extended"
+    level = draft.get("level") if draft.get("level") in ("sl", "hl") else "hl"
     return {
         "id": draft["id"], "image": f"{paths['image_prefix']}/gen/{draft['id']}.png", "w_mm": w, "h_mm": h,
         "chapter": draft["chapter"], "section": draft["section"], "levels": [level], "answer": draft["answer"],

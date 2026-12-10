@@ -195,17 +195,6 @@ subjects:
         data_dir: data/p1b
         image_dir: images/p1b
         questions_per_request: 2
-      p3:
-        label: "Paper 3"
-        long: "Experimental and option questions (2016-2024 syllabus only)"
-        kind: structured
-        paper: "3"             # which paper number scripts/ingest_ib.py reads for this bank (SL 35 marks, HL 45)
-        id_prefix: "p3-"
-        minutes_per_mark: 1.7
-        release_asset: "ib_physics_compiled_part*.pdf"
-        data_dir: data/p3
-        image_dir: images/p3
-        questions_per_request: 2
       p2:
         label: "Paper 2"
         long: "Structured questions"
@@ -217,4 +206,15 @@ subjects:
         release_asset: "ib_physics_compiled_part*.pdf"   # all the parts made by scripts/apps_script/compile_papers.gs
         data_dir: data/p2
         image_dir: images/p2
+        questions_per_request: 2
+      p3:
+        label: "Paper 3"
+        long: "Experimental and option questions (2016-2024 syllabus only)"
+        kind: structured
+        paper: "3"             # which paper number scripts/ingest_ib.py reads for this bank (SL 35 marks, HL 45)
+        id_prefix: "p3-"
+        minutes_per_mark: 1.7
+        release_asset: "ib_physics_compiled_part*.pdf"
+        data_dir: data/p3
+        image_dir: images/p3
         questions_per_request: 2

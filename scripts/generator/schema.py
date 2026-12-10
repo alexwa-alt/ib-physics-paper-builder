@@ -25,7 +25,7 @@ class GenMCQ(BaseModel):
     options: list[str] = Field(description="Exactly 4 options in order A-D, without letters")
     answer: Literal["A", "B", "C", "D"]
     subpoints: list[str] = Field(description="Syllabus codes this question assesses, from the list given")
-    level: Literal["core", "extended"] = Field(description="extended if it needs Supplement content")
+    level: Literal["sl", "hl"] = Field(description="hl if it needs HL-only content")
     difficulty: int = Field(description="1 easier, 2 standard, 3 harder")
     working: str = Field(description="Calculation questions only: one arithmetic expression for the correct value "
                                      "in the options' unit, e.g. 0.5*2.0*3.0**2. Otherwise ''")

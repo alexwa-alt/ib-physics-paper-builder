@@ -4,19 +4,19 @@
    use these instead of working the ratios out themselves, so the marks of a paper and the time printed on its
    cover can never disagree. The time is never typed in: it follows from the questions.
 
-   The ratios are the official CAIE papers' (Physics, Chemistry and Biology alike):
-   - Paper 2 (multiple choice): 40 questions in 45 minutes.
-   - Paper 4 (theory, Extended):  80 marks in 1 hour 15 minutes.
-   - Paper 6 (alternative to practical): 40 marks in 1 hour.
+   The ratios are based on the IB Physics SL papers. CHECK THEM against the subject guide before relying on them:
+   - Paper 1A (multiple choice): 25 questions in 45 minutes (Paper 1 as a whole is 1 hour 30 minutes).
+   - Paper 2 (structured): 50 marks in 1 hour 30 minutes.
+   - Paper 1B (data-based): 20 marks in 45 minutes.
    A paper of the official size therefore gets exactly the official time; a shorter or longer one gets the same
    pace, to the next 5 minutes. */
 (function (root) {
   "use strict";
 
   const OFFICIAL = {
-    mcq: { size: 40, minutes: 45 },          // questions
-    theory: { size: 80, minutes: 75 },       // marks
-    practical: { size: 40, minutes: 60 },    // marks
+    mcq: { size: 25, minutes: 45 },          // questions
+    theory: { size: 50, minutes: 90 },       // marks
+    practical: { size: 20, minutes: 45 },    // marks
   };
   const UNKNOWN_MARKS_PER_QUESTION = 10;     // a guess, for structured questions that haven't been tagged with marks
 
@@ -37,7 +37,7 @@
   const minutesForSections = (sections) => round5(sections.reduce((a, s) => a + rawMinutes(s.bank, s.count, s.marks), 0));
 
   // The quick "balanced mix" split of a total between the papers: about 30% multiple choice (questions, one mark
-  // each), 50% Paper 4 and 20% Paper 6, each to a multiple of 5 and at least 5; Paper 4 takes the remainder, so the
+  // each), 50% Paper 2 and 20% Paper 1B, each to a multiple of 5 and at least 5; Paper 2 takes the remainder, so the
   // three add up to the total rounded to the nearest 5 (at least 15).
   const BALANCED_SHARE = { p2: 0.3, p6: 0.2 };
   function balancedSplit(total) {

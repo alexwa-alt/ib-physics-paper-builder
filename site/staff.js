@@ -327,7 +327,7 @@
 
   function draftMeta(d) {
     return [d.review_concerns?.length ? "⚠ reviewer concerns" : "", d.section, (d.subpoints || []).join(", "),
-      d.parts ? "" : d.level === "core" ? "Core" : "Extended", DIFF[d.difficulty] || "", d.engine,
+      d.parts ? "" : d.level === "sl" ? "SL" : "HL", DIFF[d.difficulty] || "", d.engine,
       String(d.created || "").slice(0, 10)].filter(Boolean).map(esc).join(" · ");
   }
 
@@ -553,7 +553,7 @@
     const today = new Date().toISOString().slice(0, 10);
     const runsToday = (S.store?.runs || []).filter((r) => String(r.date).startsWith(today)).length;
     body.innerHTML = `<form class="staff-form" data-form="generate">
-      <p class="muted">Writes new ${structured ? `${theory ? "Paper 4 (theory)" : "Paper 6 (alternative to practical)"} questions and their mark schemes`
+      <p class="muted">Writes new ${structured ? `${theory ? "Paper 2 (structured)" : "Paper 1B (data-based)"} questions and their mark schemes`
         : "multiple-choice questions"} with AI${structured ? " (graphs and grids are drawn by code, not by the AI)" : ""}. Each one is checked automatically and by a
         second AI review, then waits in the <b>Draft bank</b> until a teacher releases it to students, reserves it
         for staff, or rejects it.</p>
@@ -568,8 +568,8 @@
       ${structured ? `<fieldset><legend>${theory ? "Question types" : "Practical skills"} to include (optional)</legend>${skills.map(([k, label]) =>
         `<label class="check"><input type="checkbox" value="${esc(k)}" data-skill> <span>${esc(label)}</span></label>`).join("")}</fieldset>` : ""}
       <div class="row">
-        <label class="field"${structured ? " hidden" : ""}><span>Tier</span><select id="g-level">
-          <option value="">Mixed</option><option value="core">Core only</option><option value="extended">Extended</option></select></label>
+        <label class="field"${structured ? " hidden" : ""}><span>Level</span><select id="g-level">
+          <option value="">Mixed</option><option value="sl">SL only</option><option value="hl">HL</option></select></label>
         <label class="field"><span>Difficulty${window.Help ? Help.icon('Mixed gives a spread of easier, standard and harder questions. Choose one level to fill a gap, for example more harder questions for top sets.', 'Difficulty') : ""}</span><select id="g-diff">
           <option value="">Mixed</option><option value="1">Easier</option><option value="2">Standard</option><option value="3">Harder</option></select></label>
         <label class="field"><span>AI${window.Help ? Help.icon("Gemini is free but has a daily limit. Claude is paid per use: roughly a few US cents per question, charged to the Claude API key set up for this site. Every draft still needs a teacher's approval either way.", 'Which AI') : ""}</span><select id="g-engine">
@@ -583,7 +583,7 @@
   function objectivesHTML(info, section) {
     return info.objectives.filter((o) => o.section === section).map((o) =>
       `<label class="check"><input type="checkbox" value="${esc(o.code)}" data-obj>
-        <span><b>${esc(o.code)}</b> ${o.level === "core" ? "" : "<i>(Supplement)</i> "}${esc(o.text)}</span></label>`).join("");
+        <span><b>${esc(o.code)}</b> ${o.level === "sl" ? "" : "<i>(HL)</i> "}${esc(o.text)}</span></label>`).join("");
   }
 
   function trayHTML() {

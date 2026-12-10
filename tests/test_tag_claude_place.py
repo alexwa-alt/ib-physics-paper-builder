@@ -183,7 +183,7 @@ def test_apply_counts_a_refused_request_as_a_failed_attempt(run_apply):
 def test_a_mixed_batch_places_and_tags(tmp_path, monkeypatch):
     """One apply can hold placement and tagging results; each goes where it belongs."""
     bank = make_bank(tmp_path)
-    bank["syllabus"] = {"objectives": [{"code": "1.4.1", "section": "1.4", "level": "core", "text": "x"}]}
+    bank["syllabus"] = {"objectives": [{"code": "1.4.1", "section": "1.4", "level": "sl", "text": "x"}]}
     tagged = NS(custom_id="physics-p6_p6-3", result=reply(
         ("p6-3", "1.4", "high", "ignored")))        # not a valid tag answer: must count as a failed tag, not crash
     placed = NS(custom_id="place_physics-p6_p6-1_p6-2", result=reply(("p6-1", "1.4", "high", "x")))

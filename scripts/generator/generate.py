@@ -11,7 +11,7 @@ Token-saving design (see README "Generating questions"):
     repair; a question that still fails is dropped.
 
 Usage:
-  python scripts/generator/generate.py --bank physics-p2 --count 8 [--section 1.5] [--level core] [--difficulty 2]
+  python scripts/generator/generate.py --bank physics-p2 --count 8 [--section 1.5] [--level sl] [--difficulty 2]
   python scripts/generator/generate.py --request "<encrypted request from the website>"
   python scripts/generator/generate.py --bank physics-p2 --count 4 --dry-run --out /tmp/gen   (no draft bank needed)
 
@@ -91,14 +91,14 @@ def usage(engines, prices):
 
 # ---------------------------------------------------------------- prompt text
 def objectives_text(target):
-    return "\n".join(f"- {o['code']} ({'Core' if o.get('level') == 'core' else 'Supplement'}) {o['text']}"
+    return "\n".join(f"- {o['code']} ({'SL' if o.get('level') == 'sl' else 'HL'}) {o['text']}"
                      for o in target["objectives"])
 
 
 def level_text(level):
-    return {"core": "core (Core objectives only)",
-            "extended": "extended (most questions use Supplement objectives)"}.get(
-        level, "a mix: about two thirds extended, one third core")
+    return {"sl": "SL (SL objectives only)",
+            "hl": "HL (most questions use HL-only objectives)"}.get(
+        level, "a mix: about two thirds SL, one third HL")
 
 
 def difficulty_text(d):
@@ -466,7 +466,7 @@ def main(argv=None):
     ap.add_argument("--count", type=int)
     ap.add_argument("--section")
     ap.add_argument("--subpoints", help="comma-separated objective codes, e.g. 1.5.1,1.5.3")
-    ap.add_argument("--level", choices=["", "core", "extended"])
+    ap.add_argument("--level", choices=["", "sl", "hl"])
     ap.add_argument("--difficulty", choices=["", "1", "2", "3"])
     ap.add_argument("--skills", help="Paper 6: comma-separated skills to include, e.g. graphs,planning")
     ap.add_argument("--engine", choices=["gemini", "claude"])

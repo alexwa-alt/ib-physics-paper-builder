@@ -14,7 +14,7 @@ def make_bank(tmp_path):
     Image.new("L", (40, 30), 255).save(img)
     questions = [{"id": f"q{i}", "chapter": 2, "section": "2.1", "answer": "B", "image": str(img),
                   "w_mm": 100, "h_mm": 50} for i in (1, 2)]
-    syllabus = {"objectives": [{"code": f"2.1.{n}", "section": "2.1", "level": "core", "text": "x"}
+    syllabus = {"objectives": [{"code": f"2.1.{n}", "section": "2.1", "level": "sl", "text": "x"}
                                for n in (1, 2, 3)]}
     return {"id": "biology-p2", "cfg": cfg_bank, "questions": questions,
             "sections": [{"code": "2.1", "title": "Cells"}, {"code": "2.2", "title": "Tissues"}],

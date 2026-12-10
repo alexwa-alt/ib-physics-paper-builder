@@ -15,23 +15,23 @@ const p4 = { key: "p4", kind: "structured", focus: "theory", minutes_per_mark: 1
 const p6 = { key: "p6", kind: "structured", focus: "practical", minutes_per_mark: 1.5 };
 const bare = { key: "x", kind: "structured", focus: null, minutes_per_mark: null };
 
-// The official papers, exactly.
-eq(T.minutesFor(mcq, 40), 45, "Paper 2: 40 questions");
-eq(T.minutesFor(p4, 0, 80), 75, "Paper 4: 80 marks");
-eq(T.minutesFor(p6, 0, 40), 60, "Paper 6: 40 marks");
-eq(T.words(T.minutesFor(p4, 0, 80)), "1 hour 15 minutes", "Paper 4 in words");
+// The official papers, exactly (the figures in site/timing.js: IB Physics SL).
+eq(T.minutesFor(mcq, 25), 45, "Paper 1A: 25 questions");
+eq(T.minutesFor(p4, 0, 50), 90, "Paper 2: 50 marks");
+eq(T.minutesFor(p6, 0, 20), 45, "Paper 1B: 20 marks");
+eq(T.words(T.minutesFor(p4, 0, 50)), "1 hour 30 minutes", "Paper 2 in words");
 // The same pace for other sizes, to the next 5 minutes.
-eq(T.minutesFor(p4, 0, 40), 40, "Paper 4 pace: 40 marks");
-eq(T.minutesFor(p6, 0, 20), 30, "Paper 6 pace: 20 marks");
-eq(T.minutesFor(mcq, 20), 25, "Paper 2 pace: 20 questions");
-eq(T.minutesFor(bare, 0, 40), 60, "a structured bank with no focus counts as practical");
-eq(T.minutesFor(p4, 3, null), 30, "untagged questions are guessed at 10 marks each");
+eq(T.minutesFor(p4, 0, 25), 45, "Paper 2 pace: 25 marks");
+eq(T.minutesFor(p6, 0, 10), 25, "Paper 1B pace: 10 marks");
+eq(T.minutesFor(mcq, 10), 20, "Paper 1A pace: 10 questions");
+eq(T.minutesFor(bare, 0, 20), 45, "a structured bank with no focus counts as practical");
+eq(T.minutesFor(p4, 3, null), 55, "untagged questions are guessed at 10 marks each");
 eq(T.minutesFor(mcq, 1), 5, "never less than 5 minutes");
 
-// Mixed: sections are added before rounding, not rounded one by one. Balanced mix: 10 questions, 60 + 10 marks.
-eq(T.minutesForSections([{ bank: mcq, count: 10 }, { bank: p4, count: 0, marks: 60 }, { bank: p6, count: 0, marks: 10 }]), 85,
+// Mixed: sections are added before rounding, not rounded one by one. Balanced mix: 10 questions, 33 + 7 marks.
+eq(T.minutesForSections([{ bank: mcq, count: 10 }, { bank: p4, count: 0, marks: 33 }, { bank: p6, count: 0, marks: 7 }]), 95,
    "balanced mix time");
-eq(T.minutesForSections([{ bank: mcq, count: 20 }, { bank: p4, count: 0, marks: 40 }]), 60, "mixed total");
+eq(T.minutesForSections([{ bank: mcq, count: 20 }, { bank: p4, count: 0, marks: 25 }]), 85, "mixed total");
 
 // Words.
 eq(T.words(45), "45 minutes", "words 45");

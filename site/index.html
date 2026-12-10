@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>IGCSE question bank</title>
+<title>IB Physics question bank</title>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧲</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -88,12 +88,12 @@ A question tagged as belonging to a different section from where the book files 
     </label>
 
     <fieldset id="f-levels-wrap">
-      <legend>Tier <span class="help" data-help="Core or Extended, from the past paper each question was printed in (Paper 1 or 3 is Core, Paper 2 or 4 is Extended). Some questions appeared in both. With neither ticked, both tiers are shown. A balanced mix uses the tier you tick here.">Tier</span></legend>
+      <legend>Level <span class="help" data-help="SL (Standard Level) or HL (Higher Level), from the past paper each question was printed in. Some questions appeared in both. With neither ticked, both levels are shown. A balanced mix uses the level you tick here.">Level</span></legend>
       <div class="chips" id="f-levels"></div>
     </fieldset>
 
     <fieldset>
-      <legend><span id="f-year-legend">Exam year</span> <span class="help" data-help="Only show questions from exams in these years. Tick a session (Feb/Mar, May/Jun or Oct/Nov) to narrow it further; with none ticked, every session is included.
+      <legend><span id="f-year-legend">Exam year</span> <span class="help" data-help="Only show questions from exams in these years. Tick a session (May or November) to narrow it further; with none ticked, every session is included.
 
 AI-written questions have their own &#x27;AI-written&#x27; session, so you can include or leave them out.">Exam year and session</span></legend>
       <div class="row">
@@ -105,7 +105,7 @@ AI-written questions have their own &#x27;AI-written&#x27; session, so you can i
     </fieldset>
 
     <fieldset>
-      <legend><span id="f-types-legend">Question type</span> <span class="help" data-help="The kind of question (for example a calculation), or for Paper 6 the practical skills it assesses. These are judged by AI during tagging, so questions not yet tagged are left out while any of these is ticked.">Question type or practical skill</span></legend>
+      <legend><span id="f-types-legend">Question type</span> <span class="help" data-help="The kind of question (for example a calculation), or for Paper 1B the practical skills it assesses. These are judged by AI during tagging, so questions not yet tagged are left out while any of these is ticked.">Question type or practical skill</span></legend>
       <div class="chips" id="f-types"></div>
     </fieldset>
 
@@ -125,7 +125,7 @@ AI-written questions have their own &#x27;AI-written&#x27; session, so you can i
     <div class="toolbar">
       <p id="result-count" class="result-count"></p>
       <div class="toolbar-actions">
-        <label class="check" id="show-answers-wrap"><input type="checkbox" id="show-answers"> <span id="show-answers-label">Show answers</span> <span class="help" data-help="Shows the correct answer (Paper 2) or the mark scheme (Papers 4 and 6) under each question in the list. It only changes what you see here: whether the downloaded paper has answers is set under Your paper.">Show answers</span></label>
+        <label class="check" id="show-answers-wrap"><input type="checkbox" id="show-answers"> <span id="show-answers-label">Show answers</span> <span class="help" data-help="Shows the correct answer (Paper 1A) or the mark scheme (Papers 2 and 1B) under each question in the list. It only changes what you see here: whether the downloaded paper has answers is set under Your paper.">Show answers</span></label>
         <select id="sort" aria-label="Sort order">
           <option value="book">Book order</option>
           <option value="new">Newest first</option>
@@ -178,14 +178,14 @@ AI-written questions have their own &#x27;AI-written&#x27; session, so you can i
       </div>
 
       <fieldset class="p-kinds" id="p-kinds-wrap">
-        <legend>Paper <span class="help" data-help="Which paper to build. Paper 2, Paper 4 and Paper 6 match the real Cambridge papers exactly: 40 questions in 45 minutes, 80 marks in 1 hour 15 minutes and 40 marks in 1 hour. The time printed on the cover always follows from the marks.
+        <legend>Paper <span class="help" data-help="Which paper to build. Paper 1A, Paper 2 and Paper 1B are timed at the pace of the real IB papers (see timing.js for the figures, which should be checked against the subject guide). The time printed on the cover always follows from the marks.
 
-Balanced mix: 10 multiple-choice questions first (Section A), Paper 4 questions filling the middle (Section B) and one long Paper 6 question last (Section C), as one mixed test.
+Balanced mix: 10 multiple-choice questions first (Section A), Paper 2 questions filling the middle (Section B) and one long Paper 1B question last (Section C), as one mixed test.
 
 Building a paper other than the one you are browsing switches the list to that paper.">Paper</span></legend>
-        <label class="check"><input type="radio" name="p-kind" value="p2" checked><span>Paper 2 <small></small></span></label>
-        <label class="check"><input type="radio" name="p-kind" value="p4"><span>Paper 4 <small></small></span></label>
-        <label class="check"><input type="radio" name="p-kind" value="p6"><span>Paper 6 <small></small></span></label>
+        <label class="check"><input type="radio" name="p-kind" value="p2" checked><span>Paper 1A <small></small></span></label>
+        <label class="check"><input type="radio" name="p-kind" value="p4"><span>Paper 2 <small></small></span></label>
+        <label class="check"><input type="radio" name="p-kind" value="p6"><span>Paper 1B <small></small></span></label>
         <label class="check"><input type="radio" name="p-kind" value="mix"><span>Balanced mix <small></small></span></label>
       </fieldset>
 
@@ -204,31 +204,31 @@ It replaces your current paper; Undo brings it back. Use Make another version fo
           <div id="u-topics" class="tree"></div>
         </fieldset>
         <fieldset class="u-papers-wrap">
-          <legend>Marks from each paper <span class="help" data-help="How much of the test comes from each paper: Paper 2 in questions (one mark each), Papers 4 and 6 in marks. Leave a paper at 0 to leave it out. One paper gives a single-paper test; two or three give a mixed test with a section for each.
+          <legend>Marks from each paper <span class="help" data-help="How much of the test comes from each paper: Paper 1A in questions (one mark each), Papers 2 and 1B in marks. Leave a paper at 0 to leave it out. One paper gives a single-paper test; two or three give a mixed test with a section for each.
 
 The time on the cover follows from the marks, at the official pace.">Marks from each paper</span></legend>
           <div class="u-quick">
             <label>Quick fill, balanced mix: total <input type="number" id="u-mix-total" min="15" max="300" step="5" inputmode="numeric" placeholder="e.g. 60"></label>
-            <button type="button" id="u-mix-fill" class="ghost" title="Spread the total across the three papers (about 30% multiple choice, 50% Paper 4, 20% Paper 6). You can change any number afterwards.">Fill</button>
+            <button type="button" id="u-mix-fill" class="ghost" title="Spread the total across the three papers (about 30% multiple choice, 50% Paper 2, 20% Paper 1B). You can change any number afterwards.">Fill</button>
           </div>
           <div id="u-papers">
-            <div class="u-paper" data-urow="p2"><label>Paper 2 <small>(questions)</small>
+            <div class="u-paper" data-urow="p2"><label>Paper 1A <small>(questions)</small>
               <input type="number" data-ustep="p2" min="0" max="200" step="5" value="0" inputmode="numeric"></label>
               <small class="u-pcap"></small></div>
-            <div class="u-paper" data-urow="p4"><label>Paper 4 <small>(marks)</small>
+            <div class="u-paper" data-urow="p4"><label>Paper 2 <small>(marks)</small>
               <input type="number" data-ustep="p4" min="0" max="300" step="5" value="0" inputmode="numeric"></label>
               <small class="u-pcap"></small></div>
-            <div class="u-paper" data-urow="p6"><label>Paper 6 <small>(marks)</small>
+            <div class="u-paper" data-urow="p6"><label>Paper 1B <small>(marks)</small>
               <input type="number" data-ustep="p6" min="0" max="300" step="5" value="0" inputmode="numeric"></label>
               <small class="u-pcap"></small></div>
           </div>
         </fieldset>
         <label class="field" id="u-tier-wrap" hidden>
-          <span>Tier</span>
+          <span>Level</span>
           <select id="u-tier">
-            <option value="">Core and Extended</option>
-            <option value="core">Core</option>
-            <option value="extended">Extended</option>
+            <option value="">SL and HL</option>
+            <option value="sl">SL</option>
+            <option value="hl">HL</option>
           </select>
         </label>
         <label class="check" id="u-unseen-wrap" hidden><input type="checkbox" id="u-unseen" checked>
@@ -269,8 +269,8 @@ The time on the cover follows from the marks, at the official pace.">Marks from 
     <section class="step" aria-labelledby="step-print">
       <h3 id="step-print"><span class="step-n">4</span> Print options</h3>
       <fieldset class="options">
-        <label class="check"><input type="checkbox" id="p-cover"> <span>Cover page <span class="help" data-help="Adds an exam-style front page with the title, boxes for name, class and date, the time allowed and the instructions to candidates. The time follows from the marks: the official time for a full Paper 2, 4 or 6.">Cover page</span></span></label>
-        <label class="check"><input type="checkbox" id="p-key" checked> <span id="p-key-label">Answer key on the last page</span> <span class="help" data-help="Adds the answers (Paper 2) or mark schemes (Papers 4 and 6) at the end of the PDF. Untick it to print a copy for students; tick it to print a teacher&#x27;s copy.">Answer key</span></label>
+        <label class="check"><input type="checkbox" id="p-cover"> <span>Cover page <span class="help" data-help="Adds an exam-style front page with the title, boxes for name, class and date, the time allowed and the instructions to candidates. The time follows from the marks: the official time for a full Paper 1A, 2 or 1B.">Cover page</span></span></label>
+        <label class="check"><input type="checkbox" id="p-key" checked> <span id="p-key-label">Answer key on the last page</span> <span class="help" data-help="Adds the answers (Paper 1A) or mark schemes (Papers 2 and 1B) at the end of the PDF. Untick it to print a copy for students; tick it to print a teacher&#x27;s copy.">Answer key</span></label>
         <label class="check"><input type="checkbox" id="p-refs"> <span>Print past-paper references <span class="help" data-help="Prints each question&#x27;s source in small grey text above it, for example 0625_m23_qp_22 Q1, or &#x27;AI-written&#x27;. Leave it off if you don&#x27;t want students looking up the original mark scheme.">Past-paper references</span></span></label>
       </fieldset>
     </section>
@@ -350,7 +350,7 @@ The time on the cover follows from the marks, at the official pace.">Marks from 
 
 <div class="splash landing" id="landing" role="dialog" aria-modal="true" aria-labelledby="landing-title">
   <div class="splash-inner">
-    <p class="splash-kicker">Cambridge IGCSE past papers</p>
+    <p class="splash-kicker">IB Physics past papers</p>
     <h2 id="landing-title">Welcome. Who are you?</h2>
     <p class="muted">Choose one to continue.</p>
     <div class="landing-buttons">
@@ -362,7 +362,7 @@ The time on the cover follows from the marks, at the official pace.">Marks from 
 
 <div class="splash" id="splash" role="dialog" aria-modal="true" aria-labelledby="splash-title" hidden>
   <div class="splash-inner">
-    <p class="splash-kicker">Cambridge IGCSE past papers</p>
+    <p class="splash-kicker">IB Physics past papers</p>
     <h2 id="splash-title">Which subject?</h2>
     <p class="muted">Browse past-paper questions by topic and build practice papers.</p>
     <div class="subject-cards" id="subject-cards"></div>

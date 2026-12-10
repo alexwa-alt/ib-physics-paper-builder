@@ -6,7 +6,7 @@ import context
 def data(tags):
     """Two sections with two objectives each; 4 questions per section."""
     qs = [{"id": f"a{i}", "section": "1.1"} for i in range(4)] + [{"id": f"b{i}", "section": "1.2"} for i in range(4)]
-    objs = [{"code": c, "section": c[:3], "level": "core", "text": c} for c in ("1.1.1", "1.1.2", "1.2.1", "1.2.2")]
+    objs = [{"code": c, "section": c[:3], "level": "sl", "text": c} for c in ("1.1.1", "1.1.2", "1.2.1", "1.2.2")]
     return {"questions": qs, "objectives": objs, "tags": tags, "chapters": [],
             "sections": [{"code": "1.1", "title": "A", "chapter": 1}, {"code": "1.2", "title": "B", "chapter": 1}]}
 
