@@ -1,0 +1,1598 @@
+{
+ "objectives": [
+  {
+   "code": "1.1.1",
+   "section": "1.1",
+   "level": "sl",
+   "text": "The motion of bodies through space and time can be described and analysed in terms of position, velocity and acceleration."
+  },
+  {
+   "code": "1.1.2",
+   "section": "1.1",
+   "level": "sl",
+   "text": "Velocity is the rate of change of position, and acceleration is the rate of change of velocity."
+  },
+  {
+   "code": "1.1.3",
+   "section": "1.1",
+   "level": "sl",
+   "text": "The change in position is the displacement."
+  },
+  {
+   "code": "1.1.4",
+   "section": "1.1",
+   "level": "sl",
+   "text": "The difference between distance and displacement."
+  },
+  {
+   "code": "1.1.5",
+   "section": "1.1",
+   "level": "sl",
+   "text": "The difference between instantaneous and average values of velocity, speed and acceleration, and how to determine them."
+  },
+  {
+   "code": "1.1.6",
+   "section": "1.1",
+   "level": "sl",
+   "text": "The equations of motion for solving problems with uniformly accelerated motion: s=(u+v)t/2, v=u+at, s=ut+at²/2, v²=u²+2as."
+  },
+  {
+   "code": "1.1.7",
+   "section": "1.1",
+   "level": "sl",
+   "text": "Motion with uniform and non-uniform acceleration."
+  },
+  {
+   "code": "1.1.8",
+   "section": "1.1",
+   "level": "sl",
+   "text": "The behaviour of projectiles without fluid resistance, and applying the equations of motion resolved into vertical and horizontal components."
+  },
+  {
+   "code": "1.1.9",
+   "section": "1.1",
+   "level": "sl",
+   "text": "The qualitative effect of fluid resistance on projectiles: time of flight, trajectory, velocity, acceleration, range and terminal speed."
+  },
+  {
+   "code": "1.2.1",
+   "section": "1.2",
+   "level": "sl",
+   "text": "Newton's three laws of motion."
+  },
+  {
+   "code": "1.2.2",
+   "section": "1.2",
+   "level": "sl",
+   "text": "Forces as interactions between bodies."
+  },
+  {
+   "code": "1.2.3",
+   "section": "1.2",
+   "level": "sl",
+   "text": "Forces acting on a body can be represented in a free-body diagram."
+  },
+  {
+   "code": "1.2.4",
+   "section": "1.2",
+   "level": "sl",
+   "text": "Free-body diagrams can be analysed to find the resultant force on a system."
+  },
+  {
+   "code": "1.2.5",
+   "section": "1.2",
+   "level": "sl",
+   "text": "The nature and use of contact forces: normal force, surface friction, tension, elastic restoring force (Hooke's law), viscous drag and buoyancy."
+  },
+  {
+   "code": "1.2.6",
+   "section": "1.2",
+   "level": "sl",
+   "text": "The nature and use of field forces: gravitational force (weight), electric force and magnetic force."
+  },
+  {
+   "code": "1.2.7",
+   "section": "1.2",
+   "level": "sl",
+   "text": "Linear momentum p=mv remains constant unless the system is acted upon by a resultant external force."
+  },
+  {
+   "code": "1.2.8",
+   "section": "1.2",
+   "level": "sl",
+   "text": "A resultant external force applied to a system constitutes an impulse J=FΔt, where F is the average resultant force and Δt the contact time."
+  },
+  {
+   "code": "1.2.9",
+   "section": "1.2",
+   "level": "sl",
+   "text": "The applied external impulse equals the change in momentum of the system."
+  },
+  {
+   "code": "1.2.10",
+   "section": "1.2",
+   "level": "sl",
+   "text": "Newton's second law F=ma assumes constant mass, whereas F=Δp/Δt allows for situations where mass is changing."
+  },
+  {
+   "code": "1.2.11",
+   "section": "1.2",
+   "level": "sl",
+   "text": "The elastic and inelastic collisions of two bodies."
+  },
+  {
+   "code": "1.2.12",
+   "section": "1.2",
+   "level": "sl",
+   "text": "Explosions."
+  },
+  {
+   "code": "1.2.13",
+   "section": "1.2",
+   "level": "sl",
+   "text": "Energy considerations in elastic collisions, inelastic collisions and explosions."
+  },
+  {
+   "code": "1.2.14",
+   "section": "1.2",
+   "level": "sl",
+   "text": "Bodies moving in a circle at constant speed experience a centripetal acceleration directed towards the centre: a=v²/r=ω²r=4π²r/T²."
+  },
+  {
+   "code": "1.2.15",
+   "section": "1.2",
+   "level": "sl",
+   "text": "Circular motion is caused by a centripetal force acting perpendicular to the velocity."
+  },
+  {
+   "code": "1.2.16",
+   "section": "1.2",
+   "level": "sl",
+   "text": "A centripetal force changes the body's direction even if the magnitude of its velocity remains constant."
+  },
+  {
+   "code": "1.2.17",
+   "section": "1.2",
+   "level": "sl",
+   "text": "Motion along a circular trajectory can be described by angular velocity ω, related to linear speed by v=2πr/T=ωr."
+  },
+  {
+   "code": "1.3.1",
+   "section": "1.3",
+   "level": "sl",
+   "text": "The principle of the conservation of energy."
+  },
+  {
+   "code": "1.3.2",
+   "section": "1.3",
+   "level": "sl",
+   "text": "Work done by a force is equivalent to a transfer of energy."
+  },
+  {
+   "code": "1.3.3",
+   "section": "1.3",
+   "level": "sl",
+   "text": "Energy transfers can be represented on a Sankey diagram."
+  },
+  {
+   "code": "1.3.4",
+   "section": "1.3",
+   "level": "sl",
+   "text": "Work W done on a body by a constant force depends on the component of the force along the displacement: W=Fs cosθ."
+  },
+  {
+   "code": "1.3.5",
+   "section": "1.3",
+   "level": "sl",
+   "text": "Work done by the resultant force on a system equals the change in the energy of the system."
+  },
+  {
+   "code": "1.3.6",
+   "section": "1.3",
+   "level": "sl",
+   "text": "Mechanical energy is the sum of kinetic energy, gravitational potential energy and elastic potential energy."
+  },
+  {
+   "code": "1.3.7",
+   "section": "1.3",
+   "level": "sl",
+   "text": "In the absence of frictional, resistive forces, the total mechanical energy of a system is conserved."
+  },
+  {
+   "code": "1.3.8",
+   "section": "1.3",
+   "level": "sl",
+   "text": "If mechanical energy is conserved, work is the energy transformed between forms: Ek=mv²/2=p²/2m, ΔEp=mgΔh, EH=k(Δx)²/2."
+  },
+  {
+   "code": "1.3.9",
+   "section": "1.3",
+   "level": "sl",
+   "text": "Power developed P is the rate of work done or energy transfer: P=ΔW/Δt=Fv."
+  },
+  {
+   "code": "1.3.10",
+   "section": "1.3",
+   "level": "sl",
+   "text": "Efficiency η in terms of energy transfer or power: η=E_output/E_input=P_output/P_input."
+  },
+  {
+   "code": "1.3.11",
+   "section": "1.3",
+   "level": "sl",
+   "text": "Energy density of the fuel sources."
+  },
+  {
+   "code": "1.4.1",
+   "section": "1.4",
+   "level": "hl",
+   "text": "The torque τ of a force about an axis: τ=Fr sinθ."
+  },
+  {
+   "code": "1.4.2",
+   "section": "1.4",
+   "level": "hl",
+   "text": "Bodies in rotational equilibrium have a resultant torque of zero."
+  },
+  {
+   "code": "1.4.3",
+   "section": "1.4",
+   "level": "hl",
+   "text": "An unbalanced torque applied to an extended, rigid body will cause angular acceleration."
+  },
+  {
+   "code": "1.4.4",
+   "section": "1.4",
+   "level": "hl",
+   "text": "The rotation of a body can be described in terms of angular displacement, angular velocity and angular acceleration."
+  },
+  {
+   "code": "1.4.5",
+   "section": "1.4",
+   "level": "hl",
+   "text": "Equations of motion for uniform angular acceleration predict angular position, displacement, speed and acceleration: Δθ=(ωf+ωi)t/2, ωf=ωi+αt, Δθ=ωit+αt²/2, ωf²=ωi²+2αΔθ."
+  },
+  {
+   "code": "1.4.6",
+   "section": "1.4",
+   "level": "hl",
+   "text": "The moment of inertia I depends on the distribution of mass of an extended body about an axis of rotation."
+  },
+  {
+   "code": "1.4.7",
+   "section": "1.4",
+   "level": "hl",
+   "text": "The moment of inertia for a system of point masses: I=Σmr²."
+  },
+  {
+   "code": "1.4.8",
+   "section": "1.4",
+   "level": "hl",
+   "text": "Newton's second law for rotation: τ=Iα, where τ is the average torque."
+  },
+  {
+   "code": "1.4.9",
+   "section": "1.4",
+   "level": "hl",
+   "text": "An extended body rotating with an angular speed has an angular momentum L=Iω."
+  },
+  {
+   "code": "1.4.10",
+   "section": "1.4",
+   "level": "hl",
+   "text": "Angular momentum remains constant unless the body is acted upon by a resultant torque."
+  },
+  {
+   "code": "1.4.11",
+   "section": "1.4",
+   "level": "hl",
+   "text": "The action of a resultant torque constitutes an angular impulse: ΔL=τΔt=Δ(Iω)."
+  },
+  {
+   "code": "1.4.12",
+   "section": "1.4",
+   "level": "hl",
+   "text": "The kinetic energy of rotational motion: Ek=Iω²/2=L²/2I."
+  },
+  {
+   "code": "1.5.1",
+   "section": "1.5",
+   "level": "hl",
+   "text": "Reference frames."
+  },
+  {
+   "code": "1.5.2",
+   "section": "1.5",
+   "level": "hl",
+   "text": "Newton's laws of motion are the same in all inertial reference frames; this is known as Galilean relativity."
+  },
+  {
+   "code": "1.5.3",
+   "section": "1.5",
+   "level": "hl",
+   "text": "In Galilean relativity the position x′ and time t′ of an event are given by x′=x−vt and t′=t."
+  },
+  {
+   "code": "1.5.4",
+   "section": "1.5",
+   "level": "hl",
+   "text": "Galilean transformation equations lead to the velocity addition equation u′=u−v."
+  },
+  {
+   "code": "1.5.5",
+   "section": "1.5",
+   "level": "hl",
+   "text": "The two postulates of special relativity."
+  },
+  {
+   "code": "1.5.6",
+   "section": "1.5",
+   "level": "hl",
+   "text": "The postulates lead to the Lorentz transformation equations x′=γ(x−vt), t′=γ(t−vx/c²), where γ=1/√(1−v²/c²)."
+  },
+  {
+   "code": "1.5.7",
+   "section": "1.5",
+   "level": "hl",
+   "text": "Lorentz transformation equations lead to the relativistic velocity addition equation u′=(u−v)/(1−uv/c²)."
+  },
+  {
+   "code": "1.5.8",
+   "section": "1.5",
+   "level": "hl",
+   "text": "The space–time interval Δs between two events is invariant: (Δs)²=(cΔt)²−(Δx)²."
+  },
+  {
+   "code": "1.5.9",
+   "section": "1.5",
+   "level": "hl",
+   "text": "Proper time interval and proper length."
+  },
+  {
+   "code": "1.5.10",
+   "section": "1.5",
+   "level": "hl",
+   "text": "Time dilation: Δt=γΔt0."
+  },
+  {
+   "code": "1.5.11",
+   "section": "1.5",
+   "level": "hl",
+   "text": "Length contraction: L=L0/γ."
+  },
+  {
+   "code": "1.5.12",
+   "section": "1.5",
+   "level": "hl",
+   "text": "The relativity of simultaneity."
+  },
+  {
+   "code": "1.5.13",
+   "section": "1.5",
+   "level": "hl",
+   "text": "Space–time diagrams."
+  },
+  {
+   "code": "1.5.14",
+   "section": "1.5",
+   "level": "hl",
+   "text": "The angle between a moving particle's world line and the time axis on a space–time diagram is related to its speed: tanθ=v/c."
+  },
+  {
+   "code": "1.5.15",
+   "section": "1.5",
+   "level": "hl",
+   "text": "Muon decay experiments provide experimental evidence for time dilation and length contraction."
+  },
+  {
+   "code": "2.1.1",
+   "section": "2.1",
+   "level": "sl",
+   "text": "Molecular theory in solids, liquids and gases"
+  },
+  {
+   "code": "2.1.2",
+   "section": "2.1",
+   "level": "sl",
+   "text": "Density ρ = m/V"
+  },
+  {
+   "code": "2.1.3",
+   "section": "2.1",
+   "level": "sl",
+   "text": "Kelvin and Celsius scales are used to express temperature"
+  },
+  {
+   "code": "2.1.4",
+   "section": "2.1",
+   "level": "sl",
+   "text": "The change in temperature of a system is the same when expressed with the Kelvin or Celsius scales"
+  },
+  {
+   "code": "2.1.5",
+   "section": "2.1",
+   "level": "sl",
+   "text": "Kelvin temperature is a measure of the average kinetic energy of particles, Ek = 3/2 kB T"
+  },
+  {
+   "code": "2.1.6",
+   "section": "2.1",
+   "level": "sl",
+   "text": "Internal energy is the total intermolecular potential energy plus the total random kinetic energy of the molecules"
+  },
+  {
+   "code": "2.1.7",
+   "section": "2.1",
+   "level": "sl",
+   "text": "Temperature difference determines the direction of the resultant thermal energy transfer between bodies"
+  },
+  {
+   "code": "2.1.8",
+   "section": "2.1",
+   "level": "sl",
+   "text": "A phase change represents a change in particle behaviour arising from a change in energy at constant temperature"
+  },
+  {
+   "code": "2.1.9",
+   "section": "2.1",
+   "level": "sl",
+   "text": "Quantitative analysis of thermal energy transfers using specific heat capacity and specific latent heat, Q = mcΔT and Q = mL"
+  },
+  {
+   "code": "2.1.10",
+   "section": "2.1",
+   "level": "sl",
+   "text": "Conduction, convection and thermal radiation are the primary mechanisms for thermal energy transfer"
+  },
+  {
+   "code": "2.1.11",
+   "section": "2.1",
+   "level": "sl",
+   "text": "Conduction in terms of the difference in the kinetic energy of particles"
+  },
+  {
+   "code": "2.1.12",
+   "section": "2.1",
+   "level": "sl",
+   "text": "Rate of thermal energy transfer by conduction depends on material, cross-sectional area and temperature gradient, ΔQ/Δt = kAΔT/Δx"
+  },
+  {
+   "code": "2.1.13",
+   "section": "2.1",
+   "level": "sl",
+   "text": "Qualitative description of thermal energy transferred by convection due to fluid density differences"
+  },
+  {
+   "code": "2.1.14",
+   "section": "2.1",
+   "level": "sl",
+   "text": "Energy transferred by radiation; black body modelled by the Stefan-Boltzmann law, L = σAT⁴"
+  },
+  {
+   "code": "2.1.15",
+   "section": "2.1",
+   "level": "sl",
+   "text": "The concept of apparent brightness b"
+  },
+  {
+   "code": "2.1.16",
+   "section": "2.1",
+   "level": "sl",
+   "text": "Luminosity L of a body as given by b = L/(4πd²)"
+  },
+  {
+   "code": "2.1.17",
+   "section": "2.1",
+   "level": "sl",
+   "text": "Emission spectrum of a black body; temperature found using Wien's displacement law, λmax T = 2.9 × 10⁻³ m K"
+  },
+  {
+   "code": "2.2.1",
+   "section": "2.2",
+   "level": "sl",
+   "text": "The conservation of energy"
+  },
+  {
+   "code": "2.2.2",
+   "section": "2.2",
+   "level": "sl",
+   "text": "Emissivity as the ratio of power radiated per unit area to that of an ideal black surface at the same temperature"
+  },
+  {
+   "code": "2.2.3",
+   "section": "2.2",
+   "level": "sl",
+   "text": "Albedo as a measure of the average energy reflected off a macroscopic system: total scattered power / total incident power"
+  },
+  {
+   "code": "2.2.4",
+   "section": "2.2",
+   "level": "sl",
+   "text": "Earth's albedo varies daily and is dependent on cloud formations and latitude"
+  },
+  {
+   "code": "2.2.5",
+   "section": "2.2",
+   "level": "sl",
+   "text": "The solar constant S"
+  },
+  {
+   "code": "2.2.6",
+   "section": "2.2",
+   "level": "sl",
+   "text": "Incoming radiative power depends on the projected surface of a planet, giving a mean incoming intensity of S/4"
+  },
+  {
+   "code": "2.2.7",
+   "section": "2.2",
+   "level": "sl",
+   "text": "Methane, water vapour, carbon dioxide and nitrous oxide are the main greenhouse gases, each with natural and human-created origins"
+  },
+  {
+   "code": "2.2.8",
+   "section": "2.2",
+   "level": "sl",
+   "text": "Absorption of infrared radiation by the main greenhouse gases in terms of molecular energy levels and subsequent emission in all directions"
+  },
+  {
+   "code": "2.2.9",
+   "section": "2.2",
+   "level": "sl",
+   "text": "The greenhouse effect can be explained in terms of both a resonance model and molecular energy levels"
+  },
+  {
+   "code": "2.2.10",
+   "section": "2.2",
+   "level": "sl",
+   "text": "The augmentation of the greenhouse effect due to human activities is known as the enhanced greenhouse effect"
+  },
+  {
+   "code": "2.3.1",
+   "section": "2.3",
+   "level": "sl",
+   "text": "Pressure P = F/A, where F is the force exerted perpendicular to the surface"
+  },
+  {
+   "code": "2.3.2",
+   "section": "2.3",
+   "level": "sl",
+   "text": "The amount of substance n = N/NA, where N is the number of molecules and NA is the Avogadro constant"
+  },
+  {
+   "code": "2.3.3",
+   "section": "2.3",
+   "level": "sl",
+   "text": "Ideal gases are described by kinetic theory and are a modelled system used to approximate the behaviour of real gases"
+  },
+  {
+   "code": "2.3.4",
+   "section": "2.3",
+   "level": "sl",
+   "text": "The ideal gas law can be derived from the empirical gas laws for constant pressure, volume and temperature, PV/T = constant"
+  },
+  {
+   "code": "2.3.5",
+   "section": "2.3",
+   "level": "sl",
+   "text": "Equations governing ideal gas behaviour, PV = NkBT and PV = nRT"
+  },
+  {
+   "code": "2.3.6",
+   "section": "2.3",
+   "level": "sl",
+   "text": "Change in momentum of particles colliding with a surface gives rise to pressure; pressure is related to average translational speed, P = 1/3 ρv²"
+  },
+  {
+   "code": "2.3.7",
+   "section": "2.3",
+   "level": "sl",
+   "text": "Internal energy of an ideal monatomic gas, U = 3/2 NkBT or U = 3/2 nRT"
+  },
+  {
+   "code": "2.3.8",
+   "section": "2.3",
+   "level": "sl",
+   "text": "The temperature, pressure and density conditions under which an ideal gas is a good approximation of a real gas"
+  },
+  {
+   "code": "2.4.1",
+   "section": "2.4",
+   "level": "hl",
+   "text": "First law of thermodynamics, Q = ΔU + W, is conservation of energy applied to a closed system, relating internal energy to heat and work"
+  },
+  {
+   "code": "2.4.2",
+   "section": "2.4",
+   "level": "hl",
+   "text": "Work done by or on a closed system when its boundaries change, W = PΔV"
+  },
+  {
+   "code": "2.4.3",
+   "section": "2.4",
+   "level": "hl",
+   "text": "Change in internal energy ΔU = 3/2 NkBΔT = 3/2 nRΔT is related to the change of temperature"
+  },
+  {
+   "code": "2.4.4",
+   "section": "2.4",
+   "level": "hl",
+   "text": "Entropy S is a thermodynamic quantity relating to the degree of disorder of the particles in a system"
+  },
+  {
+   "code": "2.4.5",
+   "section": "2.4",
+   "level": "hl",
+   "text": "Entropy from macroscopic quantities, ΔS = ΔQ/T, and from individual particles, S = kB ln Ω, where Ω is the number of microstates"
+  },
+  {
+   "code": "2.4.6",
+   "section": "2.4",
+   "level": "hl",
+   "text": "The second law of thermodynamics refers to the change in entropy of an isolated system and sets constraints on physical processes and evolution"
+  },
+  {
+   "code": "2.4.7",
+   "section": "2.4",
+   "level": "hl",
+   "text": "Processes in real isolated systems are almost always irreversible, so the entropy of a real isolated system always increases"
+  },
+  {
+   "code": "2.4.8",
+   "section": "2.4",
+   "level": "hl",
+   "text": "Entropy of a non-isolated system can decrease locally, compensated by an equal or greater increase in the entropy of the surroundings"
+  },
+  {
+   "code": "2.4.9",
+   "section": "2.4",
+   "level": "hl",
+   "text": "Isovolumetric, isobaric, isothermal and adiabatic processes are obtained by keeping one variable fixed"
+  },
+  {
+   "code": "2.4.10",
+   "section": "2.4",
+   "level": "hl",
+   "text": "Adiabatic processes in monatomic ideal gases can be modelled by PV^(5/3) = constant"
+  },
+  {
+   "code": "2.4.11",
+   "section": "2.4",
+   "level": "hl",
+   "text": "Cyclic gas processes are used to run heat engines"
+  },
+  {
+   "code": "2.4.12",
+   "section": "2.4",
+   "level": "hl",
+   "text": "A heat engine can respond to different cycles and is characterized by its efficiency, η = useful work / input energy"
+  },
+  {
+   "code": "2.4.13",
+   "section": "2.4",
+   "level": "hl",
+   "text": "The Carnot cycle sets a limit for heat engine efficiency at the temperatures of its reservoirs, ηCarnot = 1 − Tc/Th"
+  },
+  {
+   "code": "2.5.1",
+   "section": "2.5",
+   "level": "sl",
+   "text": "Cells provide a source of emf"
+  },
+  {
+   "code": "2.5.2",
+   "section": "2.5",
+   "level": "sl",
+   "text": "Chemical cells and solar cells as the energy source in circuits"
+  },
+  {
+   "code": "2.5.3",
+   "section": "2.5",
+   "level": "sl",
+   "text": "Circuit diagrams represent the arrangement of components in a circuit"
+  },
+  {
+   "code": "2.5.4",
+   "section": "2.5",
+   "level": "sl",
+   "text": "Direct current I as a flow of charge carriers, I = Δq/Δt"
+  },
+  {
+   "code": "2.5.5",
+   "section": "2.5",
+   "level": "sl",
+   "text": "Electric potential difference V is the work done per unit charge moving a positive charge between two points, V = W/q"
+  },
+  {
+   "code": "2.5.6",
+   "section": "2.5",
+   "level": "sl",
+   "text": "Properties of electrical conductors and insulators in terms of mobility of charge carriers"
+  },
+  {
+   "code": "2.5.7",
+   "section": "2.5",
+   "level": "sl",
+   "text": "Electric resistance and its origin"
+  },
+  {
+   "code": "2.5.8",
+   "section": "2.5",
+   "level": "sl",
+   "text": "Electrical resistance R = V/I"
+  },
+  {
+   "code": "2.5.9",
+   "section": "2.5",
+   "level": "sl",
+   "text": "Resistivity ρ = RA/L"
+  },
+  {
+   "code": "2.5.10",
+   "section": "2.5",
+   "level": "sl",
+   "text": "Ohm's law"
+  },
+  {
+   "code": "2.5.11",
+   "section": "2.5",
+   "level": "sl",
+   "text": "Ohmic and non-ohmic behaviour of electrical conductors, including the heating effect of resistors"
+  },
+  {
+   "code": "2.5.12",
+   "section": "2.5",
+   "level": "sl",
+   "text": "Electrical power dissipated by a resistor, P = IV = I²R = V²/R"
+  },
+  {
+   "code": "2.5.13",
+   "section": "2.5",
+   "level": "sl",
+   "text": "Combinations of resistors in series and parallel circuits"
+  },
+  {
+   "code": "2.5.14",
+   "section": "2.5",
+   "level": "sl",
+   "text": "Electric cells are characterized by emf ε and internal resistance r, ε = I(R + r)"
+  },
+  {
+   "code": "2.5.15",
+   "section": "2.5",
+   "level": "sl",
+   "text": "Resistors can have variable resistance"
+  },
+  {
+   "code": "3.1.1",
+   "section": "3.1",
+   "level": "sl",
+   "text": "conditions that lead to simple harmonic motion"
+  },
+  {
+   "code": "3.1.2",
+   "section": "3.1",
+   "level": "sl",
+   "text": "the defining equation of simple harmonic motion as given by a = –ω²x"
+  },
+  {
+   "code": "3.1.3",
+   "section": "3.1",
+   "level": "sl",
+   "text": "a particle undergoing simple harmonic motion can be described using time period T, frequency f, angular frequency ω, amplitude, equilibrium position, and displacement"
+  },
+  {
+   "code": "3.1.4",
+   "section": "3.1",
+   "level": "sl",
+   "text": "the time period in terms of frequency of oscillation and angular frequency as given by T = 1/f = 2π/ω"
+  },
+  {
+   "code": "3.1.5",
+   "section": "3.1",
+   "level": "sl",
+   "text": "the time period of a mass–spring system as given by T = 2π√(m/k)"
+  },
+  {
+   "code": "3.1.6",
+   "section": "3.1",
+   "level": "sl",
+   "text": "the time period of a simple pendulum as given by T = 2π√(l/g)"
+  },
+  {
+   "code": "3.1.7",
+   "section": "3.1",
+   "level": "sl",
+   "text": "a qualitative approach to energy changes during one cycle of an oscillation"
+  },
+  {
+   "code": "3.1.8",
+   "section": "3.1",
+   "level": "hl",
+   "text": "that a particle undergoing simple harmonic motion can be described using phase angle"
+  },
+  {
+   "code": "3.1.9",
+   "section": "3.1",
+   "level": "hl",
+   "text": "that problems can be solved using the equations for simple harmonic motion: x = x0 sin(ωt + φ), v = ωx0 cos(ωt + φ), v = ±ω√(x0²–x²), ET = ½mω²x0², Ep = ½mω²x²"
+  },
+  {
+   "code": "3.2.1",
+   "section": "3.2",
+   "level": "sl",
+   "text": "transverse and longitudinal travelling waves"
+  },
+  {
+   "code": "3.2.2",
+   "section": "3.2",
+   "level": "sl",
+   "text": "wavelength λ, frequency f, time period T, and wave speed v applied to wave motion as given by v = fλ = λ/T"
+  },
+  {
+   "code": "3.2.3",
+   "section": "3.2",
+   "level": "sl",
+   "text": "the nature of sound waves"
+  },
+  {
+   "code": "3.2.4",
+   "section": "3.2",
+   "level": "sl",
+   "text": "the nature of electromagnetic waves"
+  },
+  {
+   "code": "3.2.5",
+   "section": "3.2",
+   "level": "sl",
+   "text": "the differences between mechanical waves and electromagnetic waves"
+  },
+  {
+   "code": "3.3.1",
+   "section": "3.3",
+   "level": "sl",
+   "text": "that waves travelling in two and three dimensions can be described through the concepts of wavefronts and rays"
+  },
+  {
+   "code": "3.3.2",
+   "section": "3.3",
+   "level": "sl",
+   "text": "wave behaviour at boundaries in terms of reflection, refraction and transmission"
+  },
+  {
+   "code": "3.3.3",
+   "section": "3.3",
+   "level": "sl",
+   "text": "wave diffraction around a body and through an aperture"
+  },
+  {
+   "code": "3.3.4",
+   "section": "3.3",
+   "level": "sl",
+   "text": "wavefront-ray diagrams showing refraction and diffraction"
+  },
+  {
+   "code": "3.3.5",
+   "section": "3.3",
+   "level": "sl",
+   "text": "Snell's law, critical angle and total internal reflection"
+  },
+  {
+   "code": "3.3.6",
+   "section": "3.3",
+   "level": "sl",
+   "text": "Snell's law as given by n1/n2 = sinθ2/sinθ1 = v2/v1, where n is the refractive index and θ is the angle between the normal and the ray"
+  },
+  {
+   "code": "3.3.7",
+   "section": "3.3",
+   "level": "sl",
+   "text": "superposition of waves and wave pulses"
+  },
+  {
+   "code": "3.3.8",
+   "section": "3.3",
+   "level": "sl",
+   "text": "that double-source interference requires coherent sources"
+  },
+  {
+   "code": "3.3.9",
+   "section": "3.3",
+   "level": "sl",
+   "text": "the condition for constructive interference as given by path difference = nλ"
+  },
+  {
+   "code": "3.3.10",
+   "section": "3.3",
+   "level": "sl",
+   "text": "the condition for destructive interference as given by path difference = (n + ½)λ"
+  },
+  {
+   "code": "3.3.11",
+   "section": "3.3",
+   "level": "sl",
+   "text": "Young's double-slit interference as given by s = λD/d, where s is fringe separation, d is slit separation, D is slit-to-screen distance"
+  },
+  {
+   "code": "3.3.12",
+   "section": "3.3",
+   "level": "hl",
+   "text": "single-slit diffraction including intensity patterns as given by θ = λ/b, where b is the slit width"
+  },
+  {
+   "code": "3.3.13",
+   "section": "3.3",
+   "level": "hl",
+   "text": "that the single-slit pattern modulates the double slit interference pattern"
+  },
+  {
+   "code": "3.3.14",
+   "section": "3.3",
+   "level": "hl",
+   "text": "interference patterns from multiple slits and diffraction gratings as given by nλ = d sinθ"
+  },
+  {
+   "code": "3.4.1",
+   "section": "3.4",
+   "level": "sl",
+   "text": "the nature and formation of standing waves in terms of superposition of two identical waves travelling in opposite directions"
+  },
+  {
+   "code": "3.4.2",
+   "section": "3.4",
+   "level": "sl",
+   "text": "nodes and antinodes, relative amplitude and phase difference of points along a standing wave"
+  },
+  {
+   "code": "3.4.3",
+   "section": "3.4",
+   "level": "sl",
+   "text": "standing waves patterns in strings and pipes"
+  },
+  {
+   "code": "3.4.4",
+   "section": "3.4",
+   "level": "sl",
+   "text": "the nature of resonance including natural frequency and amplitude of oscillation based on driving frequency"
+  },
+  {
+   "code": "3.4.5",
+   "section": "3.4",
+   "level": "sl",
+   "text": "the effect of damping on the maximum amplitude and resonant frequency of oscillation"
+  },
+  {
+   "code": "3.4.6",
+   "section": "3.4",
+   "level": "sl",
+   "text": "the effects of light, critical and heavy damping on the system"
+  },
+  {
+   "code": "3.5.1",
+   "section": "3.5",
+   "level": "sl",
+   "text": "the nature of the Doppler effect for sound waves and electromagnetic waves"
+  },
+  {
+   "code": "3.5.2",
+   "section": "3.5",
+   "level": "sl",
+   "text": "the representation of the Doppler effect in terms of wavefront diagrams when either the source or the observer is moving"
+  },
+  {
+   "code": "3.5.3",
+   "section": "3.5",
+   "level": "sl",
+   "text": "the relative change in frequency or wavelength observed for a light wave due to the Doppler effect, where c is much larger than relative speed: Δf/f = Δλ/λ ≈ v/c"
+  },
+  {
+   "code": "3.5.4",
+   "section": "3.5",
+   "level": "sl",
+   "text": "that shifts in spectral lines provide information about the motion of bodies like stars and galaxies in space"
+  },
+  {
+   "code": "3.5.5",
+   "section": "3.5",
+   "level": "hl",
+   "text": "the observed frequency for sound waves and mechanical waves due to the Doppler effect: moving source f′ = f·v/(v ± us); moving observer f′ = f(v ± uo)/v"
+  },
+  {
+   "code": "4.1.1",
+   "section": "4.1",
+   "level": "sl",
+   "text": "Kepler's three laws of orbital motion"
+  },
+  {
+   "code": "4.1.2",
+   "section": "4.1",
+   "level": "sl",
+   "text": "Newton's universal law of gravitation, F = Gm1m2/r², for bodies treated as point masses"
+  },
+  {
+   "code": "4.1.3",
+   "section": "4.1",
+   "level": "sl",
+   "text": "Conditions under which extended bodies can be treated as point masses"
+  },
+  {
+   "code": "4.1.4",
+   "section": "4.1",
+   "level": "sl",
+   "text": "Gravitational field strength g at a point is the force per unit mass on a small point mass, g = F/m = GM/r²"
+  },
+  {
+   "code": "4.1.5",
+   "section": "4.1",
+   "level": "sl",
+   "text": "Gravitational field lines"
+  },
+  {
+   "code": "4.1.6",
+   "section": "4.1",
+   "level": "hl",
+   "text": "Gravitational potential energy Ep of a system is the work done to assemble the system from infinite separation of its components"
+  },
+  {
+   "code": "4.1.7",
+   "section": "4.1",
+   "level": "hl",
+   "text": "Gravitational potential energy for a two-body system, Ep = –Gm1m2/r, where r is the separation between the centres of mass"
+  },
+  {
+   "code": "4.1.8",
+   "section": "4.1",
+   "level": "hl",
+   "text": "Gravitational potential Vg at a point is the work done per unit mass bringing a mass from infinity to that point, Vg = –GM/r"
+  },
+  {
+   "code": "4.1.9",
+   "section": "4.1",
+   "level": "hl",
+   "text": "Gravitational field strength as the gravitational potential gradient, g = –ΔVg/Δr"
+  },
+  {
+   "code": "4.1.10",
+   "section": "4.1",
+   "level": "hl",
+   "text": "Work done in moving a mass m in a gravitational field, W = mΔVg"
+  },
+  {
+   "code": "4.1.11",
+   "section": "4.1",
+   "level": "hl",
+   "text": "Equipotential surfaces for gravitational fields"
+  },
+  {
+   "code": "4.1.12",
+   "section": "4.1",
+   "level": "hl",
+   "text": "The relationship between equipotential surfaces and gravitational field lines"
+  },
+  {
+   "code": "4.1.13",
+   "section": "4.1",
+   "level": "hl",
+   "text": "Escape speed at any point in a gravitational field, vesc = √(2GM/r)"
+  },
+  {
+   "code": "4.1.14",
+   "section": "4.1",
+   "level": "hl",
+   "text": "Orbital speed of a body orbiting a large mass, vorbital = √(GM/r)"
+  },
+  {
+   "code": "4.1.15",
+   "section": "4.1",
+   "level": "hl",
+   "text": "Qualitative effect of a small viscous drag force due to the atmosphere on the height and speed of an orbiting body"
+  },
+  {
+   "code": "4.2.1",
+   "section": "4.2",
+   "level": "sl",
+   "text": "The direction of forces between the two types of electric charge"
+  },
+  {
+   "code": "4.2.2",
+   "section": "4.2",
+   "level": "sl",
+   "text": "Coulomb's law, F = k q1q2/r², for charged bodies treated as point charges, where k = 1/(4πε0)"
+  },
+  {
+   "code": "4.2.3",
+   "section": "4.2",
+   "level": "sl",
+   "text": "The conservation of electric charge"
+  },
+  {
+   "code": "4.2.4",
+   "section": "4.2",
+   "level": "sl",
+   "text": "Millikan's experiment as evidence for quantization of electric charge"
+  },
+  {
+   "code": "4.2.5",
+   "section": "4.2",
+   "level": "sl",
+   "text": "Electric charge can be transferred between bodies by friction, electrostatic induction and contact, including the role of grounding (earthing)"
+  },
+  {
+   "code": "4.2.6",
+   "section": "4.2",
+   "level": "sl",
+   "text": "Electric field strength, E = F/q"
+  },
+  {
+   "code": "4.2.7",
+   "section": "4.2",
+   "level": "sl",
+   "text": "Electric field lines"
+  },
+  {
+   "code": "4.2.8",
+   "section": "4.2",
+   "level": "sl",
+   "text": "The relationship between field line density and field strength"
+  },
+  {
+   "code": "4.2.9",
+   "section": "4.2",
+   "level": "sl",
+   "text": "Uniform electric field strength between parallel plates, E = V/d"
+  },
+  {
+   "code": "4.2.10",
+   "section": "4.2",
+   "level": "sl",
+   "text": "Magnetic field lines"
+  },
+  {
+   "code": "4.2.11",
+   "section": "4.2",
+   "level": "hl",
+   "text": "Electric potential energy Ep in terms of work done to assemble the system from infinite separation"
+  },
+  {
+   "code": "4.2.12",
+   "section": "4.2",
+   "level": "hl",
+   "text": "Electric potential energy for a system of two charged bodies, Ep = k q1q2/r"
+  },
+  {
+   "code": "4.2.13",
+   "section": "4.2",
+   "level": "hl",
+   "text": "Electric potential is a scalar quantity with zero defined at infinity"
+  },
+  {
+   "code": "4.2.14",
+   "section": "4.2",
+   "level": "hl",
+   "text": "Electric potential Ve at a point is the work done per unit charge bringing a test charge from infinity, Ve = kQ/r"
+  },
+  {
+   "code": "4.2.15",
+   "section": "4.2",
+   "level": "hl",
+   "text": "Electric field strength as the electric potential gradient, E = –ΔVe/Δr"
+  },
+  {
+   "code": "4.2.16",
+   "section": "4.2",
+   "level": "hl",
+   "text": "Work done in moving a charge q in an electric field, W = qΔVe"
+  },
+  {
+   "code": "4.2.17",
+   "section": "4.2",
+   "level": "hl",
+   "text": "Equipotential surfaces for electric fields"
+  },
+  {
+   "code": "4.2.18",
+   "section": "4.2",
+   "level": "hl",
+   "text": "The relationship between equipotential surfaces and electric field lines"
+  },
+  {
+   "code": "4.3.1",
+   "section": "4.3",
+   "level": "sl",
+   "text": "The motion of a charged particle in a uniform electric field"
+  },
+  {
+   "code": "4.3.2",
+   "section": "4.3",
+   "level": "sl",
+   "text": "The motion of a charged particle in a uniform magnetic field"
+  },
+  {
+   "code": "4.3.3",
+   "section": "4.3",
+   "level": "sl",
+   "text": "The motion of a charged particle in perpendicularly orientated uniform electric and magnetic fields"
+  },
+  {
+   "code": "4.3.4",
+   "section": "4.3",
+   "level": "sl",
+   "text": "Magnitude and direction of the force on a charge moving in a magnetic field, F = qvB sinθ"
+  },
+  {
+   "code": "4.3.5",
+   "section": "4.3",
+   "level": "sl",
+   "text": "Magnitude and direction of the force on a current-carrying conductor in a magnetic field, F = BIL sinθ"
+  },
+  {
+   "code": "4.3.6",
+   "section": "4.3",
+   "level": "sl",
+   "text": "Force per unit length between parallel wires, F/L = μ0 I1I2/(2πr), where r is the wire separation"
+  },
+  {
+   "code": "4.4.1",
+   "section": "4.4",
+   "level": "hl",
+   "text": "Magnetic flux, Φ = BA cosθ"
+  },
+  {
+   "code": "4.4.2",
+   "section": "4.4",
+   "level": "hl",
+   "text": "A time-changing magnetic flux induces an emf, given by Faraday's law of induction, ε = –NΔΦ/Δt"
+  },
+  {
+   "code": "4.4.3",
+   "section": "4.4",
+   "level": "hl",
+   "text": "A uniform magnetic field induces an emf in a straight conductor moving perpendicularly to it, ε = BvL"
+  },
+  {
+   "code": "4.4.4",
+   "section": "4.4",
+   "level": "hl",
+   "text": "The direction of induced emf is determined by Lenz's law and is a consequence of energy conservation"
+  },
+  {
+   "code": "4.4.5",
+   "section": "4.4",
+   "level": "hl",
+   "text": "A uniform magnetic field induces a sinusoidal varying emf in a coil rotating within it"
+  },
+  {
+   "code": "4.4.6",
+   "section": "4.4",
+   "level": "hl",
+   "text": "The effect on induced emf caused by changing the frequency of rotation"
+  },
+  {
+   "code": "5.1.1",
+   "section": "5.1",
+   "level": "sl",
+   "text": "the Geiger–Marsden–Rutherford experiment and the discovery of the nucleus"
+  },
+  {
+   "code": "5.1.2",
+   "section": "5.1",
+   "level": "sl",
+   "text": "nuclear notation ZX^A where A is the nucleon number, Z is the proton number and X is the chemical symbol"
+  },
+  {
+   "code": "5.1.3",
+   "section": "5.1",
+   "level": "sl",
+   "text": "that emission and absorption spectra provide evidence for discrete atomic energy levels"
+  },
+  {
+   "code": "5.1.4",
+   "section": "5.1",
+   "level": "sl",
+   "text": "that photons are emitted and absorbed during atomic transitions"
+  },
+  {
+   "code": "5.1.5",
+   "section": "5.1",
+   "level": "sl",
+   "text": "that the frequency of the photon released during an atomic transition depends on the difference in energy level as given by E = hf"
+  },
+  {
+   "code": "5.1.6",
+   "section": "5.1",
+   "level": "sl",
+   "text": "that emission and absorption spectra provide information on the chemical composition"
+  },
+  {
+   "code": "5.1.7",
+   "section": "5.1",
+   "level": "hl",
+   "text": "the relationship between the radius and the nucleon number for a nucleus as given by R = R0A^(1/3) and implications for nuclear densities"
+  },
+  {
+   "code": "5.1.8",
+   "section": "5.1",
+   "level": "hl",
+   "text": "deviations from Rutherford scattering at high energies"
+  },
+  {
+   "code": "5.1.9",
+   "section": "5.1",
+   "level": "hl",
+   "text": "the distance of closest approach in head-on scattering experiments"
+  },
+  {
+   "code": "5.1.10",
+   "section": "5.1",
+   "level": "hl",
+   "text": "the discrete energy levels in the Bohr model for hydrogen as given by E = −13.6/n² eV"
+  },
+  {
+   "code": "5.1.11",
+   "section": "5.1",
+   "level": "hl",
+   "text": "that quantized energy and orbits arise from the quantization of angular momentum in the Bohr model for hydrogen as given by mvr = nh/2π"
+  },
+  {
+   "code": "5.2.1",
+   "section": "5.2",
+   "level": "hl",
+   "text": "the photoelectric effect as evidence of the particle nature of light"
+  },
+  {
+   "code": "5.2.2",
+   "section": "5.2",
+   "level": "hl",
+   "text": "that photons of a certain frequency, known as the threshold frequency, are required to release photoelectrons from the metal"
+  },
+  {
+   "code": "5.2.3",
+   "section": "5.2",
+   "level": "hl",
+   "text": "Einstein's explanation using the work function and the maximum kinetic energy of the photoelectrons as given by Emax = hf − Φ"
+  },
+  {
+   "code": "5.2.4",
+   "section": "5.2",
+   "level": "hl",
+   "text": "diffraction of particles as evidence of the wave nature of matter"
+  },
+  {
+   "code": "5.2.5",
+   "section": "5.2",
+   "level": "hl",
+   "text": "that matter exhibits wave–particle duality"
+  },
+  {
+   "code": "5.2.6",
+   "section": "5.2",
+   "level": "hl",
+   "text": "the de Broglie wavelength for particles as given by λ = h/p"
+  },
+  {
+   "code": "5.2.7",
+   "section": "5.2",
+   "level": "hl",
+   "text": "Compton scattering of light by electrons as additional evidence of the particle nature of light"
+  },
+  {
+   "code": "5.2.8",
+   "section": "5.2",
+   "level": "hl",
+   "text": "that photons scatter off electrons with increased wavelength"
+  },
+  {
+   "code": "5.2.9",
+   "section": "5.2",
+   "level": "hl",
+   "text": "the shift in photon wavelength after scattering off an electron as given by Δλ = (h/mec)(1 − cos θ)"
+  },
+  {
+   "code": "5.3.1",
+   "section": "5.3",
+   "level": "sl",
+   "text": "isotopes"
+  },
+  {
+   "code": "5.3.2",
+   "section": "5.3",
+   "level": "sl",
+   "text": "nuclear binding energy and mass defect"
+  },
+  {
+   "code": "5.3.3",
+   "section": "5.3",
+   "level": "sl",
+   "text": "the variation of the binding energy per nucleon with nucleon number"
+  },
+  {
+   "code": "5.3.4",
+   "section": "5.3",
+   "level": "sl",
+   "text": "the mass-energy equivalence as given by E = mc² in nuclear reactions"
+  },
+  {
+   "code": "5.3.5",
+   "section": "5.3",
+   "level": "sl",
+   "text": "the existence of the strong nuclear force, a short-range, attractive force between nucleons"
+  },
+  {
+   "code": "5.3.6",
+   "section": "5.3",
+   "level": "sl",
+   "text": "the random and spontaneous nature of radioactive decay"
+  },
+  {
+   "code": "5.3.7",
+   "section": "5.3",
+   "level": "sl",
+   "text": "the changes in the state of the nucleus following alpha, beta and gamma radioactive decay"
+  },
+  {
+   "code": "5.3.8",
+   "section": "5.3",
+   "level": "sl",
+   "text": "the radioactive decay equations involving α, β−, β+, γ"
+  },
+  {
+   "code": "5.3.9",
+   "section": "5.3",
+   "level": "sl",
+   "text": "the existence of neutrinos and antineutrinos"
+  },
+  {
+   "code": "5.3.10",
+   "section": "5.3",
+   "level": "sl",
+   "text": "the penetration and ionizing ability of alpha particles, beta particles and gamma rays"
+  },
+  {
+   "code": "5.3.11",
+   "section": "5.3",
+   "level": "sl",
+   "text": "the activity, count rate and half-life in radioactive decay"
+  },
+  {
+   "code": "5.3.12",
+   "section": "5.3",
+   "level": "sl",
+   "text": "the changes in activity and count rate during radioactive decay using integer values of half-life"
+  },
+  {
+   "code": "5.3.13",
+   "section": "5.3",
+   "level": "sl",
+   "text": "the effect of background radiation on count rate"
+  },
+  {
+   "code": "5.3.14",
+   "section": "5.3",
+   "level": "hl",
+   "text": "the evidence for the strong nuclear force"
+  },
+  {
+   "code": "5.3.15",
+   "section": "5.3",
+   "level": "hl",
+   "text": "the role of the ratio of neutrons to protons for the stability of nuclides"
+  },
+  {
+   "code": "5.3.16",
+   "section": "5.3",
+   "level": "hl",
+   "text": "the approximate constancy of binding energy curve above a nucleon number of 60"
+  },
+  {
+   "code": "5.3.17",
+   "section": "5.3",
+   "level": "hl",
+   "text": "that the spectrum of alpha and gamma radiations provides evidence for discrete nuclear energy levels"
+  },
+  {
+   "code": "5.3.18",
+   "section": "5.3",
+   "level": "hl",
+   "text": "the continuous spectrum of beta decay as evidence for the neutrino"
+  },
+  {
+   "code": "5.3.19",
+   "section": "5.3",
+   "level": "hl",
+   "text": "the decay constant λ and the radioactive decay law as given by N = N0e^(−λt)"
+  },
+  {
+   "code": "5.3.20",
+   "section": "5.3",
+   "level": "hl",
+   "text": "that the decay constant approximates the probability of decay in unit time only in the limit of sufficiently small λt"
+  },
+  {
+   "code": "5.3.21",
+   "section": "5.3",
+   "level": "hl",
+   "text": "the activity as the rate of decay as given by A = λN = λN0e^(−λt)"
+  },
+  {
+   "code": "5.3.22",
+   "section": "5.3",
+   "level": "hl",
+   "text": "the relationship between half-life and the decay constant as given by T1/2 = ln2/λ"
+  },
+  {
+   "code": "5.4.1",
+   "section": "5.4",
+   "level": "sl",
+   "text": "that energy is released in spontaneous and neutron-induced fission"
+  },
+  {
+   "code": "5.4.2",
+   "section": "5.4",
+   "level": "sl",
+   "text": "the role of chain reactions in nuclear fission reactions"
+  },
+  {
+   "code": "5.4.3",
+   "section": "5.4",
+   "level": "sl",
+   "text": "the role of control rods, moderators, heat exchangers and shielding in a nuclear power plant"
+  },
+  {
+   "code": "5.4.4",
+   "section": "5.4",
+   "level": "sl",
+   "text": "the properties of the products of nuclear fission and their management"
+  },
+  {
+   "code": "5.5.1",
+   "section": "5.5",
+   "level": "sl",
+   "text": "that the stability of stars relies on an equilibrium between outward radiation pressure and inward gravitational forces"
+  },
+  {
+   "code": "5.5.2",
+   "section": "5.5",
+   "level": "sl",
+   "text": "that fusion is a source of energy in stars"
+  },
+  {
+   "code": "5.5.3",
+   "section": "5.5",
+   "level": "sl",
+   "text": "the conditions leading to fusion in stars in terms of density and temperature"
+  },
+  {
+   "code": "5.5.4",
+   "section": "5.5",
+   "level": "sl",
+   "text": "the effect of stellar mass on the evolution of a star"
+  },
+  {
+   "code": "5.5.5",
+   "section": "5.5",
+   "level": "sl",
+   "text": "the main regions of the Hertzsprung–Russell (HR) diagram and how to describe the main properties of stars in these regions"
+  },
+  {
+   "code": "5.5.6",
+   "section": "5.5",
+   "level": "sl",
+   "text": "the use of stellar parallax as a method to determine the distance d to celestial bodies as given by d(parsec) = 1/p(arc-second)"
+  },
+  {
+   "code": "5.5.7",
+   "section": "5.5",
+   "level": "sl",
+   "text": "how to determine stellar radii"
+  }
+ ],
+ "chapters_done": [
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "generated": "2026-12-10T10:20:20+00:00",
+ "read_by": "claude-sonnet-5-5",
+ "complete": true
+}
