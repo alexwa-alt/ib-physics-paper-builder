@@ -17,19 +17,26 @@ tagging/mapping/eras.yaml  ───────────────┤   (d
 
 ## What the AI records (scripts/raw_tags.py)
 Per question: a summary, fine-grained concepts (open vocabulary, snake_case), keywords, context, maths demand,
-formulas, difficulty with a reason, data-booklet need, and links to the **current** objectives (full / partial /
-none, with confidence) and to the **old** guide's topics. Structured questions are tagged **per part** with marks,
+formulas, difficulty with a reason, data-booklet need, and **links keyed by guide**: `links: {"guide2025": [...],
+"guide2016": [...]}`, each link a code with coverage (full / partial / none) and confidence. Structured questions are tagged **per part** with marks,
 command term, skills and the same links. The AI's original answer is kept verbatim, with the prompt version and a
 fingerprint of the syllabus files it saw.
 
 ## What code derives (scripts/derive_tags.py)
-* **era** from the exam year (eras.yaml): current, guide2016, guide2009, guide1999.
+* **era** from the exam year (eras.yaml): guide2025, guide2016, guide2009, guide1999. `current_guide` in eras.yaml says
+  which guide counts as current.
 * **currency** per question: `current` / `partly` / `legacy`, by the share of marks whose parts the current
   guide covers (>= 0.9 current, >= 0.4 partly), ignoring low-confidence links, and forcing legacy for concepts
   listed as retired. A one-line reason is stored for staff.
 * The site's existing fields (`subpoints`, `difficulty`, `type`/`types`/`skills`, `marks`, `text`), so the
   site needs no change to start using the tags.
 * **Cross-check**: the AI's direct links against a concept-to-objective table; disagreements are flagged.
+
+## When the IB publishes a new guide
+No re-tagging. Add an era for it in eras.yaml (new id, close the previous era's `last_year`), set `current_guide`,
+read the guide with workflow 2a, add its entries to the concept table (the AI sees only the concept list, not the
+question images: a few dollars), and re-run derive_tags.py. Links stored for the earlier guides stay as a record.
+Only questions the cross-check flags need another look from the AI.
 
 ## Site (next step, after the pilot)
 "Syllabus status" filter: Current only (the default for students), Current + partly, Everything. Legacy items in

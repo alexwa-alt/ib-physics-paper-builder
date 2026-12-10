@@ -8,7 +8,7 @@ Free to run (no AI): change tagging/mapping/eras.yaml, run this again, and the s
 
 Each tags.json record keeps everything scripts/tag.py writes (status, subpoints, section_ok, difficulty, text, type /
 types / skills, marks, model, updated) and adds:
-  era            which guide the question was set under (current, guide2016, ...)
+  era            which guide the question was set under (guide2025, guide2016, ...)
   currency       current | partly | legacy: is it examinable under the CURRENT guide?
   currency_share share of marks (or parts) covered, 0-1
   currency_why   a one-line reason for staff
@@ -65,6 +65,11 @@ def section_of(code):
     return ".".join(to_site_code(code).split(".")[:2])
 
 
+def links_for(obj, mapping):
+    """An object's (question's or part's) links to the CURRENT guide; other guides' links are kept but unused here."""
+    return (obj.get("links") or {}).get(mapping["current_guide"], [])
+
+
 def _best(links, min_conf):
     """The strongest usable link per objective: full beats partial beats none."""
     rank = {"full": 2, "partial": 1, "none": 0}
@@ -98,13 +103,13 @@ def currency(tags, mapping):
         weights = [p["marks"] if p.get("marks") else None for p in parts]
         if any(w is None for w in weights):
             weights = [1] * len(parts)
-        scores = [_score(p["current"] or tags["current"], p["concepts"] or tags["concepts"], retired, mc)
+        scores = [_score(links_for(p, mapping) or links_for(tags, mapping), p["concepts"] or tags["concepts"], retired, mc)
                   for p in parts]
         total = sum(weights) or 1
         share = sum(w * s for w, s in zip(weights, scores)) / total
         gone = [p["label"] for p, s in zip(parts, scores) if s == 0]
     else:
-        share = _score(tags["current"], tags["concepts"], retired, mc)
+        share = _score(links_for(tags, mapping), tags["concepts"], retired, mc)
         gone = []
     if share >= cfg.get("current_min", 0.9):
         label = "current"
@@ -123,7 +128,7 @@ def cross_check(tags, mapping):
     """Flags when the AI's direct links and the concept table disagree (both must say something to compare)."""
     table = mapping.get("concept_map") or {}
     from_table = {to for c in tags["concepts"] for to in table.get(c, [])}
-    direct = {l["code"] for l in tags["current"] if l["coverage"] != "none"}
+    direct = {l["code"] for l in links_for(tags, mapping) if l["coverage"] != "none"}
     flags = []
     if from_table and direct and not any(d.split(".")[:2] == t.split(".")[:2] for d in direct for t in from_table):
         flags.append("concept table and AI disagree on the topic")
@@ -141,7 +146,7 @@ def derive_one(q, raw, check, mapping, now=""):
     year = question_year(q)
     era = era_of(year, mapping)
     parts = tags.get("parts") or []
-    links = list(tags["current"]) + [l for p in parts for l in p["current"]]
+    links = links_for(tags, mapping) + [l for p in parts for l in links_for(p, mapping)]
     best = _best(links, mapping.get("currency", {}).get("min_confidence", 0.5))
     ranked = sorted(best.values(), key=lambda l: (-{"full": 2, "partial": 1, "none": 0}[l["coverage"]],
                                                   -l["confidence"], l["code"]))
@@ -170,7 +175,9 @@ def derive_one(q, raw, check, mapping, now=""):
     label, share, why = currency(tags, mapping)
     out.update({"era": era, "currency": label, "currency_share": share, "currency_why": why,
                 "level_now": None, "concepts": tags["concepts"], "keywords": tags["keywords"],
-                "old_topics": sorted({l["code"] for l in tags["old"] + [o for p in parts for o in p["old"]]}),
+                "old_topics": sorted({l["code"] for obj in [tags] + parts
+                                     for g, ls in (obj.get("links") or {}).items()
+                                     if g != mapping["current_guide"] for l in ls}),
                 "check": cross_check(tags, mapping), "model": raw.get("model"), "updated": now})
     if tags.get("option"):
         out["option"] = tags["option"]

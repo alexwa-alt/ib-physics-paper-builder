@@ -2,9 +2,14 @@
 # This is ordinary data, not AI output: edit it, re-run scripts/derive_tags.py, and the site's tags change at once
 # with no new AI cost. CHECK everything marked "verify" against the guides in input/.
 
+# The guide that counts as "current". When a new guide is published: add an era for it (new id, new first_year, close the
+# previous era's last_year), point this at it, read it with workflow 2a, and re-run scripts/derive_tags.py.
+current_guide: guide2025
+
 eras:
+  # Each era's id is also the key its links are stored under in tagging/raw. codes: current = Theme letters (A.2.3), old = 2.1 / D.4.
   # first_year / last_year are the exam years the guide covered (the year on the paper).
-  - {id: current,  first_year: 2025, last_year: 2100, guide: input/syllabus.pdf,           codes: current}
+  - {id: guide2025, first_year: 2025, last_year: 2100, guide: input/syllabus.pdf,           codes: current}
   - {id: guide2016, first_year: 2016, last_year: 2024, guide: input/syllabus-2016-old.pdf, codes: old}
   # Not yet extracted or read; kept so the full bank back to 1999 only needs new papers and a mapping, not new code.
   - {id: guide2009, first_year: 2009, last_year: 2015, guide: null, codes: old}   # verify dates

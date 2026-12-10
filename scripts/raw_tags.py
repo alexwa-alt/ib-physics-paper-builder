@@ -37,7 +37,7 @@ SKILLS = ["readings", "tables", "graphs", "calculations", "uncertainties", "conc
 MCQ_TYPES = ["calculation", "graph_or_diagram", "conceptual", "practical"]
 Coverage = Literal["full", "partial", "none"]
 
-# Objective ids as the IB prints them: theme letter, topic, optional objective number: "A.2", "A.2.3".
+# Code shapes. Which guide uses which is set in eras.yaml (`codes:`). Objective ids as the IB prints them: theme letter, topic, optional objective number: "A.2", "A.2.3".
 CURRENT_CODE = re.compile(r"^[A-E]\.[1-9]\d?(\.\d{1,2})?$")
 # Old (2016) ids: core/AHL topic "2.1" or "10.2", option "A.2" / "D.4" (options A-D). Earlier eras reuse this shape.
 OLD_CODE = re.compile(r"^(\d{1,2}\.\d{1,2}|[A-G]\.\d{1,2})$")
@@ -50,8 +50,8 @@ def slug(text):
     return s[:48].rstrip("_")
 
 
-class CurrentLink(BaseModel):
-    """How a question (or one part of it) relates to a learning objective of the CURRENT guide."""
+class Link(BaseModel):
+    """How a question (or one part of it) relates to one learning objective or topic of ONE syllabus guide."""
     code: str
     coverage: Coverage = "full"      # full: the objective is what is tested; partial: some of it / needs more;
     confidence: float = Field(0.7, ge=0, le=1)     # none: nearest objective, but the question is not really in it
@@ -60,24 +60,31 @@ class CurrentLink(BaseModel):
     @field_validator("code")
     @classmethod
     def _code(cls, v):
-        v = v.strip().upper()
-        if not CURRENT_CODE.match(v):
-            raise ValueError(f"not an objective id like A.2 or A.2.3: {v!r}")
-        return v
+        return str(v).strip().upper()
 
 
-class OldLink(BaseModel):
-    """The same, for the guide in force when the question was set (2016 guide topics, options, and so on)."""
-    code: str
-    confidence: float = Field(0.7, ge=0, le=1)
+def guide_formats():
+    """{guide id: compiled code pattern}, from tagging/mapping/eras.yaml (`codes: current` = Theme letters, else old)."""
+    import yaml
+    eras = yaml.safe_load((ROOT / "tagging" / "mapping" / "eras.yaml").read_text(encoding="utf-8"))["eras"]
+    return {e["id"]: CURRENT_CODE if e["codes"] == "current" else OLD_CODE for e in eras}
 
-    @field_validator("code")
-    @classmethod
-    def _code(cls, v):
-        v = v.strip().upper()
-        if not OLD_CODE.match(v):
-            raise ValueError(f"not a topic id like 2.1, 10.2 or D.4: {v!r}")
-        return v
+
+def clean_links(links):
+    """Validate a {guide id: [link, ...]} dict. Unknown guides are dropped; a bad code is an error."""
+    formats = guide_formats()
+    out = {}
+    for guide, items in (links or {}).items():
+        if guide not in formats:
+            continue
+        seen = {}
+        for item in items:
+            l = item if isinstance(item, Link) else Link.model_validate(item)
+            if not formats[guide].match(l.code):
+                raise ValueError(f"{l.code!r} is not a valid {guide} code")
+            seen.setdefault(l.code, l)
+        out[guide] = list(seen.values())
+    return out
 
 
 class Part(BaseModel):
@@ -87,9 +94,13 @@ class Part(BaseModel):
     command_term: str = "other"
     skills: List[str] = []
     concepts: List[str] = []
-    current: List[CurrentLink] = []
-    old: List[OldLink] = []
+    links: dict = {}                 # {guide id: [Link]}, see clean_links
     needs_data_booklet: bool = False
+
+    @field_validator("links")
+    @classmethod
+    def _links(cls, v):
+        return {g: [l.model_dump() for l in ls] for g, ls in clean_links(v).items()}
 
     @field_validator("command_term")
     @classmethod
@@ -116,8 +127,7 @@ class RawTags(BaseModel):
     option: Optional[str] = None     # Paper 3 option letter(s)
     needs_data_booklet: bool = False
     parts: List[Part] = []
-    current: List[CurrentLink] = []  # question-level links (the union of the parts' links is fine)
-    old: List[OldLink] = []
+    links: dict = {}                 # {guide id: [Link]}: question-level (the union of the parts' links is fine)
     syllabus_notes: str = ""         # anything unusual: "uses a topic dropped from the current guide"
     unreadable: bool = False         # the scan could not be read; tags are then not trusted
 
@@ -128,6 +138,11 @@ class RawTags(BaseModel):
         if not out:
             raise ValueError("no usable concept")
         return out[:10]
+
+    @field_validator("links")
+    @classmethod
+    def _links(cls, v):
+        return {g: [l.model_dump() for l in ls] for g, ls in clean_links(v).items()}
 
     @field_validator("keywords", "formulas")
     @classmethod
@@ -202,8 +217,11 @@ def fingerprint(*paths):
 
 
 # ------------------------------------------------------------------ prompt
-def instructions(era_note=""):
-    """The text the AI is given with the question images. (Wording is reviewed on a pilot of ~30 questions first.)"""
+def instructions(guides, era_note=""):
+    """The text the AI is given with the question images. `guides` = {guide id: description}, the guides it is shown
+    (usually the current guide plus the one in force when the question was set).
+    (Wording is reviewed on a pilot of ~30 questions first.)"""
+    listing = "\n".join(f'  - "{g}": {d}' for g, d in guides.items())
     return f"""You are describing IB Physics exam questions for a question bank. Do NOT assume which syllabus applies:
 the question may come from any year, and the syllabus has changed over time. First describe the physics itself,
 then relate it to the syllabus guides you are given.
@@ -219,16 +237,16 @@ For each question return one JSON object with these fields:
 - difficulty: 1 (recall / one step), 2 (several steps), 3 (demanding: unfamiliar context or long reasoning).
 - difficulty_reason: one sentence.
 - needs_data_booklet: true if a data booklet value or formula is needed.
-- current: links to learning objectives of the CURRENT guide (first assessed 2025), each
-  {{"code": "A.2.3", "coverage": "full"|"partial"|"none", "confidence": 0-1, "note": "..."}}.
-  "full" = the objective is what is being tested; "partial" = only some of what is needed is in that objective;
-  "none" = the question belongs to a topic the current guide no longer includes (give the nearest code anyway).
-- old: links to the guide in force when the question was set, e.g. {{"code": "2.1", "confidence": 0.8}} or an option
-  such as "D.4". Topics are numbered 1-12 (core 1-8, extension 9-12) and options A-D.
+- links: an object keyed by guide id, for these guides:
+{listing}
+  Each value is a list of {{"code": "...", "coverage": "full"|"partial"|"none", "confidence": 0-1, "note": "..."}}.
+  Use each guide's own code style (Themes A-E give "A.2" or "A.2.3"; older guides give topics such as "2.1" or
+  options such as "D.4"). "full" = the objective is what is being tested; "partial" = only some of what is needed is
+  in it; "none" = that guide does not include the topic (give the nearest code anyway).
 - syllabus_notes: anything unusual.
 - unreadable: true only if the scan cannot be read.
 Multiple-choice questions also need mcq_type: one of {MCQ_TYPES}.
 Structured questions also need parts: a list with one entry per part, e.g. (a)(i), each with label, marks,
-command_term (one of {COMMAND_TERMS}), skills (any of {SKILLS}), concepts, current, old.
+command_term (one of {COMMAND_TERMS}), skills (any of {SKILLS}), concepts, and links (as above).
 Paper 3 questions also give option (the option letter, e.g. "B").
 Return {{"results": [{{"id": ..., ...}}]}}, one entry per question, using the ids given."""

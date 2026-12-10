@@ -6,7 +6,8 @@ import pytest
 import derive_tags as d
 import raw_tags as r
 
-MAPPING = {"eras": [{"id": "current", "first_year": 2025, "last_year": 2100},
+MAPPING = {"current_guide": "guide2025",
+           "eras": [{"id": "guide2025", "first_year": 2025, "last_year": 2100},
                     {"id": "guide2016", "first_year": 2016, "last_year": 2024}],
            "retired_concepts": ["ray_tracing_lens"], "concept_map": {"free_fall": ["A.1.2"]},
            "currency": {"current_min": 0.9, "partly_min": 0.4, "min_confidence": 0.5}}
@@ -15,15 +16,15 @@ MAPPING = {"eras": [{"id": "current", "first_year": 2025, "last_year": 2100},
 def good(**kw):
     base = {"summary": "A ball is dropped from a tower; find the speed at the ground.",
             "concepts": ["Free fall", "kinematic equations"], "difficulty": 2, "mcq_type": "calculation",
-            "current": [{"code": "a.1.2", "coverage": "full", "confidence": 0.9}],
-            "old": [{"code": "2.1"}]}
+            "links": {"guide2025": [{"code": "a.1.2", "coverage": "full", "confidence": 0.9}],
+                      "guide2016": [{"code": "2.1"}]}}
     base.update(kw)
     return base
 
 
 def part(label, marks, current, concepts=("free_fall",), ct="calculate", skills=()):
     return {"label": label, "marks": marks, "command_term": ct, "skills": list(skills),
-            "concepts": list(concepts), "current": current, "old": [], "needs_data_booklet": False}
+            "concepts": list(concepts), "links": {"guide2025": current}, "needs_data_booklet": False}
 
 
 def link(code, cov="full", conf=0.9):
@@ -34,12 +35,12 @@ def test_validate_cleans_and_normalises():
     rec, why = r.validate_raw(good(), "mcq")
     assert why is None
     assert rec["concepts"] == ["free_fall", "kinematic_equations"]
-    assert rec["current"][0]["code"] == "A.1.2"
+    assert rec["links"]["guide2025"][0]["code"] == "A.1.2"
 
 
 @pytest.mark.parametrize("change,kind", [
     ({"difficulty": 5}, "mcq"), ({"summary": "short"}, "mcq"), ({"mcq_type": "weird"}, "mcq"),
-    ({"current": [{"code": "Z.9"}]}, "mcq"), ({"concepts": ["!!"]}, "mcq"), ({}, "structured")])
+    ({"links": {"guide2025": [{"code": "Z.9"}]}}, "mcq"), ({"concepts": ["!!"]}, "mcq"), ({}, "structured")])
 def test_validate_rejects(change, kind):
     rec, why = r.validate_raw(good(**change), kind)
     assert rec is None and why
@@ -61,34 +62,34 @@ def test_storage_round_trip_newest_wins(tmp_path):
 
 def test_codes_and_eras():
     assert d.to_site_code("A.2.3") == "1.2.3" and d.section_of("E.5.1") == "5.5"
-    assert d.era_of(2025, MAPPING) == "current" and d.era_of(2019, MAPPING) == "guide2016"
+    assert d.era_of(2025, MAPPING) == "guide2025" and d.era_of(2019, MAPPING) == "guide2016"
     assert d.era_of(1999, MAPPING) is None
     assert d.question_year({"refs": [{"year": 2018}, {"year": 2021}]}) == 2021
 
 
 def test_currency_by_marks():
-    tags = {"concepts": ["free_fall"], "current": [], "parts": [
+    tags = {"concepts": ["free_fall"], "links": {}, "parts": [
         part("a", 6, [link("A.1.2")]), part("b", 2, [link("A.1.2", "none")])]}
     label, share, why = d.currency(tags, MAPPING)      # 6 of 8 marks covered = 0.75
     assert (label, share) == ("partly", 0.75) and "b" in why
-    legacy = {"concepts": ["x_thing"], "current": [], "parts": [part("a", 4, [])]}
+    legacy = {"concepts": ["x_thing"], "links": {}, "parts": [part("a", 4, [])]}
     assert d.currency(legacy, MAPPING)[0] == "legacy"
 
 
 def test_retired_concept_overrides_a_link():
-    tags = {"concepts": ["ray_tracing_lens"], "current": [link("C.2.1")], "parts": []}
+    tags = {"concepts": ["ray_tracing_lens"], "links": {"guide2025": [link("C.2.1")]}, "parts": []}
     assert d.currency(tags, MAPPING)[0] == "legacy"
 
 
 def test_low_confidence_links_ignored():
-    tags = {"concepts": ["free_fall"], "current": [link("A.1.2", conf=0.2)], "parts": []}
+    tags = {"concepts": ["free_fall"], "links": {"guide2025": [link("A.1.2", conf=0.2)]}, "parts": []}
     assert d.currency(tags, MAPPING)[0] == "legacy"
 
 
 def test_cross_check_flags_disagreement():
-    tags = {"concepts": ["free_fall"], "current": [link("C.2.1")]}
+    tags = {"concepts": ["free_fall"], "links": {"guide2025": [link("C.2.1")]}}
     assert d.cross_check(tags, MAPPING) == ["concept table and AI disagree on the topic"]
-    assert d.cross_check({"concepts": ["free_fall"], "current": [link("A.1.4")]}, MAPPING) == []
+    assert d.cross_check({"concepts": ["free_fall"], "links": {"guide2025": [link("A.1.4")]}}, MAPPING) == []
 
 
 def test_derive_mcq_record():
@@ -106,7 +107,7 @@ def test_derive_theory_types_and_marks():
     q = {"id": "p2-1", "total": 5, "refs": [{"year": 2025}]}
     rec = d.derive_one(q, raw, {"kind": "structured", "focus": "theory",
                                 "skills_allowed": {"recall", "explanation"}, "valid_codes": None}, MAPPING)
-    assert rec["types"] == ["recall", "explanation"] and rec["marks"] == 5 and rec["era"] == "current"
+    assert rec["types"] == ["recall", "explanation"] and rec["marks"] == 5 and rec["era"] == "guide2025"
 
 
 def test_unreadable_is_skipped():
@@ -116,4 +117,26 @@ def test_unreadable_is_skipped():
 
 def test_real_mapping_file_loads():
     m = d.load_mapping()
-    assert d.era_of(2020, m) == "guide2016" and d.era_of(2001, m) == "guide1999"
+    assert d.era_of(2020, m) == "guide2016" and d.era_of(2001, m) == "guide1999" and m["current_guide"] == "guide2025"
+
+
+def test_links_are_keyed_by_guide_and_unknown_guides_dropped():
+    rec, why = r.validate_raw(good(links={"guide2025": [{"code": "B.2"}], "guide2016": [{"code": "d.4"}],
+                                          "guide3000": [{"code": "x"}]}), "mcq")
+    assert why is None and set(rec["links"]) == {"guide2025", "guide2016"}
+    assert rec["links"]["guide2016"][0]["code"] == "D.4"
+    bad, why = r.validate_raw(good(links={"guide2016": [{"code": "A.2.3"}]}), "mcq")   # Theme-style code, old guide
+    assert bad is None
+
+
+def test_a_new_guide_only_changes_the_mapping():
+    """Same raw tags, a different current guide: the rating follows the links stored for that guide."""
+    raw = r.validate_raw(good(links={"guide2025": [{"code": "A.1.2"}], "guide2016": [{"code": "2.1"}]}), "mcq")[0]
+    assert d.currency(raw, MAPPING)[0] == "current"
+    assert d.currency(raw, dict(MAPPING, current_guide="guide2016"))[0] == "current"
+    assert d.currency(raw, dict(MAPPING, current_guide="guide2009"))[0] == "legacy"      # nothing stored for it yet
+
+
+def test_instructions_name_the_guides():
+    text = r.instructions({"guide2025": "current guide", "guide2016": "guide for 2016-2024"})
+    assert '"guide2025": current guide' in text and '"guide2016"' in text
