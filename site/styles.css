@@ -633,3 +633,16 @@ kbd { border: 1px solid var(--rule); border-bottom-width: 2px; border-radius: 4p
 #p-mode-bar.four label:nth-child(n+3) span { border-bottom: 0; }
 .ai-box .mode { margin-top: .5rem; }
 #unit-box.ai-scope #u-build, #unit-box.ai-scope #u-again { display: none; }
+
+/* syllabus status: badges on older questions and labelled groups in the list */
+.status-badge { font-size: .75rem; padding: 0 .45rem; border-radius: 999px; border: 1px solid; cursor: help; }
+.status-badge.partly { background: #fff4d6; color: #7a5200; border-color: #e3c36b; }
+.status-badge.legacy { background: #fde4e4; color: #8a1f1f; border-color: #e39a9a; }
+@media (prefers-color-scheme: dark) {
+  .status-badge.partly { background: #4a3a10; color: #ffe29a; border-color: #8a7020; }
+  .status-badge.legacy { background: #4a1c1c; color: #ffc4c4; border-color: #8a3c3c; }
+}
+.group-head { font-size: 1.05rem; margin: 1.4rem 0 .5rem; padding-bottom: .3rem; border-bottom: 2px solid currentColor; }
+.group-head .muted { font-weight: 400; font-size: .85rem; }
+.group-head.partly { color: #7a5200; }
+.group-head.legacy { color: #8a1f1f; }
