@@ -11,6 +11,7 @@ The Drive connector cannot edit these (Shared Drive), so they have to be fixed b
 |---|---|---|
 | 2022 November folder: Paper 1A, 1B, 2 (TZ1-3 SL, papers and markschemes) | These are the 2025 papers (covers say April/May 2025). 2022 November had no such papers. About 75 Paper 1A questions are duplicates of 2025. | Remove every question whose paper id starts `ibphys_sl_2022nov_` from physics-p1a, p1b and p2. |
 | 2023 November: SL Paper 3 markscheme (TZ1) | It is the HL markscheme (45 marks, not 35). | Remove `ibphys_sl_2023nov_qp_p3` questions from physics-p3, fix the file, extract again. |
+| 2023 November: Paper 1 TZ1 and TZ2 (SL and HL) | Probably one a copy of the other: 38 of 40 HL and 28 of 30 SL questions are pixel-identical across the two time zones (found by `merge_duplicates.py --by-image`). | Check both files in Drive. If one is a copy, remove its questions: `ibphys_sl_2023nov_qp_p1tz2` and `ibphys_hl_2023nov_qp_p1tz2` (or tz1) from physics-p1, then extract again. |
 | Paper 1B TZ2 markschemes (SL, 2025 May and 2022 November) | Two files are named HL but filed as SL; marks cannot be checked. | Check the two files; remove and extract again if wrong. |
 
 ## How to clean up
@@ -23,6 +24,10 @@ compiling again, run **1. Extract questions** (its "only" box takes one paper id
   November 2025 SL Paper 2 TZ3 (no markscheme in the PDF).
 - Paper 3 marks that do not add up (about 7 files: May 2016 HL, November 2016 HL, May 2019 TZ2, and others).
 - Paper 1A: HL May 2025 TZ2 question 33 has no answer in the key.
+
+## Notes on the old Paper 1 bank (physics-p1)
+Extracted for 2016-2024 (1,720 questions, no warnings). The SL paper of November 2024 is not in the release. SL and HL
+repeats are few by pixel match (about 50 groups); merge the rest with the text-based mode after tagging.
 
 ## Not read yet
 - Papers before 2016 use another layout (questions numbered A1, B2 per option). Workflow 1 skips them (from_year = 2016).
