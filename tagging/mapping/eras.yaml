@@ -34,6 +34,28 @@ old_topics:
   "C": "Option C: Imaging"
   "D": "Option D: Astrophysics"
 
+# The 2016 option sub-topics (read from input/syllabus-2016-old.pdf). Questions on them have no current-guide objective, so
+# derive_tags.py files them under these in the site's Topic filter, as extra topics after the current ones (6 = Option A ... 9 = Option D).
+old_option_topics:
+  "A.1": "The beginnings of relativity"
+  "A.2": "Lorentz transformations"
+  "A.3": "Spacetime diagrams"
+  "A.4": "Relativistic mechanics (HL)"
+  "A.5": "General relativity (HL)"
+  "B.1": "Rigid bodies and rotational dynamics"
+  "B.2": "Thermodynamics"
+  "B.3": "Fluids and fluid dynamics (HL)"
+  "B.4": "Forced vibrations and resonance (HL)"
+  "C.1": "Introduction to imaging"
+  "C.2": "Imaging instrumentation"
+  "C.3": "Fibre optics"
+  "C.4": "Medical imaging (HL)"
+  "D.1": "Stellar quantities"
+  "D.2": "Stellar characteristics and stellar evolution"
+  "D.3": "Cosmology"
+  "D.4": "Stellar processes (HL)"
+  "D.5": "Further cosmology (HL)"
+
 # Concepts the CURRENT guide has dropped. A part whose concepts are all in this list counts as legacy even if the
 # AI linked it to the nearest current objective. Start empty; fill it from the pilot review.
 retired_concepts: []
