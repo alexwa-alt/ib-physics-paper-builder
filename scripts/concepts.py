@@ -217,8 +217,14 @@ def main():
             if a not in aliases and frozenset((a, c)) not in apart:
                 aliases[a] = c
         for a in list(aliases):                       # chains again, now that two sources are combined
-            while aliases[a] in aliases and aliases[aliases[a]] != aliases[a] and aliases[a] != a:
+            seen = {a}                                # a loop (a -> b -> a) must stop, not spin forever
+            while aliases[a] in aliases and aliases[a] not in seen:
+                seen.add(aliases[a])
                 aliases[a] = aliases[aliases[a]]
+        for a in [a for a, c in aliases.items() if a == c]:
+            del aliases[a]                            # a name never maps to itself
+        for a in [a for a, c in aliases.items() if c in aliases]:
+            del aliases[a]                            # still pointing at another alias: a cycle, so leave it unmerged
     out = {"keep_separate": table.get("keep_separate", []), "force": table.get("force", {}),
            "aliases": dict(sorted(aliases.items()))}
     PATH.parent.mkdir(parents=True, exist_ok=True)

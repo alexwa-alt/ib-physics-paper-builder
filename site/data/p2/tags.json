@@ -25,7 +25,7 @@
    "elastic_potential_energy",
    "energy_conservation",
    "newtons_first_law",
-   "impulse_momentum",
+   "impulse_momentum_theorem",
    "motor_efficiency",
    "dynamic_friction"
   ],
@@ -241,10 +241,10 @@
   "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
-   "kirchhoff_loop_rule",
+   "kirchhoff_voltage_law",
    "potential_divider",
    "motional_emf",
-   "magnetic_force_on_charge",
+   "magnetic_force_on_moving_charge",
    "charge_separation"
   ],
   "keywords": [
@@ -286,8 +286,8 @@
   "concepts": [
    "capacitor_charging",
    "time_constant",
-   "dielectric_in_capacitor",
-   "energy_stored_capacitor",
+   "capacitor_dielectric",
+   "capacitor_energy",
    "capacitor_discharge"
   ],
   "keywords": [
@@ -628,8 +628,8 @@
   "concepts": [
    "longitudinal_waves",
    "wave_speed",
-   "wave_graph_interpretation",
-   "compression_rarefaction",
+   "wave_graph_reading",
+   "longitudinal_wave_compression",
    "particle_displacement_direction"
   ],
   "keywords": [
@@ -670,9 +670,9 @@
   "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
-   "emf_internal_resistance",
+   "emf_and_internal_resistance",
    "ideal_voltmeter",
-   "drift_speed",
+   "drift_velocity",
    "magnetic_force_on_moving_charge",
    "vi_graph_gradient"
   ],
@@ -802,7 +802,7 @@
   "level_now": null,
   "concepts": [
    "projectile_motion",
-   "impulse",
+   "impulse_momentum_theorem",
    "newtons_third_law",
    "maximum_height",
    "mean_force"
@@ -844,8 +844,8 @@
   "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
-   "speed_time_graph_area",
-   "dynamic_friction_coefficient",
+   "area_under_velocity_time_graph",
+   "coefficient_of_dynamic_friction",
    "free_body_diagram",
    "uniform_deceleration"
   ],
@@ -1066,7 +1066,7 @@
   "concepts": [
    "gravitational_potential",
    "escape_speed",
-   "keplers_third_law",
+   "kepler_third_law",
    "orbital_motion",
    "energy_conservation"
   ],
@@ -1152,7 +1152,7 @@
   "concepts": [
    "velocity_selector",
    "crossed_fields",
-   "magnetic_force_on_charge",
+   "magnetic_force_on_moving_charge",
    "uniform_electric_field"
   ],
   "keywords": [
@@ -1196,7 +1196,7 @@
    "transformer_efficiency",
    "ac_generator",
    "induced_emf",
-   "transmission_losses"
+   "power_transmission_losses"
   ],
   "keywords": [
    "natural gas",
@@ -1284,7 +1284,7 @@
   "concepts": [
    "projectile_motion",
    "maximum_height",
-   "impulse",
+   "impulse_momentum_theorem",
    "newtons_third_law",
    "average_force"
   ],
@@ -1325,7 +1325,7 @@
   "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
-   "speed_time_graph_area",
+   "area_under_velocity_time_graph",
    "friction_force",
    "kinetic_energy",
    "work_done_by_friction",
@@ -1501,7 +1501,7 @@
   "level_now": null,
   "concepts": [
    "gravitational_field_strength",
-   "keplers_third_law",
+   "kepler_third_law",
    "orbital_motion",
    "newtons_law_of_gravitation",
    "centripetal_force"
@@ -1547,7 +1547,7 @@
    "iv_characteristics",
    "resistance_from_graph",
    "potentiometer",
-   "parallel_circuit"
+   "parallel_circuits"
   ],
   "keywords": [
    "I-V graph",
@@ -1633,8 +1633,8 @@
    "gravitational_potential_energy_to_kinetic",
    "internal_energy_vs_temperature",
    "centripetal_force_at_hilltop",
-   "dynamic_friction_coefficient",
-   "impulse_momentum_change",
+   "coefficient_of_dynamic_friction",
+   "momentum_change",
    "force_time_contact"
   ],
   "keywords": [
@@ -1678,7 +1678,7 @@
   "level_now": null,
   "concepts": [
    "superposition_principle",
-   "young_double_slit",
+   "double_slit_interference",
    "fringe_separation",
    "single_slit_diffraction",
    "significant_figures"
@@ -1721,8 +1721,8 @@
   "currency_why": "parts (a), (c)(ii) are not in the current guide",
   "level_now": null,
   "concepts": [
-   "photovoltaic_efficiency",
-   "wind_turbine_power",
+   "solar_panel_efficiency",
+   "wind_power",
    "solar_heating_panel",
    "power_efficiency"
   ],
@@ -1762,7 +1762,7 @@
   "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
-   "electric_power",
+   "electrical_power",
    "resistivity",
    "resistance_temperature_dependence",
    "specific_heat_capacity",
@@ -1850,7 +1850,7 @@
    "gravitational_field_lines",
    "equipotential_surfaces",
    "gravitational_potential",
-   "energy_conservation_in_fall",
+   "energy_conservation_in_free_fall",
    "latent_heat_of_fusion"
   ],
   "keywords": [
@@ -1898,7 +1898,7 @@
    "shm_energy",
    "fractional_uncertainty",
    "longitudinal_wave_displacement_graph",
-   "compression_rarefaction"
+   "longitudinal_wave_compression"
   ],
   "keywords": [
    "simple harmonic motion",
@@ -2392,8 +2392,8 @@
    "internal_energy_vs_temperature",
    "vertical_circular_motion",
    "free_body_diagram",
-   "friction_coefficient",
-   "impulse_momentum"
+   "coefficient_of_friction",
+   "impulse_momentum_theorem"
   ],
   "keywords": [
    "ski",
@@ -2438,7 +2438,7 @@
    "superposition",
    "double_slit_interference",
    "fringe_separation",
-   "wavelength_colour",
+   "wavelength_colour_relation",
    "single_slit_diffraction"
   ],
   "keywords": [
@@ -2656,9 +2656,9 @@
   "concepts": [
    "pumped_storage",
    "specific_energy",
-   "power_energy_time",
+   "power_energy_transfer",
    "energy_losses",
-   "solar_pv_efficiency",
+   "solar_panel_efficiency",
    "intensity"
   ],
   "keywords": [
@@ -2936,7 +2936,7 @@
    "electron_capture",
    "hadrons_leptons",
    "nuclear_scattering",
-   "nuclear_radius_nucleon_number",
+   "nuclear_radius",
    "scientific_analogy"
   ],
   "keywords": [
@@ -3153,7 +3153,7 @@
   "concepts": [
    "electric_field_strength",
    "field_lines",
-   "force_on_charge_in_field",
+   "electric_force_on_charge",
    "charged_particle_acceleration"
   ],
   "keywords": [
@@ -3197,7 +3197,7 @@
    "free_body_diagram",
    "newtons_third_law",
    "conservation_of_momentum",
-   "impulse",
+   "impulse_momentum_theorem",
    "dynamic_friction",
    "static_friction"
   ],
@@ -3420,7 +3420,7 @@
   "level_now": null,
   "concepts": [
    "free_fall",
-   "impulse_momentum_change",
+   "momentum_change",
    "free_body_diagram",
    "energy_conservation_elastic",
    "simple_harmonic_motion",
@@ -3470,7 +3470,7 @@
    "specific_heat_capacity",
    "molecular_kinetic_energy",
    "kinetic_theory_pressure",
-   "internal_energy_monatomic"
+   "internal_energy_monatomic_gas"
   ],
   "keywords": [
    "ideal gas",
@@ -3560,9 +3560,9 @@
   "level_now": null,
   "concepts": [
    "resistivity",
-   "drift_speed",
+   "drift_velocity",
    "uniform_electric_field",
-   "current_carriers"
+   "charge_carriers"
   ],
   "keywords": [
    "drift speed",
@@ -3601,7 +3601,7 @@
   "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
-   "magnetic_force_on_charge",
+   "magnetic_force_on_moving_charge",
    "circular_motion_in_magnetic_field",
    "centripetal_force"
   ],
@@ -3645,8 +3645,8 @@
   "level_now": null,
   "concepts": [
    "beta_minus_decay",
-   "decay_equation",
-   "radioactive_half_life",
+   "nuclear_decay_equations",
+   "half_life",
    "activity_decay_constant",
    "radioactive_dating",
    "wien_displacement_law"
@@ -3740,7 +3740,7 @@
    "hydrogen_energy_levels",
    "stopping_potential",
    "work_function",
-   "equipotential_lines",
+   "equipotential_surfaces",
    "electron_kinetic_energy"
   ],
   "keywords": [
@@ -3789,7 +3789,7 @@
    "free_body_diagram",
    "centripetal_force",
    "shm_conditions",
-   "shm_velocity_graph",
+   "velocity_in_shm",
    "inelastic_collision",
    "energy_conservation"
   ],
@@ -3835,8 +3835,8 @@
   "level_now": null,
   "concepts": [
    "ideal_gas_law",
-   "internal_energy_monatomic",
-   "boyle_law",
+   "internal_energy_monatomic_gas",
+   "boyles_law",
    "kinetic_theory_pressure"
   ],
   "keywords": [
@@ -3877,8 +3877,8 @@
   "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
-   "standing_waves_pipe",
-   "closed_pipe_resonance",
+   "standing_waves_in_pipes",
+   "standing_waves_closed_pipe",
    "refraction_of_sound",
    "critical_angle",
    "wavefront_diagrams"
@@ -4099,7 +4099,7 @@
   "concepts": [
    "parallel_plate_capacitor",
    "capacitance",
-   "energy_stored_capacitor",
+   "capacitor_energy",
    "capacitor_discharge",
    "time_constant",
    "average_current"
@@ -4198,7 +4198,7 @@
   "concepts": [
    "free_fall",
    "average_resultant_force",
-   "impulse_momentum",
+   "impulse_momentum_theorem",
    "free_body_diagram",
    "energy_conservation",
    "elastic_potential_energy"
@@ -4326,8 +4326,8 @@
   "level_now": null,
   "concepts": [
    "resistivity",
-   "drift_speed",
-   "current_carrier_density",
+   "drift_velocity",
+   "charge_carrier_density",
    "resistance_calculation",
    "significant_figures"
   ],
@@ -4368,7 +4368,7 @@
   "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
-   "magnetic_force_on_charge",
+   "magnetic_force_on_moving_charge",
    "circular_motion_in_field",
    "centripetal_force",
    "force_perpendicular_to_velocity"
@@ -4551,7 +4551,7 @@
   "level_now": null,
   "concepts": [
    "standing_waves_in_pipes",
-   "nodes_antinodes",
+   "nodes_and_antinodes",
    "refraction_of_sound",
    "critical_angle",
    "wavefront_diagrams"
@@ -4686,7 +4686,7 @@
    "binding_energy",
    "beta_minus_decay",
    "feynman_diagram",
-   "w_boson"
+   "weak_interaction_w_boson"
   ],
   "keywords": [
    "Rutherford",
@@ -4769,7 +4769,7 @@
   "level_now": null,
   "concepts": [
    "resistivity",
-   "parallel_circuit",
+   "parallel_circuits",
    "rms_values",
    "transformer_efficiency",
    "eddy_currents",
@@ -4814,7 +4814,7 @@
   "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
-   "impulse",
+   "impulse_momentum_theorem",
    "kinetic_energy",
    "energy_conservation",
    "average_force",
@@ -4859,9 +4859,9 @@
   "level_now": null,
   "concepts": [
    "standing_waves_in_pipes",
-   "displacement_nodes_antinodes",
+   "nodes_and_antinodes",
    "speed_of_sound",
-   "unit_analysis",
+   "dimensional_analysis",
    "plane_mirror_image",
    "two_source_interference"
   ],
@@ -4957,7 +4957,7 @@
    "nuclear_radius",
    "electric_potential_energy",
    "distance_of_closest_approach",
-   "beta_decay_spectrum",
+   "beta_decay_continuous_spectrum",
    "decay_constant"
   ],
   "keywords": [
@@ -5042,7 +5042,7 @@
   "concepts": [
    "gravitational_field_strength",
    "orbital_motion",
-   "keplers_third_law",
+   "kepler_third_law",
    "inverse_square_law_intensity",
    "black_body_temperature",
    "greenhouse_effect"
@@ -5088,10 +5088,10 @@
   "level_now": null,
   "concepts": [
    "internal_energy",
-   "latent_heat_of_vaporization",
+   "latent_heat_vaporization",
    "ideal_gas_law",
    "kinetic_model_assumptions",
-   "power_energy_rate"
+   "power_energy_transfer"
   ],
   "keywords": [
    "latent heat",
@@ -5180,7 +5180,7 @@
   "level_now": null,
   "concepts": [
    "resistivity",
-   "parallel_circuit",
+   "parallel_circuits",
    "electrical_power",
    "significant_figures"
   ],
@@ -5220,7 +5220,7 @@
   "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
-   "impulse",
+   "impulse_momentum_theorem",
    "momentum_change",
    "free_fall",
    "impact_force",
@@ -5402,7 +5402,7 @@
   "level_now": null,
   "concepts": [
    "internal_energy",
-   "latent_heat_of_vaporization",
+   "latent_heat_vaporization",
    "ideal_gas_law",
    "kinetic_model_assumptions",
    "power"
@@ -5446,7 +5446,7 @@
   "concepts": [
    "power_energy_charge",
    "resistive_force",
-   "inclined_plane_weight_component",
+   "weight_component_on_incline",
    "power_force_velocity",
    "internal_resistance",
    "cells_series_parallel"
@@ -5495,7 +5495,7 @@
   "level_now": null,
   "concepts": [
    "electron_diffraction_nuclear_radius",
-   "nuclear_radius_a_one_third",
+   "nuclear_radius",
    "rutherford_scattering_deviation",
    "beta_plus_decay",
    "feynman_diagram",
@@ -5545,7 +5545,7 @@
    "path_difference",
    "microwave_frequency",
    "single_slit_envelope",
-   "polarization_malus_law"
+   "malus_law"
   ],
   "keywords": [
    "double slit",
@@ -5589,7 +5589,7 @@
    "pressure_of_solid",
    "hydrostatic_pressure",
    "ideal_gas_law",
-   "boyle_law",
+   "boyles_law",
    "trapped_gas_mercury",
    "molecular_collision_rate"
   ],
@@ -5631,7 +5631,7 @@
   "concepts": [
    "gravitational_force_orbit",
    "work_done_circular_motion",
-   "keplers_third_law",
+   "kepler_third_law",
    "orbital_period",
    "gravitational_potential",
    "potential_gradient"
@@ -5810,7 +5810,7 @@
   "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
-   "impulse",
+   "impulse_momentum_theorem",
    "average_power",
    "projectile_motion",
    "energy_conservation",
@@ -5858,7 +5858,7 @@
   "concepts": [
    "ideal_gas_law",
    "rms_speed_kinetic_theory",
-   "kinetic_energy_temperature_relation",
+   "kinetic_energy_temperature",
    "ideal_gas_assumptions",
    "number_of_molecules"
   ],
@@ -5899,7 +5899,7 @@
   "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
-   "shm_acceleration_displacement",
+   "shm_acceleration_proportional_to_displacement",
    "snell_law_sound",
    "standing_waves_open_pipe",
    "longitudinal_wave_compression",
@@ -6132,7 +6132,7 @@
    "double_slit_interference",
    "coherent_superposition_intensity",
    "single_slit_diffraction",
-   "diffraction_envelope",
+   "single_slit_diffraction_envelope",
    "fringe_separation"
   ],
   "keywords": [
@@ -6262,7 +6262,7 @@
    "de_broglie_wavelength",
    "nuclear_radius_diffraction",
    "strong_nuclear_force",
-   "radioactive_decay_constant",
+   "decay_constant",
    "activity_calculation",
    "bohr_model_limitations"
   ],
@@ -6574,7 +6574,7 @@
   "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
-   "impulse_momentum",
+   "impulse_momentum_theorem",
    "average_power",
    "projectile_motion",
    "energy_conservation",
@@ -6664,8 +6664,8 @@
   "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
-   "shm_acceleration_displacement",
-   "refraction_snells_law",
+   "shm_acceleration_proportional_to_displacement",
+   "snells_law",
    "wave_speed",
    "standing_waves_open_pipe",
    "longitudinal_wave_compression",
@@ -6877,7 +6877,7 @@
   "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
-   "impulse",
+   "impulse_momentum_theorem",
    "force_time_graph",
    "work_energy_theorem",
    "average_force",
@@ -6966,9 +6966,9 @@
   "concepts": [
    "wave_speed",
    "wave_frequency_from_graph",
-   "shm_acceleration_displacement",
-   "standing_waves_string",
-   "phase_in_standing_waves"
+   "shm_acceleration_proportional_to_displacement",
+   "standing_waves_on_string",
+   "standing_wave_phase"
   ],
   "keywords": [
    "travelling wave",
@@ -7054,7 +7054,7 @@
   "concepts": [
    "coulomb_law",
    "electric_field_point_charge",
-   "acceleration_in_electric_field",
+   "uniform_acceleration_in_electric_field",
    "repulsion_of_like_charges"
   ],
   "keywords": [
@@ -7093,7 +7093,7 @@
   "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
-   "wind_turbine_power",
+   "wind_power",
    "kinetic_energy_flow_rate",
    "energy_conversion"
   ],
@@ -7133,8 +7133,7 @@
   "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
-   "random_decay",
-   "spontaneous_decay",
+   "randomness_of_decay",
    "binding_energy_per_nucleon",
    "alpha_decay",
    "energy_released_in_decay",
@@ -7185,7 +7184,7 @@
   "concepts": [
    "classical_atom_model",
    "orbital_speed_coulomb_force",
-   "total_energy_orbit",
+   "orbital_energy",
    "de_broglie_wavelength",
    "bohr_model",
    "schrodinger_model"
@@ -7227,7 +7226,7 @@
   "concepts": [
    "capacitor_energy",
    "charge_sharing",
-   "parallel_capacitors",
+   "capacitors_in_parallel",
    "energy_dissipation_in_resistor",
    "charge_conservation"
   ],
@@ -7356,7 +7355,7 @@
   "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
-   "impulse_momentum_change",
+   "momentum_change",
    "force_time_graph_area",
    "average_force",
    "work_energy_theorem",
@@ -7444,9 +7443,9 @@
   "level_now": null,
   "concepts": [
    "wave_speed",
-   "wave_graph_interpretation",
+   "wave_graph_reading",
    "shm_acceleration",
-   "standing_waves_string",
+   "standing_waves_on_string",
    "harmonics",
    "standing_wave_phase"
   ],
@@ -7489,9 +7488,9 @@
   "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
-   "charged_particle_circular_motion_magnetic_field",
+   "charged_particle_circular_motion",
    "magnetic_force_perpendicular_to_velocity",
-   "orbital_period_cyclotron",
+   "cyclotron_period",
    "work_done_by_magnetic_force"
   ],
   "keywords": [
@@ -7573,7 +7572,7 @@
   "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
-   "wind_turbine_power",
+   "wind_power",
    "kinetic_energy_flow_rate",
    "mass_flow_rate",
    "energy_density"
@@ -7615,9 +7614,9 @@
   "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
-   "random_spontaneous_decay",
+   "randomness_of_decay",
    "binding_energy_per_nucleon",
-   "alpha_decay_energy_release",
+   "alpha_decay_energy",
    "momentum_conservation_decay",
    "kinetic_energy_momentum_relation"
   ],
@@ -7750,7 +7749,7 @@
   "concepts": [
    "specific_heat_capacity",
    "latent_heat_of_fusion",
-   "cooling_curve",
+   "newton_cooling_curve",
    "phase_change_molecular_model",
    "power_energy_transfer"
   ],
@@ -8192,7 +8191,7 @@
    "specific_heat_capacity",
    "specific_latent_heat",
    "phase_change_molecular_model",
-   "cooling_curve",
+   "newton_cooling_curve",
    "power_energy_transfer"
   ],
   "keywords": [
@@ -8235,7 +8234,7 @@
    "two_source_interference",
    "path_difference",
    "destructive_interference",
-   "intensity_amplitude_squared",
+   "intensity_amplitude_relation",
    "wavelength_from_speed"
   ],
   "keywords": [
@@ -8369,7 +8368,7 @@
    "projectile_motion",
    "kinematics_graphs",
    "kinetic_energy",
-   "impulse",
+   "impulse_momentum_theorem",
    "elastic_collision",
    "significant_figures"
   ],
@@ -8500,7 +8499,7 @@
   "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
-   "planetary_energy_balance",
+   "energy_balance_planet",
    "albedo",
    "emissivity",
    "stefan_boltzmann_law",
@@ -8627,7 +8626,7 @@
   "concepts": [
    "alpha_decay",
    "beta_minus_quark_change",
-   "half_life_measurement",
+   "half_life",
    "binding_energy_per_nucleon",
    "fusion_temperature",
    "fission_energy_release"
@@ -8677,9 +8676,9 @@
    "standing_waves",
    "shm_equations",
    "string_harmonics",
-   "max_velocity_shm",
+   "max_speed_shm",
    "shm_energy",
-   "nodes_antinodes"
+   "nodes_and_antinodes"
   ],
   "keywords": [
    "guitar",
@@ -8797,9 +8796,9 @@
   "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
-   "impulse_momentum",
+   "impulse_momentum_theorem",
    "projectile_motion",
-   "air_resistance_effect",
+   "air_resistance",
    "average_force"
   ],
   "keywords": [
@@ -8971,8 +8970,8 @@
   "level_now": null,
   "concepts": [
    "standing_waves",
-   "resonance_in_pipes",
-   "nodes_antinodes",
+   "standing_waves_in_pipes",
+   "nodes_and_antinodes",
    "wave_speed",
    "superposition"
   ],
@@ -9235,7 +9234,7 @@
    "projectile_motion",
    "vertical_velocity_time_graph",
    "kinetic_energy",
-   "impulse",
+   "impulse_momentum_theorem",
    "elastic_collision",
    "significant_figures"
   ],
@@ -9323,7 +9322,7 @@
    "rms_speed_ideal_gas",
    "kinetic_model_assumptions",
    "specific_latent_heat",
-   "phase_change_constant_temperature",
+   "phase_change_at_constant_temperature",
    "specific_heat_capacity_mixing",
    "parallel_resistors_power"
   ],
@@ -9365,7 +9364,7 @@
   "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
-   "planetary_energy_balance",
+   "energy_balance_planet",
    "albedo",
    "emissivity",
    "stefan_boltzmann_law",
@@ -9458,7 +9457,7 @@
    "standing_wave_formation",
    "string_fundamental_harmonic",
    "wave_speed",
-   "shm_acceleration_displacement"
+   "shm_acceleration_proportional_to_displacement"
   ],
   "keywords": [
    "guitar",
@@ -9537,9 +9536,9 @@
   "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
-   "impulse_momentum",
+   "impulse_momentum_theorem",
    "projectile_motion",
-   "air_resistance_effect",
+   "air_resistance",
    "rolling_angular_velocity"
   ],
   "keywords": [
@@ -9714,7 +9713,7 @@
   "concepts": [
    "standing_waves",
    "resonance_air_column",
-   "nodes_antinodes",
+   "nodes_and_antinodes",
    "wave_speed"
   ],
   "keywords": [
@@ -9807,7 +9806,7 @@
    "bounce_energy_loss",
    "impulse_average_force",
    "conservation_of_momentum",
-   "kinematics_graph_area"
+   "area_under_velocity_time_graph"
   ],
   "keywords": [
    "bouncing ball",
@@ -9853,8 +9852,8 @@
    "shm_acceleration",
    "phase_difference",
    "superposition",
-   "standing_wave_closed_pipe",
-   "longitudinal_wave"
+   "standing_waves_closed_pipe",
+   "longitudinal_waves"
   ],
   "keywords": [
    "longitudinal wave",
@@ -9947,7 +9946,7 @@
    "binding_energy_per_nucleon",
    "nuclear_stability",
    "beta_minus_decay",
-   "alpha_decay_energy_release",
+   "alpha_decay_energy",
    "momentum_conservation_decay",
    "kinetic_energy_ratio_decay_products",
    "radioactive_decay_law",
@@ -10006,8 +10005,8 @@
    "magnetic_flux",
    "lenz_law",
    "induced_emf",
-   "joule_heating",
-   "magnetic_force_on_conductor"
+   "resistive_heating",
+   "magnetic_force_on_current_conductor"
   ],
   "keywords": [
    "induction",
@@ -10055,8 +10054,8 @@
    "albedo",
    "stefan_boltzmann_equilibrium_temperature",
    "escape_speed",
-   "keplers_third_law",
-   "rms_speed_of_gas"
+   "kepler_third_law",
+   "rms_speed_ideal_gas"
   ],
   "keywords": [
    "Titan",
@@ -10186,9 +10185,9 @@
   "concepts": [
    "velocity_time_graph",
    "free_fall",
-   "area_under_graph",
-   "energy_loss_in_collision",
-   "impulse",
+   "area_under_velocity_time_graph",
+   "kinetic_energy_loss_in_collision",
+   "impulse_momentum_theorem",
    "conservation_of_momentum"
   ],
   "keywords": [
@@ -10233,8 +10232,8 @@
   "concepts": [
    "internal_energy_ideal_gas",
    "ideal_gas_law",
-   "pressure_law",
-   "average_kinetic_energy_temperature"
+   "pressure_temperature_law",
+   "average_kinetic_energy"
   ],
   "keywords": [
    "ideal gas",
@@ -10320,7 +10319,7 @@
    "electric_potential_difference",
    "coulomb_law",
    "repulsive_force_motion",
-   "magnetic_field_of_wire",
+   "magnetic_field_of_long_straight_wire",
    "field_superposition"
   ],
   "keywords": [
@@ -10411,7 +10410,7 @@
    "albedo",
    "stefan_boltzmann_law",
    "equilibrium_temperature",
-   "keplers_third_law",
+   "kepler_third_law",
    "orbital_period_mass"
   ],
   "keywords": [
@@ -10672,7 +10671,7 @@
   "concepts": [
    "simple_harmonic_motion",
    "acceleration_displacement_graph",
-   "time_period",
+   "period",
    "elastic_potential_energy",
    "non_linear_restoring_force"
   ],
@@ -10714,10 +10713,10 @@
   "level_now": null,
   "concepts": [
    "electric_potential_point_charges",
-   "potential_superposition",
+   "superposition_of_potentials",
    "potential_graph",
    "restoring_force",
-   "simple_harmonic_motion_condition"
+   "shm_conditions"
   ],
   "keywords": [
    "electric potential",
@@ -10756,7 +10755,7 @@
   "level_now": null,
   "concepts": [
    "capacitor_charge_sharing",
-   "energy_stored_capacitor",
+   "capacitor_energy",
    "faraday_law",
    "average_induced_emf",
    "energy_losses"
@@ -10844,8 +10843,8 @@
    "newtons_third_law",
    "momentum_change_of_fluid",
    "mass_flow_rate",
-   "terminal_speed",
-   "area_under_v_t_graph",
+   "terminal_velocity",
+   "area_under_velocity_time_graph",
    "drag_force"
   ],
   "keywords": [
@@ -10931,7 +10930,7 @@
   "concepts": [
    "standing_waves",
    "superposition",
-   "nodes_antinodes",
+   "nodes_and_antinodes",
    "wave_speed",
    "sound_reflection",
    "intensity_amplitude_relation"
@@ -11108,7 +11107,7 @@
   "level_now": null,
   "concepts": [
    "electric_potential",
-   "potential_of_point_charge",
+   "electric_potential_point_charge",
    "equipotential_surfaces",
    "energy_conservation_electric_field",
    "kinetic_energy"
@@ -11239,8 +11238,8 @@
   "concepts": [
    "momentum_vector",
    "tension_newton_second_law",
-   "kinematics_suvat",
-   "angular_speed",
+   "suvat_kinematics",
+   "angular_velocity",
    "friction_work_energy",
    "static_vs_kinetic_friction"
   ],
@@ -11456,8 +11455,8 @@
    "newtons_third_law",
    "rate_of_change_of_momentum",
    "mass_flow_rate",
-   "terminal_speed",
-   "area_under_vt_graph",
+   "terminal_velocity",
+   "area_under_velocity_time_graph",
    "centripetal_acceleration"
   ],
   "keywords": [
@@ -11543,7 +11542,7 @@
   "concepts": [
    "standing_waves",
    "superposition",
-   "nodes_antinodes",
+   "nodes_and_antinodes",
    "wave_speed",
    "reflection_amplitude"
   ],
@@ -12036,7 +12035,7 @@
    "capacitor_energy",
    "isolated_capacitor_plate_separation",
    "capacitor_discharge",
-   "exponential_decay",
+   "radioactive_decay_law",
    "rectification_smoothing"
   ],
   "keywords": [
@@ -12075,7 +12074,7 @@
   "level_now": null,
   "concepts": [
    "feynman_diagram",
-   "strong_force",
+   "strong_nuclear_force",
    "baryon_number_conservation",
    "quark_antiquark_pair",
    "energy_time_uncertainty"
@@ -12211,7 +12210,7 @@
   "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
-   "transverse_wave",
+   "transverse_waves",
    "wave_speed",
    "phase_difference",
    "double_slit_interference",
@@ -12260,7 +12259,7 @@
   "concepts": [
    "iv_characteristics",
    "non_ohmic_conductor",
-   "parallel_circuit",
+   "parallel_circuits",
    "electrical_power",
    "kirchhoff_laws"
   ],
@@ -12303,7 +12302,7 @@
   "level_now": null,
   "concepts": [
    "fundamental_forces",
-   "mass_defect_fusion_energy",
+   "mass_defect_fusion",
    "specific_energy",
    "fusion_difficulties",
    "beta_minus_decay",
@@ -12357,7 +12356,7 @@
    "shm_conditions",
    "angular_frequency",
    "gravitational_analogy",
-   "potential_superposition"
+   "superposition_potential"
   ],
   "keywords": [
    "electric potential",
@@ -12488,10 +12487,10 @@
   "level_now": null,
   "concepts": [
    "velocity_time_graph",
-   "area_under_graph",
-   "free_fall_acceleration",
+   "area_under_velocity_time_graph",
+   "gravitational_acceleration",
    "inelastic_collision",
-   "impulse",
+   "impulse_momentum_theorem",
    "rocket_propulsion"
   ],
   "keywords": [
@@ -12624,7 +12623,7 @@
    "resistivity",
    "electrical_power",
    "ntc_resistance_temperature",
-   "force_between_parallel_currents",
+   "force_between_parallel_wires",
    "conduction_insulation",
    "power_dissipation_resistor"
   ],
@@ -12759,7 +12758,7 @@
   "concepts": [
    "transformer",
    "rectification",
-   "diode_bridge",
+   "diode_bridge_rectifier",
    "capacitor_smoothing",
    "rms_values",
    "internal_resistance"
@@ -12991,12 +12990,12 @@
   "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
-   "transverse_wave",
+   "transverse_waves",
    "wave_speed",
    "phase_difference",
    "double_slit_interference",
    "fringe_separation",
-   "wave_superposition"
+   "superposition"
   ],
   "keywords": [
    "transverse wave",
@@ -13128,10 +13127,10 @@
   "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
-   "velocity_time_graph_area",
-   "free_fall_acceleration",
+   "area_under_velocity_time_graph",
+   "gravitational_acceleration",
    "inelastic_collision",
-   "impulse",
+   "impulse_momentum_theorem",
    "circular_motion_linear_speed",
    "rocket_propulsion_momentum"
   ],
@@ -13174,7 +13173,7 @@
   "concepts": [
    "ideal_gas_law",
    "pv_against_temperature_graph",
-   "absolute_zero_extrapolation",
+   "absolute_zero",
    "si_base_units",
    "number_of_molecules"
   ],
@@ -13261,7 +13260,7 @@
    "resistivity",
    "electrical_power",
    "ntc_resistor_behaviour",
-   "force_between_parallel_currents",
+   "force_between_parallel_wires",
    "conduction_insulation",
    "convection_trapped_air"
   ],
@@ -13304,7 +13303,7 @@
   "level_now": null,
   "concepts": [
    "beta_minus_decay",
-   "decay_equation",
+   "nuclear_decay_equations",
    "quark_transformation",
    "strong_nuclear_force",
    "electromagnetic_repulsion",
@@ -13352,7 +13351,7 @@
    "weight",
    "rocket_thrust_momentum",
    "escape_speed",
-   "horizontal_projectile",
+   "horizontal_projectile_motion",
    "significant_figures"
   ],
   "keywords": [
@@ -13395,7 +13394,7 @@
   "currency_why": "parts (d)(i), (e)(i), (e)(ii) are not in the current guide",
   "level_now": null,
   "concepts": [
-   "refraction_snells_law",
+   "snells_law",
    "critical_angle",
    "total_internal_reflection",
    "polarization",
@@ -13495,7 +13494,7 @@
    "radioactive_decay_law",
    "activity",
    "pair_production",
-   "annihilation"
+   "pair_annihilation"
   ],
   "keywords": [
    "fluorine-18",
@@ -13585,7 +13584,7 @@
    "capacitor_charging",
    "dielectric_permittivity",
    "uniform_electric_field",
-   "diode_bridge_rectification"
+   "diode_bridge_rectifier"
   ],
   "keywords": [
    "capacitor",
@@ -13625,12 +13624,12 @@
   "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
-   "black_body_equilibrium_temperature",
+   "black_body_equilibrium",
    "stefan_boltzmann_law",
    "molecular_kinetic_energy",
    "gravitational_potential",
    "phase_change_molecular_model",
-   "conduction_of_thermal_energy"
+   "conduction"
   ],
   "keywords": [
    "Ceres",
@@ -13719,7 +13718,7 @@
    "weight",
    "rocket_thrust_momentum",
    "escape_speed",
-   "horizontal_projectile",
+   "horizontal_projectile_motion",
    "significant_figures"
   ],
   "keywords": [
@@ -13859,7 +13858,7 @@
    "radioactive_decay_law",
    "activity_decay_constant",
    "pair_production",
-   "positron_annihilation"
+   "pair_annihilation"
   ],
   "keywords": [
    "fluorine-18",
@@ -13905,7 +13904,7 @@
   "concepts": [
    "hydrogen_energy_levels",
    "photon_emission",
-   "line_absorption_spectrum",
+   "absorption_spectra",
    "photon_energy",
    "ionization"
   ],
@@ -14085,7 +14084,7 @@
    "gravitational_field_strength",
    "weight",
    "rocket_thrust_momentum",
-   "impulse_momentum",
+   "impulse_momentum_theorem",
    "projectile_motion",
    "significant_figures"
   ],
@@ -14261,9 +14260,9 @@
   "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
-   "black_body_equilibrium_temperature",
+   "black_body_equilibrium",
    "stefan_boltzmann_law",
-   "conduction_of_thermal_energy",
+   "conduction",
    "molecular_model_solid_gas",
    "ideal_gas_law",
    "inverse_square_law_intensity"
@@ -14310,7 +14309,7 @@
    "gravitational_field_strength",
    "weight",
    "newton_third_law_rocket",
-   "impulse_momentum",
+   "impulse_momentum_theorem",
    "significant_figures",
    "projectile_motion"
   ],
@@ -14359,7 +14358,7 @@
    "critical_angle",
    "total_internal_reflection",
    "polarization",
-   "malus_law_polarizer_test"
+   "malus_law"
   ],
   "keywords": [
    "refractive index",
@@ -14662,7 +14661,7 @@
   "concepts": [
    "snells_law",
    "refractive_index",
-   "wavelength_change_refraction",
+   "wavelength_change_on_refraction",
    "reflection_polarization",
    "total_internal_reflection",
    "critical_angle"
@@ -14925,8 +14924,8 @@
    "capacitor_charging",
    "capacitor_discharge",
    "rc_circuit",
-   "energy_stored_capacitor",
-   "diode_bridge_rectification",
+   "capacitor_energy",
+   "diode_bridge_rectifier",
    "capacitor_smoothing"
   ],
   "keywords": [
@@ -15016,9 +15015,9 @@
   "concepts": [
    "terminal_velocity",
    "air_resistance",
-   "kinematics_free_fall",
-   "impulse",
-   "power_dissipated",
+   "free_fall",
+   "impulse_momentum_theorem",
+   "power_dissipation",
    "fundamental_units"
   ],
   "keywords": [
@@ -15107,11 +15106,10 @@
   "level_now": null,
   "concepts": [
    "travelling_wave",
-   "standing_wave_pipe",
+   "standing_waves_in_pipes",
    "speed_of_sound",
    "shm_energy",
-   "significant_figures",
-   "resonance_in_pipes"
+   "significant_figures"
   ],
   "keywords": [
    "standing wave",
@@ -15157,7 +15155,7 @@
    "kirchhoff_current_law",
    "internal_resistance",
    "parallel_resistors",
-   "magnetic_force_on_charge",
+   "magnetic_force_on_moving_charge",
    "circular_motion_in_magnetic_field",
    "cyclotron_frequency"
   ],
@@ -15205,7 +15203,7 @@
    "gravitational_field_strength",
    "normal_force",
    "inverse_square_law_intensity",
-   "black_body_equilibrium_temperature"
+   "black_body_equilibrium"
   ],
   "keywords": [
    "asteroid",
@@ -15387,7 +15385,7 @@
    "motional_emf",
    "faraday_law",
    "rotating_coil_emf",
-   "dielectric_in_capacitor",
+   "capacitor_dielectric",
    "lenz_law"
   ],
   "keywords": [
@@ -15513,7 +15511,7 @@
   "concepts": [
    "projectile_motion",
    "velocity_tangent_to_path",
-   "constant_gravitational_acceleration",
+   "gravitational_acceleration",
    "vertical_component_of_velocity"
   ],
   "keywords": [
@@ -15822,8 +15820,8 @@
    "terminal_velocity",
    "air_resistance",
    "fundamental_units",
-   "area_under_vt_graph",
-   "impulse",
+   "area_under_velocity_time_graph",
+   "impulse_momentum_theorem",
    "free_fall"
   ],
   "keywords": [
@@ -15910,7 +15908,7 @@
   "concepts": [
    "travelling_wave",
    "standing_wave_formation",
-   "closed_pipe_harmonics",
+   "standing_waves_closed_pipe",
    "wave_speed",
    "particle_displacement_in_longitudinal_wave",
    "significant_figures"
@@ -15959,7 +15957,7 @@
    "internal_resistance",
    "terminal_voltage",
    "parallel_resistors",
-   "magnetic_force_on_charge",
+   "magnetic_force_on_moving_charge",
    "cyclotron_frequency"
   ],
   "keywords": [
@@ -16089,7 +16087,7 @@
   "concepts": [
    "speed_time_graph",
    "uniform_acceleration",
-   "area_under_graph"
+   "area_under_velocity_time_graph"
   ],
   "keywords": [
    "speed-time graph",
@@ -16223,7 +16221,7 @@
    "shm_acceleration",
    "wave_speed",
    "average_speed_of_oscillation",
-   "standing_waves_harmonics",
+   "standing_wave_harmonics",
    "significant_figures"
   ],
   "keywords": [
@@ -16268,7 +16266,7 @@
   "concepts": [
    "power_dissipation_resistor",
    "series_circuit",
-   "parallel_circuit",
+   "parallel_circuits",
    "non_ohmic_lamp",
    "iv_characteristics",
    "graph_analysis_circuit"
@@ -16617,7 +16615,7 @@
   "concepts": [
    "gas_pressure_kinetic_theory",
    "ideal_vs_real_gas",
-   "boyle_law",
+   "boyles_law",
    "ideal_gas_law"
   ],
   "keywords": [
@@ -16705,7 +16703,7 @@
   "concepts": [
    "power_dissipation_resistor",
    "series_circuit",
-   "parallel_circuit",
+   "parallel_circuits",
    "iv_characteristics",
    "non_ohmic_lamp"
   ],
@@ -16873,8 +16871,8 @@
   "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
-   "keplers_third_law",
-   "orbital_period_radius",
+   "kepler_third_law",
+   "orbital_period_radius_relation",
    "gravitational_potential_gradient",
    "gravitational_field_strength"
   ],
@@ -16961,9 +16959,9 @@
   "concepts": [
    "microstates",
    "entropy",
-   "second_law_thermodynamics",
+   "second_law_of_thermodynamics",
    "statistical_probability",
-   "irreversibility"
+   "irreversible_processes"
   ],
   "keywords": [
    "microstates",
@@ -17008,7 +17006,7 @@
    "destructive_interference",
    "path_difference",
    "wavelength",
-   "refraction_critical_angle"
+   "critical_angle"
   ],
   "keywords": [
    "Doppler",
@@ -17053,7 +17051,7 @@
    "charged_particle_in_electric_field",
    "velocity_selector",
    "projectile_motion_in_field",
-   "magnetic_force_on_charge"
+   "magnetic_force_on_moving_charge"
   ],
   "keywords": [
    "electron",
@@ -17097,7 +17095,7 @@
   "concepts": [
    "spacetime_interval",
    "invariant_quantity",
-   "space_time_diagram",
+   "spacetime_diagram",
    "relativity_of_simultaneity",
    "frame_velocity_from_axes"
   ],
@@ -17282,7 +17280,7 @@
    "thermal_conductivity",
    "newton_cooling_curve",
    "ideal_gas_law",
-   "second_law_thermodynamics",
+   "second_law_of_thermodynamics",
    "entropy"
   ],
   "keywords": [
@@ -17329,7 +17327,7 @@
    "uniform_electric_field",
    "charged_particle_acceleration",
    "velocity_selector",
-   "magnetic_force_on_charge",
+   "magnetic_force_on_moving_charge",
    "electronvolt"
   ],
   "keywords": [
@@ -17465,7 +17463,7 @@
    "world_line",
    "lorentz_transformation",
    "proper_time",
-   "light_signal_worldline"
+   "light_worldline"
   ],
   "keywords": [
    "spacetime diagram",
@@ -17647,9 +17645,9 @@
   "concepts": [
    "spacetime_diagram",
    "relativity_of_simultaneity",
-   "x_prime_axis_construction",
+   "x_prime_axis",
    "length_contraction",
-   "light_world_lines"
+   "light_worldline"
   ],
   "keywords": [
    "spacetime diagram",
@@ -17691,7 +17689,7 @@
    "ideal_gas_law",
    "adiabatic_process",
    "first_law_thermodynamics",
-   "pv_diagram_work",
+   "pv_diagram",
    "heat_engine_cycle"
   ],
   "keywords": [
@@ -17917,10 +17915,10 @@
   "level_now": null,
   "concepts": [
    "force_on_current_carrying_conductor",
-   "magnetic_field_of_long_wire",
+   "magnetic_field_of_long_straight_wire",
    "faraday_law",
    "lenz_law",
-   "ac_generator_emf",
+   "ac_generator",
    "charged_particle_circular_motion"
   ],
   "keywords": [
@@ -18003,8 +18001,8 @@
   "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
-   "keplers_third_law",
-   "orbital_period_radius",
+   "kepler_third_law",
+   "orbital_period_radius_relation",
    "gravitational_force_centripetal"
   ],
   "keywords": [
@@ -18091,7 +18089,7 @@
    "wavelength_calculation",
    "destructive_interference",
    "path_difference",
-   "refraction_critical_angle",
+   "critical_angle",
    "total_internal_reflection"
   ],
   "keywords": [
@@ -18134,10 +18132,10 @@
   "level_now": null,
   "concepts": [
    "charged_particle_in_electric_field",
-   "uniform_field_between_plates",
+   "uniform_electric_field_between_plates",
    "projectile_like_motion",
    "velocity_selector",
-   "magnetic_force_on_charge"
+   "magnetic_force_on_moving_charge"
   ],
   "keywords": [
    "electron",
@@ -18228,7 +18226,7 @@
   "level_now": null,
   "concepts": [
    "elastic_collision",
-   "impulse_momentum",
+   "impulse_momentum_theorem",
    "kinetic_energy",
    "elastic_potential_energy",
    "average_power"
@@ -18272,7 +18270,7 @@
   "concepts": [
    "conduction",
    "thermal_conductivity",
-   "cooling_curve",
+   "newton_cooling_curve",
    "ideal_gas_law"
   ],
   "keywords": [
@@ -18317,7 +18315,7 @@
    "uniform_electric_field",
    "charged_particle_acceleration",
    "velocity_selector",
-   "magnetic_force_on_charge",
+   "magnetic_force_on_moving_charge",
    "electric_potential_difference"
   ],
   "keywords": [
@@ -18451,7 +18449,7 @@
   "concepts": [
    "static_friction",
    "dynamic_friction",
-   "friction_coefficient",
+   "coefficient_of_friction",
    "work_energy_theorem",
    "stopping_distance"
   ],
@@ -18497,7 +18495,7 @@
    "wave_speed",
    "doppler_effect_sound",
    "doppler_redshift",
-   "wavelength_period"
+   "wavelength_period_relation"
   ],
   "keywords": [
    "sound wave",
@@ -18590,7 +18588,7 @@
    "gravitational_field_strength",
    "keplers_first_law",
    "elliptical_orbit",
-   "kinetic_energy_exchange"
+   "shm_energy_exchange"
   ],
   "keywords": [
    "gravitational field",
@@ -18628,7 +18626,7 @@
   "level_now": null,
   "concepts": [
    "electric_field_superposition",
-   "point_charge_field",
+   "electric_field_point_charge",
    "neutral_point",
    "stable_equilibrium",
    "unstable_equilibrium"
@@ -18675,7 +18673,7 @@
    "flotation",
    "simple_harmonic_motion",
    "density_anomaly_water",
-   "thermal_conduction",
+   "conduction",
    "latent_heat",
    "inelastic_collision"
   ],
@@ -18767,7 +18765,7 @@
    "emf_from_vi_graph",
    "terminal_pd",
    "entropy_change",
-   "latent_heat_of_vaporization"
+   "latent_heat_vaporization"
   ],
   "keywords": [
    "emf",
@@ -18849,7 +18847,7 @@
   "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
-   "force_on_current_conductor",
+   "magnetic_force_on_current_conductor",
    "motional_emf",
    "lenz_law",
    "force_between_parallel_wires",
@@ -18983,11 +18981,11 @@
   "level_now": null,
   "concepts": [
    "stellar_equilibrium",
-   "parallax",
+   "stellar_parallax",
    "stefan_boltzmann_law",
    "apparent_brightness",
    "wien_law",
-   "doppler_shift",
+   "doppler_effect",
    "stellar_spectra"
   ],
   "keywords": [
@@ -19170,7 +19168,7 @@
   "level_now": null,
   "concepts": [
    "electric_field_superposition",
-   "point_charge_field",
+   "electric_field_point_charge",
    "magnetic_force_on_moving_charge",
    "circular_motion_in_magnetic_field",
    "work_done_by_magnetic_force",
@@ -19529,7 +19527,7 @@
   "concepts": [
    "terminal_velocity",
    "viscous_drag",
-   "buoyancy_upthrust",
+   "buoyancy",
    "stokes_law",
    "free_body_diagram",
    "newtons_second_law"
@@ -19654,7 +19652,7 @@
   "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
-   "force_on_current_carrying_wire",
+   "force_on_current_carrying_conductor",
    "magnetic_field_direction",
    "superposition_of_magnetic_fields",
    "force_between_parallel_wires"
@@ -19702,7 +19700,7 @@
    "stefan_boltzmann_law",
    "apparent_brightness",
    "wien_displacement_law",
-   "doppler_shift",
+   "doppler_effect",
    "absorption_spectra"
   ],
   "keywords": [
@@ -19833,7 +19831,7 @@
   "concepts": [
    "electric_field_point_charge",
    "field_superposition",
-   "magnetic_force_circular_motion",
+   "circular_motion_in_magnetic_field",
    "work_done_by_magnetic_force",
    "drag_force_spiral"
   ],
@@ -19876,7 +19874,7 @@
   "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
-   "radioactive_half_life",
+   "half_life",
    "background_radiation",
    "beta_plus_decay",
    "binding_energy_per_nucleon",
@@ -19927,7 +19925,7 @@
    "atomic_spacing_estimate",
    "latent_heat_of_fusion",
    "internal_energy_phase_change",
-   "standing_waves_pipe",
+   "standing_waves_in_pipes",
    "superposition",
    "kundt_tube_speed_of_sound"
   ],
