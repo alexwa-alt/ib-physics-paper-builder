@@ -325,8 +325,10 @@ def review(args, path=None):
 
 # ------------------------------------------------------------------ comparing two runs
 def _sections(t, guide="guide2025"):
+    """Topic-level codes (A.2) of the current-guide links, question level and every part."""
+    links = list(t["links"].get(guide, [])) + [l for p in t.get("parts", []) for l in p["links"].get(guide, [])]
     return {l["code"].rsplit(".", 1)[0] if l["code"].count(".") > 1 else l["code"]
-            for l in t["links"].get(guide, []) if l["coverage"] != "none"}
+            for l in links if l["coverage"] != "none"}
 
 
 def agreement(a, b, mapping):
