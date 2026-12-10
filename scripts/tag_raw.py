@@ -296,12 +296,17 @@ def pilot(args):
 OUT_TABLE = {("claude-sonnet-5-5", "medium"): {"mcq": 500, "structured": 1600},
              ("claude-sonnet-5-5", "low"): {"mcq": 471, "structured": 1248},
              ("claude-haiku-5-5", "low"): {"mcq": 1162, "structured": 2702},
-             ("claude-haiku-5-5", "medium"): {"mcq": 1162, "structured": 2702}}
+             ("claude-haiku-5-5", "medium"): {"mcq": 1357, "structured": 3496}}
+# The same with the lean prompt (--lean / raw_tagging.lean): about 25-30% fewer output tokens.
+OUT_LEAN = {("claude-sonnet-5-5", "low"): {"mcq": 400, "structured": 878},
+            ("claude-haiku-5-5", "low"): {"mcq": 875, "structured": 2000}}
 
 
 def out_per_q(rs, kind):
     r = for_kind(rs, kind)
-    return OUT_TABLE.get((r["model"], r["effort"]), OUT_TABLE[("claude-sonnet-5-5", "medium")])[kind]
+    key = (r["model"], r["effort"])
+    table = OUT_LEAN if rs["lean"] and key in OUT_LEAN else OUT_TABLE
+    return table.get(key, OUT_TABLE[("claude-sonnet-5-5", "medium")])[kind]
 
 
 def rs_prices(rs):

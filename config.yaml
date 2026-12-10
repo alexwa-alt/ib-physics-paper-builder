@@ -56,6 +56,7 @@ raw_tagging:
     mcq: {model: claude-haiku-5-5, effort: low}          # agreed with Sonnet on multiple-choice questions; the structured
     structured: {model: claude-sonnet-5-5, effort: low}  # questions (marks, parts, difficulty) were noticeably better on Sonnet
   max_tokens: 16000
+  lean: true                 # compact answers: ~30% fewer output tokens, same agreement with the full answers in the pilot
   markscheme_pages: false    # mark-scheme images add ~15% to the input and changed no part marks in the pilot
   per_request: {mcq: 8, structured: 3}   # questions per request: the shared instructions are sent once per request
   cache_ttl: 1h              # the instructions + objectives (about 9,000 tokens) are cached, so they cost ~10% after the first
