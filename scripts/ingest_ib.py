@@ -40,7 +40,7 @@ import sys
 import pymupdf
 from PIL import Image
 
-from common import bank_paths, get_bank, load_config, save_json, to_16_grey, write_manifest
+from common import bank_paths, config_outline, get_bank, load_config, save_json, to_16_grey, write_manifest
 
 # A divider page: "SOURCE FILE" then the id. A "SECTION" page (a heading before each group) is also a boundary.
 ID_RE = re.compile(r"ibphys_(?P<level>sl|hl)_(?P<year>\d{4})(?P<term>may|nov)_(?P<kind>qp|ms)_p(?P<paper>\d[ab]?)(?P<tz>tz\d)?")
@@ -361,9 +361,12 @@ def main():
     dpi = cfg["render_dpi"]
     prefix, folder = paths["image_prefix"], paths["images"]
 
-    existing = {"questions": [], "sections": [], "chapters": []}
+    chapters, sections = config_outline(cfg, bank["id"])      # the syllabus topics questions are filed under
+    existing = {"kind": bank["kind"], "questions": [], "sections": sections, "chapters": chapters}
     if paths["questions"].exists():
         existing = json.loads(paths["questions"].read_text())
+        existing["sections"] = existing.get("sections") or sections
+        existing["chapters"] = existing.get("chapters") or chapters
     have = {(r["paper"], r["q"]) for q in existing["questions"] for r in q.get("refs", [])}
     sn = max([r["sn"] for q in existing["questions"] for r in q.get("refs", [])] or [0])
 
@@ -428,7 +431,7 @@ def main():
                 "id": f'{bank.get("id_prefix", "p2-")}{sn}',
                 "pages": qimgs, "ms": mimgs, "ms_status": status, "total": total,
                 "chapter": None, "section": None,
-                "levels": [], "answer": None,
+                "levels": [meta["level"]], "answer": None,
                 "option": ({"letter": options[q][0], "name": options[q][1]} if options.get(q) else None),
                 "refs": [{"sn": sn, "q": q, "paper": qp_id, "session": meta["session"], "year": meta["year"],
                           "component": meta["component"], "level": meta["level"], "tz": meta["tz"]}],

@@ -1,16 +1,39 @@
 name: 2. Tag questions with Gemini
 
-# Runs every hour. Each run tags a few batches, stops early if the free
-# quota is used up, and commits whatever it managed. Once everything is
-# tagged, a run writes a few draft questions instead, for the bank that needs
-# them most (gemini: auto_generate: in config.yaml; at most a few runs a day).
-# The log shows counts only, never question text.
+# Tags the ingested IB questions with Gemini (free tier): files each new question under a Themes A-E topic section,
+# then gives it its learning objectives, a type or skills, a difficulty and a plain-text version. It also marks the same
+# question set at SL and at HL as a repeat. The log shows counts only, never question text.
+#
+# ON STANDBY until questions have been extracted. To get ready:
+#   1. Add the IB Physics subject guide as input/syllabus.pdf (Add file > Upload files on the repository page).
+#   2. Add the repository secret GEMINI_API_KEY (Settings > Secrets and variables > Actions).
+#   3. Run this workflow with "Only read the syllabus" ticked. It reads the guide into learning objectives, once.
+# After workflow 1 has extracted questions, run it again (untick that box). Each run does a few batches, stops early if the
+# free quota is used up, and saves what it managed, so run it again until the log says every question is tagged. When
+# you are happy with it, remove the # marks on the schedule lines below to run it every hour by itself.
+# (For a one-off paid run instead, use workflow 2b with Claude. It needs step 3 above done first.)
 on:
-  # Schedule switched off until this repo is set up for IB (secrets, banks).
+  # Schedule switched off: enable it once questions have been extracted and a test run looks right.
   # schedule:
   # - cron: "23 * * * *"
   workflow_dispatch:
     inputs:
+      syllabus_only:
+        description: "Only read the syllabus guide into learning objectives (no questions needed), then stop"
+        type: boolean
+        default: false
+      bank:
+        description: "Only this bank, e.g. physics-p2 (empty = every bank)"
+        type: string
+        default: ""
+      max_requests:
+        description: "Most Gemini requests this run (empty = the setting in config.yaml); try 2 for a first test"
+        type: string
+        default: ""
+      place_only:
+        description: "Only file new questions under a topic section; do not tag them yet"
+        type: boolean
+        default: false
       retry_failed:
         description: "Also try again the questions that gave up after their last attempts"
         type: boolean
@@ -41,11 +64,19 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           SITE_PASSWORD: ${{ secrets.SITE_PASSWORD }}
           RETRY: ${{ inputs.retry_failed }}
+          SYLLABUS_ONLY: ${{ inputs.syllabus_only }}
+          PLACE_ONLY: ${{ inputs.place_only }}
+          BANK: ${{ inputs.bank }}
+          MAX_REQUESTS: ${{ inputs.max_requests }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           extra=""
-          if [ "$RETRY" = "true" ]; then extra="--retry-failed"; fi
+          if [ "$RETRY" = "true" ]; then extra="$extra --retry-failed"; fi
+          if [ "$SYLLABUS_ONLY" = "true" ]; then extra="$extra --syllabus-only"; fi
+          if [ "$PLACE_ONLY" = "true" ]; then extra="$extra --place-only"; fi
+          if [ -n "$BANK" ]; then extra="$extra --bank $BANK"; fi
+          if [ -n "$MAX_REQUESTS" ]; then extra="$extra --max-requests $MAX_REQUESTS"; fi
           python scripts/tag.py --push $extra
       - name: Commit results
         if: always()   # also after a timeout or crash: tag.py saves progress to disk after every batch

@@ -20,7 +20,7 @@ def make_bank(tmp_path, questions=None, placements=None):
     ]
     paths = {"questions": tmp_path / "questions.json", "placements": tmp_path / "placements.json"}
     qdata = {"questions": questions, "sections": SECTIONS}
-    return {"id": "physics-p6", "cfg": {"subject_name": "Physics", "code": "0625", "focus": "practical"},
+    return {"id": "physics-p1b", "cfg": {"subject_name": "IB Physics", "code": "ibphys", "focus": "practical"},
             "paths": paths, "qdata": qdata, "questions": questions, "sections": SECTIONS,
             "placements": placements or {}}
 
@@ -44,7 +44,7 @@ def test_request_lists_every_section_and_every_question(tmp_path):
     parts, check = place.build_request(bank, place.unplaced(bank), lambda q: [Path(q["pages"][0]["image"])])
     prompt = parts[0]
     assert all(f'{s["code"]} {s["title"]}' in prompt for s in SECTIONS)
-    assert "Paper 6" in prompt
+    assert "Paper 1B" in prompt and "IB Diploma" in prompt
     assert "Question id p6-1." in parts and "Question id p6-2." in parts
     assert Path("images/p6/1_1.png") in parts
     assert check["valid_sections"] == {"1.1", "1.4", "2.3"}

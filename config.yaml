@@ -113,19 +113,18 @@ generator:
     fallbacks: default       # if a safety check wrongly declines, the API retries on another Claude model
     prices: [{input: 2.0, output: 10.0, cached_input: 0.1, cache_write: 2.5}]
 
-# Practical skills Gemini can tag Paper 6 questions with, and their labels on the site.
+# Skills the tagger can give Paper 1B and Paper 3 (data-based and experimental) questions, and their labels on the site.
 skills:
-  readings: "Readings"
+  readings: "Readings and measurement"
   tables: "Tables"
   graphs: "Graphs"
   calculations: "Calculations"
+  uncertainties: "Uncertainties and error analysis"
   conclusions: "Conclusions"
-  planning: "Planning"
-  precautions: "Precautions and accuracy"
-  drawings: "Drawings"
-  tests: "Tests and identification"
+  planning: "Experimental design"
+  precautions: "Sources of error and improvements"
 
-# Question types Gemini can tag Paper 4 (theory) questions with, and their labels.
+# Question types the tagger can give Paper 2 (structured) questions, and their labels.
 theory_types:
   recall: "Knowledge and recall"
   explanation: "Describe and explain"
@@ -211,6 +210,7 @@ subjects:
         label: "Paper 2"
         long: "Structured questions"
         kind: structured
+        focus: theory          # tagged with question types (theory_types above); 1B and 3 are tagged with skills
         paper: "2"             # which paper number scripts/ingest_ib.py reads for this bank
         id_prefix: "p2-"
         minutes_per_mark: 1.5  # for the suggested time on the cover page (SL: 50 marks, HL: 90 marks)

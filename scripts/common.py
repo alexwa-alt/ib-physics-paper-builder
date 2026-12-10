@@ -56,6 +56,16 @@ def get_bank(cfg, bank_id):
     return bank
 
 
+def config_outline(cfg, bank_id):
+    """(chapters, sections) of the syllabus as written in config.yaml, in the shape questions.json keeps them:
+    chapters [{num, title}], sections [{code, title, chapter}]. Empty lists if config.yaml has none."""
+    syl = get_bank(cfg, bank_id).get("syllabus") or {}
+    chapters = [{"num": int(c["num"]), "title": str(c["title"])} for c in syl.get("chapters") or []]
+    sections = [{"code": str(s["code"]), "title": str(s["title"]), "chapter": int(str(s["code"]).split(".")[0])}
+                for s in syl.get("sections") or []]
+    return chapters, sections
+
+
 def bank_paths(cfg, bank_id):
     """Where a bank's data and images live (all inside site/)."""
     b = get_bank(cfg, bank_id)

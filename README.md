@@ -10,7 +10,17 @@
 2. Actions tab > **1. Extract questions** > Run workflow. Leave **dry run** ticked the first time: nothing is saved, and the run's summary page lists every warning (a paper filed under the wrong session or level, a markscheme whose marks do not add up, an older layout that is not read yet). Fix those in Drive, compile again, then run it with dry run unticked.
 3. It fills four banks, with no AI and no secrets: `physics-p1a` (multiple choice, with answer letters), `physics-p1b`, `physics-p2` and `physics-p3` (2016-2024 papers only). Running again only adds what is new.
 
-Not done yet: tagging questions to the Themes A-E syllabus, the IB question generator (Core/Extended is still SL/HL-less in the schema and website) and Paper 3 for papers before 2016.
+## IB Physics: tagging (ready, waiting for questions)
+
+Workflow **2. Tag questions with Gemini** (free tier; **2b** is the paid Claude version) is adapted for IB and tested on made-up questions, but has not run on real ones yet. To get it ready:
+
+1. Add the IB Physics subject guide as `input/syllabus.pdf`.
+2. Add the repository secret `GEMINI_API_KEY`.
+3. Run workflow 2 with **Only read the syllabus** ticked. It reads the guide into learning objectives once.
+
+After workflow 1 has extracted questions, run workflow 2 again (untick that box). It files each new question under a Themes A-E topic, then tags it with learning objectives, a type (Paper 2) or skills (Papers 1B and 3), a difficulty and a plain-text version. The same question set at SL and at HL is marked as a repeat. Run it until the log says every question is tagged; once you trust it, remove the `#` marks on its schedule lines to run it hourly.
+
+Not done yet: the IB question generator (Core/Extended is still SL/HL-less in the schema and website) and Paper 3 for papers before 2016.
 
 ---
 

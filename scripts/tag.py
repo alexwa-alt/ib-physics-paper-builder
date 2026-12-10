@@ -1,12 +1,12 @@
 """Stage 2: enrich questions with Gemini, a few at a time.
 
 Designed to run on a schedule (see .github/workflows/tag.yml). Each run:
-  1. reads each subject's syllabus PDF into a list of learning objectives,
-     once (saved as syllabus.json in the subject's data folder)
+  1. reads each subject's syllabus PDF (the IB subject guide, input/syllabus.pdf) into a list of learning
+     objectives, once (saved as syllabus.json in the subject's data folder)
   2. tags untagged questions bank by bank, in config order
   3. saves results after every batch
   4. stops early (without failing) when Gemini is busy or the free quota runs out
-  5. Paper 2 only: marks re-scanned copies of the same question as repeats
+  5. marks repeats: the same question set at SL and at HL (the website lists the papers under the original)
   6. once every question is tagged, writes a few draft questions instead, for the
      bank that needs them most (scripts/generator/auto.py; gemini: auto_generate:
      in config.yaml)
@@ -16,8 +16,9 @@ bad response is simply retried on a later run.
 
 Usage:
   GEMINI_API_KEY=... python scripts/tag.py
+  python scripts/tag.py --syllabus-only       # just read input/syllabus.pdf into learning objectives (needs no questions)
   python scripts/tag.py --max-requests 2      # a quick test
-  python scripts/tag.py --bank biology-p4     # only one bank
+  python scripts/tag.py --bank physics-p2     # only one bank
   python scripts/tag.py --repeats-only        # just redo the repeat detection
   python scripts/tag.py --no-generate         # don't write new questions when tagging is done
 """
@@ -33,7 +34,7 @@ import numpy as np
 from PIL import Image
 
 import place
-from common import (ROOT, SITE, bank_paths, get_bank, iter_banks, load_config,
+from common import (ROOT, SITE, bank_paths, config_outline, get_bank, iter_banks, load_config,
                     load_json, parse_json_text, save_json, write_manifest)
 
 MCQ_TYPES = ["calculation", "graph_or_diagram", "conceptual", "practical"]
@@ -161,28 +162,35 @@ def image_part(path):
 
 
 # ---------------------------------------------------------------- syllabus
-OUTLINE_PROMPT = """The attached PDF is the Cambridge IGCSE {subject} ({code}) syllabus.
+CONTEXT = ("IB Diploma Programme Physics, the guide first examined in 2025 (Themes A to E). "
+           "Standard level is SL; Higher level is HL, which adds 'additional higher level' (AHL) content.")
 
-List the numbered topics and subtopics of its subject content (not the practical or assessment sections).
+OUTLINE_PROMPT = """The attached PDF is the {subject} subject guide. {context}
+
+List the Themes (A to E) and the numbered topics inside each (A.1, A.2, ...), not the skills, internal assessment or
+assessment sections. Number the Themes 1 to 5 (A = 1 ... E = 5) and write each topic code as theme number, a dot, topic
+number (A.3 is "1.3"). Keep the guide's own code at the start of each title, such as "A.3 Work, energy and power".
 Return JSON exactly in this form:
-{{"topics": [{{"num": 1, "title": "...", "subtopics": [{{"code": "1.1", "title": "..."}}]}}]}}"""
+{{"topics": [{{"num": 1, "title": "Theme A: Space, time and motion", "subtopics": [{{"code": "1.1", "title": "A.1 Kinematics"}}]}}]}}"""
 
-SYLLABUS_PROMPT = """The attached PDF is the Cambridge IGCSE {subject} ({code}) syllabus.
+SYLLABUS_PROMPT = """The attached PDF is the {subject} subject guide. {context}
 
-List every numbered learning objective in the subject content for topic {num} "{title}".
-Its subtopics are:
+List every numbered learning objective ("understanding") in the subject content for Theme {num} "{title}".
+Its topics are:
 {sections}
 
-Each subtopic (or sub-subtopic, such as 1.5.1) lists Core points and Supplement points.
+Under each topic the guide lists numbered understandings (such as A.2.3), some marked as additional higher level (AHL).
+Number the Themes 1 to 5 (A = 1 ... E = 5), so understanding A.2.3 gets the code "1.2.3" and its topic is "1.2".
 Return JSON exactly in this form:
-{{"objectives": [{{"code": "1.2.3", "section": "1.2", "level": "core", "text": "..."}}]}}
+{{"objectives": [{{"code": "1.2.3", "section": "1.2", "level": "sl", "text": "..."}}]}}
 
 Rules:
-- code: the deepest numbered heading the point sits under, then a dot, then the point's own number as printed (point 3 under 1.5.1 gives "1.5.1.3").
-- section: the two-part subtopic code, such as "1.5".
-- level: "core" or "supplement".
-- text: the objective's wording, shortened to at most 25 words if longer.
-- Include every point in this topic and nothing from other topics. Do not invent points."""
+- code: the theme number, the topic number and the understanding's own number, joined by dots, as above.
+- section: the two-part topic code, such as "1.2".
+- level: "sl" for content every student learns, "hl" for additional higher level content.
+- text: the understanding's wording, shortened to at most 25 words if longer.
+- Include every understanding in this Theme and nothing from other Themes. Do not include skills, tools,
+  nature of science or inquiry statements. Do not invent points."""
 
 
 def syllabus_outline(client, cfg, subject, pdf_part, data):
@@ -193,7 +201,7 @@ def syllabus_outline(client, cfg, subject, pdf_part, data):
     if not data.get("outline"):
         print(f'Reading the {subject["subject_name"]} syllabus outline')
         result, _ = ask(client, model_list(cfg["gemini"]), [pdf_part, OUTLINE_PROMPT.format(
-            subject=subject["subject_name"], code=subject["code"])])
+            subject=subject["subject_name"], context=CONTEXT)])
         topics = [t for t in result.get("topics", []) if isinstance(t, dict) and t.get("subtopics")]
         if not topics:
             raise ValueError("the syllabus outline came back empty")
@@ -213,7 +221,8 @@ def build_syllabus(client, cfg, subject, path):
     pdf = ROOT / subject["syllabus"]["pdf"]
     if not pdf.exists():
         print(f'{subject["subject_name"]}: no syllabus PDF at {subject["syllabus"]["pdf"]} '
-              "- skipping its questions until it is added.")
+              "- add the IB subject guide there (it is read once, for the learning objectives); "
+              "its questions are not tagged until then.")
         return None
     data = load_json(path, {"objectives": [], "chapters_done": []})
     pdf_part = types.Part.from_bytes(data=pdf.read_bytes(), mime_type="application/pdf")
@@ -225,7 +234,7 @@ def build_syllabus(client, cfg, subject, path):
             continue
         secs = [s for s in sections if s["code"].split(".")[0] == str(ch["num"])]
         prompt = SYLLABUS_PROMPT.format(
-            subject=subject["subject_name"], code=subject["code"],
+            subject=subject["subject_name"], context=CONTEXT,
             num=ch["num"], title=ch["title"],
             sections="\n".join(f'{s["code"]} {s["title"]}' for s in secs))
         print(f'Reading {subject["subject_name"]} syllabus topic {ch["num"]} {ch["title"]}')
@@ -238,9 +247,9 @@ def build_syllabus(client, cfg, subject, path):
             section = str(o.get("section", "")).strip()
             if section not in valid_sections or not code.startswith(section + "."):
                 continue
-            level = "supplement" if str(o.get("level", "")).lower().startswith("s") else "core"
-            if code in seen:  # some syllabuses restart numbering for Supplement
-                code += "s"
+            level = "hl" if str(o.get("level", "")).lower().startswith(("h", "ahl", "supp")) else "sl"
+            if code in seen:  # a guide may restart the numbering for its higher level points
+                code += "h"
             if code in seen:
                 continue
             seen.add(code)
@@ -266,62 +275,65 @@ COMMON_FIELDS = """- "id": the id given.
 - "section_ok": true if the question belongs in the section it is filed under, otherwise false.
 - "suggested_section": if section_ok is false, the section code it belongs in (from the section list); otherwise null."""
 
-MCQ_PROMPT = """You are tagging Cambridge IGCSE {subject} ({code}) multiple-choice questions.
+PAST_NOTE = ("Questions come from past papers. Those from before 2025 follow the previous syllabus: tag them against "
+             "the current list as closely as you can, and use the nearest objective when the topic has moved.")
+
+MCQ_PROMPT = """You are tagging {subject} Paper 1A (multiple-choice) questions. {context}
+""" + PAST_NOTE + """
 Each question below is an image, preceded by its id, the section it is filed under, and its correct answer.
 
 Sections it can be filed under:
 {sections}
 
-Learning objectives for topic {chapter} ({C} = Core, {S} = Supplement):
+Learning objectives for {chapter} ([SL] = standard level, [HL] = additional higher level):
 {objectives}
 
 For every question return:
 """ + COMMON_FIELDS + """
-- "type": one of "calculation" (a numerical answer must be worked out), "graph_or_diagram" (mainly reading or interpreting a graph or diagram), "practical" (experimental method, instruments or measurement technique), "conceptual" (anything else).
+- "type": one of "calculation" (a numerical answer must be worked out), "graph_or_diagram" (mainly reading or interpreting a graph or diagram), "practical" (experimental method, instruments, uncertainties or measurement technique), "conceptual" (anything else).
 - "difficulty": 1 (recall or a single simple step), 2 (standard application), 3 (several steps, or a common misconception is the main trap).
-- "text": a plain-text transcription of the question stem and options A to D. Write superscripts as ^ (m/s^2). Describe any diagram or graph briefly in square brackets.
+- "text": a plain-text transcription of the question stem and options A to D. Write superscripts as ^ (m s^-2). Describe any diagram or graph briefly in square brackets.
 
 Return JSON exactly in this form:
-{{"results": [{{"id": "q1", "subpoints": ["1.2.3"], "section_ok": true, "suggested_section": null, "type": "calculation", "difficulty": 2, "text": "..."}}]}}"""
+{{"results": [{{"id": "p1a-1", "subpoints": ["1.2.3"], "section_ok": true, "suggested_section": null, "type": "calculation", "difficulty": 2, "text": "..."}}]}}"""
 
-STRUCTURED_PROMPT = """You are tagging Cambridge IGCSE {subject} ({code}) Paper 6 (Alternative to Practical) questions.
-Each question below is one or more page images, preceded by its id and the section it is filed under. The pages of one question follow each other.
+STRUCTURED_PROMPT = """You are tagging {subject} {paper} ({paper_long}) questions. {context}
+""" + PAST_NOTE + """
+Each question below is one or more page images, preceded by its id and the section it is filed under. The pages of one question follow each other. Answer boxes are blank.
 
-Sections it can be filed under (possibly an older syllabus layout):
+Sections it can be filed under:
 {sections}
 
-Learning objectives from the current syllabus for topic {chapter} ({C} = Core, {S} = Supplement):
+Learning objectives for {chapter} ([SL] = standard level, [HL] = additional higher level):
 {objectives}
 
 For every question return:
 """ + COMMON_FIELDS + """
-- "skills": every practical skill the question assesses, from: {skills}.
+- "skills": every skill the question assesses, from: {skills}.
 - "difficulty": 1 (mostly routine readings and recall), 2 (standard), 3 (demanding analysis, planning or evaluation).
-- "marks": the question's total mark, from "[Total: ...]" on its last page, as a number; null if you cannot see it.
-- "text": a plain-text summary of 60 to 120 words: the experiment, the apparatus, and what each part asks. Write superscripts as ^.
+- "text": a plain-text summary of 60 to 120 words: the situation or experiment, the data given, and what each part asks. Write superscripts as ^.
 
 Return JSON exactly in this form:
-{{"results": [{{"id": "p6-1", "subpoints": ["1.2.3"], "section_ok": true, "suggested_section": null, "skills": ["readings", "graphs"], "difficulty": 2, "marks": 11, "text": "..."}}]}}"""
+{{"results": [{{"id": "p1b-1", "subpoints": ["1.2.3"], "section_ok": true, "suggested_section": null, "skills": ["readings", "graphs"], "difficulty": 2, "text": "..."}}]}}"""
 
+THEORY_PROMPT = """You are tagging {subject} {paper} ({paper_long}) questions. {context}
+""" + PAST_NOTE + """
+Each question below is one or more page images, preceded by its id and the section it is filed under. The pages of one question follow each other. Answer boxes are blank.
 
-THEORY_PROMPT = """You are tagging Cambridge IGCSE {subject} ({code}) Paper 4 (Theory, Extended) questions.
-Each question below is one or more page images, preceded by its id and the section it is filed under. The pages of one question follow each other.
-
-Sections it can be filed under (possibly an older syllabus layout):
+Sections it can be filed under:
 {sections}
 
-Learning objectives from the current syllabus for topic {chapter} ({C} = Core, {S} = Supplement):
+Learning objectives for {chapter} ([SL] = standard level, [HL] = additional higher level):
 {objectives}
 
 For every question return:
 """ + COMMON_FIELDS + """
 - "types": every kind of demand the question makes, from: {types}.
 - "difficulty": 1 (mostly recall), 2 (standard), 3 (demanding: multi-step reasoning, extended explanation or unfamiliar contexts).
-- "marks": the question's total mark, from "[Total: ...]" on its last page, as a number; null if you cannot see it.
 - "text": a plain-text summary of 60 to 120 words: the context and what each part asks. Write superscripts as ^.
 
 Return JSON exactly in this form:
-{{"results": [{{"id": "p4-1", "subpoints": ["1.2.3"], "section_ok": true, "suggested_section": null, "types": ["recall", "explanation"], "difficulty": 2, "marks": 12, "text": "..."}}]}}"""
+{{"results": [{{"id": "p2-1", "subpoints": ["1.2.3"], "section_ok": true, "suggested_section": null, "types": ["recall", "explanation"], "difficulty": 2, "text": "..."}}]}}"""
 
 
 def validate(item, kind, valid_codes, valid_sections, skills_allowed, focus="practical", why=None):
@@ -431,15 +443,17 @@ def batch_prompt(cfg, bank, batch, chapter, syllabus, sections, chapter_title=""
     if len(objectives) < 3:   # the bank's topic numbers don't line up with the syllabus
         objectives = syllabus["objectives"]
     titles = {s["code"]: s["title"] for s in sections}
+    chapter_names = {c["num"]: c["title"] for c in syllabus_chapters}
     template = (MCQ_PROMPT if kind == "mcq"
                 else THEORY_PROMPT if focus == "theory" else STRUCTURED_PROMPT)
     prompt = template.format(
-        subject=bank["subject_name"], code=bank["code"],
+        subject=bank["subject_name"], context=CONTEXT, paper=bank.get("label", "Paper"),
+        paper_long=(bank.get("long") or "").lower(),
         skills=", ".join(f'"{k}" ({hints.get(k, labels[k])})' for k in skills_allowed),
         types=", ".join(f'"{k}" ({hints.get(k, labels[k])})' for k in skills_allowed),
         sections="\n".join(f'{s["code"]} {s["title"]}' for s in sections),
-        chapter=topic, C="C", S="S",
-        objectives="\n".join(f'{o["code"]} [{"C" if o["level"] == "core" else "S"}] {o["text"]}'
+        chapter=chapter_names.get(topic) or f"Theme {topic}",
+        objectives="\n".join(f'{o["code"]} [{"HL" if o["level"] in ("hl", "supplement") else "SL"}] {o["text"]}'
                              for o in objectives))
     parts = [prompt]
     for q in batch:
@@ -472,6 +486,8 @@ def apply_results(result, batch, check, tags, model, max_attempts):
             reason = "no answer for this question in the response" if item is None else why[0]
             record_failure(tags, q["id"], f"missing or invalid tags in response: {reason}", max_attempts)
             continue
+        if "pages" in q and q.get("total"):          # the ingest script already summed the paper's [n] marks
+            clean["marks"] = q["total"]
         clean.update({"model": model, "updated": now()})
         tags[q["id"]] = clean
         ok += 1
@@ -518,8 +534,8 @@ def mark_repeats(questions, tags):
         if not t or t.get("status") != "done":
             continue
         if "pages" in q:
-            # Theory (Paper 3 / 4): the Core and Extended papers share some questions. Only those pairs are matched,
-            # by transcription and marks (a re-sit variant inside one tier is left alone).
+            # Structured questions (Paper 1B, 2, 3): the SL and HL papers share some questions. Only those pairs are
+            # matched, by transcription and marks (a re-sit variant inside one level is left alone).
             if not q.get("levels") or not t.get("marks"):
                 continue
             key = ("pages", t["marks"], text_key(t.get("text") or ""))
@@ -538,7 +554,7 @@ def mark_repeats(questions, tags):
         h0 = small_hash(SITE / first_image(first)["image"])
         for q in group[1:]:
             if "pages" in q and set(q["levels"]) == set(first["levels"]):
-                continue                    # same tier: not a Core/Extended repeat
+                continue                    # same level: not an SL/HL repeat
             a, b = first_image(first), first_image(q)
             size_close = abs(b["w_mm"] - a["w_mm"]) < 2 and abs(b["h_mm"] - a["h_mm"]) < 2
             if size_close and (small_hash(SITE / b["image"]) ^ h0).bit_count() <= 10:
@@ -558,10 +574,13 @@ def load_bank(cfg, bank_id):
     qdata = load_json(paths["questions"])
     if not qdata:
         return None
+    chapters, sections = config_outline(cfg, bank_id)      # the ingest scripts copy these in; config.yaml is the fallback
+    sections, chapters = qdata.get("sections") or sections, qdata.get("chapters") or chapters
+    qdata["sections"], qdata["chapters"] = sections, chapters
     return {"id": bank_id, "cfg": get_bank(cfg, bank_id), "paths": paths, "qdata": qdata,
             "placements": load_json(paths["placements"], {}),
-            "questions": qdata["questions"], "sections": qdata["sections"],
-            "chapter_titles": {c["num"]: c["title"] for c in qdata.get("chapters", [])},
+            "questions": qdata["questions"], "sections": sections,
+            "chapter_titles": {c["num"]: c["title"] for c in chapters},
             "tags": reopen_dropped(load_json(paths["tags"], {}))}
 
 
@@ -628,8 +647,10 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__,
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--max-requests", type=int, help="override max_requests_per_run")
-    ap.add_argument("--bank", help="only tag this bank, e.g. biology-p6")
+    ap.add_argument("--bank", help="only tag this bank, e.g. physics-p2")
     ap.add_argument("--repeats-only", action="store_true")
+    ap.add_argument("--syllabus-only", action="store_true",
+                    help="only read the syllabus PDF into learning objectives (no questions needed), then stop")
     ap.add_argument("--place-only", action="store_true",
                     help="only give section-less questions a topic section; skip the tagging")
     ap.add_argument("--retry-failed", action="store_true",
@@ -645,8 +666,10 @@ def main():
     ids = [get_bank(cfg, args.bank)["id"]] if args.bank else [i for i, _ in iter_banks(cfg)]
     banks = [b for b in (load_bank(cfg, i) for i in ids) if b]
     write_manifest(cfg)
+    if args.syllabus_only:
+        return read_syllabi(cfg)
     if not banks:
-        print("No questions yet - run the extraction first (scripts/extract.py).")
+        print("No questions yet - run workflow 1 (Extract questions) first.")
         return
 
     if args.repeats_only:
@@ -734,6 +757,31 @@ def main():
         extra = f", {b['repeats']} marked as repeats" if "repeats" in b else ""
         print(f"{b['id']}: tagged {tagged}/{len(b['questions'])} questions "
               f"({failed} gave up after {gcfg['max_attempts']} attempts{extra}).")
+
+
+def read_syllabi(cfg):
+    """Read each subject's syllabus PDF into learning objectives (once), before any question has been ingested."""
+    client = None
+    for skey, subject in cfg["subjects"].items():
+        bank = get_bank(cfg, f"{skey}-{next(iter(subject['banks']))}")
+        path = bank_paths(cfg, bank["id"])["syllabus"]
+        data = load_json(path)
+        if data and (data.get("complete") or _physics_done(cfg, bank, data)):
+            print(f"{bank['subject_name']}: the syllabus has already been read ({len(data['objectives'])} objectives).")
+            continue
+        if not (ROOT / bank["syllabus"]["pdf"]).exists():
+            build_syllabus(None, cfg, bank, path)            # prints what is missing
+            continue
+        client = client or make_client()
+        try:
+            data = build_syllabus(client, cfg, bank, path)
+        except QuotaExhausted as e:
+            print(f"Gemini is busy or the free quota is used up for now ({e}); run this again later.")
+            return
+        if data and data.get("complete"):
+            print(f"{bank['subject_name']}: read {len(data['objectives'])} learning objectives.")
+        else:
+            print(f"{bank['subject_name']}: the syllabus is not complete yet; run this again to carry on.")
 
 
 def write_drafts(cfg, push):

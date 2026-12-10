@@ -34,7 +34,7 @@ import sys
 import pymupdf
 from PIL import Image
 
-from common import bank_paths, get_bank, load_config, save_json, to_16_grey, write_manifest
+from common import bank_paths, config_outline, get_bank, load_config, save_json, to_16_grey, write_manifest
 from ingest_ib import (check_cover, content_rect, find_files, open_pdfs, parse_id, split_questions,  # noqa: F401 (shared geometry)
                        wanted_paper)
 
@@ -132,9 +132,12 @@ def main():
     dpi = cfg["render_dpi"]
     folder, prefix = paths["images"], paths["image_prefix"]
 
-    existing = {"questions": [], "sections": [], "chapters": []}
+    chapters, sections = config_outline(cfg, bank["id"])      # the syllabus topics questions are filed under
+    existing = {"kind": bank["kind"], "questions": [], "sections": sections, "chapters": chapters}
     if paths["questions"].exists():
         existing = json.loads(paths["questions"].read_text())
+        existing["sections"] = existing.get("sections") or sections
+        existing["chapters"] = existing.get("chapters") or chapters
     have = {(r["paper"], r["q"]) for q in existing["questions"] for r in q.get("refs", [])}
     by_ref = {(r["paper"], r["q"]): q for q in existing["questions"] for r in q.get("refs", [])}
     sn = max([r["sn"] for q in existing["questions"] for r in q.get("refs", [])] or [0])

@@ -13,7 +13,7 @@ Three steps (the workflow .github/workflows/tag-claude.yml runs them in order):
 A batch can hold at most 256 MB, so if the question images add up to more than that the
 questions are split over two or more batches, and ID is a comma-separated list.
 
-Placement mode: new questions from scripts/ingest_papers.py have no topic section, and nothing is tagged until
+Placement mode: new questions from the ingest scripts have no topic section, and nothing is tagged until
 they have one. Run the same three steps with --mode place on submit first (the workflow has a "mode" choice):
   python scripts/tag_claude.py submit --mode place   # Claude chooses a section for each section-less question
 then run it again without --mode to tag them. Requests are cheap (no thinking, short answers). The prompt and
@@ -21,7 +21,7 @@ checks are those of place.py, the same as the hourly Gemini run uses.
 
 Other options:
   submit --dry-run          # build the requests and show the size and estimated cost, send nothing
-  submit --bank biology-p4  # only one bank
+  submit --bank physics-p2  # only one bank
   submit --max-usd 40       # refuse to send if the estimated cost is higher than this
   submit --limit 10         # a pilot: only 10 requests from each bank (to check quality and real cost)
   submit --effort low       # override the effort set in config.yaml

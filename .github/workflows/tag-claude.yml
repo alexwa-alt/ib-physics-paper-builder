@@ -1,6 +1,7 @@
 name: 2b. Tag all remaining questions with Claude (paid)
 
-# A one-off, paid alternative to the hourly Gemini tagger (workflow 2). Start it by hand:
+# A one-off, paid alternative to the Gemini tagger (workflow 2). The syllabus must have been read first (workflow 2 with
+# "Only read the syllabus" ticked). Start it by hand:
 # Actions -> "2b. Tag all remaining questions with Claude (paid)" -> Run workflow.
 #
 # It sends every untagged question to Claude's Message Batches API in one go (half the normal
@@ -24,7 +25,7 @@ on:
         options: ["", low, medium, high]
         default: ""
       mode:
-        description: "tag = tag the questions (default). place = first give questions that have no topic section a section (needed for papers added with ingest_papers.py; run this, then tag)"
+        description: "tag = tag the questions (default). place = first give questions that have no topic section a section (needed for papers added by workflow 1; run this, then tag)"
         type: choice
         options: [tag, place]
         default: tag
@@ -32,7 +33,7 @@ on:
         description: "Pilot: only this many requests from each bank, e.g. 5 (blank = everything)"
         required: false
       bank:
-        description: "Only this bank, e.g. biology-p4 (blank = every bank with untagged questions)"
+        description: "Only this bank, e.g. physics-p2 (blank = every bank with untagged questions)"
         required: false
       retry_failed:
         description: "Also send the questions that gave up after their last attempts (they are not retried otherwise)"

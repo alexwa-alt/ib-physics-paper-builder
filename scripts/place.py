@@ -1,6 +1,6 @@
 """Placement: give each new, section-less question a topic section.
 
-Questions added by scripts/ingest_papers.py come from raw exam papers, which are in exam order, so they have no
+Questions added by the ingest scripts (ingest_ib.py, ingest_ib_mcq.py) come from raw exam papers, which are in exam order, so they have no
 section (the older compiled PDFs were sorted by topic, which supplied one). The tagger and the website both need
 a section, so this step runs first, asks the model to choose one from the syllabus section list, and writes it into
 the bank's questions.json. The normal tagging step then runs on those questions as usual, and its own
@@ -19,20 +19,24 @@ Progress is kept in <bank data dir>/placements.json:
 """
 import datetime as dt
 
+CONTEXT = ("The subject is IB Diploma Programme Physics, with Standard level (SL) and Higher level (HL) papers.")
+
 DEFAULT_PER_REQUEST = 4
 CONFIDENCES = ("high", "medium", "low")
 
-PROMPT = """You are filing Cambridge IGCSE {subject} ({code}) past-paper questions under the topic they test.
+PROMPT = """You are filing {subject} past-paper questions under the topic they test. {context}
 Each question below is one or more page images, preceded by its id. The pages of one question follow each other.
 {kind_note}
-Choose the one section from this list that the question mainly tests. The list follows an older layout of the
-syllabus, so a few newer topics may have no section of their own:
+Choose the one section from this list that the question mainly tests. The list is the current syllabus (first examined
+in 2025). Many questions come from earlier papers on the previous syllabus, so some of them test topics that moved,
+changed or no longer exist:
 
 {sections}
 
 How to choose:
-- File a practical question under the physics being investigated or measured, not the apparatus it uses.
-  For example, a question about measuring the density of a ball belongs under density, not under measurement.
+- File a practical or data question under the physics being investigated or measured, not the apparatus it uses.
+  For example, a question about measuring the density of a ball belongs under the section on the physics of the quantity
+  being found, not under measurement.
 - When a question covers several sections, choose the section that carries most of its marks.
 - If the question's topic has no section of its own, give the closest section and say "low" confidence.
 - Use null only when the question tests nothing that any section above could reasonably hold. Do not use null
@@ -45,11 +49,15 @@ For every question return:
 - "reason": one short sentence saying what the question tests.
 
 Return JSON exactly in this form:
-{{"results": [{{"id": "p6-1", "section": "1.4", "confidence": "high", "reason": "Measuring the density of an object."}}]}}"""
+{{"results": [{{"id": "p2-1", "section": "1.4", "confidence": "high", "reason": "Projectile motion with air resistance ignored."}}]}}"""
 
 KIND_NOTES = {
-    "practical": "These are Paper 6 (Alternative to Practical) questions: each describes an experiment.",
-    "theory": "These are Paper 4 (Theory, Extended) questions.",
+    "p1a": "These are Paper 1A multiple-choice questions.",
+    "p1b": "These are Paper 1B questions: short data-based and experimental questions with parts.",
+    "p2": "These are Paper 2 questions: structured questions with several parts.",
+    "p3": "These are Paper 3 questions from the previous syllabus: a Section A experimental question, or a question "
+          "from an option (A Relativity, B Engineering physics, C Imaging, D Astrophysics). Option topics often have no "
+          "exact section: give the closest one with low confidence.",
 }
 
 
@@ -70,8 +78,8 @@ def build_request(bank, batch, image_paths):
     image_paths(q) returns a question's page image paths (tag.question_images)."""
     cfg = bank["cfg"]
     sections = "\n".join(f'{s["code"]} {s["title"]}' for s in bank["sections"])
-    prompt = PROMPT.format(subject=cfg["subject_name"], code=cfg["code"], sections=sections,
-                           kind_note=KIND_NOTES.get(cfg.get("focus"), ""))
+    prompt = PROMPT.format(subject=cfg["subject_name"], context=CONTEXT, sections=sections,
+                           kind_note=KIND_NOTES.get(bank["id"].split("-", 1)[-1], ""))
     parts = [prompt]
     for q in batch:
         parts.append(f'Question id {q["id"]}.')
