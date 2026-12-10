@@ -18,6 +18,17 @@
      "ai": true
     },
     {
+     "key": "physics-p1",
+     "label": "Paper 1 (old)",
+     "kind": "mcq",
+     "long": "Multiple choice (2016-2024 syllabus)",
+     "focus": null,
+     "minutes_per_mark": null,
+     "data": "data/p1",
+     "available": true,
+     "ai": true
+    },
+    {
      "key": "physics-p1b",
      "label": "Paper 1B",
      "kind": "structured",
