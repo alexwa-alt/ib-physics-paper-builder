@@ -40,7 +40,7 @@ def test_validate_cleans_and_normalises():
 
 @pytest.mark.parametrize("change,kind", [
     ({"difficulty": 5}, "mcq"), ({"summary": "short"}, "mcq"), ({"mcq_type": "weird"}, "mcq"),
-    ({"links": {"guide2025": [{"code": "Z.9"}]}}, "mcq"), ({"concepts": ["!!"]}, "mcq"), ({}, "structured")])
+({"concepts": ["!!"]}, "mcq"), ({}, "structured")])
 def test_validate_rejects(change, kind):
     rec, why = r.validate_raw(good(**change), kind)
     assert rec is None and why
@@ -125,8 +125,10 @@ def test_links_are_keyed_by_guide_and_unknown_guides_dropped():
                                           "guide3000": [{"code": "x"}]}), "mcq")
     assert why is None and set(rec["links"]) == {"guide2025", "guide2016"}
     assert rec["links"]["guide2016"][0]["code"] == "D.4"
-    bad, why = r.validate_raw(good(links={"guide2016": [{"code": "A.2.3"}]}), "mcq")   # Theme-style code, old guide
-    assert bad is None
+    rec, why = r.validate_raw(good(links={"guide2016": [{"code": "A.2.3"}, {"code": "7.1.5"}, {"code": "d.4.2"}],
+                                          "guide2025": [{"code": "TOOL 3"}, {"code": "B.2"}]}), "mcq")
+    assert why is None and [l["code"] for l in rec["links"]["guide2016"]] == ["A.2", "7.1", "D.4"]   # deep codes are cut to the topic; "TOOL 3" (below) is dropped
+    assert [l["code"] for l in rec["links"]["guide2025"]] == ["B.2"]
 
 
 def test_a_new_guide_only_changes_the_mapping():

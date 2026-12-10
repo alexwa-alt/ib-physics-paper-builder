@@ -41,7 +41,14 @@ def raw_settings(cfg, **overrides):
           "prices": {"input": 1.0, "output": 5.0, "cache_read": 0.05, "cache_write": 1.25}}
     rs.update(cfg.get("raw_tagging") or {})
     rs.update({k: v for k, v in overrides.items() if v is not None})
+    if overrides.get("model") or overrides.get("effort"):
+        rs.pop("by_kind", None)                         # a command-line choice applies to every bank
     return rs
+
+
+def for_kind(rs, kind):
+    """rs with the model / effort chosen for this kind of bank (config.yaml raw_tagging.by_kind), if any."""
+    return {**rs, **(rs.get("by_kind") or {}).get(kind, {})}
 
 
 def ib_code(code):
@@ -240,7 +247,7 @@ def pilot(args):
             jobs.append((bank, qs[i:i + PER_REQUEST], content))
             tokens += tk
     n = sum(len(j[1]) for j in jobs)
-    out_est = sum(len(j[1]) * OUT_PER_Q[j[0]["kind"]] for j in jobs)
+    out_est = sum(len(j[1]) * out_per_q(rs, j[0]["kind"]) for j in jobs)
     cost = cost_usd({"in": tokens, "out": out_est, "cache_read": 0, "cache_write": 0}, rs_prices(rs), batch=False)
     print(f"{n} questions in {len(jobs)} requests with {rs['model']} at effort {rs['effort']}"
           f"{'' if rs['markscheme_pages'] else ', no mark-scheme pages'}: about {tokens:,} input tokens, "
@@ -270,7 +277,16 @@ def pilot(args):
     review(args, review_path)
 
 
-OUT_PER_Q = {"mcq": 500, "structured": 1600}      # output tokens per question, measured on the first pilot
+# Output tokens per question by (model, effort) and kind, measured on the 30-question pilot (thinking included).
+OUT_TABLE = {("claude-sonnet-5-5", "medium"): {"mcq": 500, "structured": 1600},
+             ("claude-sonnet-5-5", "low"): {"mcq": 471, "structured": 1248},
+             ("claude-haiku-5-5", "low"): {"mcq": 1162, "structured": 2702},
+             ("claude-haiku-5-5", "medium"): {"mcq": 1162, "structured": 2702}}
+
+
+def out_per_q(rs, kind):
+    r = for_kind(rs, kind)
+    return OUT_TABLE.get((r["model"], r["effort"]), OUT_TABLE[("claude-sonnet-5-5", "medium")])[kind]
 
 
 def rs_prices(rs):
@@ -375,22 +391,28 @@ def build_full(cfg, mapping, rs, only=None, limit=None, dry=False):
             groups = groups[::max(1, len(groups) // limit)][:limit]
         for qs in groups:
             content, tokens = request_content(bank, qs, mapping, syllabus, rs, dry)
+            kr = for_kind(rs, bank["kind"])
             jobs.append((bank, qs, tokens, {
                 "custom_id": custom_id(bank, qs),
-                "params": {"model": rs["model"], "max_tokens": rs["max_tokens"],
-                           "output_config": {"effort": rs["effort"]},
+                "params": {"model": kr["model"], "max_tokens": kr["max_tokens"],
+                           "output_config": {"effort": kr["effort"]},
                            "messages": [{"role": "user", "content": content}]}}))
     return jobs
 
 
 def estimate_full(jobs, rs, head_tokens):
-    """Dollars at batch prices, treating the shared head as one cache write then cache reads."""
-    p = rs_prices(rs)
-    tokens = sum(j[2] for j in jobs)
-    body = tokens - head_tokens * len(jobs)
-    out = sum(len(j[1]) * OUT_PER_Q[j[0]["kind"]] for j in jobs)
-    u = {"in": body, "out": out, "cache_read": head_tokens * max(0, len(jobs) - 1), "cache_write": head_tokens}
-    return cost_usd(u, p), u
+    """Dollars at batch prices, treating the shared head as one cache write then cache reads, per model."""
+    total, by_model = 0.0, {}
+    for model in {for_kind(rs, j[0]["kind"])["model"] for j in jobs}:
+        mine = [j for j in jobs if for_kind(rs, j[0]["kind"])["model"] == model]
+        m = dict(rs, model=model)
+        body = sum(j[2] for j in mine) - head_tokens * len(mine)
+        out = sum(len(j[1]) * out_per_q(rs, j[0]["kind"]) for j in mine)
+        u = {"in": body, "out": out, "cache_read": head_tokens * max(0, len(mine) - 1), "cache_write": head_tokens}
+        c = cost_usd(u, rs_prices(m))
+        total += c
+        by_model[model] = (c, u)
+    return total, by_model
 
 
 def submit(args):
@@ -404,7 +426,7 @@ def submit(args):
         gh_output(batch="")
         return
     head_tokens = len(static_head(mapping, syllabus)) // 4
-    cost, u = estimate_full(jobs, rs, head_tokens)
+    cost, by_model = estimate_full(jobs, rs, head_tokens)
     by_bank = {}
     for bank, qs, tk, _ in jobs:
         by_bank.setdefault(bank["id"], [0, 0])
@@ -412,10 +434,14 @@ def submit(args):
         by_bank[bank["id"]][1] += 1
     for b, (nq, nr) in by_bank.items():
         print(f"{b}: {nq} questions in {nr} requests")
-    print(f"\n{rs['model']} at effort {rs['effort']}, mark-scheme pages {'on' if rs['markscheme_pages'] else 'off'}, "
-          f"cached head {head_tokens:,} tokens.")
-    print(f"Estimated cost at batch prices: US${cost:.2f} (~{(u['in'] + u['cache_read'] + u['cache_write']) / 1e6:.1f}M tokens in, "
-          f"of which {u['cache_read'] / 1e6:.1f}M cached reads; ~{u['out'] / 1e6:.1f}M out)")
+    print(f"\nMark-scheme pages {'on' if rs['markscheme_pages'] else 'off'}; cached head {head_tokens:,} tokens.")
+    for model, (c, u) in by_model.items():
+        kinds = sorted({j[0]["kind"] for j in jobs if for_kind(rs, j[0]["kind"])["model"] == model})
+        eff = {for_kind(rs, k)["effort"] for k in kinds}
+        print(f"  {model} (effort {'/'.join(sorted(eff))}) for {'/'.join(kinds)}: US${c:.2f} "
+              f"(~{(u['in'] + u['cache_read'] + u['cache_write']) / 1e6:.1f}M tokens in, {u['cache_read'] / 1e6:.1f}M of them cached reads; "
+              f"~{u['out'] / 1e6:.1f}M out)")
+    print(f"Estimated cost at batch prices: US${cost:.2f}")
     max_usd = args.max_usd if args.max_usd is not None else rs["max_usd"]
     if args.dry_run:
         print("Dry run: nothing sent.")

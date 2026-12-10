@@ -41,6 +41,7 @@ Coverage = Literal["full", "partial", "none"]
 CURRENT_CODE = re.compile(r"^[A-E]\.[1-9]\d?(\.\d{1,2})?$")
 # Old (2016) ids: core/AHL topic "2.1" or "10.2", option "A.2" / "D.4" (options A-D). Earlier eras reuse this shape.
 OLD_CODE = re.compile(r"^(\d{1,2}\.\d{1,2}|[A-G]\.\d{1,2})$")
+OLD_DEEP = re.compile(r"^(\d{1,2}\.\d{1,2}|[A-G]\.\d{1,2})(\.\d{1,2})+$")      # 7.1.5 -> 7.1: only the topic is kept
 SLUG = re.compile(r"^[a-z][a-z0-9_]{2,47}$")
 
 
@@ -87,7 +88,8 @@ def guide_formats():
 
 
 def clean_links(links):
-    """Validate a {guide id: [link, ...]} dict. Unknown guides are dropped; a bad code is an error."""
+    """Validate a {guide id: [link, ...]} dict. Unknown guides and links with codes that are not objective ids
+    (such as "Tool 3", the skills sections) are dropped rather than failing the whole question."""
     formats = guide_formats()
     out = {}
     for guide, items in (links or {}).items():
@@ -95,9 +97,14 @@ def clean_links(links):
             continue
         seen = {}
         for item in items:
-            l = item if isinstance(item, Link) else Link.model_validate(item)
+            try:
+                l = item if isinstance(item, Link) else Link.model_validate(item)
+            except ValidationError:
+                continue
+            if formats[guide] is OLD_CODE and OLD_DEEP.match(l.code):
+                l = l.model_copy(update={"code": ".".join(l.code.split(".")[:2])})
             if not formats[guide].match(l.code):
-                raise ValueError(f"{l.code!r} is not a valid {guide} code")
+                continue
             seen.setdefault(l.code, l)
         out[guide] = list(seen.values())
     return out
