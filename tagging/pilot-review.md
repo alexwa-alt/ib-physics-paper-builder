@@ -4,7 +4,7 @@ Read each tag next to its question (images are in `site/`). Things to judge: are
 size, are the links to the current guide sensible, would the currency rating (see `derive_tags.py`) be
 right, and are the part marks correct?
 
-## physics-p1a (5 questions)
+## physics-p1a (21 questions)
 
 ### q327 - 2025 nov hl
 Image: `site/images/p1a/327.png` | difficulty 2 | **current** (1.0): covered by the current guide
@@ -44,7 +44,143 @@ Image: `site/images/p1a/262.png` | difficulty 1 | **current** (1.0): covered by 
 - guide2025: D.1.1 (full, 0.9)
 - Notes: Answer B (1.0, 1.5) gives T ∝ R^1.5, equivalent to T² ∝ R³.
 
-## physics-p1 (8 questions)
+### q238 - 2025 may sl
+Image: `site/images/p1a/238.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: A cell drives current through a rectangular circuit containing a metal rod of length L in a uniform field B out of the page. The rod moves right at speed v. The question asks for the current direction and the initial magnetic force on the rod.
+- Concepts: magnetic_force_on_current_conductor, motional_emf, lenz_law
+- Context: - | maths: vectors | formulas: F = BIL sinθ; ε = BvL
+- guide2025: D.3.5 (full, 0.8), D.4.3 (partial, 0.5)
+- guide2016: 5.4 (partial, 0.4)
+- Notes: Current direction depends on the cell polarity shown; force is BIL sin90 because the rod is perpendicular to B.
+
+### q239 - 2025 may sl
+Image: `site/images/p1a/239.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: Two parallel wires carry equal currents and repel with force per unit length F. Current directions are reversed, current in X doubled, and separation doubled. The question asks for the new force per unit length magnitude and direction.
+- Concepts: force_between_parallel_wires, current_direction_and_force_nature
+- Context: - | maths: algebra | formulas: F/L = μ0 I1 I2/(2πr)
+- guide2025: D.3.6 (full, 0.85)
+- guide2016: 5.4 (partial, 0.4)
+- Notes: Reversing both currents keeps the force repulsive; 2I·I/(2·2r) gives F again.
+
+### q240 - 2025 may sl
+Image: `site/images/p1a/240.png` | difficulty 1 | **current** (1.0): covered by the current guide
+- Summary: Four gases (CO2, N2O, CH4, H2O) have equal volume, pressure and temperature, so equal moles. The question asks which sample has the smallest mass, i.e. the smallest molar mass.
+- Concepts: ideal_gas_law, molar_mass, amount_of_substance
+- Context: atmospheric gases | maths: arithmetic | formulas: PV = nRT; n = m/M
+- guide2025: B.3.5 (full, 0.8), B.3.2 (partial, 0.5)
+- guide2016: 3.3 (partial, 0.4)
+
+### q241 - 2025 may sl
+Image: `site/images/p1a/241.png` | difficulty 1 | **current** (1.0): covered by the current guide
+- Summary: An atomic energy level diagram shows four downward transitions. The question asks which transition emits the photon with the longest wavelength, i.e. the smallest energy difference.
+- Concepts: atomic_energy_levels, photon_emission, photon_energy_wavelength_relation
+- Context: - | maths: algebra | formulas: E = hf = hc/λ
+- guide2025: E.1.4 (full, 0.8), E.1.5 (full, 0.7)
+- guide2016: 7.1 (partial, 0.5)
+
+### q242 - 2025 may sl
+Image: `site/images/p1a/242.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: A fusion reaction (2H + 3H) releases 0.024 u and a fission reaction (U-235) releases 0.48 u. The question asks for the ratio of energy per unit mass of hydrogen reactants to energy per unit mass of uranium.
+- Concepts: mass_energy_equivalence, nuclear_fusion, nuclear_fission, specific_energy_per_mass
+- Context: nuclear energy | maths: arithmetic | formulas: E = mc²; specific energy = E/m
+- guide2025: E.3.4 (full, 0.8), E.4.1 (partial, 0.5)
+- guide2016: 7.3 (partial, 0.4), 8.2 (partial, 0.4)
+- Notes: Mass numbers 2+3=5 u for hydrogen reactants and 235 u for uranium; ratio ≈ 2.35.
+
+### q243 - 2025 may sl
+Image: `site/images/p1a/243.png` | difficulty 1 | **current** (1.0): covered by the current guide
+- Summary: Three statements compare gamma and beta radiation: speed in vacuum, penetration and ionizing ability. The question asks which statements are correct.
+- Concepts: gamma_radiation_properties, beta_radiation_properties, ionizing_and_penetrating_power
+- Context: - | maths: - | formulas: -
+- guide2025: E.3.10 (full, 0.85)
+- guide2016: 7.4 (partial, 0.4)
+- Notes: Gamma travels at c, faster than beta; gamma is more penetrating but less ionizing.
+
+### q244 - 2025 may sl
+Image: `site/images/p1a/244.png` | difficulty 1 | **current** (1.0): covered by the current guide
+- Summary: Asks for the function of the moderator in a nuclear power station. The correct answer is that it decreases the kinetic energy of neutrons.
+- Concepts: nuclear_reactor_moderator, neutron_induced_fission
+- Context: nuclear power station | maths: - | formulas: -
+- guide2025: E.4.3 (full, 0.85)
+- guide2016: 8.2 (partial, 0.4)
+
+### q245 - 2025 may sl
+Image: `site/images/p1a/245.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: Stars X and Y have the same surface temperature. Y is at distance d/2 and has twice the apparent brightness of X at distance d. The question asks for the radius of Y in terms of the radius R of X.
+- Concepts: apparent_brightness_inverse_square, luminosity_stefan_boltzmann, stellar_radius
+- Context: stars | maths: algebra | formulas: b = L/(4πd²); L = σAT⁴; A = 4πR²
+- guide2025: B.1.16 (full, 0.8), B.1.14 (full, 0.7)
+- guide2016: D.1 (partial, 0.3)
+- Notes: Y has half the luminosity of X since L ∝ R² at equal T and brightness scales as L/d²; R_Y = R/√2.
+
+### q76 - 2025 may hl
+Image: `site/images/p1a/76.png` | difficulty 1 | **current** (1.0): covered by the current guide
+- Summary: Asks which option defines instantaneous velocity. The correct answer is the rate of change of position.
+- Concepts: instantaneous_velocity, rate_of_change_of_position
+- Context: - | maths: calculus | formulas: v = ds/dt
+- guide2025: A.1.2 (full, 0.95), A.1.5 (partial, 0.6)
+- guide2016: 2.1 (full, 0.8)
+
+### q77 - 2025 may hl
+Image: `site/images/p1a/77.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: Given an a-t graph starting from rest, find the speed at t = 8 s. The speed equals the area under the graph, a triangle of area 32 m s^-1.
+- Concepts: acceleration_time_graph, velocity_from_area_under_graph, uniform_acceleration
+- Context: - | maths: graph_gradient_or_area, arithmetic | formulas: Δv = area under a-t graph
+- guide2025: A.1.7 (full, 0.7), A.1.5 (partial, 0.5)
+- guide2016: 2.1 (partial, 0.6)
+
+### q78 - 2025 may hl
+Image: `site/images/p1a/78.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: A cube on a frictionless vertical wall is pulled by a force F at angle θ to the vertical. Find its upward acceleration; only the vertical component F cos θ and weight act vertically, giving (F cos θ − mg)/m.
+- Concepts: free_body_diagram, resolving_forces, newtons_second_law
+- Context: - | maths: trigonometry, algebra | formulas: F_net = ma; F cos θ − mg = ma
+- guide2025: A.2.3 (full, 0.85), A.2.4 (full, 0.8), A.2.1 (partial, 0.5)
+- guide2016: 2.2 (full, 0.7)
+
+### q79 - 2025 may hl
+Image: `site/images/p1a/79.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: Two spheres of different density and radius rest in water. Buoyancy depends only on displaced volume, so with radius halved the volume is 1/8 and F1/F2 = 8.
+- Concepts: buoyancy, archimedes_principle, sphere_volume_scaling
+- Context: - | maths: algebra | formulas: F_B = ρ_fluid V g; V = 4πr³/3
+- guide2025: A.2.5 (full, 0.85)
+- guide2016: 2.2 (partial, 0.5)
+- Notes: The sphere is assumed fully submerged, so its density is not needed.
+
+### q80 - 2025 may hl
+Image: `site/images/p1a/80.png` | difficulty 1 | **current** (1.0): covered by the current guide
+- Summary: A satellite completes one orbit in 24 h. Find its angular velocity, ω = 2π/T = 7.3 × 10^-5 rad s^-1.
+- Concepts: angular_velocity, period_of_circular_motion
+- Context: satellite orbit | maths: arithmetic | formulas: ω = 2π/T
+- guide2025: A.2.17 (full, 0.9), A.2.14 (partial, 0.5)
+- guide2016: 6.1 (full, 0.8)
+
+### q81 - 2025 may hl
+Image: `site/images/p1a/81.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: A 5.0 kg object at rest receives an impulse of 2.0 N s. Find its final kinetic energy using p = 2.0 N s and E_k = p²/2m = 0.40 J.
+- Concepts: impulse_momentum_theorem, kinetic_energy_momentum_relation
+- Context: - | maths: algebra, arithmetic | formulas: J = Δp; E_k = p²/2m
+- guide2025: A.2.9 (full, 0.85), A.3.8 (partial, 0.6)
+- guide2016: 2.2 (full, 0.7), 2.3 (partial, 0.5)
+
+### q82 - 2025 may hl
+Image: `site/images/p1a/82.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: A rotating system starts from rest with constant angular acceleration. Find the change in angular momentum after four rotations (θ = 8π), giving ΔL = 4I√(πα).
+- Concepts: angular_momentum, rotational_kinematics, angular_impulse
+- Context: - | maths: algebra | formulas: Δθ = ½αt²; ω = αt; L = Iω
+- guide2025: A.4.11 (full, 0.8), A.4.5 (full, 0.8), A.4.9 (partial, 0.6)
+- guide2016: 
+- Notes: Rotational dynamics is HL in the current guide; the 2016 guide has no direct match.
+
+### q83 - 2025 may hl
+Image: `site/images/p1a/83.png` | difficulty 1 | **current** (1.0): covered by the current guide
+- Summary: Two 10 kg point masses 8.0 m apart are connected by a massless rod and rotate about the midpoint. Each is 4.0 m from the axis, so I = Σmr² = 320 kg m².
+- Concepts: moment_of_inertia, point_mass_system
+- Context: - | maths: arithmetic | formulas: I = Σmr²
+- guide2025: A.4.7 (full, 0.9), A.4.6 (partial, 0.6)
+- guide2016: 
+- Notes: Rotational dynamics is HL in the current guide; the 2016 guide has no direct match.
+
+## physics-p1 (24 questions)
 
 ### p1-7 - 2016 may hl
 Image: `site/images/p1/7.png` | difficulty 2 | **current** (1.0): covered by the current guide
@@ -114,10 +250,149 @@ Image: `site/images/p1/1613.png` | difficulty 2 | **current** (1.0): covered by 
 - guide2016: 11.2 (full, 0.85), 11.1 (partial, 0.5)
 - Notes: Correct answer C: current of one sign while entering, zero while fully inside, opposite sign while leaving.
 
-## physics-p1b (3 questions)
+### p1-1 - 2016 may hl
+Image: `site/images/p1/1.png` | difficulty 2 | **legacy** (0.0): not covered by the current guide
+- Summary: Compare the percentage uncertainty in the volume of a sphere with that of a cube, given both lengths are 10.0 ± 0.2 cm. Give the ratio of the two percentage uncertainties.
+- Concepts: percentage_uncertainty_propagation, volume_power_law_uncertainty
+- Context: - | maths: uncertainty_propagation, arithmetic | formulas: percentage uncertainty of V = n × percentage uncertainty of length for V ∝ L^n; V_sphere = (4/3)πr³; V_cube = L³
+- guide2025: A.1.1 (none, 0.2)
+- guide2016: 
+- Notes: Both percentage uncertainties are 6%, so the ratio is 1.
+
+### p1-2 - 2016 may hl
+Image: `site/images/p1/2.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: Choose the graph of vertical speed against time for a parachutist who leaves a horizontally moving aircraft, then opens her parachute. The speed rises towards a terminal value, drops sharply when the parachute opens, and settles to a lower terminal value.
+- Concepts: terminal_velocity, fluid_drag, parachute_opening
+- Context: skydiving | maths: graph_gradient_or_area | formulas: net force = weight − drag; a = (mg − kv)/m
+- guide2025: A.1.9 (full, 0.8), A.2.5 (partial, 0.6)
+- guide2016: 2.1 (partial, 0.5)
+- Notes: Horizontal motion of the aircraft does not affect the vertical speed. The vertical speed starts at zero.
+
+### p1-3 - 2016 may hl
+Image: `site/images/p1/3.png` | difficulty 1 | **current** (1.0): covered by the current guide
+- Summary: An object on a plane begins to slide at angle θ0 as the plane is tilted slowly. Find the static friction coefficient and the normal reaction at that angle.
+- Concepts: static_friction, inclined_plane_equilibrium, normal_reaction
+- Context: - | maths: trigonometry | formulas: μs = tanθ0; N = mg cosθ0; f = mg sinθ0
+- guide2025: A.2.5 (full, 0.9), A.2.3 (partial, 0.5)
+- guide2016: 2.2 (full, 0.6)
+- Notes: At the threshold, friction equals mg sinθ0 and the normal force is mg cosθ0, so μs = tanθ0.
+
+### p1-4 - 2016 may hl
+Image: `site/images/p1/4.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: A ball bounces off a wall with its speed reduced from u to v. Find the magnitude of the average force from the wall and the loss of kinetic energy.
+- Concepts: impulse_momentum, kinetic_energy_loss_collision
+- Context: ball hitting a wall | maths: arithmetic, algebra | formulas: F = Δp/Δt = m(u+v)/T; Ek = mv²/2
+- guide2025: A.2.8 (full, 0.9), A.2.13 (partial, 0.6)
+- guide2016: 2.4 (full, 0.5), 2.3 (partial, 0.4)
+- Notes: The rebound reverses the momentum, so the change in momentum is m(u+v).
+
+### p1-5 - 2016 may hl
+Image: `site/images/p1/5.png` | difficulty 3 | **current** (1.0): covered by the current guide
+- Summary: A train accelerates uniformly from rest against a resistive force that grows with speed. Choose the graph of engine power against time.
+- Concepts: power_fv, resistive_force_speed, constant_acceleration
+- Context: train motion | maths: graph_gradient_or_area, algebra | formulas: P = Fv; v = at; F_engine = ma + F_resistive
+- guide2025: A.3.9 (full, 0.8), A.2.5 (partial, 0.5)
+- guide2016: 2.3 (full, 0.7)
+- Notes: Since v = at, P = (ma + F_r(t))·at, which is zero at t = 0 and grows faster than linearly.
+
+### p1-6 - 2016 may hl
+Image: `site/images/p1/6.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: Given the acceleration–displacement graph of a 3.0 kg object, find the total work done on it.
+- Concepts: work_energy_theorem, area_under_graph
+- Context: - | maths: graph_gradient_or_area, arithmetic | formulas: W = ΔEk; W = m∫a dx; v² = u² + 2as
+- guide2025: A.3.5 (full, 0.8)
+- guide2016: 2.3 (full, 0.8)
+- Notes: Area is 300 + 100 = 400 m²s⁻² and 3.0 × 400 = 1200 J.
+
+### p1-8 - 2016 may hl
+Image: `site/images/p1/8.png` | difficulty 1 | **current** (1.0): covered by the current guide
+- Summary: State the density and pressure conditions under which a real gas behaves most like an ideal gas.
+- Concepts: ideal_gas_model_limits, real_gas_deviation
+- Context: - | maths: - | formulas: PV = nRT
+- guide2025: B.3.8 (full, 0.9)
+- guide2016: 3.2 (partial, 0.5)
+- Notes: Ideal gas behaviour holds at low density and low pressure, where intermolecular forces and molecular volume are negligible.
+
+### p1-9 - 2016 may hl
+Image: `site/images/p1/9.png` | difficulty 2 | **legacy** (0.0): not covered by the current guide
+- Summary: Horizontally polarized light passes through a polarizer at angle θ and then a vertical polarizer A. Choose the graph of transmitted intensity against θ.
+- Concepts: malus_law, polarization_of_light
+- Context: - | maths: trigonometry, graph_gradient_or_area | formulas: I = I0 cos²θ; I = I0 cos²θ sin²θ = (I0/4) sin²2θ
+- guide2025: C.2.4 (none, 0.3)
+- guide2016: C.2 (none, 0.3)
+- Notes: The intensity after P is I0cos²θ and the angle to A is 90°−θ, so I = I0cos²θ sin²θ, which peaks at 0.25 I0 at 45°.
+
+### p1-861 - 2021 may hl
+Image: `site/images/p1/861.png` | difficulty 1 | **partly** (0.5): only partly covered by the current guide
+- Summary: Asks for the relation between the numerical value of the unified atomic mass unit in grams and Avogadro's constant in mol⁻¹. The answer is that their product is 1, since 1 u = 1 g/N_A.
+- Concepts: atomic_mass_unit, avogadro_constant, amount_of_substance
+- Context: - | maths: algebra | formulas: n = N/N_A
+- guide2025: B.3.2 (partial, 0.6)
+- guide2016: 3.1 (partial, 0.3)
+
+### p1-862 - 2021 may hl
+Image: `site/images/p1/862.png` | difficulty 1 | **partly** (0.5): only partly covered by the current guide
+- Summary: Asks which interaction is mainly responsible for the mass defect in a hydrogen atom, where the proton plus electron mass exceeds the atom's mass. The answer is the electromagnetic interaction, which gives the electron's binding energy.
+- Concepts: binding_energy, mass_defect, electromagnetic_interaction
+- Context: - | maths: - | formulas: E = mc²
+- guide2025: E.3.2 (partial, 0.5)
+- guide2016: 7.2 (partial, 0.4)
+
+### p1-863 - 2021 may hl
+Image: `site/images/p1/863.png` | difficulty 1 | **legacy** (0.0): not covered by the current guide
+- Summary: Asks which Feynman diagram shows electron-positron annihilation into a photon. Option A has an incoming electron and incoming positron meeting at a vertex that emits a photon.
+- Concepts: feynman_diagram, pair_annihilation, antiparticles
+- Context: - | maths: - | formulas: -
+- guide2025: 
+- guide2016: 
+- Notes: Feynman diagrams are not clearly in either guide; no confident link given.
+
+### p1-864 - 2021 may hl
+Image: `site/images/p1/864.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: Given that burning 1 litre of gasoline releases more energy than 1 kg of coal and gasoline density is below 1 g/cm³, asks what can be deduced. Gasoline has greater specific energy (energy per kg), so B is correct.
+- Concepts: specific_energy, energy_density, fuel_comparison
+- Context: fuel energy comparison | maths: algebra | formulas: energy density = energy / volume; specific energy = energy / mass
+- guide2025: A.3.11 (full, 0.8)
+- guide2016: 8.1 (partial, 0.4)
+
+### p1-865 - 2021 may hl
+Image: `site/images/p1/865.png` | difficulty 2 | **legacy** (0.0): not covered by the current guide
+- Summary: Asks which change gives the largest percentage increase in the maximum theoretical power of a wind turbine. Power scales with v³, so doubling the fluid speed gives an eightfold increase, the largest.
+- Concepts: wind_turbine_power, power_scaling
+- Context: wind turbine | maths: algebra, estimation | formulas: P = ½ρAv³
+- guide2025: A.3.9 (partial, 0.4)
+- guide2016: 8.1 (partial, 0.3)
+- Notes: The P = ½ρAv³ form is not explicitly in the given guide objectives.
+
+### p1-866 - 2021 may hl
+Image: `site/images/p1/866.png` | difficulty 1 | **current** (1.0): covered by the current guide
+- Summary: Asks for the correct description of the tangential acceleration of a simple pendulum at small amplitudes. It is proportional to displacement and opposite in direction, so D is correct.
+- Concepts: simple_harmonic_motion, simple_pendulum, restoring_force
+- Context: - | maths: - | formulas: a = -ω²x; T = 2π√(l/g)
+- guide2025: C.1.2 (full, 0.8), C.1.6 (partial, 0.5)
+- guide2016: 4.1 (full, 0.6)
+
+### p1-867 - 2021 may hl
+Image: `site/images/p1/867.png` | difficulty 1 | **current** (1.0): covered by the current guide
+- Summary: Using a single-slit diffraction intensity graph, asks for the ratio of wavelength to slit width. The first minimum is at 0.01 rad, so λ/b = 0.01, which is A.
+- Concepts: single_slit_diffraction, diffraction_minimum
+- Context: - | maths: graph_gradient_or_area | formulas: sinθ = λ/b
+- guide2025: C.3.12 (full, 0.8)
+- guide2016: 9.1 (full, 0.6)
+
+### p1-868 - 2021 may hl
+Image: `site/images/p1/868.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: Two wavelengths 600.0 nm and 601.5 nm are just resolved in second order of a grating. Using R = λ/Δλ = nN gives N ≈ 200 slits illuminated, so C is correct.
+- Concepts: diffraction_grating, resolving_power, rayleigh_criterion
+- Context: - | maths: arithmetic, algebra | formulas: nλ = d sinθ; R = λ/Δλ = nN
+- guide2025: C.3.14 (full, 0.7)
+- guide2016: 9.1 (partial, 0.4)
+- Notes: Resolving power formula is not stated in the given objectives; it is derived from the grating equation and Rayleigh criterion.
+
+## physics-p1b (9 questions)
 
 ### p1b-14 - 2025 may hl
-Image: `site/images/p1b/14_1.png` | difficulty 2 | **partly** (0.43): parts (c)(ii) are not in the current guide
+Image: `site/images/p1b/14_1.png` | difficulty 2 | **current** (1.0): covered by the current guide
 - Summary: In a double-slit experiment with variable slit separation d, the question asks how to reduce the absolute uncertainty in the fringe separation s (measure across many fringes and divide), how the fractional uncertainty in s changes with smaller d, which variable to plot against s for a straight line (1/d), and how to quote λ = 611.089 nm with ±5% uncertainty to appropriate significant figures.
 - Concepts: double_slit_interference, fringe_separation, absolute_uncertainty, fractional_uncertainty, linearising_graph, significant_figures, measurement_technique
 - Context: Young's double-slit experiment with students measuring fringe spacing | maths: arithmetic, graph_gradient_or_area, uncertainty_propagation | formulas: s = λD/d
@@ -129,7 +404,7 @@ Image: `site/images/p1b/14_1.png` | difficulty 2 | **partly** (0.43): parts (c)(
 - Notes: Mainly the inquiry and uncertainty tools (Tool 3, Inquiry 2) rather than a content objective.
 
 ### p1b-22 - 2025 nov hl
-Image: `site/images/p1b/22_1.png` | difficulty 2 | **legacy** (0.33): not covered by the current guide
+Image: `site/images/p1b/22_1.png` | difficulty 2 | **current** (1.0): covered by the current guide
 - Summary: A sphere's diameter is measured with a digital caliper that has a zero error of -0.3 mm and a reading of 20.6 mm. The question asks for the corrected diameter, its percentage uncertainty, a way to improve the procedure, and the percentage and absolute uncertainty in density ρ = 6M/(πD³) given M = 54.0 ± 0.2 g.
 - Concepts: zero_error, percentage_uncertainty, uncertainty_propagation_powers, density_measurement, digital_caliper, absolute_uncertainty, measurement_technique
 - Context: Measuring the density of a metal sphere with a caliper and balance | maths: arithmetic, uncertainty_propagation | formulas: ρ = 6M/(πD³); %Δρ = %ΔM + 3×%ΔD
@@ -142,7 +417,7 @@ Image: `site/images/p1b/22_1.png` | difficulty 2 | **legacy** (0.33): not covere
 - Notes: Tests the uncertainty-handling tools (Tool 3) rather than a content topic.
 
 ### p1b-30 - 2025 nov sl
-Image: `site/images/p1b/30_1.png` | difficulty 2 | **partly** (0.67): parts (d) are not in the current guide
+Image: `site/images/p1b/30_1.png` | difficulty 2 | **partly** (0.83): parts (d) are not in the current guide
 - Summary: Students find a liquid's density from the apparent mass loss of an immersed sphere (buoyancy), then find its viscosity from the terminal velocity of the sphere dropped in the liquid. The question asks about precision, buoyancy force and density, a line of best fit on a position-time graph, how to verify terminal velocity, a viscosity calculation with uncertainty in an appropriate number of significant figures and units, and a conclusion against a literature value.
 - Concepts: buoyancy, upthrust, terminal_velocity, viscous_drag, stokes_law, precision_of_instrument, line_of_best_fit, position_time_graph, uncertainty_propagation, significant_figures
 - Context: Sphere falling through a liquid to find density and viscosity | maths: arithmetic, graph_gradient_or_area, uncertainty_propagation | formulas: F_b = ρVg; η = (m_air g − ρVg)/(6πr v_t); %uncertainty
@@ -156,7 +431,87 @@ Image: `site/images/p1b/30_1.png` | difficulty 2 | **partly** (0.67): parts (d) 
   - part (g) [1] suggest: accuracy_vs_uncertainty -> no current link
 - Notes: Includes practical and uncertainty skills (Tool 3 and Inquiry 3). Stokes' law is given in the question.
 
-## physics-p2 (7 questions)
+### p1b-18 - 2025 may sl
+Image: `site/images/p1b/18_1.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: Resistivity of a wire is found from measured length, several diameter readings and resistance. Students outline the measurement method, choose instruments, find the mean diameter and the uncertainties, then calculate ρ with its uncertainty.
+- Concepts: resistivity, fractional_uncertainty, mean_of_readings, uncertainty_propagation, measuring_instruments, significant_figures
+- Context: measuring resistivity of a wire | maths: arithmetic, uncertainty_propagation, statistics | formulas: ρ = RA/L; A = πd²/4
+- guide2025: B.5.9 (full, 0.8)
+- guide2016: 1.2 (full, 0.8), 5.1 (partial, 0.5)
+  - part (a) [1] outline: diameter_variation -> no current link
+  - part (b)(i) [1] suggest: measuring_instruments -> no current link
+  - part (b)(ii) [1] suggest: micrometer -> no current link
+  - part (c)(i) [2] show: mean_of_readings -> no current link
+  - part (c)(ii) [2] calculate: fractional_uncertainty -> no current link
+  - part (c)(iii) [1] calculate: fractional_uncertainty -> no current link
+  - part (d) [3] calculate: uncertainty_propagation, resistivity -> B.5.9/full
+
+### p1b-19 - 2025 may sl
+Image: `site/images/p1b/19_1.png` | difficulty 2 | **partly** (0.89): only partly covered by the current guide
+- Summary: Students test Boyle's law (PV = K) using pressure and volume data. They plot a missing P against 1/V point, draw a best-fit line, explain how the graph supports PV = K, determine K and its unit, and find the number of molecules at 291 K.
+- Concepts: boyle_law, ideal_gas_law, graph_plotting, best_fit_line, gradient_of_graph, number_of_molecules
+- Context: gas law experiment | maths: arithmetic, graph_gradient_or_area | formulas: PV = NkBT; K = gradient of P vs 1/V
+- guide2025: B.3.5 (full, 0.8)
+- guide2016: 3.2 (full, 0.8), 1.2 (partial, 0.4)
+  - part (a)(i) [1] plot: graph_plotting -> no current link
+  - part (a)(ii) [1] draw: best_fit_line -> no current link
+  - part (a)(iii) [3] explain: boyle_law, straight_line_through_origin -> B.3.4/full
+  - part (b)(i) [2] determine: gradient_of_graph -> B.3.5/partial
+  - part (b)(ii) [1] state: units -> no current link
+  - part (c) [1] determine: number_of_molecules -> B.3.5/full
+
+### p1b-20 - 2025 may sl
+Image: `site/images/p1b/20_1.png` | difficulty 2 | **partly** (0.62): parts (b)(iv), (c)(i), (c)(iii) are not in the current guide
+- Summary: Students use pressurized air to drive a nail into wood and record depth d against gauge pressure P. They discuss measurement and control variables, show non-proportionality, plot d against √P with an uncertainty bar, find the units of k and critique the method.
+- Concepts: pressure, uncertainty_bars, linearising_data, dimensional_analysis, control_variables, proportionality_test
+- Context: nail driven into wood by pressurized air | maths: algebra, uncertainty_propagation, graph_gradient_or_area | formulas: P = F/A; d = k√P
+- guide2025: B.3.1 (partial, 0.4)
+- guide2016: 1.2 (full, 0.7), 1.1 (partial, 0.5)
+  - part (a) [1] describe: ruler_placement -> no current link
+  - part (b)(i) [1] state: control_variables -> no current link
+  - part (b)(ii) [1] outline: depth_by_subtraction -> no current link
+  - part (b)(iii) [1] state: absolute_uncertainty -> no current link
+  - part (b)(iv) [2] show: proportionality_test -> no current link
+  - part (c)(i) [1] determine: linearising_data -> no current link
+  - part (c)(ii) [3] determine: uncertainty_bars -> no current link
+  - part (c)(iii) [2] determine: dimensional_analysis -> no current link
+  - part (d) [1] suggest: repeat_readings -> no current link
+
+### p1b-8 - 2025 may hl
+Image: `site/images/p1b/8_1.png` | difficulty 2 | **partly** (0.5): parts (b)(ii), (c) are not in the current guide
+- Summary: A student measures the volume and mass of a water sample. The question asks how to read the volume accurately, to calculate the density with its uncertainty, and to judge from a density-temperature graph whether the water is pure.
+- Concepts: density_measurement, uncertainty_propagation, significant_figures, meniscus_reading, density_temperature_graph
+- Context: water density measurement | maths: arithmetic, uncertainty_propagation, graph_gradient_or_area | formulas: rho = m/V; fractional uncertainty addition
+  - part (a) [1] identify: meniscus_reading -> B.1.2/partial
+  - part (b)(i) [2] calculate: density_measurement, uncertainty_propagation -> B.1.2/full
+  - part (b)(ii) [1] state: significant_figures -> B.1.2/partial
+  - part (c) [2] suggest: density_temperature_graph -> B.1.2/partial
+- Notes: Paper 1B experimental skills
+
+### p1b-9 - 2025 may hl
+Image: `site/images/p1b/9_1.png` | difficulty 2 | **partly** (0.88): only partly covered by the current guide
+- Summary: Students investigate refraction in a semicircular glass block. They read angles from a protractor, complete a table, find the gradient and maximum gradient of a sin-sin graph, and determine the refractive index with its uncertainty.
+- Concepts: snells_law, refractive_index_determination, graph_gradient_uncertainty, protractor_reading, ray_along_radius
+- Context: refraction experiment | maths: trigonometry, graph_gradient_or_area, uncertainty_propagation | formulas: n = sin θ_r / sin θ_i
+  - part (a) [1] outline: ray_along_radius -> C.3.2/partial
+  - part (b)(i) [1] state: protractor_reading -> C.3.6/partial
+  - part (b)(ii) [1] other: snells_law -> C.3.6/partial
+  - part (c)(i) [2] determine: graph_gradient_uncertainty -> C.3.6/partial
+  - part (c)(ii) [1] draw: graph_gradient_uncertainty -> C.3.6/partial
+  - part (c)(iii) [2] determine: refractive_index_determination -> C.3.6/full
+- Notes: Paper 1B experimental skills
+
+### p1b-10 - 2025 may hl
+Image: `site/images/p1b/10_1.png` | difficulty 3 | **legacy** (0.0): not covered by the current guide
+- Summary: Students use two coils and a magnetic needle to find the horizontal component of the Earth's field. They choose the coil separation from field graphs, explain the east-west axis, and find B_H from a 24° deflection.
+- Concepts: helmholtz_coils, uniform_magnetic_field, earth_magnetic_field, vector_addition_of_fields, magnetic_field_of_coil
+- Context: measuring Earth's magnetic field | maths: trigonometry, vectors, graph_gradient_or_area | formulas: tan θ = B_coils / B_H
+  - part (a) [2] state: helmholtz_coils, uniform_magnetic_field -> D.2.10/partial
+  - part (b) [2] explain: earth_magnetic_field, vector_addition_of_fields -> D.2.10/partial
+  - part (c) [2] determine: vector_addition_of_fields -> D.2.10/partial
+- Notes: Paper 1B experimental skills, unfamiliar context
+
+## physics-p2 (13 questions)
 
 ### p2-5 - 2016 may hl
 Image: `site/images/p2/5_1.png` | difficulty 2 | **current** (1.0): covered by the current guide
@@ -253,7 +608,78 @@ Image: `site/images/p2/225_1.png` | difficulty 2 | **current** (1.0): covered by
   - part d(ii) [2] explain: photoelectric_effect, photon_intensity -> E.2.1/full
 - Notes: The mass-energy and decay content maps across both syllabi. The Doppler point is only in the mark scheme notes.
 
-## physics-p3 (7 questions)
+### p2-1 - 2016 may hl
+Image: `site/images/p2/1_1.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: An ice block is launched by a compressed spring along a horizontal track and then up a frictionless ramp to a truck. Questions cover energy conservation, Newton's laws, a displacement-time graph, average force, motor efficiency and the effect of friction.
+- Concepts: elastic_potential_energy, conservation_of_energy, newtons_first_law, impulse_momentum, motor_efficiency, dynamic_friction
+- Context: spring system loading ice blocks onto a truck | maths: arithmetic, algebra | formulas: Ek=mv²/2; ΔEp=mgΔh; FΔt=Δp; P=IV; efficiency=useful output/input; F=μR
+  - part (a)(i) [2] show: conservation_of_energy, elastic_potential_energy -> A.3.7/full
+  - part (a)(ii) [2] calculate: kinetic_energy, conservation_of_energy -> A.3.8/full
+  - part (b)(i) [1] describe: newtons_first_law -> A.2.1/full
+  - part (b)(ii) [2] describe: newtons_second_law, resultant_force -> A.2.4/full
+  - part (c) [2] sketch: displacement_time_graph, non_uniform_acceleration -> A.1.7/full
+  - part (d) [2] determine: impulse, average_force -> A.2.8/full
+  - part (e) [2] estimate: motor_efficiency, electrical_power -> A.3.10/full
+  - part (f) [2] determine: dynamic_friction, work_energy -> A.3.5/full, A.2.5/partial
+
+### p2-2 - 2016 may hl
+Image: `site/images/p2/2_1.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: A planet sits at equal distances from two equal stars. Draw the gravitational field vectors due to each star, then calculate the magnitude and direction of the resultant field.
+- Concepts: gravitational_field_strength, vector_addition, superposition_of_fields
+- Context: planet near two stars | maths: trigonometry, vectors, arithmetic | formulas: g=GM/r²
+  - part (a) [2] draw: gravitational_field_strength -> D.1.4/full
+  - part (b) [3] calculate: gravitational_field_strength, vector_addition -> D.1.4/full
+
+### p2-3 - 2016 may hl
+Image: `site/images/p2/3_1.png` | difficulty 2 | **partly** (0.83): only partly covered by the current guide
+- Summary: An ice cube is dropped into water in an insulated calorimeter. Estimate the specific latent heat of fusion from the data, then suggest the effects of crushing the ice on the final temperature and the time taken.
+- Concepts: specific_latent_heat, specific_heat_capacity, calorimetry, energy_conservation_thermal
+- Context: calorimetry experiment | maths: arithmetic, algebra | formulas: Q=mcΔT; Q=mL
+  - part (a) [4] estimate: specific_latent_heat, specific_heat_capacity -> B.1.9/full
+  - part (b)(i) [1] suggest: energy_conservation_thermal -> B.1.9/partial
+  - part (b)(ii) [1] suggest: rate_of_heat_transfer, surface_area -> B.1.10/partial
+
+### p2-223 - 2021 nov hl
+Image: `site/images/p2/223_1.png` | difficulty 2 | **current** (0.96): covered by the current guide
+- Summary: A longitudinal wave's displacement-time graph is used to find wavelength and the acceleration of a particle. Then superposition of two waves is analysed, and a standing wave in a closed-open tube.
+- Concepts: wave_speed, shm_acceleration, phase_difference, superposition, standing_wave_closed_pipe, longitudinal_wave
+- Context: sound in a tube | maths: arithmetic, graph_gradient_or_area | formulas: v = fλ; a = -ω²x; ω = 2π/T; L = λ/4
+  - part (a) [2] calculate: wave_speed -> C.2.2/full
+  - part (b) [3] determine: shm_acceleration -> C.1.2/full
+  - part (c)(i) [1] state: phase_difference -> C.1.8/partial
+  - part (c)(ii) [1] identify: superposition -> C.3.7/full
+  - part (c)(iii) [1] estimate: superposition -> C.3.7/full
+  - part (d)(i) [1] calculate: standing_wave_closed_pipe -> C.4.3/full
+  - part (d)(ii) [2] state: standing_wave_closed_pipe -> C.4.2/full
+  - part (d)(iii) [1] draw: standing_wave_closed_pipe -> C.4.2/full
+
+### p2-224 - 2021 nov hl
+Image: `site/images/p2/224_1.png` | difficulty 2 | **partly** (0.59): parts (c)(i), (c)(ii) are not in the current guide
+- Summary: Electric field at a point from two equal charges, then SHM of a charge on the perpendicular bisector, then RC charging and discharging.
+- Concepts: electric_field_point_charges, shm_conditions, capacitor_discharge, rc_time_constant, field_superposition
+- Context: - | maths: trigonometry, logs_exponentials, vectors | formulas: E = kQ/r²; T = 2π√(m/k); V = V0 e^(-t/RC)
+  - part (a)(i) [2] show: electric_field_point_charges -> D.2.6/full
+  - part (a)(ii) [1] state: field_superposition -> D.2.7/partial
+  - part (b)(i) [2] explain: shm_conditions -> C.1.1/full
+  - part (b)(ii) [2] calculate: shm_conditions -> C.1.4/full
+  - part (c)(i) [2] draw: capacitor_discharge -> no current link
+  - part (c)(ii) [2] determine: rc_time_constant -> no current link
+- Notes: Capacitor discharge is not in the 2025 guide.
+
+### p2-226 - 2021 nov hl
+Image: `site/images/p2/226_1.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: A square coil moves at constant speed through a magnetic field region. Students find speed, sketch flux and emf graphs, then compute maximum emf, magnetic force and heating.
+- Concepts: faraday_law, magnetic_flux, lenz_law, induced_emf_graph, joule_heating, magnetic_force_on_conductor
+- Context: coil moving through magnetic field | maths: arithmetic, graph_gradient_or_area | formulas: Φ = BA; ε = -NΔΦ/Δt; F = BIL; E = I²Rt; Q = mcΔT
+  - part (a) [1] show: speed -> A.1.2/full
+  - part (b)(i) [1] sketch: magnetic_flux -> D.4.1/full
+  - part (b)(ii) [1] sketch: induced_emf_graph -> D.4.2/full
+  - part (c)(i) [2] calculate: faraday_law -> D.4.2/full
+  - part (c)(ii) [2] calculate: magnetic_force_on_conductor -> D.3.5/full
+  - part (d)(i) [2] show: joule_heating -> B.5.12/full
+  - part (d)(ii) [2] estimate: specific_heat_capacity -> B.1.9/full
+
+## physics-p3 (13 questions)
 
 ### p3-593 - 2024 may sl
 Image: `site/images/p3/593_1.png` | difficulty 2 | **current** (1.0): covered by the current guide
@@ -342,3 +768,64 @@ Image: `site/images/p3/480_1.png` | difficulty 2 | **legacy** (0.0): not covered
   - part (a) [2] construct: concave_mirror_ray_diagram, real_image_formation -> C.3.2/none
   - part (b) [2] outline: magnification, object_at_large_distance -> C.3.2/none
 - Notes: Curved mirror imaging is not in the 2025 guide.
+
+### p3-304 - 2019 may hl
+Image: `site/images/p3/304_1.png` | difficulty 2 | **partly** (0.6): parts (a)(i) are not in the current guide
+- Summary: Uses Hubble's law with H0 = 2.3e-18 /s to find a galaxy's recession speed from its distance in light-years, then calculates the redshifted wavelength. Also asks how galaxy spectra show the universe is expanding.
+- Concepts: hubble_law, cosmological_redshift, doppler_shift_light, expanding_universe
+- Context: distant galaxy | maths: arithmetic | formulas: v = H0 d; Δλ/λ = v/c
+  - part (a)(i) [2] show: hubble_law -> E.5.4/none
+  - part (a)(ii) [2] calculate: doppler_shift_light -> C.5.3/full
+  - part (b) [1] outline: cosmological_redshift -> C.5.4/full
+
+### p3-305 - 2019 may hl
+Image: `site/images/p3/305_1.png` | difficulty 2 | **current** (0.93): covered by the current guide
+- Summary: Using an HR diagram, locate the Sun, and discuss the conditions for red giant formation and white dwarf stability. Calculate the ratio of white dwarf to red giant radii from luminosity and temperature.
+- Concepts: hr_diagram, stellar_evolution, red_giant, white_dwarf, electron_degeneracy_pressure, stefan_boltzmann_law
+- Context: stellar evolution of the Sun | maths: algebra, arithmetic | formulas: L = σAT^4 = 4πR²σT^4
+  - part (a) [1] identify: hr_diagram -> E.5.5/full
+  - part (b) [3] suggest: red_giant, stellar_evolution -> E.5.4/full
+  - part (c) [1] outline: electron_degeneracy_pressure -> E.5.1/partial
+  - part (d) [2] calculate: stefan_boltzmann_law -> B.1.14/full, E.5.7/full
+
+### p3-307 - 2019 may hl
+Image: `site/images/p3/307_1.png` | difficulty 2 | **legacy** (0.2): not covered by the current guide
+- Summary: Using the homogeneous model of the universe as a sphere of uniform density, justify the total energy of an edge particle, derive the critical density 3H0²/8πG, and estimate its value from H0.
+- Concepts: critical_density, hubble_law, gravitational_potential_energy, homogeneous_universe_model, escape_speed
+- Context: cosmological model of the universe | maths: algebra, arithmetic | formulas: E = ½mv² − GMm/r; M = (4/3)πr³ρ; v = H0 r; ρc = 3H0²/8πG
+  - part (a) [2] justify: gravitational_potential_energy, homogeneous_universe_model -> D.1.7/partial
+  - part (b) [2] show: critical_density, hubble_law -> D.1.13/partial
+  - part (c) [1] estimate: critical_density -> D.1.4/none
+
+### p3-1 - 2016 may hl
+Image: `site/images/p3/1_1.png` | difficulty 2 | **legacy** (0.33): not covered by the current guide
+- Summary: A rod oscillates and the largest displacement of each cycle is plotted against time with error bars. Students draw a best-fit line, find a percentage uncertainty, plot a point on an x against 1/t graph, and judge the range over which x = a/t holds.
+- Concepts: damped_oscillation, error_bars, percentage_uncertainty, linearizing_graphs, line_of_best_fit
+- Context: oscillating rod on a string | maths: graph_gradient_or_area, uncertainty_propagation, arithmetic | formulas: percentage uncertainty = Δx/x × 100%
+  - part (a) [1] draw: line_of_best_fit -> no current link
+  - part (b) [2] calculate: percentage_uncertainty -> no current link
+  - part (c)(i) [1] plot: linearizing_graphs -> no current link
+  - part (c)(ii) [2] suggest: error_bars, linearizing_graphs -> no current link
+- Notes: Internal-assessment style data analysis skills, in guide2016 topic 1 and in the guide2025 tool skills.
+
+### p3-2 - 2016 may hl
+Image: `site/images/p3/2_1.png` | difficulty 2 | **partly** (0.67): parts (a)(i), (b)(ii) are not in the current guide
+- Summary: A travelling microscope is used to find the refractive index of a glass slide from three position readings. Students calculate n and its uncertainty, name and explain the effect of a zero error, and explain the effect of a thicker block.
+- Concepts: apparent_depth, refractive_index, uncertainty_propagation, systematic_error, zero_error
+- Context: measuring refractive index of a glass slide | maths: arithmetic, uncertainty_propagation | formulas: n = (x3 − x1)/(x3 − x2)
+  - part (a)(i) [1] determine: refractive_index -> no current link
+  - part (a)(ii) [3] determine: uncertainty_propagation -> no current link
+  - part (b)(i) [1] state: systematic_error -> no current link
+  - part (b)(ii) [2] outline: zero_error -> no current link
+  - part (c) [2] explain: uncertainty_propagation -> no current link
+- Notes: Practical and uncertainty skills.
+
+### p3-3 - 2016 may hl
+Image: `site/images/p3/3_1.png` | difficulty 1 | **current** (1.0): covered by the current guide
+- Summary: State what is meant by an inertial frame. Then determine the speed of light measured by an observer moving towards a source, according to Maxwell's theory and according to the Galilean transformation.
+- Concepts: inertial_frame, galilean_transformation, constancy_of_speed_of_light, velocity_addition
+- Context: observer moving towards a light source | maths: arithmetic | formulas: u' = u + v
+  - part (a) [1] state: inertial_frame -> A.5.1/full
+  - part (b)(i) [1] determine: constancy_of_speed_of_light -> A.5.5/full
+  - part (b)(ii) [1] determine: galilean_transformation -> A.5.4/full
+- Notes: Option A (2016 guide) corresponds to A.5 in the 2025 guide (HL).
