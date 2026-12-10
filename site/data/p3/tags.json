@@ -119,6 +119,45 @@
   "updated": "",
   "option": "A"
  },
+ "p3-4": {
+  "status": "done",
+  "subpoints": [
+   "1.5.1"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Two protons move with the same velocity in an accelerator. Explain the nature of the force between them as observed by observer X (at rest relative to the accelerator) and observer Y (at rest relative to the protons).",
+  "skills": [
+   "conclusions"
+  ],
+  "marks": 4,
+  "era": "guide2016",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "reference_frame",
+   "electric_force_vs_magnetic_force",
+   "relativity_of_fields",
+   "electrostatic_repulsion"
+  ],
+  "keywords": [
+   "protons",
+   "accelerator",
+   "observer",
+   "magnetic force",
+   "reference frame"
+  ],
+  "old_topics": [
+   "A.1"
+  ],
+  "check": [],
+  "model": "claude-code manual",
+  "updated": "",
+  "option": "A"
+ },
  "p3-5": {
   "status": "done",
   "subpoints": [
@@ -927,6 +966,45 @@
   ],
   "check": [],
   "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "A"
+ },
+ "p3-25": {
+  "status": "done",
+  "subpoints": [
+   "1.5.1"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Two protons move with the same velocity in an accelerator. Explain the nature of the force between them as observed by observer X (at rest relative to the accelerator) and observer Y (at rest relative to the protons).",
+  "skills": [
+   "conclusions"
+  ],
+  "marks": 4,
+  "era": "guide2016",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "reference_frame",
+   "electric_force_vs_magnetic_force",
+   "relativity_of_fields",
+   "electrostatic_repulsion"
+  ],
+  "keywords": [
+   "protons",
+   "accelerator",
+   "observer",
+   "magnetic force",
+   "reference frame"
+  ],
+  "old_topics": [
+   "A.1"
+  ],
+  "check": [],
+  "model": "claude-code manual",
   "updated": "",
   "option": "A"
  },
@@ -1770,6 +1848,42 @@
   "updated": "",
   "option": "B"
  },
+ "p3-46": {
+  "status": "done",
+  "subpoints": [
+   "1.4.1"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 1,
+  "text": "Two bicycle pedalling methods apply a force F to a crank arm, one vertically and one perpendicular to the arm. Explain why method 2 (force perpendicular to the crank arm) is more effective.",
+  "skills": [],
+  "marks": 2,
+  "era": "guide2016",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "torque",
+   "moment_of_force",
+   "perpendicular_component_of_force",
+   "lever_arm"
+  ],
+  "keywords": [
+   "crank arm",
+   "pedal",
+   "torque",
+   "perpendicular"
+  ],
+  "old_topics": [
+   "B.1"
+  ],
+  "check": [],
+  "model": "claude-code manual",
+  "updated": "",
+  "option": "B"
+ },
  "p3-47": {
   "status": "done",
   "subpoints": [
@@ -2173,6 +2287,47 @@
   ],
   "check": [],
   "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "D"
+ },
+ "p3-57": {
+  "status": "done",
+  "subpoints": [
+   "2.1.16"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Use a Cepheid star's brightness-time graph to find its period (about 5.8 days), read its luminosity from the luminosity-period graph (log scales), then use the Sun's luminosity and the star's apparent brightness to find the distance in parsecs.",
+  "skills": [
+   "graphs",
+   "calculations"
+  ],
+  "marks": 3,
+  "era": "guide2016",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "cepheid_variables",
+   "standard_candles",
+   "apparent_brightness",
+   "luminosity_period_relation",
+   "parsec"
+  ],
+  "keywords": [
+   "Cepheid",
+   "period",
+   "luminosity",
+   "apparent brightness",
+   "parsec"
+  ],
+  "old_topics": [
+   "D.3"
+  ],
+  "check": [],
+  "model": "claude-code manual",
   "updated": "",
   "option": "D"
  },
@@ -2626,6 +2781,42 @@
   "check": [],
   "model": "claude-sonnet-5-5",
   "updated": ""
+ },
+ "p3-69": {
+  "status": "done",
+  "subpoints": [
+   "1.4.1"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 1,
+  "text": "Two bicycle pedalling methods apply a force F to a crank arm, one vertically and one perpendicular to the arm. Explain why method 2 (force perpendicular to the crank arm) is more effective.",
+  "skills": [],
+  "marks": 2,
+  "era": "guide2016",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "torque",
+   "moment_of_force",
+   "perpendicular_component_of_force",
+   "lever_arm"
+  ],
+  "keywords": [
+   "crank arm",
+   "pedal",
+   "torque",
+   "perpendicular"
+  ],
+  "old_topics": [
+   "B.1"
+  ],
+  "check": [],
+  "model": "claude-code manual",
+  "updated": "",
+  "option": "B"
  },
  "p3-70": {
   "status": "done",
@@ -5050,6 +5241,46 @@
   "updated": "",
   "option": "A"
  },
+ "p3-128": {
+  "status": "done",
+  "subpoints": [
+   "1.5.15",
+   "1.5.10"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Muons with proper lifetime 2.2 microseconds are produced 2.0 km above the ground and travel down at 0.98c (gamma = 5.0). Discuss, with calculations, how this experiment is evidence for time dilation.",
+  "skills": [
+   "calculations",
+   "conclusions"
+  ],
+  "marks": 3,
+  "era": "guide2016",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "time_dilation",
+   "muon_decay",
+   "proper_time",
+   "length_contraction"
+  ],
+  "keywords": [
+   "muon",
+   "proper lifetime",
+   "time dilation",
+   "gamma"
+  ],
+  "old_topics": [
+   "A.2"
+  ],
+  "check": [],
+  "model": "claude-code manual",
+  "updated": "",
+  "option": "A"
+ },
  "p3-129": {
   "status": "done",
   "subpoints": [
@@ -5511,6 +5742,40 @@
   "check": [],
   "model": "claude-sonnet-5-5",
   "updated": ""
+ },
+ "p3-140": {
+  "status": "done",
+  "subpoints": [
+   "1.5.5"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 1,
+  "text": "Outline the conclusion from Maxwell's work on electromagnetism that led to one of the postulates of special relativity.",
+  "skills": [],
+  "marks": 2,
+  "era": "guide2016",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "maxwell_equations",
+   "constancy_of_speed_of_light",
+   "postulates_of_special_relativity"
+  ],
+  "keywords": [
+   "Maxwell",
+   "speed of light",
+   "postulate"
+  ],
+  "old_topics": [
+   "A.1"
+  ],
+  "check": [],
+  "model": "claude-code manual",
+  "updated": "",
+  "option": "A"
  },
  "p3-141": {
   "status": "done",
@@ -6288,6 +6553,40 @@
   "check": [],
   "model": "claude-sonnet-5-5",
   "updated": ""
+ },
+ "p3-160": {
+  "status": "done",
+  "subpoints": [
+   "1.5.5"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 1,
+  "text": "Outline the conclusion from Maxwell's work on electromagnetism that led to one of the postulates of special relativity.",
+  "skills": [],
+  "marks": 2,
+  "era": "guide2016",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "maxwell_equations",
+   "constancy_of_speed_of_light",
+   "postulates_of_special_relativity"
+  ],
+  "keywords": [
+   "Maxwell",
+   "speed of light",
+   "postulate"
+  ],
+  "old_topics": [
+   "A.1"
+  ],
+  "check": [],
+  "model": "claude-code manual",
+  "updated": "",
+  "option": "A"
  },
  "p3-161": {
   "status": "done",
@@ -11061,6 +11360,46 @@
   "updated": "",
   "option": "B"
  },
+ "p3-277": {
+  "status": "done",
+  "subpoints": [
+   "3.3.4",
+   "3.3.6"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Plane wavefronts in air hit the curved side of a transparent semicircular block of refractive index 2.0. Part of wavefront XY outside the block is shown; draw the wavefront inside the block.",
+  "skills": [
+   "graphs"
+  ],
+  "marks": 2,
+  "era": "guide2016",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "refraction_of_wavefronts",
+   "refractive_index",
+   "wavelength_change_on_refraction",
+   "huygens_construction"
+  ],
+  "keywords": [
+   "wavefront",
+   "refraction",
+   "semicircular block",
+   "refractive index"
+  ],
+  "old_topics": [
+   "4.4",
+   "C.1"
+  ],
+  "check": [],
+  "model": "claude-code manual",
+  "updated": "",
+  "option": "C"
+ },
  "p3-278": {
   "status": "done",
   "subpoints": [],
@@ -12597,6 +12936,46 @@
   "check": [],
   "model": "claude-sonnet-5-5",
   "updated": ""
+ },
+ "p3-315": {
+  "status": "done",
+  "subpoints": [
+   "3.3.4",
+   "3.3.6"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Plane wavefronts in air hit the curved side of a transparent semicircular block of refractive index 2.0. Part of wavefront XY outside the block is shown; draw the wavefront inside the block.",
+  "skills": [
+   "graphs"
+  ],
+  "marks": 2,
+  "era": "guide2016",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "refraction_of_wavefronts",
+   "refractive_index",
+   "wavelength_change_on_refraction",
+   "huygens_construction"
+  ],
+  "keywords": [
+   "wavefront",
+   "refraction",
+   "semicircular block",
+   "refractive index"
+  ],
+  "old_topics": [
+   "4.4",
+   "C.1"
+  ],
+  "check": [],
+  "model": "claude-code manual",
+  "updated": "",
+  "option": "C"
  },
  "p3-316": {
   "status": "done",
@@ -14957,6 +15336,45 @@
   "model": "claude-sonnet-5-5",
   "updated": ""
  },
+ "p3-372": {
+  "status": "done",
+  "subpoints": [
+   "1.4.12",
+   "1.3.7"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "A solid sphere of radius r and mass m (I = 2/5 m r^2) rolls without slipping down a slope of vertical height h. Show that its linear speed leaving the slope is sqrt(10 g h / 7).",
+  "skills": [
+   "calculations"
+  ],
+  "marks": 3,
+  "era": "guide2016",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "rolling_without_slipping",
+   "rotational_kinetic_energy",
+   "moment_of_inertia",
+   "energy_conservation"
+  ],
+  "keywords": [
+   "solid sphere",
+   "rolling",
+   "moment of inertia",
+   "slope"
+  ],
+  "old_topics": [
+   "B.1"
+  ],
+  "check": [],
+  "model": "claude-code manual",
+  "updated": "",
+  "option": "B"
+ },
  "p3-373": {
   "status": "done",
   "subpoints": [
@@ -15161,6 +15579,40 @@
   ],
   "check": [],
   "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "C"
+ },
+ "p3-378": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "A single pulse of light enters an optic fibre that contains small impurities scattering the light. Explain the effect of the impurities on the pulse.",
+  "skills": [],
+  "marks": 3,
+  "era": "guide2016",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "optic_fibre_attenuation",
+   "scattering",
+   "signal_pulse_broadening",
+   "signal_degradation"
+  ],
+  "keywords": [
+   "optic fibre",
+   "impurities",
+   "scattering",
+   "pulse"
+  ],
+  "old_topics": [
+   "C.3"
+  ],
+  "check": [],
+  "model": "claude-code manual",
   "updated": "",
   "option": "C"
  },
@@ -15760,6 +16212,45 @@
   ],
   "check": [],
   "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "B"
+ },
+ "p3-394": {
+  "status": "done",
+  "subpoints": [
+   "1.4.12",
+   "1.3.7"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "A solid sphere of radius r and mass m (I = 2/5 m r^2) rolls without slipping down a slope of vertical height h. Show that its linear speed leaving the slope is sqrt(10 g h / 7).",
+  "skills": [
+   "calculations"
+  ],
+  "marks": 3,
+  "era": "guide2016",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "rolling_without_slipping",
+   "rotational_kinetic_energy",
+   "moment_of_inertia",
+   "energy_conservation"
+  ],
+  "keywords": [
+   "solid sphere",
+   "rolling",
+   "moment of inertia",
+   "slope"
+  ],
+  "old_topics": [
+   "B.1"
+  ],
+  "check": [],
+  "model": "claude-code manual",
   "updated": "",
   "option": "B"
  },
@@ -16689,6 +17180,37 @@
   "model": "claude-sonnet-5-5",
   "updated": "",
   "option": "C"
+ },
+ "p3-418": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 1,
+  "text": "Distinguish between open stellar clusters and globular stellar clusters.",
+  "skills": [],
+  "marks": 1,
+  "era": "guide2016",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "open_clusters",
+   "globular_clusters",
+   "stellar_clusters"
+  ],
+  "keywords": [
+   "open cluster",
+   "globular cluster"
+  ],
+  "old_topics": [
+   "D.2"
+  ],
+  "check": [],
+  "model": "claude-code manual",
+  "updated": "",
+  "option": "D"
  },
  "p3-419": {
   "status": "done",
@@ -18058,6 +18580,37 @@
   "updated": "",
   "option": "C"
  },
+ "p3-452": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 1,
+  "text": "Distinguish between open stellar clusters and globular stellar clusters.",
+  "skills": [],
+  "marks": 1,
+  "era": "guide2016",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "open_clusters",
+   "globular_clusters",
+   "stellar_clusters"
+  ],
+  "keywords": [
+   "open cluster",
+   "globular cluster"
+  ],
+  "old_topics": [
+   "D.2"
+  ],
+  "check": [],
+  "model": "claude-code manual",
+  "updated": "",
+  "option": "D"
+ },
  "p3-453": {
   "status": "done",
   "subpoints": [
@@ -18852,6 +19405,43 @@
   "model": "claude-sonnet-5-5",
   "updated": ""
  },
+ "p3-472": {
+  "status": "done",
+  "subpoints": [
+   "1.5.12",
+   "1.5.1"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Two clocks A and B, a distance d apart in the same inertial frame, have been synchronized. Suggest a way by which they were synchronized.",
+  "skills": [],
+  "marks": 3,
+  "era": "guide2016",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "clock_synchronization",
+   "simultaneity",
+   "light_signal_timing",
+   "inertial_frame"
+  ],
+  "keywords": [
+   "clocks",
+   "synchronized",
+   "light signal",
+   "inertial frame"
+  ],
+  "old_topics": [
+   "A.1"
+  ],
+  "check": [],
+  "model": "claude-code manual",
+  "updated": "",
+  "option": "A"
+ },
  "p3-473": {
   "status": "done",
   "subpoints": [
@@ -19628,6 +20218,43 @@
   "check": [],
   "model": "claude-sonnet-5-5",
   "updated": ""
+ },
+ "p3-492": {
+  "status": "done",
+  "subpoints": [
+   "1.5.12",
+   "1.5.1"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Two clocks A and B, a distance d apart in the same inertial frame, have been synchronized. Suggest a way by which they were synchronized.",
+  "skills": [],
+  "marks": 3,
+  "era": "guide2016",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "clock_synchronization",
+   "simultaneity",
+   "light_signal_timing",
+   "inertial_frame"
+  ],
+  "keywords": [
+   "clocks",
+   "synchronized",
+   "light signal",
+   "inertial frame"
+  ],
+  "old_topics": [
+   "A.1"
+  ],
+  "check": [],
+  "model": "claude-code manual",
+  "updated": "",
+  "option": "A"
  },
  "p3-493": {
   "status": "done",
@@ -21872,6 +22499,42 @@
   ],
   "check": [],
   "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "D"
+ },
+ "p3-574": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 1,
+  "text": "Show that light from a quasar with redshift z = 7.5 was emitted when the universe was about 12% of its current size. This uses the relation between redshift and the scale factor of the universe.",
+  "skills": [
+   "calculations"
+  ],
+  "marks": 2,
+  "era": "guide2016",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "cosmological_redshift",
+   "scale_factor_of_universe",
+   "quasars"
+  ],
+  "keywords": [
+   "quasar",
+   "redshift",
+   "scale factor",
+   "expanding universe",
+   "cosmology"
+  ],
+  "old_topics": [
+   "D.4"
+  ],
+  "check": [],
+  "model": "claude-code manual",
   "updated": "",
   "option": "D"
  },

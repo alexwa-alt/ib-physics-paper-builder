@@ -33,8 +33,10 @@ repeats are few by pixel match (about 50 groups); merge the rest with the text-b
 - Papers before 2016 use another layout (questions numbered A1, B2 per option). Workflow 1 skips them (from_year = 2016).
 
 ## Raw tagging leftovers (December 2026)
-- 19 questions have no raw tags because the AI's answers failed the checks twice: 18 in Paper 3 (no parts, or an empty part
-  label; probably unusual layouts) and 1 in old Paper 1 (no question type). Their answers are kept in
-  `tagging/raw/*.rejected.jsonl`. They appear untagged on the site until fixed (rerun workflow 2e, or tag by hand).
-- The syllabus-status rating (`currency`) is derived by `scripts/derive_tags.py` but the site does not use it yet.
+- 19 questions failed the AI checks twice (18 in Paper 3 with no parts or an empty part label, 1 in old Paper 1). In
+  December 2026 the 18 Paper 3 questions were tagged by hand (record `variant: manual`, model "claude-code manual"): I read
+  each question image and checked the codes against the syllabus file. The 19th, `p1-627` (May 2019 HL Paper 1 TZ2 Q27),
+  cannot be tagged: its image holds only the four answer options (the stem was cropped away during extraction). It is
+  marked unreadable and stays untagged. Fix the crop in Drive or the extraction, then delete its line in
+  `tagging/raw/physics-p1.jsonl` and tag it again.
 - Concept names are open vocabulary (about 3,300 distinct). `scripts/concepts.py --ai` merges near-duplicates for a few cents.
