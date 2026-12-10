@@ -1,0 +1,73 @@
+{
+ "subjects": [
+  {
+   "key": "physics",
+   "name": "IB Physics",
+   "code": "ibphys",
+   "syllabus": "data/syllabus.json",
+   "banks": [
+    {
+     "key": "physics-p1a",
+     "label": "Paper 1A",
+     "kind": "mcq",
+     "long": "Multiple choice",
+     "focus": null,
+     "minutes_per_mark": null,
+     "data": "data/p1a",
+     "available": true,
+     "ai": true
+    },
+    {
+     "key": "physics-p1b",
+     "label": "Paper 1B",
+     "kind": "structured",
+     "long": "Data-based questions",
+     "focus": "practical",
+     "minutes_per_mark": 1.5,
+     "data": "data/p1b",
+     "available": true,
+     "ai": false
+    },
+    {
+     "key": "physics-p2",
+     "label": "Paper 2",
+     "kind": "structured",
+     "long": "Structured questions",
+     "focus": "theory",
+     "minutes_per_mark": 1.5,
+     "data": "data/p2",
+     "available": true,
+     "ai": false
+    },
+    {
+     "key": "physics-p3",
+     "label": "Paper 3",
+     "kind": "structured",
+     "long": "Experimental and option questions (2016-2024 syllabus only)",
+     "focus": "practical",
+     "minutes_per_mark": 1.7,
+     "data": "data/p3",
+     "available": true,
+     "ai": false
+    }
+   ]
+  }
+ ],
+ "skills": {
+  "readings": "Readings and measurement",
+  "tables": "Tables",
+  "graphs": "Graphs",
+  "calculations": "Calculations",
+  "uncertainties": "Uncertainties and error analysis",
+  "conclusions": "Conclusions",
+  "planning": "Experimental design",
+  "precautions": "Sources of error and improvements"
+ },
+ "theory_types": {
+  "recall": "Knowledge and recall",
+  "explanation": "Describe and explain",
+  "calculation": "Calculations",
+  "data": "Data, graphs and diagrams",
+  "application": "Unfamiliar contexts"
+ }
+}
