@@ -4,7 +4,7 @@ Read each tag next to its question (images are in `site/`). Things to judge: are
 size, are the links to the current guide sensible, would the currency rating (see `derive_tags.py`) be
 right, and are the part marks correct?
 
-## physics-p1a (2 questions)
+## physics-p1a (5 questions)
 
 ### q327 - 2025 nov hl
 Image: `site/images/p1a/327.png` | difficulty 2 | **current** (1.0): covered by the current guide
@@ -20,6 +20,29 @@ Image: `site/images/p1a/392.png` | difficulty 1 | **current** (1.0): covered by 
 - Concepts: kepler_third_law, kepler_laws, orbital_period, elliptical_orbits, equal_areas_law
 - Context: planetary orbits | maths: - | formulas: T^2 ∝ a^3
 - guide2025: D.1.1 (full, 0.95)
+
+### q132 - 2025 may hl
+Image: `site/images/p1a/132.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: A transverse wave of period 20 ms has a displacement-distance graph with amplitude 4.0 cm. The question asks for the average speed of a particle over one cycle and the direction of particle motion relative to the wave travel.
+- Concepts: transverse_wave, particle_oscillation_average_speed, amplitude, wave_period, particle_vs_wave_direction
+- Context: - | maths: arithmetic, graph_gradient_or_area | formulas: average speed = total distance / time; distance per cycle = 4 × amplitude
+- guide2025: C.2.1 (full, 0.8), C.2.2 (partial, 0.5), A.1.5 (partial, 0.4)
+- Notes: Answer B: distance per cycle = 16 cm over 0.020 s = 8 m/s. Perpendicular motion for a transverse wave.
+
+### q197 - 2025 may sl
+Image: `site/images/p1a/197.png` | difficulty 1 | **current** (1.0): covered by the current guide
+- Summary: An object starts from rest with acceleration increasing linearly with time (a = t, from the graph). The question asks for its speed at t = 8.0 s.
+- Concepts: non_uniform_acceleration, area_under_acceleration_time_graph, velocity_from_acceleration_graph
+- Context: - | maths: graph_gradient_or_area, arithmetic | formulas: Δv = area under a-t graph
+- guide2025: A.1.7 (full, 0.8), A.1.2 (partial, 0.6)
+
+### q262 - 2025 may sl
+Image: `site/images/p1a/262.png` | difficulty 1 | **current** (1.0): covered by the current guide
+- Summary: Given T^n ∝ R^m for planetary orbits, the question asks for a possible pair of n and m. This is Kepler's third law, T² ∝ R³.
+- Concepts: keplers_third_law, orbital_period_radius_relationship, proportionality_powers
+- Context: planetary orbit around the Sun | maths: algebra | formulas: T² ∝ R³; T² = 4π²R³/(GM)
+- guide2025: D.1.1 (full, 0.9)
+- Notes: Answer B (1.0, 1.5) gives T ∝ R^1.5, equivalent to T² ∝ R³.
 
 ## physics-p1 (8 questions)
 
@@ -91,7 +114,49 @@ Image: `site/images/p1/1613.png` | difficulty 2 | **current** (1.0): covered by 
 - guide2016: 11.2 (full, 0.85), 11.1 (partial, 0.5)
 - Notes: Correct answer C: current of one sign while entering, zero while fully inside, opposite sign while leaving.
 
-## physics-p2 (6 questions)
+## physics-p1b (3 questions)
+
+### p1b-14 - 2025 may hl
+Image: `site/images/p1b/14_1.png` | difficulty 2 | **partly** (0.43): parts (c)(ii) are not in the current guide
+- Summary: In a double-slit experiment with variable slit separation d, the question asks how to reduce the absolute uncertainty in the fringe separation s (measure across many fringes and divide), how the fractional uncertainty in s changes with smaller d, which variable to plot against s for a straight line (1/d), and how to quote λ = 611.089 nm with ±5% uncertainty to appropriate significant figures.
+- Concepts: double_slit_interference, fringe_separation, absolute_uncertainty, fractional_uncertainty, linearising_graph, significant_figures, measurement_technique
+- Context: Young's double-slit experiment with students measuring fringe spacing | maths: arithmetic, graph_gradient_or_area, uncertainty_propagation | formulas: s = λD/d
+- guide2025: C.3.11 (full, 0.8), A.1.1 (none, 0.2)
+  - part (a) [2] describe: absolute_uncertainty, measurement_technique -> C.3.11/partial
+  - part (b) [2] discuss: fractional_uncertainty, fringe_separation -> C.3.11/partial
+  - part (c)(i) [1] state: linearising_graph -> C.3.11/full
+  - part (c)(ii) [2] deduce: significant_figures, absolute_uncertainty -> C.3.11/none
+- Notes: Mainly the inquiry and uncertainty tools (Tool 3, Inquiry 2) rather than a content objective.
+
+### p1b-22 - 2025 nov hl
+Image: `site/images/p1b/22_1.png` | difficulty 2 | **legacy** (0.33): not covered by the current guide
+- Summary: A sphere's diameter is measured with a digital caliper that has a zero error of -0.3 mm and a reading of 20.6 mm. The question asks for the corrected diameter, its percentage uncertainty, a way to improve the procedure, and the percentage and absolute uncertainty in density ρ = 6M/(πD³) given M = 54.0 ± 0.2 g.
+- Concepts: zero_error, percentage_uncertainty, uncertainty_propagation_powers, density_measurement, digital_caliper, absolute_uncertainty, measurement_technique
+- Context: Measuring the density of a metal sphere with a caliper and balance | maths: arithmetic, uncertainty_propagation | formulas: ρ = 6M/(πD³); %Δρ = %ΔM + 3×%ΔD
+- guide2025: B.1.2 (partial, 0.5)
+  - part (a)(i) [1] calculate: zero_error -> no current link
+  - part (a)(ii) [1] calculate: percentage_uncertainty -> no current link
+  - part (b) [1] state: measurement_technique, zero_error -> no current link
+  - part (c)(i) [2] calculate: uncertainty_propagation_powers -> B.1.2/partial
+  - part (c)(ii) [1] state: absolute_uncertainty -> no current link
+- Notes: Tests the uncertainty-handling tools (Tool 3) rather than a content topic.
+
+### p1b-30 - 2025 nov sl
+Image: `site/images/p1b/30_1.png` | difficulty 2 | **partly** (0.67): parts (d) are not in the current guide
+- Summary: Students find a liquid's density from the apparent mass loss of an immersed sphere (buoyancy), then find its viscosity from the terminal velocity of the sphere dropped in the liquid. The question asks about precision, buoyancy force and density, a line of best fit on a position-time graph, how to verify terminal velocity, a viscosity calculation with uncertainty in an appropriate number of significant figures and units, and a conclusion against a literature value.
+- Concepts: buoyancy, upthrust, terminal_velocity, viscous_drag, stokes_law, precision_of_instrument, line_of_best_fit, position_time_graph, uncertainty_propagation, significant_figures
+- Context: Sphere falling through a liquid to find density and viscosity | maths: arithmetic, graph_gradient_or_area, uncertainty_propagation | formulas: F_b = ρVg; η = (m_air g − ρVg)/(6πr v_t); %uncertainty
+- guide2025: A.2.5 (full, 0.8), A.1.9 (partial, 0.6), A.1.5 (partial, 0.4)
+  - part (a) [1] state: precision_of_instrument -> no current link
+  - part (b) [1] show: buoyancy -> A.2.5/full
+  - part (c) [2] calculate: density_measurement, buoyancy -> A.2.5/full
+  - part (d) [2] draw: line_of_best_fit, position_time_graph -> A.1.7/partial
+  - part (e) [1] outline: terminal_velocity -> A.1.9/full
+  - part (f) [4] calculate: stokes_law, uncertainty_propagation, significant_figures -> A.2.5/partial
+  - part (g) [1] suggest: accuracy_vs_uncertainty -> no current link
+- Notes: Includes practical and uncertainty skills (Tool 3 and Inquiry 3). Stokes' law is given in the question.
+
+## physics-p2 (7 questions)
 
 ### p2-5 - 2016 may hl
 Image: `site/images/p2/5_1.png` | difficulty 2 | **current** (1.0): covered by the current guide
@@ -169,7 +234,26 @@ Image: `site/images/p2/434_1.png` | difficulty 2 | **current** (1.0): covered by
   - part (b)(ii) [2] outline: nuclear_model_of_atom -> E.1.1/full
 - Notes: The nuclear-physics content is common to older and current syllabi. The momentum and energy-sharing step ties to the explosions content in mechanics.
 
-## physics-p3 (1 questions)
+### p2-225 - 2021 nov hl
+Image: `site/images/p2/225_1.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: Covers nuclear binding energy: define it, sketch the binding energy per nucleon curve, and mark the most stable region. It then covers beta-minus decay of neutron-rich nuclei, the energy released and KE ratio in Pu-238 alpha decay, the power and decayed power of a Pu-238 spacecraft source, and the effect of moving away from the Sun on photoelectric emission.
+- Concepts: binding_energy, binding_energy_per_nucleon_curve, nuclear_stability, beta_minus_decay, alpha_decay_energy_release, momentum_conservation_in_decay, kinetic_energy_ratio_decay_products, radioactive_decay_law, activity, decay_constant
+- Context: spacecraft powered by plutonium-238 with solar photoelectric emission | maths: arithmetic, algebra, logs_exponentials, graph_gradient_or_area, estimation | formulas: E = Δm c²; BE = sum of (BE/A × A); p²/2m = KE; A = λN; N = mN_A/M; A = A0 e^(-λt); P = A × E; Emax = hf − Φ
+- guide2025: E.3.2 (full, 0.8), E.3.3 (full, 0.8), E.3.21 (full, 0.7), E.3.19 (full, 0.6), E.3.15 (partial, 0.6), E.2.3 (partial, 0.6), A.2.12 (partial, 0.5), C.5.3 (partial, 0.4)
+- guide2016: 7.6 (full, 0.5), 12.2 (full, 0.7), 12.1 (full, 0.7), 7.1 (full, 0.6), 2.4 (partial, 0.4)
+  - part a(i) [1] state: binding_energy -> E.3.2/full
+  - part a(ii) [2] draw: binding_energy_per_nucleon_curve -> E.3.3/full
+  - part a(iii) [1] identify: nuclear_stability -> E.3.3/full
+  - part a(iv) [1] suggest: beta_minus_decay, nuclear_stability -> E.3.15/full
+  - part b(i) [3] show: alpha_decay_energy_release, binding_energy -> E.3.2/full
+  - part b(ii) [2] calculate: momentum_conservation_in_decay, kinetic_energy_ratio_decay_products -> A.2.12/full, A.3.8/partial
+  - part c(i) [3] estimate: activity, decay_constant, radioactive_power_source -> E.3.21/full
+  - part c(ii) [2] estimate: radioactive_decay_law -> E.3.19/full
+  - part d(i) [2] explain: photoelectric_effect, doppler_effect_light -> E.2.3/full
+  - part d(ii) [2] explain: photoelectric_effect, photon_intensity -> E.2.1/full
+- Notes: The mass-energy and decay content maps across both syllabi. The Doppler point is only in the mark scheme notes.
+
+## physics-p3 (7 questions)
 
 ### p3-593 - 2024 may sl
 Image: `site/images/p3/593_1.png` | difficulty 2 | **current** (1.0): covered by the current guide
@@ -184,3 +268,77 @@ Image: `site/images/p3/593_1.png` | difficulty 2 | **current** (1.0): covered by
   - part (c) [2] identify: lines_of_simultaneity, event_ordering_in_moving_frame -> A.5.12/full
   - part (d) [2] explain: light_signals_45_degrees, spacetime_diagram -> A.5.13/full
 - Notes: Option A SL paper 3 from 2024, under the 2016 guide. In the 2025 guide spacetime diagrams are HL-only content.
+
+### p3-49 - 2016 nov hl
+Image: `site/images/p3/49_1.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: A vertically driven mass-spring system, damped by a liquid, is forced at resonance. Explain the amplitude changes before t_A and between t_A and t_B in terms of energy, then sketch the displacement-time curve after the driver is switched off if the system is critically damped.
+- Concepts: forced_oscillation_resonance, damping_energy_loss, critical_damping, steady_state_amplitude, energy_input_vs_dissipation
+- Context: mass-spring system in liquid driven by a vibrator | maths: graph_gradient_or_area | formulas: -
+- guide2025: C.4.4 (full, 0.8), C.4.5 (partial, 0.7), C.4.6 (full, 0.8)
+- guide2016: B.4 (full, 0.9), 4.4 (partial, 0.3)
+  - part (a)(i) [1] explain: energy_input_vs_dissipation -> C.4.4/full
+  - part (a)(ii) [1] explain: steady_state_amplitude, damping_energy_loss -> C.4.5/full
+  - part (b) [2] draw: critical_damping -> C.4.6/full
+- Notes: Option B Engineering physics (2016 guide) - damped oscillations are now in the core Theme C.
+
+### p3-153 - 2017 nov hl
+Image: `site/images/p3/153_1.png` | difficulty 1 | **partly** (0.88): parts (b)(i) are not in the current guide
+- Summary: Identify the mechanism by which stars produce light and outline why Jupiter and Vega appear similarly bright. Outline what a constellation is and how stellar parallax is measured, and show that a parallax angle of 0.13 arcsec gives about 25 ly.
+- Concepts: nuclear_fusion_in_stars, apparent_brightness, luminosity, constellation, stellar_parallax, parsec_light_year_conversion
+- Context: naked-eye observation of Jupiter and Vega | maths: arithmetic | formulas: d(pc) = 1/p(arcsec); b = L/(4πd²); 1 pc = 3.26 ly
+- guide2025: E.5.6 (full, 0.8), B.1.16 (partial, 0.7), E.5.2 (partial, 0.7)
+- guide2016: D.1 (full, 0.85), D.2 (partial, 0.4)
+  - part (a)(i) [1] identify: nuclear_fusion_in_stars -> E.5.2/full
+  - part (a)(ii) [2] outline: apparent_brightness, luminosity -> B.1.16/full
+  - part (b)(i) [1] outline: constellation -> E.5.6/none
+  - part (b)(ii) [2] outline: stellar_parallax -> E.5.6/full
+  - part (b)(iii) [2] show: stellar_parallax, parsec_light_year_conversion -> E.5.6/full
+- Notes: Constellation definition is in the 2016 D.1 content.
+
+### p3-218 - 2018 may sl
+Image: `site/images/p3/218_1.png` | difficulty 2 | **partly** (0.75): parts (b)(iii) are not in the current guide
+- Summary: Using the observed spectrum of star X and the hydrogen emission spectrum, suggest it is a main sequence star and show its temperature is about 10000 K using Wien's law. Then use the main-sequence HR diagram to find its luminosity, radius and mass (mass-luminosity relation), and outline why a white dwarf has a stable radius.
+- Concepts: absorption_spectra_composition, wien_displacement_law, hr_diagram_main_sequence, stefan_boltzmann_law, mass_luminosity_relation, white_dwarf_electron_degeneracy_pressure, stellar_radius_from_luminosity
+- Context: stellar spectrum and star classification | maths: arithmetic, algebra, logs_exponentials, graph_gradient_or_area, estimation | formulas: λmax T = 2.9×10⁻³ m K; L = σAT⁴; L ∝ M^3.5
+- guide2025: B.1.17 (full, 0.8), B.1.14 (full, 0.7), E.5.5 (full, 0.8), E.5.7 (partial, 0.6), E.5.1 (partial, 0.5), E.1.6 (partial, 0.6)
+- guide2016: D.1 (full, 0.7), D.2 (full, 0.8), D.3 (full, 0.7), D.4 (full, 0.7)
+  - part (a)(i) [2] suggest: absorption_spectra_composition, hr_diagram_main_sequence -> E.1.6/full
+  - part (a)(ii) [2] show: wien_displacement_law -> B.1.17/full
+  - part (b)(i) [1] other: hr_diagram_main_sequence -> E.5.5/full
+  - part (b)(ii) [3] determine: stefan_boltzmann_law, stellar_radius_from_luminosity -> E.5.7/full, B.1.14/full
+  - part (b)(iii) [2] estimate: mass_luminosity_relation -> E.5.4/partial
+  - part (c) [2] outline: white_dwarf_electron_degeneracy_pressure -> E.5.1/partial
+- Notes: Mass-luminosity relation is in the 2016 guide (Option D); not in the 2025 guide objectives listed. SL Option D question.
+
+### p3-306 - 2019 may hl
+Image: `site/images/p3/306_1.png` | difficulty 2 | **legacy** (0.0): not covered by the current guide
+- Summary: (a) Explain how a type Ia supernova forms (white dwarf accreting mass up to the Chandrasekhar limit) so that it can serve as a standard candle. (b) Describe the r process in type II supernova nucleosynthesis.
+- Concepts: type_ia_supernova, standard_candle, chandrasekhar_limit, white_dwarf_accretion, r_process_neutron_capture, supernova_nucleosynthesis, stellar_evolution
+- Context: supernovae and stellar nucleosynthesis | maths: - | formulas: -
+- guide2025: E.5.4 (partial, 0.4)
+- guide2016: D.3 (full, 0.9)
+  - part (a) [3] explain: type_ia_supernova, chandrasekhar_limit, standard_candle -> E.5.4/partial
+  - part (b) [2] describe: r_process_neutron_capture, supernova_nucleosynthesis -> E.5.4/none
+- Notes: Mostly outside the 2025 guide; the r process is not listed there.
+
+### p3-393 - 2020 nov sl
+Image: `site/images/p3/393_1.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: A person on a freely rotating turntable holds a spinning bicycle wheel and flips it over. (a) Explain the direction in which the person-turntable system starts to rotate. (b) Explain the changes to the rotational kinetic energy of the system.
+- Concepts: conservation_of_angular_momentum, angular_momentum_vector, rotational_kinetic_energy, work_done_by_person, turntable_gyroscope_demonstration
+- Context: person on a turntable holding a spinning bicycle wheel | maths: - | formulas: L = Iω; Ek = Iω²/2
+- guide2025: A.4.10 (full, 0.85), A.4.12 (partial, 0.7)
+- guide2016: B.1 (full, 0.9)
+  - part (a) [3] explain: conservation_of_angular_momentum, angular_momentum_vector -> A.4.10/full
+  - part (b) [2] explain: rotational_kinetic_energy, work_done_by_person -> A.4.12/full
+- Notes: Set as an SL Option B question in 2016 guide.
+
+### p3-480 - 2023 nov hl
+Image: `site/images/p3/480_1.png` | difficulty 2 | **legacy** (0.0): not covered by the current guide
+- Summary: (a) Construct a ray diagram for an object in front of a concave mirror inside the focal length region [object beyond F, drawn to the left] to show the image. (b) Outline the effect on the magnification when the mirror is moved a large distance away.
+- Concepts: concave_mirror_ray_diagram, real_image_formation, magnification, mirror_equation, object_at_large_distance
+- Context: spherical converging mirror | maths: algebra | formulas: 1/f = 1/u + 1/v; m = -v/u
+- guide2025: C.3.2 (partial, 0.3)
+- guide2016: C.1 (full, 0.85)
+  - part (a) [2] construct: concave_mirror_ray_diagram, real_image_formation -> C.3.2/none
+  - part (b) [2] outline: magnification, object_at_large_distance -> C.3.2/none
+- Notes: Curved mirror imaging is not in the 2025 guide.
