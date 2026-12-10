@@ -202,7 +202,7 @@ def test_section_and_option_headings_are_cut_off_and_options_recorded():
     _, y0, y1 = regions[2][0]
     assert y1 < 200
     _, y0, y1 = regions[3][0]
-    assert y0 > 270
+    assert y0 > 256            # below the "Option A" heading (its text ends near y=253)
 
 
 def test_stated_total_without_brackets_and_wrong_level_file():
