@@ -211,3 +211,23 @@ def test_file_under_sections_from_first_objective():
     assert qs["c"]["section"] is None and qs["d"]["section"] is None
     tags["a"]["subpoints"] = ["2.3.1"]                      # tags changed: a tag-derived section follows
     assert d.file_under_sections(data, tags) == 1 and qs["a"]["section"] == "2.3"
+
+
+def test_file_under_sections_old_options():
+    mapping = {"old_topics": {"C": "Option C: Imaging"}, "old_option_topics": {"C.3": "Fibre optics", "C.4": "Medical imaging (HL)"}}
+    def fresh():
+        return {"chapters": [{"num": 1, "title": "Theme A"}, {"num": 2, "title": "Theme B"}],
+                "sections": [{"code": "1.1", "title": "A.1", "chapter": 1}],
+                "questions": [{"id": "a", "section": None}, {"id": "b", "section": None}, {"id": "c", "section": None}]}
+    data = fresh()
+    tags = {"a": {"subpoints": ["1.1.2"], "old_topics": ["C.3"]},      # current objective wins
+            "b": {"subpoints": [], "old_topics": ["9.4", "C.3"]},      # old option topic
+            "c": {"subpoints": [], "old_topics": ["C.6"]}}             # no such option topic: stays unfiled
+    d.file_under_sections(data, tags, mapping)
+    qs = {q["id"]: q for q in data["questions"]}
+    assert qs["a"]["section"] == "1.1" and qs["b"]["section"] == "5.3" and qs["c"]["section"] is None
+    assert qs["b"]["chapter"] == 5
+    assert [c["num"] for c in data["chapters"]] == [1, 2, 5] and data["chapters"][-1]["title"] == "Old syllabus, Option C: Imaging"
+    assert data["sections"][-1] == {"code": "5.3", "title": "C.3 Fibre optics", "chapter": 5, "legacy": True}
+    d.file_under_sections(data, {"b": {"subpoints": []}}, mapping)    # tags change: unused old sections go away
+    assert [c["num"] for c in data["chapters"]] == [1, 2] and len(data["sections"]) == 1

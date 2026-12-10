@@ -16,6 +16,7 @@ types / skills, marks, model, updated) and adds:
   concepts, keywords, old_topics, check   (check = cross-check flags, see below)
 """
 import argparse
+import json
 import sys
 from pathlib import Path
 
@@ -203,22 +204,48 @@ def derive_one(q, raw, check, mapping, now=""):
     return out
 
 
-def file_under_sections(data, tags):
-    """Give each section-less question the section of its first learning objective (1.1.5 -> 1.1).
+def legacy_sections(mapping, data):
+    """The old option sub-topics as site sections: ({"A.1": "6.1", ...}, chapters, sections).
 
-    Papers on the current syllabus carry no topic headings, so extract.py finds no section and the site's Topic filter
-    would be empty. A section filled in here is marked "section_from": "tags" so a later run, after the tags change,
-    may update it; a section from anywhere else (page headings, place.py) is never touched.
-    Returns how many questions changed."""
+    Option A-D become topics numbered after the bank's current ones (6 = A ... 9 = D if there are five themes);
+    "A.3" becomes section "6.3". Only the lookup is built here; file_under_sections adds the ones in use."""
+    titles = mapping.get("old_option_topics") or {}
+    top = max((c["num"] for c in data.get("chapters", []) if not c.get("legacy")), default=0)
+    codes, chapters, sections = {}, {}, {}
+    for old, title in titles.items():
+        letter, n = old.split(".")
+        ch = top + ord(letter) - 64
+        codes[old] = f"{ch}.{n}"
+        chapters[ch] = {"num": ch, "title": f"Old syllabus, {mapping['old_topics'][letter]}", "legacy": True}
+        sections[f"{ch}.{n}"] = {"code": f"{ch}.{n}", "title": f"{old} {title}", "chapter": ch, "legacy": True}
+    return codes, chapters, sections
+
+
+def file_under_sections(data, tags, mapping=None):
+    """Give each section-less question a topic section, so the site's Topic filter has something to list.
+
+    1. The section of its first current-guide learning objective (1.1.5 -> 1.1). Papers on the current syllabus carry
+       no topic headings, so extract.py finds no section.
+    2. Failing that, its 2016-guide option sub-topic (old_option_topics in eras.yaml, e.g. Option C.3 Fibre optics),
+       filed under extra "Old syllabus" topics that are added to the bank's section list when used.
+    A section filled in here is marked "section_from": "tags" so a later run, after the tags change, may update it; a
+    section from anywhere else (page headings, place.py) is never touched. Returns how many questions changed."""
+    data["sections"] = [s for s in data.get("sections", []) if not s.get("legacy")]   # rebuilt below
+    data["chapters"] = [c for c in data.get("chapters", []) if not c.get("legacy")]
     valid = {s["code"] for s in data.get("sections", [])}
+    codes, leg_ch, leg_sec = legacy_sections(mapping or {}, data)
+    used = set()
     changed = 0
     for q in data.get("questions", []):
         if q.get("section") and q.get("section_from") != "tags":
             continue
-        subs = (tags.get(q["id"]) or {}).get("subpoints") or []
+        rec = tags.get(q["id"]) or {}
+        subs = rec.get("subpoints") or []
         sec = ".".join(subs[0].split(".")[:2]) if subs else None
         if sec not in valid:
-            sec = None
+            sec = next((codes[o] for o in rec.get("old_topics") or [] if o in codes), None)
+            if sec:
+                used.add(sec)
         if sec != q.get("section"):
             changed += 1
         if sec:
@@ -226,6 +253,11 @@ def file_under_sections(data, tags):
         else:
             q["section"] = q["chapter"] = None
             q.pop("section_from", None)
+    for code in sorted(used, key=lambda c: tuple(map(int, c.split(".")))):
+        data["sections"].append(leg_sec[code])
+        if leg_sec[code]["chapter"] not in {c["num"] for c in data["chapters"]}:
+            data["chapters"].append(leg_ch[leg_sec[code]["chapter"]])
+    data["chapters"].sort(key=lambda c: c["num"])
     return changed
 
 
@@ -252,7 +284,9 @@ def derive_bank(cfg, bank, mapping, now=""):
             flagged.append(q["id"])
     if tags:
         save_json(paths["tags"], tags)
-        if file_under_sections(qdata, tags):
+        before = json.dumps(qdata, sort_keys=True)
+        file_under_sections(qdata, tags, mapping)
+        if json.dumps(qdata, sort_keys=True) != before:
             save_json(paths["questions"], qdata, compact=True)
     return len(tags), skipped, flagged
 
