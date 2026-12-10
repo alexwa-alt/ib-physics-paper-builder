@@ -45,6 +45,6 @@ a labelled group; staff can override; the paper builder defaults to current cont
 6. **Pre-2016 papers**: scanned, so more expensive; same schema and one more mapping entry per era.
 
 ## Still to do first
-* The AI step needs the syllabus text in the prompt; Gemini (`GEMINI_API_KEY`) is needed to read the guide PDFs
-  into objectives (`tag.py --syllabus-only`). Claude can then do the tagging.
+* Run workflow **2a "Read the syllabus with Claude"** (about $1, uses `CLAUDE_API_KEY`; no Gemini needed). It writes
+  `site/data/syllabus.json`, which the tagging prompts need.
 * Verify `old_topics` and the 2009/1999 dates in eras.yaml against the guides.

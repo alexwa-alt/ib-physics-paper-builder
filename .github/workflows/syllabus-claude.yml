@@ -1,0 +1,57 @@
+name: 2a. Read the syllabus with Claude (paid, about $1)
+
+# Reads input/syllabus.pdf (the current IB Physics guide) into learning objectives, once, using the CLAUDE_API_KEY secret
+# (no Gemini needed). It writes site/data/syllabus.json, which both taggers (workflow 2 and 2b) and the new raw tagger use.
+# Run it by hand: Actions -> this workflow -> Run workflow. Safe to run again: Themes already read are skipped.
+on:
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Only show the size and estimated cost; send nothing"
+        type: boolean
+        default: false
+      redo:
+        description: "Read every Theme again from scratch"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: data-writes
+  cancel-in-progress: false
+
+jobs:
+  read:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    environment: claude
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt "anthropic>=2.15,<3"
+      - name: Read the syllabus
+        env:
+          CLAUDE_API_KEY: ${{ secrets.CLAUDE_API_KEY }}
+          DRY: ${{ inputs.dry_run }}
+          REDO: ${{ inputs.redo }}
+        shell: bash
+        run: |
+          extra=""
+          [ "$DRY" = true ] && extra="$extra --dry-run"
+          [ "$REDO" = true ] && extra="$extra --redo"
+          python scripts/syllabus_claude.py $extra 2>&1 | tee log.txt
+          { echo "## Syllabus read with Claude"; echo '```'; cat log.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+      - name: Commit results
+        if: ${{ !inputs.dry_run }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/data/syllabus.json
+          if git diff --staged --quiet; then echo "Nothing new"; exit 0; fi
+          git commit -m "Read the syllabus into learning objectives with Claude"
+          bash scripts/push_retry.sh

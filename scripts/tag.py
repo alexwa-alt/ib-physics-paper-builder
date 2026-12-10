@@ -214,6 +214,27 @@ def syllabus_outline(client, cfg, subject, pdf_part, data):
     return data["outline"]["chapters"], data["outline"]["sections"]
 
 
+def add_objectives(data, result, valid_sections):
+    """Check one topic's answer from the AI and add its objectives to `data`. Returns how many were added."""
+    seen = {o["code"] for o in data["objectives"]}
+    added = 0
+    for o in result.get("objectives", []):
+        code = str(o.get("code", "")).strip()
+        section = str(o.get("section", "")).strip()
+        if section not in valid_sections or not code.startswith(section + "."):
+            continue
+        level = "hl" if str(o.get("level", "")).lower().startswith(("h", "ahl", "supp")) else "sl"
+        if code in seen:  # a guide may restart the numbering for its higher level points
+            code += "h"
+        if code in seen:
+            continue
+        seen.add(code)
+        data["objectives"].append({"code": code, "section": section,
+                                   "level": level, "text": str(o.get("text", "")).strip()})
+        added += 1
+    return added
+
+
 def build_syllabus(client, cfg, subject, path):
     """Turn a subject's syllabus PDF into a fixed list of learning objectives
     (once; progress is saved after every topic). Returns None if the PDF is missing."""
@@ -239,23 +260,7 @@ def build_syllabus(client, cfg, subject, path):
             sections="\n".join(f'{s["code"]} {s["title"]}' for s in secs))
         print(f'Reading {subject["subject_name"]} syllabus topic {ch["num"]} {ch["title"]}')
         result, _ = ask(client, models, [pdf_part, prompt])
-        seen = {o["code"] for o in data["objectives"]}
-        valid_sections = {s["code"] for s in secs}
-        added = 0
-        for o in result.get("objectives", []):
-            code = str(o.get("code", "")).strip()
-            section = str(o.get("section", "")).strip()
-            if section not in valid_sections or not code.startswith(section + "."):
-                continue
-            level = "hl" if str(o.get("level", "")).lower().startswith(("h", "ahl", "supp")) else "sl"
-            if code in seen:  # a guide may restart the numbering for its higher level points
-                code += "h"
-            if code in seen:
-                continue
-            seen.add(code)
-            data["objectives"].append({"code": code, "section": section,
-                                       "level": level, "text": str(o.get("text", "")).strip()})
-            added += 1
+        added = add_objectives(data, result, {s["code"] for s in secs})
         if added == 0:
             print(f"  no valid objectives returned for topic {ch['num']} - will retry next run")
             continue
