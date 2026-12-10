@@ -47,6 +47,18 @@ claude_tagging:
   max_image_edge: {mcq: 0, structured: 1200}   # shrink page images to this many pixels first (0 = as scanned).
                             # Claude charges by image area: Paper 4/6 pages at 1200 px cost about 40% less and stay readable.
 
+# Raw tagging (scripts/tag_raw.py, workflow 2d/2e): one verbose, syllabus-independent description of every question.
+# Every setting below is a cost lever; the A/B experiments in tagging/experiments/ compare them on the pilot sample.
+raw_tagging:
+  model: claude-sonnet-5-5
+  effort: medium
+  max_tokens: 16000
+  markscheme_pages: true     # send mark-scheme images for structured questions (about 20% of the image tokens)
+  per_request: {mcq: 8, structured: 3}   # questions per request: the shared instructions are sent once per request
+  cache_ttl: 1h              # the instructions + objectives (about 9,000 tokens) are cached, so they cost ~10% after the first
+  prices: {input: 1.0, output: 5.0, cache_read: 0.05, cache_write: 1.25}   # US$ per million tokens at BATCH price, Sonnet 5.5
+  max_usd: 40
+
 # Reading every Paper 4 / Paper 6 question (and its mark scheme) into full text, so an AI paper builder can spot one
 # question giving away another's answer or two testing the same idea (workflow "2c. Read structured questions into text
 # with Claude", scripts/enrich_claude.py). Message Batches API, half price. One request per question.

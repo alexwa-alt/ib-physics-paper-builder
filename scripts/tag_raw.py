@@ -5,13 +5,19 @@ time, saves the answers to tagging/raw/<bank>.jsonl (kept verbatim), and writes 
 can read the tags next to the questions before the full run is paid for.
 
   CLAUDE_API_KEY=... python scripts/tag_raw.py pilot --count 30
+  python scripts/tag_raw.py pilot --tag haiku-low --model claude-haiku-5-5 --effort low --no-markscheme
+                                                      # an experiment: saved apart in tagging/experiments/haiku-low
+  python scripts/tag_raw.py compare haiku-low         # how closely it agrees with the saved baseline
+  python scripts/tag_raw.py submit --dry-run          # the full run: Message Batches API (half price); then wait, apply
   python scripts/tag_raw.py pilot --dry-run          # which questions, and the estimated cost; sends nothing
   python scripts/tag_raw.py review                   # rebuild the review file from what is saved
 
 The current guide's objectives come from site/data/syllabus.json (workflow 2a).
 """
 import argparse
+import json
 import sys
+import time
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -19,13 +25,23 @@ import raw_tags  # noqa: E402
 from common import ROOT, SITE, bank_paths, get_bank, iter_banks, load_config, load_json, parse_json_text  # noqa: E402
 from derive_tags import load_mapping, era_of, question_year  # noqa: E402
 from tag import now  # noqa: E402
-from tag_claude import image_block, image_tokens, make_client, settings  # noqa: E402
+from tag_claude import gh_output, image_block, image_tokens, make_client, split_by_size  # noqa: E402
 
-PER_REQUEST = 3
+PER_REQUEST = 3      # the pilot's request size (the full run uses raw_tagging.per_request in config.yaml)
 SHARE = {"p1a": 5, "p1": 8, "p1b": 3, "p2": 7, "p3": 7}      # pilot mix, scaled to --count
 GUIDE_TEXT = {"guide2025": "the CURRENT guide (first assessment 2025), Themes A-E",
               "guide2016": "the guide for exams 2016-2024 (topics 1-12 and options A-D)"}
 MAX_EDGE = {"mcq": 0, "structured": 1200}
+
+
+def raw_settings(cfg, **overrides):
+    """config.yaml `raw_tagging:` plus command-line overrides (None means no override)."""
+    rs = {"model": "claude-sonnet-5-5", "effort": "medium", "max_tokens": 16000, "markscheme_pages": True,
+          "per_request": {"mcq": 8, "structured": 3}, "cache_ttl": "1h", "max_usd": 40,
+          "prices": {"input": 1.0, "output": 5.0, "cache_read": 0.05, "cache_write": 1.25}}
+    rs.update(cfg.get("raw_tagging") or {})
+    rs.update({k: v for k, v in overrides.items() if v is not None})
+    return rs
 
 
 def ib_code(code):
@@ -53,21 +69,43 @@ def pick(questions, n):
 
 
 def guides_for(qs, mapping):
-    eras = {era_of(question_year(q), mapping) for q in qs}
-    return {g: GUIDE_TEXT.get(g, g) for g in ["guide2025"] + sorted(e for e in eras if e and e != "guide2025")}
+    """Always every guide, so the instructions are identical in every request and can be cached."""
+    return {g: GUIDE_TEXT.get(g, g) for g in ("guide2025", "guide2016")}
 
 
-def request_content(bank, qs, mapping, syllabus):
-    """The message content (text and image blocks) for one request, and its estimated input tokens."""
-    kind = bank["kind"]
-    guides = guides_for(qs, mapping)
-    head = raw_tags.instructions(guides, era_note="Question ids and the year each was set are given before its images.")
+def static_head(mapping, syllabus):
+    """The text that is the same in every request: instructions, current objectives, old topics."""
+    head = raw_tags.instructions(guides_for(None, mapping),
+                                 era_note="Question ids and the year each was set are given before its images.")
     head += "\n\nObjectives of the current guide ([SL] standard level, [HL] additional higher level):\n"
     head += objectives_text(syllabus)
-    if len(guides) > 1:
-        head += "\n\nTopics of the older guide (core 1-8, additional higher level 9-12, options A-D):\n"
-        head += old_topics_text(mapping)
-    content, tokens = [{"type": "text", "text": head}], len(head) // 4
+    head += "\n\nTopics of the older guide (core 1-8, additional higher level 9-12, options A-D):\n"
+    head += old_topics_text(mapping)
+    return head
+
+
+def image_part(path, edge, dry):
+    """(content blocks, tokens). In a dry run the image is only measured, not read and encoded."""
+    if not dry:
+        block, size = image_block(path, edge)
+        return [block], image_tokens(*size)
+    from PIL import Image
+    with Image.open(path) as im:
+        w, h = im.size
+    if edge and max(w, h) > edge:
+        scale = edge / max(w, h)
+        w, h = int(w * scale), int(h * scale)
+    return [], image_tokens(w, h)
+
+
+def request_content(bank, qs, mapping, syllabus, rs=None, dry=False):
+    """The message content (text and image blocks) for one request, and its estimated input tokens.
+    The shared head comes first and carries the cache marker; everything after it changes per request."""
+    rs = rs or raw_settings({})
+    kind = bank["kind"]
+    head = static_head(mapping, syllabus)
+    content = [{"type": "text", "text": head, "cache_control": {"type": "ephemeral", "ttl": rs["cache_ttl"]}}]
+    tokens = len(head) // 4
     for q in qs:
         ref = (q.get("refs") or [{}])[0]
         label = (f'Question id "{q["id"]}" - set in {ref.get("year")} {ref.get("session", "")}, '
@@ -81,25 +119,38 @@ def request_content(bank, qs, mapping, syllabus):
         content.append({"type": "text", "text": label})
         pages = q.get("pages") or [{"image": q["image"]}]
         for i, pg in enumerate(pages):
-            block, size = image_block(SITE / pg["image"], MAX_EDGE[kind])
-            content += [{"type": "text", "text": f"Question page {i + 1}:"}, block]
-            tokens += image_tokens(*size)
-        for i, pg in enumerate(q.get("ms") or []):
-            block, size = image_block(SITE / pg["image"], MAX_EDGE[kind])
-            content += [{"type": "text", "text": f"Mark scheme page {i + 1}:"}, block]
-            tokens += image_tokens(*size)
+            blocks, tk = image_part(SITE / pg["image"], MAX_EDGE[kind], dry)
+            content += [{"type": "text", "text": f"Question page {i + 1}:"}] + blocks
+            tokens += tk
+        for i, pg in enumerate(q.get("ms") or [] if rs["markscheme_pages"] else []):
+            blocks, tk = image_part(SITE / pg["image"], MAX_EDGE[kind], dry)
+            content += [{"type": "text", "text": f"Mark scheme page {i + 1}:"}] + blocks
+            tokens += tk
     return content, tokens
 
 
-def ask(client, cs, content):
+def ask(client, rs, content):
     msg = client.messages.create(
-        model=cs["model"], max_tokens=cs["max_tokens"], output_config={"effort": cs["effort"]},
+        model=rs["model"], max_tokens=rs["max_tokens"], output_config={"effort": rs["effort"]},
         messages=[{"role": "user", "content": content}])
     text = "".join(b.text for b in msg.content if getattr(b, "type", "") == "text")
-    return text, msg.usage
+    return text, usage_dict(msg.usage)
 
 
-def save_answer(bank, qs, text, model, fingerprint):
+def usage_dict(u, n=1):
+    return {"in": getattr(u, "input_tokens", 0) or 0, "out": getattr(u, "output_tokens", 0) or 0,
+            "cache_read": getattr(u, "cache_read_input_tokens", 0) or 0,
+            "cache_write": getattr(u, "cache_creation_input_tokens", 0) or 0, "n": n}
+
+
+def cost_usd(u, prices, batch=True):
+    """Dollars for a usage dict. `prices` are batch prices; a normal (non-batch) request costs double."""
+    c = (u["in"] * prices["input"] + u["out"] * prices["output"] + u["cache_read"] * prices["cache_read"]
+         + u["cache_write"] * prices["cache_write"]) / 1e6
+    return c if batch else c * 2
+
+
+def save_answer(bank, qs, text, model, fingerprint, usage=None):
     """Validate and store each question's answer. Returns {id: reason} for the ones rejected."""
     try:
         result = parse_json_text(text)
@@ -118,7 +169,7 @@ def save_answer(bank, qs, text, model, fingerprint):
                 raw_tags.append_rejected(bank["id"], q["id"], why, item)
             continue
         raw_tags.append_raw(bank["id"], q["id"], rec, model=model, syllabus_fingerprint=fingerprint,
-                            raw_answer=item, now=now())
+                            raw_answer=item, now=now(), usage=dict(usage, n=len(qs)) if usage else None)
     return failed
 
 
@@ -158,9 +209,20 @@ def review_markdown(cfg, banks, mapping):
     return "\n".join(out)
 
 
+def use_experiment(tag):
+    """Send everything an experiment writes to tagging/experiments/<tag>/ so the baseline is never touched."""
+    if not tag:
+        return ROOT / "tagging" / "pilot-review.md"
+    base = ROOT / "tagging" / "experiments" / tag
+    raw_tags.RAW_DIR = base / "raw"
+    return base / "review.md"
+
+
 def pilot(args):
     cfg, mapping = load_config(), load_mapping()
-    cs = settings(cfg)
+    rs = raw_settings(cfg, model=args.model, effort=args.effort,
+                      markscheme_pages=False if args.no_markscheme else None)
+    review_path = use_experiment(args.tag)
     syllabus = load_json(bank_paths(cfg, "physics-p1a")["syllabus"])
     if not syllabus or not syllabus.get("complete"):
         sys.exit("The syllabus has not been read yet: run workflow 2a first.")
@@ -174,55 +236,301 @@ def pilot(args):
         # The same sample every time, so a re-run only redoes the ones that were rejected or failed.
         qs = [q for q in pick(every, max(1, round(SHARE.get(short, 3) * scale))) if q["id"] not in done] if every else []
         for i in range(0, len(qs), PER_REQUEST):
-            content, tk = request_content(bank, qs[i:i + PER_REQUEST], mapping, syllabus)
+            content, tk = request_content(bank, qs[i:i + PER_REQUEST], mapping, syllabus, rs, dry=args.dry_run)
             jobs.append((bank, qs[i:i + PER_REQUEST], content))
             tokens += tk
-    p = cs["prices"]                                  # batch prices; this run is not batch, so double them
-    cost = (tokens * p["input"] + len(jobs) * cs["output_tokens_per_question"] * PER_REQUEST * p["output"]) * 2 / 1e6
-    print(f"{sum(len(j[1]) for j in jobs)} questions in {len(jobs)} requests, about {tokens:,} input tokens, "
-          f"estimated US${cost:.2f}")
+    n = sum(len(j[1]) for j in jobs)
+    out_est = sum(len(j[1]) * OUT_PER_Q[j[0]["kind"]] for j in jobs)
+    cost = cost_usd({"in": tokens, "out": out_est, "cache_read": 0, "cache_write": 0}, rs_prices(rs), batch=False)
+    print(f"{n} questions in {len(jobs)} requests with {rs['model']} at effort {rs['effort']}"
+          f"{'' if rs['markscheme_pages'] else ', no mark-scheme pages'}: about {tokens:,} input tokens, "
+          f"estimated US${cost:.2f} (normal, not batch, prices)")
     if args.dry_run:
-        for bank, qs, _ in jobs:
-            print(" ", bank["id"], [q["id"] for q in qs])
         return
     if cost > args.max_usd:
         sys.exit(f"Estimate is above --max-usd {args.max_usd}; nothing sent.")
     client = make_client()
     fp = raw_tags.fingerprint(ROOT / "input" / "syllabus.pdf")
-    bad = {}
+    bad, total = {}, {"in": 0, "out": 0, "cache_read": 0, "cache_write": 0}
     for bank, qs, content in jobs:
         try:
-            text, usage = ask(client, cs, content)
+            text, usage = ask(client, rs, content)
         except Exception as e:
             print(f"  {bank['id']} request failed: {type(e).__name__}: {str(e)[:150]}")
             continue
-        failed = save_answer(bank, qs, text, cs["model"], fp)
+        failed = save_answer(bank, qs, text, rs["model"], fp, usage)
         bad.update(failed)
+        for k in total:
+            total[k] += usage[k]
         print(f"  {bank['id']} {[q['id'] for q in qs]}: {len(qs) - len(failed)} saved "
-              f"(in {usage.input_tokens}, out {usage.output_tokens})")
+              f"(in {usage['in']}, cache read {usage['cache_read']}, out {usage['out']})")
     for qid, why in bad.items():
         print(f"  REJECTED {qid}: {why}")
-    review(args)
+    print(f"Actual: {total} = US${cost_usd(total, rs_prices(rs), batch=False):.3f} at normal prices")
+    review(args, review_path)
 
 
-def review(args):
+OUT_PER_Q = {"mcq": 500, "structured": 1600}      # output tokens per question, measured on the first pilot
+
+
+def rs_prices(rs):
+    """Prices for rs['model'] (batch price, per million tokens): config.yaml prices, scaled for other models."""
+    p = dict(rs["prices"])
+    factor = MODEL_PRICE_FACTOR.get(rs["model"], 1.0)
+    return {k: v * factor for k, v in p.items()}
+
+
+MODEL_PRICE_FACTOR = {"claude-sonnet-5-5": 1.0, "claude-haiku-5-5": 0.05}     # Haiku 5.5 is $0.10/$0.50 vs $2/$10
+
+
+def review(args, path=None):
     cfg, mapping = load_config(), load_mapping()
     banks = [b for _, b in iter_banks(cfg)]
-    path = ROOT / "tagging" / "pilot-review.md"
+    path = path or use_experiment(getattr(args, "tag", None))
+    path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(review_markdown(cfg, banks, mapping), encoding="utf-8")
     print(f"Wrote {path.relative_to(ROOT)}")
+
+
+# ------------------------------------------------------------------ comparing two runs
+def _sections(t, guide="guide2025"):
+    return {l["code"].rsplit(".", 1)[0] if l["code"].count(".") > 1 else l["code"]
+            for l in t["links"].get(guide, []) if l["coverage"] != "none"}
+
+
+def agreement(a, b, mapping):
+    """How closely two raw tag sets for the SAME question agree (each metric 0-1)."""
+    import derive_tags
+    ca, cb = set(a["concepts"]), set(b["concepts"])
+    sa, sb = _sections(a), _sections(b)
+    m = {"currency": float(derive_tags.currency(a, mapping)[0] == derive_tags.currency(b, mapping)[0]),
+         "topic": float(bool(sa & sb)) if (sa or sb) else 1.0,
+         "concepts": len(ca & cb) / len(ca | cb) if ca | cb else 1.0,
+         "difficulty": float(abs(a["difficulty"] - b["difficulty"]) <= 0)}
+    if a["parts"] or b["parts"]:
+        ma, mb = [p["marks"] for p in a["parts"]], [p["marks"] for p in b["parts"]]
+        m["part_marks"] = float(ma == mb)
+    return m
+
+
+def compare(args):
+    """Compare an experiment with the baseline (tagging/raw) on the questions both have."""
+    cfg, mapping = load_config(), load_mapping()
+    exp_dir = ROOT / "tagging" / "experiments" / args.tag / "raw"
+    base_dir = ROOT / "tagging" / "experiments" / args.baseline / "raw" if args.baseline else ROOT / "tagging" / "raw"
+    rows, usage = {}, {"base": {"in": 0, "out": 0, "cache_read": 0, "cache_write": 0}, "exp": {"in": 0, "out": 0, "cache_read": 0, "cache_write": 0}}
+    nq = 0
+    for bank_id, bank in iter_banks(cfg):
+        A = raw_tags.load_raw(bank_id, base_dir / f"{bank_id}.jsonl")
+        B = raw_tags.load_raw(bank_id, exp_dir / f"{bank_id}.jsonl")
+        for qid in sorted(set(A) & set(B)):
+            nq += 1
+            for k, v in agreement(A[qid]["tags"], B[qid]["tags"], mapping).items():
+                rows.setdefault((bank["kind"], k), []).append(v)
+            for key, rec in (("base", A[qid]), ("exp", B[qid])):
+                u = rec.get("usage")
+                if u:
+                    for k in usage[key]:
+                        usage[key][k] += u[k] / max(1, u["n"])
+    print(f"{nq} questions in both. Agreement with {args.baseline or 'the baseline'} (1.00 = identical):")
+    for (kind, metric), vals in sorted(rows.items()):
+        print(f"  {kind:10} {metric:11} {sum(vals) / len(vals):.2f}  (n={len(vals)})")
+    if nq:
+        print("Output tokens per question:", {k: round(v["out"] / nq) for k, v in usage.items()})
+
+
+# ------------------------------------------------------------------ the full run (Message Batches API)
+def short_of(bank_id):
+    return bank_id.split("-", 1)[1]
+
+
+def custom_id(bank, qs):
+    """'p1_12-13-14': bank, then the question numbers (ids themselves are too long for the 64-character limit)."""
+    prefix = bank.get("id_prefix", "q")
+    return short_of(bank["id"]) + "_" + "-".join(q["id"][len(prefix):] for q in qs)
+
+
+def decode_id(cid, cfg):
+    short, nums = cid.split("_", 1)
+    bank_id = f"physics-{short}"
+    prefix = get_bank(cfg, bank_id).get("id_prefix", "q")
+    return bank_id, [prefix + n for n in nums.split("-")]
+
+
+def build_full(cfg, mapping, rs, only=None, limit=None, dry=False):
+    """[(bank, questions, request)] for every question with no raw record yet."""
+    syllabus = load_json(bank_paths(cfg, "physics-p1a")["syllabus"])
+    if not syllabus or not syllabus.get("complete"):
+        sys.exit("The syllabus has not been read yet: run workflow 2a first.")
+    jobs = []
+    for bank_id, bank in iter_banks(cfg):
+        if only and bank_id != only:
+            continue
+        done = raw_tags.load_raw(bank_id)
+        todo = [q for q in (load_json(bank_paths(cfg, bank_id)["questions"]) or {}).get("questions", [])
+                if q["id"] not in done]
+        size = rs["per_request"][bank["kind"]]
+        groups = [todo[i:i + size] for i in range(0, len(todo), size)]
+        if limit:
+            groups = groups[::max(1, len(groups) // limit)][:limit]
+        for qs in groups:
+            content, tokens = request_content(bank, qs, mapping, syllabus, rs, dry)
+            jobs.append((bank, qs, tokens, {
+                "custom_id": custom_id(bank, qs),
+                "params": {"model": rs["model"], "max_tokens": rs["max_tokens"],
+                           "output_config": {"effort": rs["effort"]},
+                           "messages": [{"role": "user", "content": content}]}}))
+    return jobs
+
+
+def estimate_full(jobs, rs, head_tokens):
+    """Dollars at batch prices, treating the shared head as one cache write then cache reads."""
+    p = rs_prices(rs)
+    tokens = sum(j[2] for j in jobs)
+    body = tokens - head_tokens * len(jobs)
+    out = sum(len(j[1]) * OUT_PER_Q[j[0]["kind"]] for j in jobs)
+    u = {"in": body, "out": out, "cache_read": head_tokens * max(0, len(jobs) - 1), "cache_write": head_tokens}
+    return cost_usd(u, p), u
+
+
+def submit(args):
+    cfg, mapping = load_config(), load_mapping()
+    rs = raw_settings(cfg, model=args.model, effort=args.effort,
+                      markscheme_pages=False if args.no_markscheme else None)
+    syllabus = load_json(bank_paths(cfg, "physics-p1a")["syllabus"])
+    jobs = build_full(cfg, mapping, rs, args.bank, args.limit, dry=args.dry_run)
+    if not jobs:
+        print("Nothing to tag: every question has raw tags.")
+        gh_output(batch="")
+        return
+    head_tokens = len(static_head(mapping, syllabus)) // 4
+    cost, u = estimate_full(jobs, rs, head_tokens)
+    by_bank = {}
+    for bank, qs, tk, _ in jobs:
+        by_bank.setdefault(bank["id"], [0, 0])
+        by_bank[bank["id"]][0] += len(qs)
+        by_bank[bank["id"]][1] += 1
+    for b, (nq, nr) in by_bank.items():
+        print(f"{b}: {nq} questions in {nr} requests")
+    print(f"\n{rs['model']} at effort {rs['effort']}, mark-scheme pages {'on' if rs['markscheme_pages'] else 'off'}, "
+          f"cached head {head_tokens:,} tokens.")
+    print(f"Estimated cost at batch prices: US${cost:.2f} (~{(u['in'] + u['cache_read'] + u['cache_write']) / 1e6:.1f}M tokens in, "
+          f"of which {u['cache_read'] / 1e6:.1f}M cached reads; ~{u['out'] / 1e6:.1f}M out)")
+    max_usd = args.max_usd if args.max_usd is not None else rs["max_usd"]
+    if args.dry_run:
+        print("Dry run: nothing sent.")
+        return
+    if cost > max_usd:
+        sys.exit(f"The estimate is above the spending cap of ${max_usd}.")
+    client = make_client()
+    running = [b.id for b in client.messages.batches.list(limit=20) if b.processing_status in ("in_progress", "canceling")]
+    if running and not args.force:
+        sys.exit("A Claude batch is already being processed (" + ", ".join(running) + "); nothing sent.")
+    ids = []
+    for group in split_by_size([j[3] for j in jobs]):
+        batch = client.messages.batches.create(requests=group)
+        ids.append(batch.id)
+        print(f"Sent batch {batch.id} ({len(group)} requests).")
+    print(f"\nBatch id(s): {','.join(ids)}")
+    gh_output(batch=",".join(ids))
+
+
+def wait(args):
+    client = make_client()
+    ids = [i for i in args.batch.split(",") if i]
+    deadline = time.time() + args.max_minutes * 60
+    while True:
+        states = [client.messages.batches.retrieve(i) for i in ids]
+        left = sum(s.request_counts.processing for s in states)
+        if all(s.processing_status == "ended" for s in states):
+            print("All batches have finished.")
+            gh_output(done="true")
+            return
+        if time.time() > deadline:
+            print(f"Still working ({left} requests left); this job will hand over to a new one.")
+            gh_output(done="false")
+            return
+        print(f"{time.strftime('%H:%M')} {left} requests still being processed", flush=True)
+        time.sleep(60)
+
+
+def apply(args):
+    cfg = load_config()
+    rs = raw_settings(cfg, model=args.model)
+    client = make_client()
+    fp = raw_tags.fingerprint(ROOT / "input" / "syllabus.pdf")
+    total = {"in": 0, "out": 0, "cache_read": 0, "cache_write": 0}
+    counts = {"saved": 0, "rejected": 0, "failed_requests": 0}
+    banks, questions = {}, {}
+    for batch_id in [i for i in args.batch.split(",") if i]:
+        for item in client.messages.batches.results(batch_id):
+            bank_id, qids = decode_id(item.custom_id, cfg)
+            if bank_id not in banks:
+                banks[bank_id] = get_bank(cfg, bank_id)
+                questions[bank_id] = {q["id"]: q for q in load_json(bank_paths(cfg, bank_id)["questions"])["questions"]}
+            qs = [questions[bank_id][i] for i in qids if i in questions[bank_id]]
+            done = raw_tags.load_raw(bank_id)
+            qs = [q for q in qs if q["id"] not in done]            # a re-collected batch never saves twice
+            if not qs:
+                continue
+            r = item.result
+            if r.type != "succeeded":
+                counts["failed_requests"] += len(qs)
+                continue
+            usage = usage_dict(r.message.usage)
+            for k in total:
+                total[k] += usage[k]
+            text = "".join(b.text for b in r.message.content if b.type == "text")
+            failed = save_answer(banks[bank_id], qs, text, r.message.model, fp, usage)
+            counts["saved"] += len(qs) - len(failed)
+            counts["rejected"] += len(failed)
+    print(f"Saved raw tags for {counts['saved']} questions; {counts['rejected']} answers failed the checks "
+          f"(kept in tagging/raw/*.rejected.jsonl); {counts['failed_requests']} questions were in requests that failed.")
+    print(f"Tokens: {total}  = US${cost_usd(total, rs_prices(rs)):.2f} at batch prices")
+    n = counts["saved"] + counts["rejected"]
+    if n:
+        print(f"Per question: {total['out'] // n} output tokens.")
+    review(args)
 
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = ap.add_subparsers(dest="cmd", required=True)
+
+    def common(p):
+        p.add_argument("--model")
+        p.add_argument("--effort", choices=["low", "medium", "high"])
+        p.add_argument("--no-markscheme", action="store_true", help="do not send mark-scheme pages")
+        p.add_argument("--dry-run", action="store_true")
+
     p = sub.add_parser("pilot")
+    common(p)
     p.add_argument("--count", type=int, default=30)
     p.add_argument("--max-usd", type=float, default=10)
-    p.add_argument("--dry-run", action="store_true")
+    p.add_argument("--tag", help="save this run apart, in tagging/experiments/<tag>")
     p.set_defaults(fn=pilot)
+    c = sub.add_parser("compare")
+    c.add_argument("tag")
+    c.add_argument("--baseline", help="another experiment's tag (default: the main pilot)")
+    c.set_defaults(fn=compare)
     r = sub.add_parser("review")
+    r.add_argument("--tag")
     r.set_defaults(fn=review)
+    sm = sub.add_parser("submit")
+    common(sm)
+    sm.add_argument("--bank")
+    sm.add_argument("--limit", type=int, help="a trial: only this many requests from each bank")
+    sm.add_argument("--max-usd", type=float)
+    sm.add_argument("--force", action="store_true")
+    sm.set_defaults(fn=submit)
+    w = sub.add_parser("wait")
+    w.add_argument("--batch", required=True)
+    w.add_argument("--max-minutes", type=int, default=320)
+    w.set_defaults(fn=wait)
+    ap_ = sub.add_parser("apply")
+    ap_.add_argument("--batch", required=True)
+    ap_.add_argument("--model")
+    ap_.set_defaults(fn=apply)
     args = ap.parse_args()
     args.fn(args)
 

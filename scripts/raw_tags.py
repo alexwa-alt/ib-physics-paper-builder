@@ -245,12 +245,12 @@ def load_raw(bank_id, path=None):
     return out
 
 
-def append_raw(bank_id, qid, tags, *, model, syllabus_fingerprint="", raw_answer=None, path=None, now=""):
+def append_raw(bank_id, qid, tags, *, model, syllabus_fingerprint="", raw_answer=None, path=None, now="", usage=None):
     """Add one record. The AI's original answer is kept verbatim in `raw_answer` so nothing is ever lost."""
     path = Path(path) if path else raw_path(bank_id)
     path.parent.mkdir(parents=True, exist_ok=True)
     rec = {"id": qid, "prompt_version": PROMPT_VERSION, "model": model, "when": now,
-           "syllabus": syllabus_fingerprint, "tags": tags, "raw_answer": raw_answer}
+           "syllabus": syllabus_fingerprint, "tags": tags, "raw_answer": raw_answer, "usage": usage}
     with path.open("a", encoding="utf-8") as f:
         f.write(json.dumps(rec, ensure_ascii=False, separators=(",", ":")) + "\n")
     return rec
