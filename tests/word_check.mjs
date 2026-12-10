@@ -54,12 +54,12 @@ summary.push(await inspect("p4-full", [theory(4)], { cover: true, key: true, ref
 summary.push(await inspect("mixed", [mcq(8), theory(3)], { mixed: true, cover: true, key: true, refs: false, paperName: "Mixed test" }, {
   drawings: 8 + 4 + 3, sections: 4,
   has: ["Section A: Multiple choice", "Section B: Theory", "Answer questions 1 to 8", "Answer key: Section A", "Mark schemes", "Question 9",
-        "Section A answers", "The total mark for this test is", "Take the weight of 1.0 kg"],
+        "Section A answers", "The total mark for this test is", "A clean copy of the physics data booklet"],
   lacks: [],
 }));
 // Biology has no gravity line.
-summary.push(await inspect("bio", [mcq(3)], { cover: true, key: false, subject: "biology", subjectName: "Biology", code: "0610" }, {
-  drawings: 3, sections: 2, has: ["Cambridge IGCSE Biology 0610"], lacks: ["Take the weight of 1.0 kg"],
+summary.push(await inspect("bio", [mcq(3)], { cover: true, key: false, subject: "biology", subjectName: "IB Biology", code: "ibbio" }, {
+  drawings: 3, sections: 2, has: ["IB Biology"], lacks: ["A clean copy of the physics data booklet"],
 }));
 
 console.log(JSON.stringify({ summary, problems }, null, 1));

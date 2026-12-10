@@ -16,6 +16,8 @@ TESTS = Path(__file__).parent
 
 @pytest.mark.skipif(not shutil.which("node"), reason="Node.js is not installed")
 @pytest.mark.skipif(not (TESTS / "node_modules" / "jszip").exists(), reason="run `npm ci --prefix tests`")
+@pytest.mark.skipif(not list((TESTS.parent / "site" / "data").glob("*/questions.json")),
+                    reason="no IB question banks have been built into site/data yet")
 def test_kahoot_rows_fit_kahoots_limits_and_file_matches_template(tmp_path):
     out_file = tmp_path / "quiz.xlsx"
     out = subprocess.run(["node", str(TESTS / "kahoot_check.mjs")], capture_output=True, text=True, timeout=120,
