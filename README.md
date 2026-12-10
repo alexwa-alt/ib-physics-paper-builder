@@ -4,6 +4,16 @@
 > Scheduled GitHub Actions are switched off (commented out) until secrets and banks are set up.
 > This repository is private: IB past papers are copyrighted by the IBO.
 
+## IB Physics: getting questions in (what works so far)
+
+1. Compile the papers in Google Drive with `scripts/apps_script/compile_papers.gs` and attach the `ib_physics_compiled_part*.pdf` files to one GitHub release of this repository.
+2. Actions tab > **1. Extract questions** > Run workflow. Leave **dry run** ticked the first time: nothing is saved, and the run's summary page lists every warning (a paper filed under the wrong session or level, a markscheme whose marks do not add up, an older layout that is not read yet). Fix those in Drive, compile again, then run it with dry run unticked.
+3. It fills four banks, with no AI and no secrets: `physics-p1a` (multiple choice, with answer letters), `physics-p1b`, `physics-p2` and `physics-p3` (2016-2024 papers only). Running again only adds what is new.
+
+Not done yet: tagging questions to the Themes A-E syllabus, the IB question generator (Core/Extended is still SL/HL-less in the schema and website) and Paper 3 for papers before 2016.
+
+---
+
 # IGCSE past-paper question bank
 
 Turns compiled PDFs of Cambridge IGCSE past-paper questions into a searchable website where you can filter questions and build exam-style practice papers. The site opens with a choice of subject:

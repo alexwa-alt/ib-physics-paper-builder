@@ -1,21 +1,39 @@
 name: 1. Extract questions
 
-# Run this by hand (Actions tab > "1. Extract questions" > Run workflow) and
-# choose which question bank to extract. Each bank's PDF is attached to the
-# GitHub release under the file name set by release_asset in config.yaml:
-#   physics-p2   question_bank.pdf   physics-p4   physics_p4.pdf     physics-p6   p6_question_bank.pdf
-#   biology-p2   biology_p2.pdf      biology-p4   biology_p4.pdf     biology-p6   biology_p6.pdf
-#   chemistry-p2 chemistry_p2.pdf    chemistry-p4 chemistry_p4.pdf   chemistry-p6 chemistry_p6.pdf
-# Re-running it rebuilds that bank's images and question list; tags are kept.
+# Run this by hand (Actions tab > "1. Extract questions" > Run workflow).
+#
+# It reads the compiled IB papers that the Apps Script (scripts/apps_script/compile_papers.gs) attached to a GitHub
+# release as ib_physics_compiled_part1.pdf, part2.pdf ... and splits them into question images:
+#   physics-p1a  Paper 1A multiple choice   scripts/ingest_ib_mcq.py   (answer letters come from the markscheme)
+#   physics-p1b  Paper 1B data-based        scripts/ingest_ib.py
+#   physics-p2   Paper 2 structured         scripts/ingest_ib.py
+#   physics-p3   Paper 3 (2016-2024)        scripts/ingest_ib.py
+# No AI is used and no secrets are needed. Questions already in a bank are skipped, so running it again only adds what
+# is new (for example after a missing markscheme has been added and the papers compiled again). Tagging is a later step.
+#
+# Start with "dry run" ticked: nothing is saved, and the summary page lists every warning (papers filed under the
+# wrong session or level, markschemes whose marks do not add up, layouts not read yet). Fix those in the Drive folder,
+# compile again, then run it for real.
 on:
   workflow_dispatch:
     inputs:
       bank:
-        description: "Question bank to extract"
+        description: "Question bank to extract (all = the four IB banks, one after another)"
         type: choice
-        options: [biology-p2, biology-p4, biology-p6, chemistry-p2, chemistry-p4, chemistry-p6,
-                  physics-p2, physics-p4, physics-p6]
-        default: biology-p2
+        options: [all, physics-p1a, physics-p1b, physics-p2, physics-p3]
+        default: all
+      only:
+        description: "Only papers whose id starts with this, e.g. ibphys_sl_2025may (empty = every paper)"
+        type: string
+        default: ""
+      dry_run:
+        description: "Dry run: report only, save nothing"
+        type: boolean
+        default: true
+      release_tag:
+        description: "Release holding the compiled PDFs (empty = the latest release)"
+        type: string
+        default: ""
 
 permissions:
   contents: write
@@ -27,31 +45,58 @@ concurrency:
 jobs:
   extract:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 180
     steps:
       - uses: actions/checkout@v4
-      - name: Install OCR (for PDFs whose headings are images of text)
-        run: sudo apt-get update && sudo apt-get install -y tesseract-ocr
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
           cache: pip
       - run: pip install -r requirements.txt
-      - name: Fetch the PDF from the latest release
+
+      - name: Fetch the compiled PDFs from the release
         env:
           GH_TOKEN: ${{ github.token }}
+          TAG: ${{ inputs.release_tag }}
         run: |
-          name="$(python scripts/common.py asset ${{ inputs.bank }})"
-          echo "Downloading $name"
-          gh release download --pattern "$name" --dir input --clobber
+          pattern="$(python scripts/common.py asset physics-p2)"     # the same file pattern for every IB bank
+          echo "Downloading $pattern"
+          gh release download ${TAG:+"$TAG"} --pattern "$pattern" --dir input --clobber
           ls -lh input
-      - name: Split the PDF into questions
-        run: python scripts/extract.py --bank ${{ inputs.bank }}
+
+      - name: Split the papers into questions
+        env:
+          BANK: ${{ inputs.bank }}
+          ONLY: ${{ inputs.only }}
+          DRY: ${{ inputs.dry_run }}
+        shell: bash          # with pipefail, so a failing script is not hidden by tee
+        run: |
+          banks="$BANK"; [ "$BANK" = all ] && banks="physics-p1a physics-p1b physics-p2 physics-p3"
+          opts=""; [ -n "$ONLY" ] && opts="$opts --only $ONLY"; [ "$DRY" = true ] && opts="$opts --dry-run"
+          pdfs=$(ls input/ib_physics_compiled_part*.pdf)
+          failed=0
+          for b in $banks; do
+            script=scripts/ingest_ib.py; [ "$b" = physics-p1a ] && script=scripts/ingest_ib_mcq.py
+            echo "::group::$b"
+            if python "$script" --bank "$b" --pdf $pdfs $opts 2>&1 | tee "log-$b.txt"; then :; else failed=1; fi
+            echo "::endgroup::"
+          done
+          {
+            echo "## Extract questions ($BANK${ONLY:+, only $ONLY}$([ "$DRY" = true ] && echo ', dry run'))"
+            for b in $banks; do
+              echo; echo "### $b"; echo '```'
+              grep -E "^(  [a-z]|Added|  !)|questions to read|Saved" "log-$b.txt" | head -400
+              echo '```'
+            done
+          } >> "$GITHUB_STEP_SUMMARY"
+          exit $failed
+
       - name: Commit results
+        if: ${{ !inputs.dry_run }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A site/images site/data
           if git diff --staged --quiet; then echo "Nothing changed"; exit 0; fi
-          git commit -m "Extract ${{ inputs.bank }} questions from PDF"
+          git commit -m "Extract ${{ inputs.bank }} questions from the compiled papers"
           bash scripts/push_retry.sh
