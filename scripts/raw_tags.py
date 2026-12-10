@@ -252,11 +252,12 @@ def load_raw(bank_id, path=None):
     return out
 
 
-def append_raw(bank_id, qid, tags, *, model, syllabus_fingerprint="", raw_answer=None, path=None, now="", usage=None):
+def append_raw(bank_id, qid, tags, *, model, syllabus_fingerprint="", raw_answer=None, path=None, now="", usage=None,
+               variant="full"):
     """Add one record. The AI's original answer is kept verbatim in `raw_answer` so nothing is ever lost."""
     path = Path(path) if path else raw_path(bank_id)
     path.parent.mkdir(parents=True, exist_ok=True)
-    rec = {"id": qid, "prompt_version": PROMPT_VERSION, "model": model, "when": now,
+    rec = {"id": qid, "prompt_version": PROMPT_VERSION, "variant": variant, "model": model, "when": now,
            "syllabus": syllabus_fingerprint, "tags": tags, "raw_answer": raw_answer, "usage": usage}
     with path.open("a", encoding="utf-8") as f:
         f.write(json.dumps(rec, ensure_ascii=False, separators=(",", ":")) + "\n")
@@ -274,12 +275,12 @@ def fingerprint(*paths):
 
 
 # ------------------------------------------------------------------ prompt
-def instructions(guides, era_note=""):
+def instructions(guides, era_note="", lean=False):
     """The text the AI is given with the question images. `guides` = {guide id: description}, the guides it is shown
     (usually the current guide plus the one in force when the question was set).
     (Wording is reviewed on a pilot of ~30 questions first.)"""
     listing = "\n".join(f'  - "{g}": {d}' for g, d in guides.items())
-    return f"""You are describing IB Physics exam questions for a question bank. Do NOT assume which syllabus applies:
+    full = f"""You are describing IB Physics exam questions for a question bank. Do NOT assume which syllabus applies:
 the question may come from any year, and the syllabus has changed over time. First describe the physics itself,
 then relate it to the syllabus guides you are given.
 {era_note}
@@ -307,3 +308,14 @@ Structured questions also need parts: a list with one entry per part, e.g. (a)(i
 command_term (one of {COMMAND_TERMS}), skills (any of {SKILLS}), concepts, and links (as above).
 Paper 3 questions also give option (the option letter, e.g. "B").
 Return {{"results": [{{"id": ..., ...}}]}}, one entry per question, using the ids given."""
+    if not lean:
+        return full
+    # Lean variant: the same fields minus the ones that only cost output tokens (every output token costs 5x an input
+    # token). Link notes and the difficulty reason were never used by the site; part links replace question-level links.
+    return full + """
+
+Keep the answer compact (it is read by a program, not a person):
+- Leave out difficulty_reason, and leave "note" out of every link.
+- summary: at most two short sentences. keywords: at most 6. concepts: at most 6 per question and 3 per part.
+- Structured questions: give links only inside each part, and none at the top level.
+- Give a link only when you are fairly sure of it; at most 3 per guide per part."""

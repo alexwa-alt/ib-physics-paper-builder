@@ -38,12 +38,25 @@ def raw_settings(cfg, **overrides):
     """config.yaml `raw_tagging:` plus command-line overrides (None means no override)."""
     rs = {"model": "claude-sonnet-5-5", "effort": "medium", "max_tokens": 16000, "markscheme_pages": True,
           "per_request": {"mcq": 8, "structured": 3}, "cache_ttl": "1h", "max_usd": 40,
+          "lean": False, "max_edge": {"mcq": 0, "structured": 1200},
           "prices": {"input": 1.0, "output": 5.0, "cache_read": 0.05, "cache_write": 1.25}}
     rs.update(cfg.get("raw_tagging") or {})
     rs.update({k: v for k, v in overrides.items() if v is not None})
     if overrides.get("model") or overrides.get("effort"):
         rs.pop("by_kind", None)                         # a command-line choice applies to every bank
     return rs
+
+
+def cli_overrides(args):
+    """Command-line switches that change the settings: --no-markscheme, --lean, --edge N (structured page size)."""
+    o = {}
+    if getattr(args, "no_markscheme", False):
+        o["markscheme_pages"] = False
+    if getattr(args, "lean", False):
+        o["lean"] = True
+    if getattr(args, "edge", None):
+        o["max_edge"] = {"mcq": 0, "structured": args.edge}
+    return o
 
 
 def for_kind(rs, kind):
@@ -80,10 +93,10 @@ def guides_for(qs, mapping):
     return {g: GUIDE_TEXT.get(g, g) for g in ("guide2025", "guide2016")}
 
 
-def static_head(mapping, syllabus):
+def static_head(mapping, syllabus, lean=False):
     """The text that is the same in every request: instructions, current objectives, old topics."""
     head = raw_tags.instructions(guides_for(None, mapping),
-                                 era_note="Question ids and the year each was set are given before its images.")
+                                 era_note="Question ids and the year each was set are given before its images.", lean=lean)
     head += "\n\nObjectives of the current guide ([SL] standard level, [HL] additional higher level):\n"
     head += objectives_text(syllabus)
     head += "\n\nTopics of the older guide (core 1-8, additional higher level 9-12, options A-D):\n"
@@ -110,7 +123,8 @@ def request_content(bank, qs, mapping, syllabus, rs=None, dry=False):
     The shared head comes first and carries the cache marker; everything after it changes per request."""
     rs = rs or raw_settings({})
     kind = bank["kind"]
-    head = static_head(mapping, syllabus)
+    head = static_head(mapping, syllabus, rs["lean"])
+    edge_for = rs["max_edge"]
     content = [{"type": "text", "text": head, "cache_control": {"type": "ephemeral", "ttl": rs["cache_ttl"]}}]
     tokens = len(head) // 4
     for q in qs:
@@ -126,11 +140,11 @@ def request_content(bank, qs, mapping, syllabus, rs=None, dry=False):
         content.append({"type": "text", "text": label})
         pages = q.get("pages") or [{"image": q["image"]}]
         for i, pg in enumerate(pages):
-            blocks, tk = image_part(SITE / pg["image"], MAX_EDGE[kind], dry)
+            blocks, tk = image_part(SITE / pg["image"], edge_for[kind], dry)
             content += [{"type": "text", "text": f"Question page {i + 1}:"}] + blocks
             tokens += tk
         for i, pg in enumerate(q.get("ms") or [] if rs["markscheme_pages"] else []):
-            blocks, tk = image_part(SITE / pg["image"], MAX_EDGE[kind], dry)
+            blocks, tk = image_part(SITE / pg["image"], edge_for[kind], dry)
             content += [{"type": "text", "text": f"Mark scheme page {i + 1}:"}] + blocks
             tokens += tk
     return content, tokens
@@ -157,7 +171,7 @@ def cost_usd(u, prices, batch=True):
     return c if batch else c * 2
 
 
-def save_answer(bank, qs, text, model, fingerprint, usage=None):
+def save_answer(bank, qs, text, model, fingerprint, usage=None, variant="full"):
     """Validate and store each question's answer. Returns {id: reason} for the ones rejected."""
     try:
         result = parse_json_text(text)
@@ -176,7 +190,7 @@ def save_answer(bank, qs, text, model, fingerprint, usage=None):
                 raw_tags.append_rejected(bank["id"], q["id"], why, item)
             continue
         raw_tags.append_raw(bank["id"], q["id"], rec, model=model, syllabus_fingerprint=fingerprint,
-                            raw_answer=item, now=now(), usage=dict(usage, n=len(qs)) if usage else None)
+                            raw_answer=item, now=now(), usage=dict(usage, n=len(qs)) if usage else None, variant=variant)
     return failed
 
 
@@ -227,8 +241,7 @@ def use_experiment(tag):
 
 def pilot(args):
     cfg, mapping = load_config(), load_mapping()
-    rs = raw_settings(cfg, model=args.model, effort=args.effort,
-                      markscheme_pages=False if args.no_markscheme else None)
+    rs = raw_settings(cfg, model=args.model, effort=args.effort, **cli_overrides(args))
     review_path = use_experiment(args.tag)
     syllabus = load_json(bank_paths(cfg, "physics-p1a")["syllabus"])
     if not syllabus or not syllabus.get("complete"):
@@ -237,6 +250,8 @@ def pilot(args):
     jobs, tokens = [], 0
     for bank_id, bank in iter_banks(cfg):
         short = bank_id.split("-", 1)[1]
+        if getattr(args, "kind", None) and bank["kind"] != args.kind:
+            continue
         data = load_json(bank_paths(cfg, bank_id)["questions"])
         done = raw_tags.load_raw(bank_id)
         every = (data or {}).get("questions", [])
@@ -265,7 +280,7 @@ def pilot(args):
         except Exception as e:
             print(f"  {bank['id']} request failed: {type(e).__name__}: {str(e)[:150]}")
             continue
-        failed = save_answer(bank, qs, text, rs["model"], fp, usage)
+        failed = save_answer(bank, qs, text, rs["model"], fp, usage, "lean" if rs["lean"] else "full")
         bad.update(failed)
         for k in total:
             total[k] += usage[k]
@@ -417,15 +432,14 @@ def estimate_full(jobs, rs, head_tokens):
 
 def submit(args):
     cfg, mapping = load_config(), load_mapping()
-    rs = raw_settings(cfg, model=args.model, effort=args.effort,
-                      markscheme_pages=False if args.no_markscheme else None)
+    rs = raw_settings(cfg, model=args.model, effort=args.effort, **cli_overrides(args))
     syllabus = load_json(bank_paths(cfg, "physics-p1a")["syllabus"])
     jobs = build_full(cfg, mapping, rs, args.bank, args.limit, dry=args.dry_run)
     if not jobs:
         print("Nothing to tag: every question has raw tags.")
         gh_output(batch="")
         return
-    head_tokens = len(static_head(mapping, syllabus)) // 4
+    head_tokens = len(static_head(mapping, syllabus, rs["lean"])) // 4
     cost, by_model = estimate_full(jobs, rs, head_tokens)
     by_bank = {}
     for bank, qs, tk, _ in jobs:
@@ -507,7 +521,7 @@ def apply(args):
             for k in total:
                 total[k] += usage[k]
             text = "".join(b.text for b in r.message.content if b.type == "text")
-            failed = save_answer(banks[bank_id], qs, text, r.message.model, fp, usage)
+            failed = save_answer(banks[bank_id], qs, text, r.message.model, fp, usage, "lean" if rs["lean"] else "full")
             counts["saved"] += len(qs) - len(failed)
             counts["rejected"] += len(failed)
     print(f"Saved raw tags for {counts['saved']} questions; {counts['rejected']} answers failed the checks "
@@ -527,6 +541,8 @@ def main():
         p.add_argument("--model")
         p.add_argument("--effort", choices=["low", "medium", "high"])
         p.add_argument("--no-markscheme", action="store_true", help="do not send mark-scheme pages")
+        p.add_argument("--lean", action="store_true", help="ask for a more compact answer (fewer output tokens)")
+        p.add_argument("--edge", type=int, help="shrink structured-question pages to this many pixels (default 1200)")
         p.add_argument("--dry-run", action="store_true")
 
     p = sub.add_parser("pilot")
@@ -534,6 +550,7 @@ def main():
     p.add_argument("--count", type=int, default=30)
     p.add_argument("--max-usd", type=float, default=10)
     p.add_argument("--tag", help="save this run apart, in tagging/experiments/<tag>")
+    p.add_argument("--kind", choices=["mcq", "structured"], help="only this kind of bank")
     p.set_defaults(fn=pilot)
     c = sub.add_parser("compare")
     c.add_argument("tag")

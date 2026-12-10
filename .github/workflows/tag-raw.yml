@@ -27,6 +27,16 @@ on:
         description: "Do not send mark-scheme pages"
         type: boolean
         default: false
+      lean:
+        description: "Ask for a more compact answer"
+        type: boolean
+        default: false
+      edge:
+        description: "Shrink structured-question pages to this many pixels (blank = 1200)"
+        default: ""
+      kind:
+        description: "Only this kind of bank: mcq or structured (blank = both)"
+        default: ""
       dry_run:
         description: "Only show which questions would be sent and the estimated cost"
         type: boolean
@@ -59,6 +69,9 @@ jobs:
           TAG: ${{ inputs.tag }}
           MODEL: ${{ inputs.model }}
           EFFORT: ${{ inputs.effort }}
+          LEAN: ${{ inputs.lean }}
+          EDGE: ${{ inputs.edge }}
+          KIND: ${{ inputs.kind }}
         shell: bash
         run: |
           extra=""; [ "$DRY" = true ] && extra="--dry-run"
@@ -66,6 +79,9 @@ jobs:
           [ -n "$TAG" ] && extra="$extra --tag $TAG"
           [ -n "$MODEL" ] && extra="$extra --model $MODEL"
           [ -n "$EFFORT" ] && extra="$extra --effort $EFFORT"
+          [ "$LEAN" = true ] && extra="$extra --lean"
+          [ -n "$EDGE" ] && extra="$extra --edge $EDGE"
+          [ -n "$KIND" ] && extra="$extra --kind $KIND"
           python scripts/tag_raw.py pilot --count "${{ inputs.count }}" --max-usd "${{ inputs.max_usd }}" $extra 2>&1 | tee log.txt
           { echo "## Raw tagging pilot"; echo '```'; cat log.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
       - name: Commit results
