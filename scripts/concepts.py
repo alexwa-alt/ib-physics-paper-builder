@@ -103,7 +103,7 @@ different laws, quantities or devices, even if they sound alike. When unsure, le
 Return JSON only: {{"groups": [{{"canonical": "name", "aliases": ["name", ...]}}]}}. Use only the names given.
 
 {names}"""
-AI_CHUNK = 350
+AI_CHUNK = 250
 
 
 def ai_aliases(client, counts, model="claude-haiku-5-5", chunk=AI_CHUNK):
@@ -113,19 +113,36 @@ def ai_aliases(client, counts, model="claude-haiku-5-5", chunk=AI_CHUNK):
     names = sorted(counts, key=lambda c: (" ".join(sorted(words(c))), c))
     step = max(1, int(chunk * 0.9))
     out = {}
-    for i in range(0, len(names), step):
-        part = names[i:i + chunk]
-        if len(part) < 2:
-            break
-        msg = client.messages.create(
-            model=model, max_tokens=16000, output_config={"effort": "low"},
-            messages=[{"role": "user", "content": AI_PROMPT.format(
-                names="\n".join(f"{n} ({counts[n]})" for n in part))}])
-        text = "".join(b.text for b in msg.content if getattr(b, "type", "") == "text")
-        try:
-            groups = parse_json_text(text).get("groups", [])
-        except (ValueError, AttributeError):
-            continue
+    parts = [names[i:i + chunk] for i in range(0, len(names), step)]
+    parts = [p for p in parts if len(p) >= 2]
+
+    def ask(part):
+        for attempt in range(3):          # a failed or empty answer is retried, then skipped (never stops the run)
+            try:
+                msg = client.messages.create(
+                    model=model, max_tokens=16000, output_config={"effort": "low"}, timeout=300,
+                    messages=[{"role": "user", "content": AI_PROMPT.format(
+                        names="\n".join(f"{n} ({counts[n]})" for n in part))}])
+                text = "".join(b.text for b in msg.content if getattr(b, "type", "") == "text")
+                return parse_json_text(text).get("groups", [])
+            except (ValueError, AttributeError):
+                continue
+            except Exception as e:      # network or API trouble
+                print(f"  chunk failed ({type(e).__name__}), try {attempt + 1}", flush=True)
+        return []
+
+    from concurrent.futures import ThreadPoolExecutor
+    done = [0]
+
+    def run(part):
+        groups = ask(part)
+        done[0] += 1
+        print(f"  AI chunk {done[0]}/{len(parts)} done", flush=True)
+        return part, groups
+
+    with ThreadPoolExecutor(max_workers=6) as pool:
+        results = list(pool.map(run, parts))          # same order as the chunks, so the result is repeatable
+    for part, groups in results:
         known = set(part)
         for g in groups:
             canon = g.get("canonical") if isinstance(g, dict) else None
