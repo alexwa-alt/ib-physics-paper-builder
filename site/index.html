@@ -50,6 +50,13 @@ Choose whether the list shows the normal student questions, the reserved ones, o
       <label class="check"><input type="radio" name="f-pool" value="reserved"> Reserved only</label>
     </fieldset>
 
+    <fieldset id="f-status-wrap" hidden>
+      <legend>Syllabus status <span class="help" data-help="Whether the current IB Physics guide still covers the question (judged by AI during tagging, by the share of marks that match the current guide). Older questions stay available, but sit in their own labelled group.">Syllabus status</span></legend>
+      <label class="check"><input type="radio" name="f-status" value="current" checked> Current only</label>
+      <label class="check"><input type="radio" name="f-status" value="partly"> Current + partly current</label>
+      <label class="check"><input type="radio" name="f-status" value="all"> Everything, including legacy</label>
+    </fieldset>
+
     <fieldset id="f-decision-wrap" class="staff-only" hidden>
       <legend>Decision <span class="help" data-help="Which drafts to list. Undecided: nobody has chosen yet. Decided, not yet sent: you have chosen Release, Reserve or Reject on this device but haven&#x27;t pressed Send decisions yet.">Decision</span></legend>
       <label class="check"><input type="radio" name="f-decision" value="undecided" checked> Undecided</label>
@@ -107,13 +114,6 @@ AI-written questions have their own &#x27;AI-written&#x27; session, so you can i
     <fieldset>
       <legend><span id="f-types-legend">Question type</span> <span class="help" data-help="The kind of question (for example a calculation), or for Paper 1B the practical skills it assesses. These are judged by AI during tagging, so questions not yet tagged are left out while any of these is ticked.">Question type or practical skill</span></legend>
       <div class="chips" id="f-types"></div>
-    </fieldset>
-
-    <fieldset id="f-status-wrap" hidden>
-      <legend>Syllabus status <span class="help" data-help="Whether the current IB Physics guide still covers the question (judged by AI during tagging, by the share of marks that match the current guide). Older questions stay available, but sit in their own labelled group.">Syllabus status</span></legend>
-      <label class="check"><input type="radio" name="f-status" value="current" checked> Current only</label>
-      <label class="check"><input type="radio" name="f-status" value="partly"> Current + partly current</label>
-      <label class="check"><input type="radio" name="f-status" value="all"> Everything, including legacy</label>
     </fieldset>
 
     <fieldset id="f-option-wrap" hidden>

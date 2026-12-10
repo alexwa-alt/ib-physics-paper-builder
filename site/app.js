@@ -411,13 +411,13 @@
       if (secs.length === 1 && secs[0].code === String(ch.num)) {
         // a topic with no subtopics: one checkbox, no fold-out
         return `<label class="sec topic"><input type="checkbox" data-section="${secs[0].code}">
-          <span>${ch.num} ${esc(ch.title)}</span><span class="n">${n}</span></label>`;
+          <span>${ch.num} ${esc(ch.title)}</span><span class="n" data-count-chapter="${ch.num}">${n}</span></label>`;
       }
       return `<details>
         <summary><input type="checkbox" data-chapter="${ch.num}" aria-label="All of ${esc(ch.title)}">
-          <span>${ch.num} ${esc(ch.title)}</span><span class="n">${n}</span></summary>
+          <span>${ch.num} ${esc(ch.title)}</span><span class="n" data-count-chapter="${ch.num}">${n}</span></summary>
         ${secs.map((s) => `<label class="sec"><input type="checkbox" data-section="${s.code}">
-          <span>${s.code} ${esc(s.title)}</span><span class="n">${counts[s.code] || 0}</span></label>`).join("")}
+          <span>${s.code} ${esc(s.title)}</span><span class="n" data-count-section="${s.code}">${counts[s.code] || 0}</span></label>`).join("")}
       </details>`;
     }).join("");
 
@@ -445,6 +445,7 @@
     state.bankObjectives = [...state.objectives.values()].filter((o) => used.has(o.code));
     $("#f-subpoint-wrap").hidden = !state.bankObjectives.length;
     fillSubpoints();
+    updateTopicCounts();
   }
 
   function fillSubpoints() {
@@ -506,8 +507,22 @@
       if (box) box.checked = true;
     }
     state.f.sections = f.sections;
+    updateTopicCounts();
     fillSubpoints();
     if ([...$("#f-subpoint").options].some((o) => o.value === f.subpoint)) $("#f-subpoint").value = f.subpoint;
+  }
+
+  // Topic counts follow the Syllabus status choice (the other filters don't change them).
+  function updateTopicCounts() {
+    const counts = {}, chapters = {};
+    const status = state.review ? "all" : (document.querySelector("[name=f-status]:checked")?.value || "current");
+    state.questions.forEach((q) => {
+      if (!statusOK(q, status)) return;
+      counts[q.effSection] = (counts[q.effSection] || 0) + 1;
+    });
+    state.sections.forEach((s) => { chapters[s.chapter] = (chapters[s.chapter] || 0) + (counts[s.code] || 0); });
+    document.querySelectorAll("[data-count-section]").forEach((el) => { el.textContent = counts[el.dataset.countSection] || 0; });
+    document.querySelectorAll("[data-count-chapter]").forEach((el) => { el.textContent = chapters[el.dataset.countChapter] || 0; });
   }
 
   function wireFilters() {
@@ -521,6 +536,7 @@
         readFilters();
         fillSubpoints();
       }
+      if (t.name === "f-status") updateTopicCounts();
       update();
     });
     $("#f-sections").addEventListener("click", (e) => {
@@ -546,6 +562,7 @@
       $("#f-year-to").value = state.yearMax;
       readFilters();
       fillSubpoints();
+      updateTopicCounts();
       update();
     });
   }
