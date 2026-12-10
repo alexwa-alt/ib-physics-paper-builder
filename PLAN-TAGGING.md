@@ -42,6 +42,27 @@ Only questions the cross-check flags need another look from the AI.
 "Syllabus status" filter: Current only (the default for students), Current + partly, Everything. Legacy items in
 a labelled group; staff can override; the paper builder defaults to current content.
 
+## Cost: what was measured and chosen
+Prices per million tokens (batch = half): Sonnet 5.5 $2/$10 (batch $1/$5); Haiku 5.5 $0.10/$0.50 (batch $0.05/$0.25).
+Output tokens cost 5x input tokens, so thinking and answer length matter more than image size. Experiments on the same
+30 questions (tagging/experiments/, `python scripts/tag_raw.py compare <name>`):
+
+| Lever | Result | Chosen? |
+|---|---|---|
+| Cache the shared instructions + objectives (~10,000 tokens) | cache reads are ~10% of the input price; seen working in batch | yes |
+| Leave out mark-scheme images | part marks agreed 100%; ~15% less input | yes |
+| Effort low instead of medium (Sonnet) | currency 92-100%, topic 92-100%, 40% fewer output tokens | yes |
+| Haiku 5.5 instead of Sonnet for multiple choice | currency 100%, topic 92% vs Sonnet; ~20x cheaper per token | yes (mcq only) |
+| Haiku for structured questions | currency 82%, difficulty 73%: noticeably worse | no (Sonnet) |
+| Haiku at medium effort | no better than low, 30% more tokens | no |
+| "Lean" answers (no link notes or difficulty reason, links only in parts) | 30% fewer output tokens, same agreement | yes |
+| Structured pages at 1000 px instead of 1200 | ~29% less image input (about $1 overall); agreement within run-to-run noise | not yet: your call |
+
+Run-to-run noise is real: concept names agree only ~40% between two runs of the same model (open vocabulary), which is
+why `scripts/concepts.py` (alias table) matters; the ratings and topics are stable.
+Estimated full run (3,127 questions): about $9-11 at batch prices (was ~$25 with Sonnet at medium effort, mark schemes,
+no caching). Cheapest further steps: 1000 px pages (-$1), Haiku for Paper 3 only (-$3, untested).
+
 ## Order of work
 1. **Schema and derivation** (done: raw_tags.py, derive_tags.py, eras.yaml, tests). No AI spend.
 2. **Pilot**: about 30 varied questions across banks and eras; you review the tags; I adjust wording/schema.
