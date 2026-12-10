@@ -13,6 +13,11 @@ The Drive connector cannot edit these (Shared Drive), so they have to be fixed b
 | 2023 November: SL Paper 3 markscheme (TZ1) | It is the HL markscheme (45 marks, not 35). | Remove `ibphys_sl_2023nov_qp_p3` questions from physics-p3, fix the file, extract again. |
 | Paper 1B TZ2 markschemes (SL, 2025 May and 2022 November) | Two files are named HL but filed as SL; marks cannot be checked. | Check the two files; remove and extract again if wrong. |
 
+## How to clean up
+Actions > **8. Remove papers (cleanup)**: give the paper-id prefixes (for example `ibphys_sl_2022nov_` and
+`ibphys_sl_2023nov_qp_p3`), leave "dry run" ticked first to see the counts, then untick it. After fixing the Drive file and
+compiling again, run **1. Extract questions** (its "only" box takes one paper id) to bring the corrected paper back.
+
 ## Warnings that may be the script, not Drive (to investigate)
 - "No markscheme rows found" (Paper 2: 37, Paper 3: 34): mostly May 2016 (SL and HL), May 2017 TZ2, November 2020, and
   November 2025 SL Paper 2 TZ3 (no markscheme in the PDF).

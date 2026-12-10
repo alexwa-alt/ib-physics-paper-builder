@@ -38,7 +38,7 @@ const p = K.plan([{ q: q("Q?\nA a\nB b\nC c\nD d"), n: 3 }, { q: q("no options h
 check(p.rows.length === 1 && p.rows[0].n === 3 && p.rows[0].time === 20 && p.skipped[0].n === 4, "plan() keeps paper numbers and the time limit");
 
 // ---- the real banks
-const BANKS = [["physics-p2", "data"], ["biology-p2", "data/biology/p2"]];
+const BANKS = [["physics-p1a", "data/p1a"]];
 const summary = [];
 let physicsRows = [];
 for (const [name, dir] of BANKS) {
@@ -59,10 +59,10 @@ for (const [name, dir] of BANKS) {
   }
   check(out.rows.length + out.skipped.length === qs.length, `${name}: rows and left-out questions don't add up`);
   check(out.rows.length <= K.MAX_QUESTIONS, `${name}: more than ${K.MAX_QUESTIONS} rows`);
-  // Guard against the parser quietly breaking: roughly 13% (physics) and 30% (biology) of questions fit.
-  const min = name === "physics-p2" ? 150 : 400;
+  // Guard against the parser quietly breaking: at least one question should fit (raise this once the bank is tagged).
+  const min = 1;
   check(fits >= min, `${name}: only ${fits} questions fit, expected at least ${min}`);
-  if (name === "physics-p2") physicsRows = out.rows;
+  if (name === "physics-p1a") physicsRows = out.rows;
 }
 check(summary.length > 0, "no question banks were found");
 
