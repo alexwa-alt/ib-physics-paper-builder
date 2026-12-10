@@ -162,3 +162,59 @@ def test_a_paper_filed_under_the_wrong_session_is_flagged():
     ok = []
     I.check_cover(doc, *I.find_files(doc)["ibphys_sl_2022nov_qp_p1atz1"], dict(meta, year=2025, session="may"), ok, "x")
     assert ok == []
+
+
+# ---------- Paper 3: Section/Option headings between questions, per-option mark totals, wrong-level files ----------
+
+def paper3(doc):
+    doc.new_page(width=595, height=842).insert_text((60, 100), "Instructions to candidates", fontsize=12)   # cover
+    page = doc.new_page(width=595, height=842)                       # Section A: Q1 (6 marks)
+    page.insert_text((266, 80), "Section A", fontsize=11)
+    page.insert_text((43, 120), "1.", fontname="hebo", fontsize=11)
+    page.insert_text((99, 134), "Calculate something.", fontsize=11)
+    page.insert_text((520, 134), "[6]", fontsize=11)
+    page = doc.new_page(width=595, height=842)                       # Section B starts part-way down page 2
+    page.insert_text((43, 90), "2.", fontname="hebo", fontsize=11)
+    page.insert_text((99, 104), "Last bit of the Section A question.", fontsize=11)
+    page.insert_text((520, 104), "[2]", fontsize=11)
+    page.insert_text((266, 200), "Section B", fontsize=11)
+    page.insert_text((43, 220), "Answer all of the questions from one of the options.", fontsize=11)
+    page.insert_text((43, 250), "Option A — Relativity", fontname="hebo", fontsize=11)
+    page.insert_text((43, 280), "3.", fontname="hebo", fontsize=11)
+    page.insert_text((99, 294), "Length contraction.", fontsize=11)
+    page.insert_text((520, 294), "[4]", fontsize=11)
+    page = doc.new_page(width=595, height=842)
+    page.insert_text((43, 90), "Option B — Engineering physics", fontname="hebo", fontsize=11)
+    page.insert_text((43, 120), "4.", fontname="hebo", fontsize=11)
+    page.insert_text((99, 134), "Moment of inertia.", fontsize=11)
+    page.insert_text((520, 134), "[4]", fontsize=11)
+
+
+def test_section_and_option_headings_are_cut_off_and_options_recorded():
+    doc = pymupdf.open()
+    divider(doc, "ibphys_sl_2024may_qp_p3tz1")
+    paper3(doc)
+    warn, options = [], {}
+    regions = I.split_questions(doc, *I.find_files(doc)["ibphys_sl_2024may_qp_p3tz1"], warn, "x", options)
+    assert sorted(regions) == [1, 2, 3, 4] and not warn
+    assert options == {1: None, 2: None, 3: ("A", "Relativity"), 4: ("B", "Engineering physics")}
+    # question 2 stops above the "Section B" heading; question 3 starts at its own number, below the headings
+    _, y0, y1 = regions[2][0]
+    assert y1 < 200
+    _, y0, y1 = regions[3][0]
+    assert y0 > 270
+
+
+def test_stated_total_without_brackets_and_wrong_level_file():
+    doc = pymupdf.open()
+    divider(doc, "ibphys_sl_2023nov_ms_p3tz1")
+    doc.new_page(width=842, height=595).insert_text((60, 100), "Subject Details: Physics HL Paper 3 Markscheme\n"
+                                                                "Maximum total = 45 marks.", fontsize=10)
+    first_last = I.find_files(doc)["ibphys_sl_2023nov_ms_p3tz1"]
+    assert I.stated_total(doc, *first_last) == 45
+    warn = []
+    I.check_level(doc, *first_last, I.parse_id("ibphys_sl_2023nov_ms_p3tz1"), warn, "x")
+    assert len(warn) == 1 and "HL" in warn[0] and "SL" in warn[0]
+    ok = []
+    I.check_level(doc, *first_last, dict(I.parse_id("ibphys_sl_2023nov_ms_p3tz1"), level="hl"), ok, "x")
+    assert ok == []

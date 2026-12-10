@@ -1,4 +1,4 @@
-"""Add raw IB Physics past papers to a structured bank: Paper 2, or Paper 1B (the data-based questions).
+"""Add raw IB Physics past papers to a structured bank: Paper 2, Paper 1B (data-based questions) or Paper 3.
 
 Input is the "super PDF" made by scripts/apps_script/compile_papers.gs: every question paper and markscheme one
 after another, each preceded by a divider page that reads "SOURCE FILE" and then an id such as
@@ -16,12 +16,18 @@ Paper 1B uses exactly the same layout (short questions with parts, answered in b
 prints each part's marks as "[1]" in the Total column; both forms are read. Which paper a bank holds is set by
 "paper:" in config.yaml ("2" for physics-p2, "1B" for physics-p1b).
 
+Paper 3 (the old syllabus only, 2016-2024: Section A, then Section B with Options A-D) has the same layout again.
+"Section B" / "Option A - Relativity" headings between questions are cut off the question above, and each question
+records the option it belongs to. 2016-2024 papers number questions 1, 2, 3 ... straight through; earlier papers
+number them per option (A1, B2 ...) and have a different markscheme, which this script does not read yet.
+
 Questions already in the bank (same paper and question number) are skipped, so it is safe to run again.
 New questions have no section yet (papers are in exam order, not topic order). Run the tagger afterwards.
 
 Usage:
   python scripts/ingest_ib.py --bank physics-p2 --pdf input/ib_physics_compiled_part1.pdf [part2.pdf ...]
   python scripts/ingest_ib.py --bank physics-p1b --pdf input/ib_physics_compiled_part1.pdf [part2.pdf ...]
+  python scripts/ingest_ib.py --bank physics-p3 --pdf input/ib_physics_compiled_part1.pdf [part2.pdf ...]
   python scripts/ingest_ib.py --bank physics-p2 --pdf ... --only ibphys_sl_2025may    # a pilot: one session
   python scripts/ingest_ib.py --bank physics-p2 --pdf ... --dry-run                   # report only, write nothing
 """
@@ -112,7 +118,10 @@ def wanted_paper(bank, fid, only=None):
 MONTHS = ["january", "february", "march", "april", "may", "june", "july", "august", "september", "october",
           "november", "december"]
 DATE_RE = re.compile(r"\b(?:\d{1,2}\s+)?(" + "|".join(MONTHS) + r")\s+(\d{4})\b", re.I)
-MAX_RE = re.compile(r"Maximum total\s*=\s*\[(\d+)\s*marks?\]", re.I)
+MAX_RE = re.compile(r"Maximum total\s*=\s*\[?(\d+)\s*marks?\]?", re.I)      # "= [20 marks]" or "= 35 marks"
+SECTION_RE = re.compile(r"Section [A-C]")
+OPTION_RE = re.compile(r"Option ([A-H]) [^\w\s] (.+)")        # "Option A \u2014 Relativity" (Paper 3); any dash-like mark
+LEVEL_RES = (re.compile(r"\b(Standard|Higher) level\b", re.I), re.compile(r"Physics (SL|HL)\b"))
 
 
 def check_cover(doc, first, last, meta, warnings, label):
@@ -126,6 +135,18 @@ def check_cover(doc, first, last, meta, warnings, label):
                 warnings.append(f"{label}: the cover says {m[1].title()} {year} but the file is filed as "
                                 f"{meta['year']} {meta['session']} - probably in the wrong Drive folder; check before using")
             return
+
+
+def check_level(doc, first, last, meta, warnings, label):
+    """Warn when the cover or the markscheme's heading names the other level (an HL markscheme filed with an SL paper)."""
+    seen = set()
+    for pno in range(first, min(first + 4, last + 1)):
+        text = doc[pno].get_text()[:2500]
+        seen |= {"sl" if m.lower() in ("standard", "sl") else "hl" for rx in LEVEL_RES for m in rx.findall(text)}
+    if seen - {meta["level"]}:
+        other = "/".join(sorted(x.upper() for x in seen - {meta["level"]}))
+        warnings.append(f"{label}: the file names {other} level but it is filed as {meta['level'].upper()} - "
+                        f"probably the wrong file in the Drive folder; check before using")
 
 
 def stated_total(doc, first, last):
@@ -159,28 +180,61 @@ def question_starts(page):
     return sorted(out, key=lambda s: s[1])
 
 
-def split_questions(doc, first, last, warnings, label):
+def headings(page):
+    """[(y, 'section' or 'option', (letter, name) or None)] for the "Section B" and "Option A - Relativity" lines."""
+    out = []
+    for b in page.get_text("dict")["blocks"]:
+        for line in b.get("lines", []):
+            t = "".join(s["text"] for s in line["spans"]).replace("\xa0", " ").strip()
+            x0, y0 = line["bbox"][:2]
+            if not HEADER_Y - 8 <= y0 <= FOOTER_Y:
+                continue
+            m = OPTION_RE.fullmatch(t)
+            if m and x0 < 60:
+                out.append((y0, "option", (m[1], m[2].strip())))
+            elif SECTION_RE.fullmatch(t):
+                out.append((y0, "section", t[-1]))
+    return sorted(out, key=lambda h: h[0])
+
+
+def split_questions(doc, first, last, warnings, label, options=None):
     """{question number: [(page number, y0, y1)]} in page order. y0..y1 is the part of the page that belongs to the
-    question. Raises nothing: problems are added to warnings and the questions found so far are kept."""
-    regions, expected, current = {}, 1, None
+    question. A "Section"/"Option" heading ends the question above it and belongs to none (its instruction line
+    goes with it). Raises nothing: problems are added to warnings and the questions found so far are kept.
+    If options is a dict, it is filled with {question: (letter, name)} for questions inside an option."""
+    regions, expected, current, option = {}, 1, None, None
     for pno in range(first, last + 1):
         page = doc[pno]
         if is_blank(page):
             continue
-        starts = []
+        events = []                      # (y, question number, or None for a heading)
         for n, y in question_starts(page):
             if n == expected:
-                starts.append((n, y))
+                events.append((y - 4, n, None))
                 expected += 1
             elif n > expected:
                 warnings.append(f"{label}: page {pno + 1} has a number {n}. but question {expected} was expected - "
                                 f"later questions may be missing")
-        edges = [(HEADER_Y, current)] + [(y - 4, n) for n, y in starts] + [(FOOTER_Y, None)]
+        for y, kind, info in headings(page):
+            events.append((y - 4, None, (kind, info)))
+        events.sort(key=lambda e: e[0])
+        edges = [(HEADER_Y, current)]
+        for y, n, head in events:
+            if n is None:                # a heading: nothing belongs to it until the next question number
+                if head[0] == "option":
+                    option = head[1]
+                elif head[1] == "A":     # "Section A": the questions every candidate answers
+                    option = None
+                edges.append((y, None))
+            else:
+                if options is not None:
+                    options[n] = option
+                edges.append((y, n))
+        edges.append((FOOTER_Y, None))
         for (y0, q), (y1, _) in zip(edges, edges[1:]):
             if q is not None and y1 - y0 > 3:
                 regions.setdefault(q, []).append((pno, y0, y1))
-        if starts:
-            current = starts[-1][0]
+        current = edges[-2][1] if len(edges) > 2 else current
     return regions
 
 
@@ -327,8 +381,13 @@ def main():
     for qp_id in papers:
         meta = parse_id(qp_id)
         ms_id = qp_id.replace("_qp_", "_ms_")
-        regions = split_questions(doc, *files[qp_id], warnings, qp_id)
+        options = {}
+        regions = split_questions(doc, *files[qp_id], warnings, qp_id, options)
         check_cover(doc, *files[qp_id], meta, warnings, qp_id)
+        check_level(doc, *files[qp_id], meta, warnings, qp_id)
+        if not regions:
+            warnings.append(f"{qp_id}: no numbered questions found - an older layout (papers before 2016 number "
+                            f"questions A1, B2 ... per option), not read yet")
         segs = ms_segments(doc, *files[ms_id], warnings) if ms_id in files else {}
         if ms_id not in files:
             warnings.append(f"{qp_id}: no markscheme in the PDF")
@@ -370,15 +429,24 @@ def main():
                 "pages": qimgs, "ms": mimgs, "ms_status": status, "total": total,
                 "chapter": None, "section": None,
                 "levels": [], "answer": None,
+                "option": ({"letter": options[q][0], "name": options[q][1]} if options.get(q) else None),
                 "refs": [{"sn": sn, "q": q, "paper": qp_id, "session": meta["session"], "year": meta["year"],
                           "component": meta["component"], "level": meta["level"], "tz": meta["tz"]}],
             })
         if ms_id in files:
             check_cover(doc, *files[ms_id], meta, warnings, ms_id)
-            stated, got = stated_total(doc, *files[ms_id]), sum(m for s in segs.values() for _, _, m in s)
-            if stated is not None and got != stated:
-                warnings.append(f"{ms_id}: the markscheme says the paper is out of {stated} marks but its rows add up "
-                                f"to {got} - a question or row may be missing")
+            check_level(doc, *files[ms_id], meta, warnings, ms_id)
+            stated = stated_total(doc, *files[ms_id])
+            by_q = {q: sum(m for _, _, m in s) for q, s in segs.items()}
+            common = sum(m for q, m in by_q.items() if not options.get(q))       # no option: everyone answers it
+            totals = {opt[0]: common + sum(m for q, m in by_q.items() if options.get(q) and options[q][0] == opt[0])
+                      for opt in set(o for o in options.values() if o)} or {"": common}
+            if stated is not None and segs:
+                for letter, got in sorted(totals.items()):
+                    if got != stated:
+                        what = f"Section A plus Option {letter}" if letter else "its rows"
+                        warnings.append(f"{ms_id}: the markscheme says the paper is out of {stated} marks but {what} add "
+                                        f"up to {got} - a question or row may be missing")
         extra = sorted(set(segs) - set(regions))
         if extra:
             warnings.append(f"{ms_id}: markscheme has rows for questions {extra} that were not found in the paper")
