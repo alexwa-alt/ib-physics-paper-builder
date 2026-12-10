@@ -86,8 +86,9 @@ def main():
             continue
         qdata["questions"] = kept
         save_json(paths["questions"], qdata, compact=True)
-        save_json(paths["tags"], tags)
-        save_json(paths["placements"], placements)
+        for key, obj in (("tags", tags), ("placements", placements)):
+            if paths[key].exists():            # an untagged bank has no such file: do not create an empty one
+                save_json(paths[key], obj)
         site = paths["data"]
         while site.name != "site":
             site = site.parent

@@ -8,7 +8,7 @@
 
 1. Compile the papers in Google Drive with `scripts/apps_script/compile_papers.gs` and attach the `ib_physics_compiled_part*.pdf` files to one GitHub release of this repository.
 2. Actions tab > **1. Extract questions** > Run workflow. Leave **dry run** ticked the first time: nothing is saved, and the run's summary page lists every warning (a paper filed under the wrong session or level, a markscheme whose marks do not add up, an older layout that is not read yet). Fix those in Drive, compile again, then run it with dry run unticked.
-3. It fills four banks, with no AI and no secrets: `physics-p1a` (multiple choice, with answer letters), `physics-p1b`, `physics-p2` and `physics-p3` (2016-2024 papers only). Running again only adds what is new.
+3. It fills five banks, with no AI and no secrets: `physics-p1a` (multiple choice, with answer letters), `physics-p1` (the old Paper 1, 2016-2024 syllabus, same layout), `physics-p1b`, `physics-p2` and `physics-p3` (2016-2024 papers only). Running again only adds what is new.
 
 ## IB Physics: tagging (ready, waiting for questions)
 

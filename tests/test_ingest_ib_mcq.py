@@ -79,3 +79,10 @@ def test_a_banked_question_gets_a_late_answer():
     assert M.fill_answer(q, "p", 1, "B") and q["answer"] == "B" and q["refs"][0]["answer"] == "B"
     assert not M.fill_answer(q, "p", 1, "C") and q["answer"] == "B"      # never overwrites
     assert not M.fill_answer({"answer": None, "refs": []}, "p", 1, None)
+
+
+def test_old_paper_1_is_a_different_bank_from_paper_1a():
+    from ingest_ib import wanted_paper
+    old, new = {"paper": "1"}, {"paper": "1A"}
+    assert wanted_paper(old, "ibphys_sl_2024may_qp_p1tz1") and not wanted_paper(new, "ibphys_sl_2024may_qp_p1tz1")
+    assert wanted_paper(new, "ibphys_sl_2025may_qp_p1atz1") and not wanted_paper(old, "ibphys_sl_2025may_qp_p1atz1")

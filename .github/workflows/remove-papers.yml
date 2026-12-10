@@ -14,7 +14,7 @@ on:
       bank:
         description: "Bank to clean (all = every bank)"
         type: choice
-        options: [all, physics-p1a, physics-p1b, physics-p2, physics-p3]
+        options: [all, physics-p1a, physics-p1, physics-p1b, physics-p2, physics-p3]
         default: all
       dry_run:
         description: "Dry run: report only, change nothing"
