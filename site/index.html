@@ -1,0 +1,385 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>IGCSE question bank</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧲</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <button class="ghost only-narrow" id="open-filters" aria-controls="filters" aria-expanded="false">Filters</button>
+  <div class="brand">
+    <h1><button class="subject-switch" id="change-subject" title="Change subject">Choose a subject</button> question bank</h1>
+    <p id="progress" class="muted"></p>
+  </div>
+  <nav class="banks" id="banks" aria-label="Question bank"></nav>
+  <div class="staff-controls" id="staff-controls" hidden>
+    <span class="staff-badge" title="Staff mode is on: reserved questions and the staff tools are available on this device">Staff mode</span>
+    <button id="review-toggle" aria-pressed="false" title="Show the AI-written drafts waiting for a decision instead of the question bank">Review drafts <span class="count" id="review-count">0</span><span class="unsent" id="review-unsent" hidden></span></button>
+    <button class="ghost" id="staff-lock" title="Switch staff mode off on this device">Log out</button>
+  </div>
+  <button class="ghost staff-open" id="open-staff" title="Open the staff tools: AI questions, reviewing and reserved questions" hidden>Staff tools</button>
+  <button class="ghost staff-open" id="switch-role" title="Go back to the Students / Staff screen">Home</button>
+  <button class="paper-toggle only-narrow" id="open-paper" aria-controls="paper" aria-expanded="false">
+    <span id="open-paper-label">Your paper</span> <span class="count" id="paper-count-top">0</span>
+  </button>
+</header>
+<div class="review-banner" id="review-banner" hidden>
+  <span><b>Review mode.</b> These are AI-written drafts waiting for a decision. Students never see them.</span>
+  <button id="review-exit">Leave Review mode</button>
+</div>
+
+<div class="layout">
+  <aside id="filters" class="panel filters" aria-label="Filters">
+    <div class="panel-head only-narrow">
+      <h2>Filters</h2>
+      <button class="ghost" data-close="filters">Done</button>
+    </div>
+
+    <fieldset id="f-pool-wrap" class="staff-only" hidden>
+      <legend>Question pool <span class="staff-pill">Staff</span> <span class="help" data-help="Reserved questions are AI-written questions kept for staff only, for example for tests students haven&#x27;t practised on. Students never see them.
+
+Choose whether the list shows the normal student questions, the reserved ones, or both.">Question pool</span></legend>
+      <label class="check"><input type="radio" name="f-pool" value="students" checked> Student pool only</label>
+      <label class="check"><input type="radio" name="f-pool" value="all"> Student pool + reserved</label>
+      <label class="check"><input type="radio" name="f-pool" value="reserved"> Reserved only</label>
+    </fieldset>
+
+    <fieldset id="f-decision-wrap" class="staff-only" hidden>
+      <legend>Decision <span class="help" data-help="Which drafts to list. Undecided: nobody has chosen yet. Decided, not yet sent: you have chosen Release, Reserve or Reject on this device but haven&#x27;t pressed Send decisions yet.">Decision</span></legend>
+      <label class="check"><input type="radio" name="f-decision" value="undecided" checked> Undecided</label>
+      <label class="check"><input type="radio" name="f-decision" value="pending"> Decided, not yet sent</label>
+      <label class="check"><input type="radio" name="f-decision" value="all"> All</label>
+    </fieldset>
+
+    <fieldset id="f-share-wrap" class="staff-only" hidden>
+      <legend>My share (optional) <span class="help" data-help="Splits the drafts between several reviewers so nobody checks the same question twice. If three of you are reviewing, set &#x27;of&#x27; to 3 and each pick a different number from 1 to 3.">My share</span></legend>
+      <div class="row">
+        <span>Reviewer</span>
+        <input type="number" id="f-share-k" min="1" max="99" value="1" aria-label="Your reviewer number">
+        <span class="muted">of</span>
+        <input type="number" id="f-share-n" min="1" max="99" value="1" aria-label="Number of reviewers">
+      </div>
+      <p class="muted small">With several reviewers, each picks a different number and sees a different share of the drafts.</p>
+    </fieldset>
+
+    <label class="field">
+      <span>Search question text <span class="help" data-help="Finds questions containing every word you type, in any order. It searches the text read from each question during tagging, plus the past-paper reference (for example m23_qp_22).
+
+Questions that haven&#x27;t been tagged yet have no text to search, so they only match on their reference.">Search</span></span>
+      <input type="search" id="f-text" placeholder="e.g. terminal velocity" autocomplete="off">
+    </label>
+
+    <fieldset>
+      <legend>Topic <span class="help" data-help="Tick a whole topic, or press + to open it and tick single sections. With nothing ticked, every topic is included.
+
+A question tagged as belonging to a different section from where the book files it is shown under the section it really tests, marked &#x27;moved from&#x27;.">Topic</span></legend>
+      <div id="f-sections" class="tree"></div>
+    </fieldset>
+
+    <label class="field" id="f-subpoint-wrap">
+      <span>Learning objective <span class="help" data-help="A syllabus learning objective the question tests, matched by AI during tagging. The list only offers objectives in the topics you&#x27;ve ticked, and only ones at least one question has been matched to.">Learning objective</span></span>
+      <select id="f-subpoint"><option value="">Any</option></select>
+    </label>
+
+    <fieldset id="f-levels-wrap">
+      <legend>Tier <span class="help" data-help="Core or Extended, from the past paper each question was printed in (Paper 1 or 3 is Core, Paper 2 or 4 is Extended). Some questions appeared in both. With neither ticked, both tiers are shown. A balanced mix uses the tier you tick here.">Tier</span></legend>
+      <div class="chips" id="f-levels"></div>
+    </fieldset>
+
+    <fieldset>
+      <legend><span id="f-year-legend">Exam year</span> <span class="help" data-help="Only show questions from exams in these years. Tick a session (Feb/Mar, May/Jun or Oct/Nov) to narrow it further; with none ticked, every session is included.
+
+AI-written questions have their own &#x27;AI-written&#x27; session, so you can include or leave them out.">Exam year and session</span></legend>
+      <div class="row">
+        <select id="f-year-from" aria-label="From year"></select>
+        <span class="muted">to</span>
+        <select id="f-year-to" aria-label="To year"></select>
+      </div>
+      <div class="chips" id="f-sessions"></div>
+    </fieldset>
+
+    <fieldset>
+      <legend><span id="f-types-legend">Question type</span> <span class="help" data-help="The kind of question (for example a calculation), or for Paper 6 the practical skills it assesses. These are judged by AI during tagging, so questions not yet tagged are left out while any of these is ticked.">Question type or practical skill</span></legend>
+      <div class="chips" id="f-types"></div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Difficulty <span class="help" data-help="Easier, Standard or Harder compared with typical questions on this paper. It is an AI estimate made during tagging, so treat it as a guide, not a rule. Untagged questions are left out while any of these is ticked.">Difficulty</span></legend>
+      <div class="chips" id="f-diffs"></div>
+    </fieldset>
+
+    <label class="check" id="f-hide-paper-wrap">
+      <input type="checkbox" id="f-hide-paper"> Hide questions already in my paper
+    </label>
+
+    <button class="ghost wide" id="reset-filters">Clear all filters</button>
+  </aside>
+
+  <main class="results" aria-live="polite">
+    <div class="toolbar">
+      <p id="result-count" class="result-count"></p>
+      <div class="toolbar-actions">
+        <label class="check" id="show-answers-wrap"><input type="checkbox" id="show-answers"> <span id="show-answers-label">Show answers</span> <span class="help" data-help="Shows the correct answer (Paper 2) or the mark scheme (Papers 4 and 6) under each question in the list. It only changes what you see here: whether the downloaded paper has answers is set under Your paper.">Show answers</span></label>
+        <select id="sort" aria-label="Sort order">
+          <option value="book">Book order</option>
+          <option value="new">Newest first</option>
+          <option value="old">Oldest first</option>
+        </select>
+        <span class="random" id="random-wrap">
+          <input type="number" id="random-n" value="10" min="1" max="100" aria-label="How many random questions">
+          <button id="add-random">Add random</button> <span class="help" data-help="Adds this many questions, picked at random from the questions currently listed, to your paper. Questions already in your paper aren&#x27;t added twice.">Add random</span>
+        </span>
+      </div>
+    </div>
+    <p id="tag-note" class="note" hidden></p>
+    <div id="list"></div>
+    <button id="more" class="ghost wide" hidden>Show more</button>
+  </main>
+
+  <aside id="paper" class="panel paper" aria-label="Your paper">
+    <div class="panel-head">
+      <h2>Your paper <span class="count" id="paper-count">0</span></h2>
+      <button class="ghost only-narrow" data-close="paper">Done</button>
+    </div>
+
+    <section class="step" aria-labelledby="step-setup">
+      <h3 id="step-setup"><span class="step-n">1</span> Set up</h3>
+      <label class="field">
+        <span>Title <span class="help" data-help="Printed at the top of the cover page and in the downloaded file&#x27;s name.">Title</span></span>
+        <input type="text" id="p-title" value="Physics practice paper">
+      </label>
+      <div id="mixed-bar" class="mixed-bar" hidden>
+        <p><b>Mixed test</b>: sections from more than one paper, numbered straight through.
+          <span id="mixed-where"></span></p>
+        <button class="ghost" id="leave-mixed" title="Back to this paper's own paper. The mixed test is kept.">Back to this paper's own paper</button>
+      </div>
+    </section>
+
+    <section class="step" aria-labelledby="step-add">
+      <h3 id="step-add"><span class="step-n">2</span> Add questions</h3>
+      <div class="mode" id="p-mode-bar" role="radiogroup" aria-label="How to add questions">
+        <label><input type="radio" name="p-mode" value="full" checked><span>Full paper</span></label>
+        <label title="End-of-unit test"><input type="radio" name="p-mode" value="unit"><span>Unit test</span></label>
+        <label><input type="radio" name="p-mode" value="hand"><span>By hand</span></label>
+        <label id="p-mode-ai" title="Build or check a paper with AI (staff only)" hidden><input type="radio" name="p-mode" value="ai"><span>AI build</span></label>
+      </div>
+
+      <div id="ai-top" class="ai-box" hidden>
+        <div class="mode" role="radiogroup" aria-label="What the AI builds">
+          <label><input type="radio" name="ai-scope" value="unit" checked><span>Chosen topics</span></label>
+          <label><input type="radio" name="ai-scope" value="full"><span>Full paper</span></label>
+        </div>
+      </div>
+
+      <fieldset class="p-kinds" id="p-kinds-wrap">
+        <legend>Paper <span class="help" data-help="Which paper to build. Paper 2, Paper 4 and Paper 6 match the real Cambridge papers exactly: 40 questions in 45 minutes, 80 marks in 1 hour 15 minutes and 40 marks in 1 hour. The time printed on the cover always follows from the marks.
+
+Balanced mix: 10 multiple-choice questions first (Section A), Paper 4 questions filling the middle (Section B) and one long Paper 6 question last (Section C), as one mixed test.
+
+Building a paper other than the one you are browsing switches the list to that paper.">Paper</span></legend>
+        <label class="check"><input type="radio" name="p-kind" value="p2" checked><span>Paper 2 <small></small></span></label>
+        <label class="check"><input type="radio" name="p-kind" value="p4"><span>Paper 4 <small></small></span></label>
+        <label class="check"><input type="radio" name="p-kind" value="p6"><span>Paper 6 <small></small></span></label>
+        <label class="check"><input type="radio" name="p-kind" value="mix"><span>Balanced mix <small></small></span></label>
+      </fieldset>
+
+      <div id="mode-full" class="mode-panel">
+        <p id="auto-summary" class="muted small auto-summary"></p>
+        <button id="auto-build" class="primary wide" title="Replace your paper with a full, balanced paper chosen from the questions">Build full paper</button>
+      </div>
+
+      <div id="unit-box" class="mode-panel unit-box" hidden>
+        <fieldset class="u-topics-wrap">
+          <legend>Topics <span class="help" data-help="Tick a whole unit, or fold it out to tick only the subtopics you have taught. You can mix topics from any units. Numbers are how many questions each has.
+
+The test is balanced: every ticked section gets a fair share (in proportion to how many questions it has), with a mix of question types and roughly a quarter easier, half standard and a quarter harder questions. The topic, learning-objective and tier filters on the left are ignored here; the other filters still apply.
+
+It replaces your current paper; Undo brings it back. Use Make another version for a resit or a parallel class.">Topics</span></legend>
+          <div id="u-topics" class="tree"></div>
+        </fieldset>
+        <fieldset class="u-papers-wrap">
+          <legend>Marks from each paper <span class="help" data-help="How much of the test comes from each paper: Paper 2 in questions (one mark each), Papers 4 and 6 in marks. Leave a paper at 0 to leave it out. One paper gives a single-paper test; two or three give a mixed test with a section for each.
+
+The time on the cover follows from the marks, at the official pace.">Marks from each paper</span></legend>
+          <div class="u-quick">
+            <label>Quick fill, balanced mix: total <input type="number" id="u-mix-total" min="15" max="300" step="5" inputmode="numeric" placeholder="e.g. 60"></label>
+            <button type="button" id="u-mix-fill" class="ghost" title="Spread the total across the three papers (about 30% multiple choice, 50% Paper 4, 20% Paper 6). You can change any number afterwards.">Fill</button>
+          </div>
+          <div id="u-papers">
+            <div class="u-paper" data-urow="p2"><label>Paper 2 <small>(questions)</small>
+              <input type="number" data-ustep="p2" min="0" max="200" step="5" value="0" inputmode="numeric"></label>
+              <small class="u-pcap"></small></div>
+            <div class="u-paper" data-urow="p4"><label>Paper 4 <small>(marks)</small>
+              <input type="number" data-ustep="p4" min="0" max="300" step="5" value="0" inputmode="numeric"></label>
+              <small class="u-pcap"></small></div>
+            <div class="u-paper" data-urow="p6"><label>Paper 6 <small>(marks)</small>
+              <input type="number" data-ustep="p6" min="0" max="300" step="5" value="0" inputmode="numeric"></label>
+              <small class="u-pcap"></small></div>
+          </div>
+        </fieldset>
+        <label class="field" id="u-tier-wrap" hidden>
+          <span>Tier</span>
+          <select id="u-tier">
+            <option value="">Core and Extended</option>
+            <option value="core">Core</option>
+            <option value="extended">Extended</option>
+          </select>
+        </label>
+        <label class="check" id="u-unseen-wrap" hidden><input type="checkbox" id="u-unseen" checked>
+          <span>Prefer questions students haven't seen (staff-only questions first)</span> <span class="help" data-help="Uses reserved (staff-only) questions before ones students can browse on this site, so the test is less likely to contain questions they&#x27;ve already practised.">Unseen questions</span></label>
+        <p id="u-capacity" class="muted small"></p>
+        <button id="u-build" class="primary wide">Build unit test</button>
+        <button id="u-again" class="wide" hidden title="Another test on the same topics, with different questions">Make another version</button>
+      </div>
+
+      <div id="mode-hand" class="mode-panel" hidden>
+        <p class="muted small">Use <b>Add to paper</b> on any question in the list. Filter first to find the ones you want.</p>
+      </div>
+      <button id="u-open-mixed" class="ghost wide" hidden title="Open the mixed test you built earlier">Open your mixed test</button>
+      <div id="ai-bottom" class="ai-box" hidden>
+        <label class="field" id="ai-note-wrap">
+          <span>Note for the AI <small>(optional)</small></span>
+          <textarea id="ai-note" rows="2" maxlength="400" placeholder="e.g. We haven't taught circuits yet, so avoid them if you can."></textarea>
+        </label>
+        <button type="button" id="ai-build" class="primary wide" title="Build a paper with the usual builder, then have the AI choose the final questions">Build with AI</button>
+        <button type="button" id="ai-run" class="wide" hidden title="Send the paper you have now to the AI, which chooses the final questions from a larger shortlist and puts them in order. Works on a paper built by hand too.">Improve my current paper with AI</button>
+      </div>
+      <p id="auto-msg" class="msg" role="status"></p>
+      <div id="ai-progress" class="ai-progress" hidden>
+        <div class="ai-bar" role="progressbar" aria-label="AI job progress (an estimate)" aria-valuemin="0" aria-valuemax="100"><span></span></div>
+        <small class="muted"></small>
+      </div>
+    </section>
+
+    <section class="step" aria-labelledby="step-list">
+      <h3 id="step-list"><span class="step-n">3</span> Your questions</h3>
+      <button id="ai-check" class="ghost wide" hidden title="The AI reads your paper and reports any question that gives away another's answer, repeats another's content, or is out of order. Nothing changes unless it swaps a question out.">Check my paper with AI</button>
+      <div id="ai-notes" class="ai-notes" hidden></div>
+      <ol id="paper-list" class="paper-list"></ol>
+      <p id="paper-empty" class="muted">Add questions from the list to build a paper.</p>
+      <p id="p-summary" class="muted small"></p>
+    </section>
+
+    <section class="step" aria-labelledby="step-print">
+      <h3 id="step-print"><span class="step-n">4</span> Print options</h3>
+      <fieldset class="options">
+        <label class="check"><input type="checkbox" id="p-cover"> <span>Cover page <span class="help" data-help="Adds an exam-style front page with the title, boxes for name, class and date, the time allowed and the instructions to candidates. The time follows from the marks: the official time for a full Paper 2, 4 or 6.">Cover page</span></span></label>
+        <label class="check"><input type="checkbox" id="p-key" checked> <span id="p-key-label">Answer key on the last page</span> <span class="help" data-help="Adds the answers (Paper 2) or mark schemes (Papers 4 and 6) at the end of the PDF. Untick it to print a copy for students; tick it to print a teacher&#x27;s copy.">Answer key</span></label>
+        <label class="check"><input type="checkbox" id="p-refs"> <span>Print past-paper references <span class="help" data-help="Prints each question&#x27;s source in small grey text above it, for example 0625_m23_qp_22 Q1, or &#x27;AI-written&#x27;. Leave it off if you don&#x27;t want students looking up the original mark scheme.">Past-paper references</span></span></label>
+      </fieldset>
+    </section>
+
+    <section class="step" aria-labelledby="step-export">
+      <h3 id="step-export"><span class="step-n">5</span> Export</h3>
+      <button id="preview-paper" class="wide" disabled>Preview paper</button>
+      <button id="download" class="primary wide" disabled>Download PDF</button>
+      <button id="download-word" class="wide" disabled title="An editable version: the questions are pictures, but the cover, headings and answer key are Word text">Download Word (.docx)</button>
+      <button id="download-kahoot" class="wide" hidden>Kahoot quiz (.xlsx)</button>
+      <button id="clear-paper" class="ghost wide" disabled>Clear paper</button>
+    </section>
+  </aside>
+  <aside id="decisions" class="panel paper decisions" aria-label="Your decisions" hidden>
+    <div class="panel-head">
+      <h2>Decisions <span class="count" id="dec-count">0</span></h2>
+      <button class="ghost only-narrow" data-close="decisions">Done</button>
+    </div>
+    <div id="dec-body"></div>
+  </aside>
+</div>
+<div class="scrim" id="scrim" hidden></div>
+
+<div class="preview" id="preview" role="dialog" aria-modal="true" aria-labelledby="preview-title" hidden>
+  <div class="preview-bar">
+    <div class="preview-heading">
+      <h2 id="preview-title">Your paper</h2>
+      <p id="preview-summary" class="muted small"></p>
+    </div>
+    <div class="preview-actions">
+      <button id="preview-download" class="primary">Download PDF</button>
+      <button id="preview-download-word" title="An editable version: the questions are pictures, but the cover, headings and answer key are Word text">Download Word</button>
+      <button id="preview-close">Close</button>
+    </div>
+  </div>
+  <div class="preview-body" id="preview-list"></div>
+</div>
+
+<dialog id="kahoot-dialog" class="kahoot-dialog" aria-labelledby="kahoot-title">
+  <h2 id="kahoot-title">Kahoot quiz</h2>
+  <p id="kahoot-summary"></p>
+  <div id="kahoot-left-out"></div>
+  <label class="field inline"><span>Time for each question (seconds)</span>
+    <select id="kahoot-time"></select></label>
+  <p class="muted small">Kahoot takes plain text only, so questions that need a diagram, graph or table, or whose wording is too long, are left out (never shortened). The wording was typed by AI from the exam pictures: read it through before using it in class. In Kahoot, create a quiz and choose its spreadsheet import, then pick this file.</p>
+  <div class="dialog-actions">
+    <button id="kahoot-go" class="primary">Download .xlsx</button>
+    <button id="kahoot-cancel">Cancel</button>
+  </div>
+</dialog>
+
+<dialog id="use-dialog" class="kahoot-dialog use-dialog" aria-labelledby="use-title">
+  <h2 id="use-title">This test includes reserved questions</h2>
+  <p id="use-summary"></p>
+  <fieldset class="use-choice">
+    <legend>Are you going to use this test with students?</legend>
+    <label class="check"><input type="radio" name="use-students" value="yes"> <span>Yes, I'm going to set it</span></label>
+    <label class="check"><input type="radio" name="use-students" value="no"> <span>No, I'm only planning, checking or printing it for myself</span></label>
+  </fieldset>
+  <div id="use-details" hidden>
+    <label class="field"><span>When will students sit or see it?</span>
+      <input type="date" id="use-date" required></label>
+    <label class="switch"><input type="checkbox" id="use-release" role="switch" checked>
+      <span class="switch-track" aria-hidden="true"></span>
+      <span>Release these questions to students automatically</span></label>
+    <label class="field inline" id="use-release-wrap"><span>Release them on</span>
+      <input type="date" id="use-release-date"></label>
+    <p class="muted small" id="use-note"></p>
+  </div>
+  <p class="bad small" id="use-error" role="alert" hidden></p>
+  <div class="dialog-actions">
+    <button id="use-go" class="primary" disabled>Download</button>
+    <button id="use-skip" hidden>Download anyway</button>
+    <button id="use-cancel">Cancel</button>
+  </div>
+</dialog>
+
+<div class="splash landing" id="landing" role="dialog" aria-modal="true" aria-labelledby="landing-title">
+  <div class="splash-inner">
+    <p class="splash-kicker">Cambridge IGCSE past papers</p>
+    <h2 id="landing-title">Welcome. Who are you?</h2>
+    <p class="muted">Choose one to continue.</p>
+    <div class="landing-buttons">
+      <button class="landing-btn" id="land-students" type="button">Students<span>Browse questions and build practice papers</span></button>
+      <button class="landing-btn" id="land-staff" type="button">Staff<span>Teacher tools (password needed)</span></button>
+    </div>
+  </div>
+</div>
+
+<div class="splash" id="splash" role="dialog" aria-modal="true" aria-labelledby="splash-title" hidden>
+  <div class="splash-inner">
+    <p class="splash-kicker">Cambridge IGCSE past papers</p>
+    <h2 id="splash-title">Which subject?</h2>
+    <p class="muted">Browse past-paper questions by topic and build practice papers.</p>
+    <div class="subject-cards" id="subject-cards"></div>
+    <button class="ghost" id="close-splash" hidden>Back to questions</button>
+  </div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="help.js"></script>
+<script src="paper.js"></script>
+<script src="word.js"></script>
+<script src="kahoot.js"></script>
+<script src="vault.js"></script>
+<script src="staff.js"></script>
+<script src="timing.js"></script>
+<script src="unittest.js"></script>
+<script src="aibuild.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

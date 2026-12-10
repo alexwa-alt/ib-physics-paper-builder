@@ -1,0 +1,421 @@
+# ---------------------------------------------------------------
+# IGCSE question bank - configuration
+# ---------------------------------------------------------------
+# Subjects > banks. Each bank is one compiled PDF (e.g. Biology Paper 6).
+# A bank's id is "<subject>-<bank>", e.g. physics-p2 or biology-p6.
+#
+# For a new bank's PDF, attach it to the GitHub release under the name given
+# by release_asset, then run "1. Extract questions" and choose the bank.
+
+render_dpi: 200            # resolution of extracted question images
+header_zone_pt: 55         # running headers sit above this line (points from top)
+
+dedupe:                    # multiple-choice banks only
+  hash_distance: 10
+  # "Visually identical" = at most this many differing ink pixels in total,
+  # and no more than max_diff_per_patch in any character-sized patch.
+  max_diff_pixels: 40
+  max_diff_per_patch: 15
+
+gemini:
+  # Check https://ai.google.dev/gemini-api/docs/models for current free-tier models.
+  model: gemini-3.8-flash
+  # Tried in order whenever the main model is overloaded or out of free quota.
+  fallback_models: [gemini-3.6-flash, gemini-3.5-flash-lite]
+  max_requests_per_run: 10  # the Action runs hourly; it stops early if the quota runs out
+  seconds_between_requests: 15
+  max_attempts: 3           # give up on a question after this many failed tagging attempts
+  placement_per_request: 4  # section-less questions (from scripts/ingest_papers.py) filed under a topic per request
+  # Once every question is tagged, each run writes draft questions instead (scripts/generator/auto.py): for the
+  # bank with the fewest AI questions, on whatever topic it needs most. Drafts still wait for a teacher's approval.
+  # Uses the generator: gemini: settings below, and the secrets GEMINI_API_KEY and SITE_PASSWORD.
+  auto_generate:
+    enabled: true
+    count: 8                # questions asked for per run (Paper 4/6 banks write at most 6)
+    max_runs_per_day: 3     # these runs don't count towards the website's generator: max_runs_per_day
+
+# Tagging every remaining question in one paid go (workflow "2b. Tag all remaining questions with Claude",
+# scripts/tag_claude.py). Uses the Message Batches API, which costs half the normal price.
+claude_tagging:
+  model: claude-sonnet-5-5
+  effort: medium            # low, medium or high: how hard Claude thinks (higher costs more)
+  max_usd: 40               # default spending cap; the workflow stops before sending if the estimate is higher
+  prices: {input: 1.0, output: 5.0}   # US$ per million tokens at batch (half) price, for the estimate and log
+  place_effort: low                   # placement mode (filing section-less questions under a topic): little thinking is needed
+  place_output_tokens_per_question: 150   # for the placement estimate only
+  output_tokens_per_question: 800     # for the estimate only (thinking included); the log after a run shows the real figure
+  max_image_edge: {mcq: 0, structured: 1200}   # shrink page images to this many pixels first (0 = as scanned).
+                            # Claude charges by image area: Paper 4/6 pages at 1200 px cost about 40% less and stay readable.
+
+# Reading every Paper 4 / Paper 6 question (and its mark scheme) into full text, so an AI paper builder can spot one
+# question giving away another's answer or two testing the same idea (workflow "2c. Read structured questions into text
+# with Claude", scripts/enrich_claude.py). Message Batches API, half price. One request per question.
+claude_enrich:
+  model: claude-sonnet-5-5
+  effort: medium            # low, medium or high
+  max_usd: 40               # the workflow stops before sending if the estimate is higher
+  prices: {input: 1.0, output: 5.0}   # US$ per million tokens at batch (half) price, for the estimate and log
+  output_tokens_per_question: 1500    # for the estimate only (thinking included); the log after a run shows the real figure
+  max_image_edge: 1200      # shrink page images to this many pixels first (0 = as scanned)
+
+# The AI paper builder (staff only; scripts/aibuild/, workflow "8. Build or check a paper with AI"). The conventional builder
+# makes a shortlist, the AI chooses and orders from it and reviews the paper for give-aways and overlaps, code checks the
+# rules and makes any swap. Normal (not batch) prices because a teacher is waiting; the rules are cached between calls.
+ai_build:
+  model: claude-sonnet-5-5
+  effort: medium             # choosing the paper
+  review_effort: low         # reviewing it, and the one repair attempt
+  max_calls: 12              # per run: a hard cap on spending (a build is 2 or 3 calls; a mixed paper 1 per paper, plus reviews)
+  max_rounds: 2              # review rounds (a swap is made between them)
+  max_per_day: 30            # builds and checks a day, across all banks
+  max_shortlist: 300         # most questions one request may carry
+  max_output_tokens: 16000
+  allow_reserved: true       # staff-only (reserved) questions may be used and are sent to the AI
+  clash_confirm_after: 3     # separate runs that must report a pair before the list treats it as a confirmed clash (0 = never alone)
+  clash_max_pairs: 2000      # most pairs the clash list keeps (oldest unconfirmed suggestions go first)
+  prices: [{input: 2.0, output: 10.0, cached_input: 0.1, cache_write: 2.5}]
+
+# Writing new Paper 2 questions with AI (website: Generate questions; README "Generating questions").
+# Drafts wait in the encrypted draft bank until a teacher approves them.
+generator:
+  engine: gemini            # default engine; the website can also choose claude if allow_claude_from_site is true
+  allow_claude_from_site: true   # staff can choose Claude in the website's Generate dialog (paid per use)
+  batch_size: 8             # questions written (and reviewed) per AI call: bigger batches share the fixed instructions
+  max_questions_per_run: 24
+  max_runs_per_day: 15      # across all subjects and both engines
+  max_calls_per_run: 12     # per engine (writer and reviewer each): a hard cap on spending
+  examples: 4               # past-paper questions shown to the writer as style examples (as short text)
+  structured:               # Paper 6 (alternative to practical) questions: long, so fewer per call
+    banks: [physics-p6, physics-p4, chemistry-p6, chemistry-p4, biology-p6, biology-p4]   # structured banks AI can write for
+    batch_size: 2
+    max_questions_per_run: 6
+    marks: [5, 12]          # Paper 6: total marks per question (real ones are mostly 6-11)
+    theory_marks: [5, 11]   # Paper 4: real ones are mostly 6-9
+  gemini:
+    model: gemini-3.8-flash          # writes the questions
+    review_model: gemini-3.8-flash   # checks them (can be a cheaper model)
+    busy_fallback: gemini-3.6-flash  # used if Google says the model is busy
+    temperature: 0.8
+    light_thinking_level: low        # repairs and re-reviews think less, to save output tokens
+    max_output_tokens: 16000
+    timeout_s: 300
+    # US dollars per million tokens, for the cost estimate (one entry per key: GEMINI_API_KEY, GEMINI_API_KEY2).
+    # The free tier costs nothing; put your paid key's prices here if you use one.
+    prices: [{input: 0, output: 0}]
+  claude:
+    # Key: repository secret CLAUDE_API_KEY. Sonnet 5.5 at medium effort: about half the price of Opus.
+    model: claude-sonnet-5-5
+    effort: medium           # writing
+    repair_effort: low       # repairs
+    review_model: claude-sonnet-5-5
+    review_effort: low
+    max_output_tokens: 32000
+    fallbacks: default       # if a safety check wrongly declines, the API retries on another Claude model
+    prices: [{input: 2.0, output: 10.0, cached_input: 0.1, cache_write: 2.5}]
+
+# Practical skills Gemini can tag Paper 6 questions with, and their labels on the site.
+skills:
+  readings: "Readings"
+  tables: "Tables"
+  graphs: "Graphs"
+  calculations: "Calculations"
+  conclusions: "Conclusions"
+  planning: "Planning"
+  precautions: "Precautions and accuracy"
+  drawings: "Drawings"
+  tests: "Tests and identification"
+
+# Question types Gemini can tag Paper 4 (theory) questions with, and their labels.
+theory_types:
+  recall: "Knowledge and recall"
+  explanation: "Describe and explain"
+  calculation: "Calculations"
+  data: "Data, graphs and diagrams"
+  application: "Unfamiliar contexts"
+
+subjects:
+  physics:
+    name: Physics
+    code: "0625"
+    data_root: data           # inside site/; the syllabus objectives are saved here
+    syllabus:
+      pdf: input/syllabus.pdf # 2023-2025 syllabus
+      # Physics's outline is written out; other subjects read theirs from the PDF.
+      chapters:
+        - {num: 1, title: "Motion, forces and energy"}
+        - {num: 2, title: "Thermal physics"}
+        - {num: 3, title: "Waves"}
+        - {num: 4, title: "Electricity and magnetism"}
+        - {num: 5, title: "Nuclear physics"}
+        - {num: 6, title: "Space physics"}
+      sections:
+        - {code: "1.1", title: "Physical quantities and measurement techniques"}
+        - {code: "1.2", title: "Motion"}
+        - {code: "1.3", title: "Mass and weight"}
+        - {code: "1.4", title: "Density"}
+        - {code: "1.5", title: "Forces"}
+        - {code: "1.6", title: "Momentum"}
+        - {code: "1.7", title: "Energy, work and power"}
+        - {code: "1.8", title: "Pressure"}
+        - {code: "2.1", title: "Kinetic particle model of matter"}
+        - {code: "2.2", title: "Thermal properties and temperature"}
+        - {code: "2.3", title: "Transfer of thermal energy"}
+        - {code: "3.1", title: "General properties of waves"}
+        - {code: "3.2", title: "Light"}
+        - {code: "3.3", title: "Electromagnetic spectrum"}
+        - {code: "3.4", title: "Sound"}
+        - {code: "4.1", title: "Simple phenomena of magnetism"}
+        - {code: "4.2", title: "Electrical quantities"}
+        - {code: "4.3", title: "Electric circuits"}
+        - {code: "4.4", title: "Electrical safety"}
+        - {code: "4.5", title: "Electromagnetic effects"}
+        - {code: "5.1", title: "The nuclear model of the atom"}
+        - {code: "5.2", title: "Radioactivity"}
+        - {code: "6.1", title: "Earth and the Solar System"}
+        - {code: "6.2", title: "Stars and the Universe"}
+    banks:
+      p2:
+        label: "Paper 2"
+        long: "Multiple choice"
+        kind: mcq
+        release_asset: question_bank.pdf
+        data_dir: data
+        image_dir: images
+        questions_per_request: 8
+        answers_start_page: 665
+        # This bank's contents page (printed page numbers). Optional: without
+        # it, sections are read from the page headers instead.
+        chapters:
+          - {num: 1, title: "Motion, forces and energy"}
+          - {num: 2, title: "Thermal physics"}
+          - {num: 3, title: "Waves"}
+          - {num: 4, title: "Electricity and magnetism"}
+          - {num: 5, title: "Nuclear physics"}
+          - {num: 6, title: "Space physics"}
+        sections:
+          - {code: "1.1", title: "Physical quantities and measurement techniques", start_page: 7}
+          - {code: "1.2", title: "Motion", start_page: 23}
+          - {code: "1.3", title: "Mass and weight", start_page: 59}
+          - {code: "1.4", title: "Density", start_page: 75}
+          - {code: "1.5", title: "Forces", start_page: 90}
+          - {code: "1.6", title: "Momentum", start_page: 142}
+          - {code: "1.7", title: "Energy, work and power", start_page: 156}
+          - {code: "1.8", title: "Pressure", start_page: 198}
+          - {code: "2.1", title: "Kinetic particle model of matter", start_page: 223}
+          - {code: "2.2", title: "Thermal properties and temperature", start_page: 242}
+          - {code: "2.3", title: "Transfer of thermal energy", start_page: 281}
+          - {code: "3.1", title: "General properties of waves", start_page: 307}
+          - {code: "3.2", title: "Light", start_page: 332}
+          - {code: "3.3", title: "Electromagnetic spectrum", start_page: 382}
+          - {code: "3.4", title: "Sound", start_page: 392}
+          - {code: "4.1", title: "Simple phenomena of magnetism", start_page: 409}
+          - {code: "4.2", title: "Electrical quantities", start_page: 435}
+          - {code: "4.3", title: "Electric circuits", start_page: 475}
+          - {code: "4.4", title: "Electrical safety", start_page: 529}
+          - {code: "4.5", title: "Electromagnetic effects", start_page: 536}
+          - {code: "5.1", title: "The nuclear model of the atom", start_page: 595}
+          - {code: "5.2", title: "Radioactivity", start_page: 608}
+          - {code: "6.1", title: "Earth and the Solar System", start_page: 659}
+          - {code: "6.2", title: "Stars and the Universe", start_page: 661}
+      p4:
+        label: "Paper 4"
+        long: "Theory (Extended)"
+        kind: structured
+        focus: theory          # tagged with theory_types rather than skills
+        id_prefix: "p4-"
+        minutes_per_mark: 1.0  # for the suggested time on the cover page
+        release_asset: physics_p4.pdf
+        data_dir: data/physics/p4
+        image_dir: images/physics/p4
+        footer_logo_pt: 700
+        questions_per_request: 2
+      p6:
+        label: "Paper 6"
+        long: "Alternative to practical"
+        kind: structured
+        minutes_per_mark: 1.5
+        release_asset: p6_question_bank.pdf
+        data_dir: data/p6
+        image_dir: images/p6
+        footer_logo_pt: 700   # ignore the publisher's logo below this line
+        questions_per_request: 2
+        answers_start_page: 693
+        chapters:
+          - {num: 1, title: "General physics"}
+          - {num: 2, title: "Thermal physics"}
+          - {num: 3, title: "Properties of waves, including light and sound"}
+          - {num: 4, title: "Electricity and magnetism"}
+          - {num: 5, title: "Atomic physics"}
+        sections:
+          - {code: "1.1", title: "Length and time", start_page: 4}
+          - {code: "1.2", title: "Motion", start_page: 56}
+          - {code: "1.3", title: "Mass and weight", start_page: 64}
+          - {code: "1.4", title: "Density", start_page: 65}
+          - {code: "1.5", title: "Forces", start_page: 90}
+          - {code: "1.6", title: "Momentum", start_page: 216}
+          - {code: "1.7", title: "Energy, work and power", start_page: 217}
+          - {code: "1.8", title: "Pressure", start_page: 234}
+          - {code: "2.1", title: "Simple kinetic molecular model of matter", start_page: 242}
+          - {code: "2.2", title: "Thermal properties and temperature", start_page: 243}
+          - {code: "2.3", title: "Thermal processes", start_page: 253}
+          - {code: "3.1", title: "General wave properties", start_page: 394}
+          - {code: "3.2", title: "Light", start_page: 394}
+          - {code: "3.3", title: "Electromagnetic spectrum", start_page: 529}
+          - {code: "3.4", title: "Sound", start_page: 529}
+          - {code: "4.1", title: "Simple phenomena of magnetism", start_page: 532}
+          - {code: "4.2", title: "Electrical quantities", start_page: 534}
+          - {code: "4.3", title: "Electric circuits", start_page: 625}
+          - {code: "4.4", title: "Digital electronics", start_page: 689}
+          - {code: "4.5", title: "Dangers of electricity", start_page: 689}
+          - {code: "4.6", title: "Electromagnetic effects", start_page: 689}
+          - {code: "5.1", title: "The nuclear atom", start_page: 691}
+          - {code: "5.2", title: "Radioactivity", start_page: 691}
+
+  biology:
+    name: Biology
+    code: "0610"
+    data_root: data/biology
+    syllabus:
+      pdf: input/biology_syllabus.pdf
+    banks:
+      p2:
+        label: "Paper 2"
+        long: "Multiple choice"
+        kind: mcq
+        release_asset: biology_p2.pdf
+        data_dir: data/biology/p2
+        image_dir: images/biology/p2
+        footer_logo_pt: 700
+        questions_per_request: 8
+        # The compiled book prints one question's picture under another question's reference (checked in the PDF):
+        # Q10 here is the same "ingestion" picture as Q11 (sn 424), and Q38 is the predator-prey graph of Q37.
+        # Their answer-key letters belong to the questions that are missing, so they must not set this answer.
+        drop_refs: ["0610_m17_qp_22 Q10", "0610_s17_qp_21 Q38"]
+      p4:
+        label: "Paper 4"
+        long: "Theory (Extended)"
+        kind: structured
+        focus: theory          # tagged with theory_types rather than skills
+        id_prefix: "p4-"
+        minutes_per_mark: 1.0  # for the suggested time on the cover page
+        release_asset: biology_p4.pdf
+        # AI questions (rules in scripts/generator/prompts/biology_p4_*): real Biology Paper 4 questions are larger
+        # than Physics ones (mostly 10-16 marks). This bank numbers its topics its own way ("19" for the syllabus's
+        # 19.1-19.4), so AI questions are written by syllabus section and filed under the matching topic here.
+        ai_marks: [6, 15]
+        own_sections: true
+        data_dir: data/biology/p4
+        image_dir: images/biology/p4
+        footer_logo_pt: 700
+        questions_per_request: 2
+        answers_start_page: 929
+        # This bank's contents page lists topics only (no subtopics), so each
+        # topic is entered as a single section whose code is the topic number.
+        chapters:
+          - {num: 1, title: "Characteristics and classification of living organisms"}
+          - {num: 2, title: "Organisation of the organism"}
+          - {num: 3, title: "Movement into and out of cells"}
+          - {num: 4, title: "Enzymes"}
+          - {num: 5, title: "Plant nutrition"}
+          - {num: 6, title: "Human nutrition"}
+          - {num: 7, title: "Transport in plants"}
+          - {num: 8, title: "Transport in animals"}
+          - {num: 9, title: "Diseases and immunity"}
+          - {num: 10, title: "Gas exchange in humans"}
+          - {num: 11, title: "Respiration"}
+          - {num: 12, title: "Excretion in humans"}
+          - {num: 13, title: "Coordination and response"}
+          - {num: 14, title: "Drugs"}
+          - {num: 15, title: "Reproduction"}
+          - {num: 16, title: "Inheritance"}
+          - {num: 17, title: "Variation and selection"}
+          - {num: 18, title: "Organisms and their environment"}
+          - {num: 19, title: "Human influences on ecosystems"}
+          - {num: 20, title: "Biotechnology and genetic modification"}
+        # start_page: where each topic's title page ("Chapter N") really is in biology_p4.pdf. The book's own contents
+        # page is out of date (its numbers drift by up to 20 pages), which filed the first questions of 12 topics
+        # under the topic before. The extractor also files by the title pages themselves (extract.py).
+        sections:
+          - {code: "1", title: "Characteristics and classification of living organisms", start_page: 7}
+          - {code: "2", title: "Organisation of the organism", start_page: 13}
+          - {code: "3", title: "Movement into and out of cells", start_page: 17}
+          - {code: "4", title: "Enzymes", start_page: 21}
+          - {code: "5", title: "Plant nutrition", start_page: 25}
+          - {code: "6", title: "Human nutrition", start_page: 43}
+          - {code: "7", title: "Transport in plants", start_page: 89}
+          - {code: "8", title: "Transport in animals", start_page: 137}
+          - {code: "9", title: "Diseases and immunity", start_page: 183}
+          - {code: "10", title: "Gas exchange in humans", start_page: 233}
+          - {code: "11", title: "Respiration", start_page: 257}
+          - {code: "12", title: "Excretion in humans", start_page: 287}
+          - {code: "13", title: "Coordination and response", start_page: 305}
+          - {code: "14", title: "Drugs", start_page: 389}
+          - {code: "15", title: "Reproduction", start_page: 409}
+          - {code: "16", title: "Inheritance", start_page: 465}
+          - {code: "17", title: "Variation and selection", start_page: 567}
+          - {code: "18", title: "Organisms and their environment", start_page: 607}
+          - {code: "19", title: "Human influences on ecosystems", start_page: 653}
+          - {code: "20", title: "Biotechnology and genetic modification", start_page: 817}
+      p6:
+        label: "Paper 6"
+        long: "Alternative to practical"
+        kind: structured
+        minutes_per_mark: 1.5
+        release_asset: biology_p6.pdf
+        # AI questions (rules in scripts/generator/prompts/biology_p6_*). No "drawings": drawing a specimen needs a
+        # photograph, which can't be printed. Sections are numbered differently from the syllabus ("1.1 Diffusion"
+        # is syllabus 3.1), handled as for Paper 4. Real questions are long (mostly 13-22 marks).
+        ai_skills: [readings, tables, graphs, calculations, conclusions, planning, precautions, tests]
+        ai_marks: [8, 18]
+        own_sections: true
+        data_dir: data/biology/p6
+        image_dir: images/biology/p6
+        footer_logo_pt: 700
+        questions_per_request: 2
+
+  chemistry:
+    name: Chemistry
+    code: "0620"
+    data_root: data/chemistry
+    syllabus:
+      pdf: input/chemistry_syllabus.pdf
+    banks:
+      p2:
+        label: "Paper 2"
+        long: "Multiple choice"
+        kind: mcq
+        # Past papers (2021 onwards) are ingested by scripts/ingest_mcq.py; AI-written questions teachers approve sit alongside them.
+        # Started with: python scripts/syllabus_from_pdf.py chemistry --start-ai-bank p2
+        data_dir: data/chemistry/p2
+        image_dir: images/chemistry/p2
+        footer_logo_pt: 700
+        questions_per_request: 8
+      p4:
+        label: "Paper 4"
+        long: "Theory (Extended)"
+        kind: structured
+        focus: theory          # tagged with theory_types rather than skills
+        id_prefix: "p4-"
+        minutes_per_mark: 1.0  # for the suggested time on the cover page
+        # Past papers ingested from the compiled PDFs; AI-written questions (rules in scripts/generator/prompts/chemistry_p4_*) sit alongside them.
+        # Started with: python scripts/syllabus_from_pdf.py chemistry --start-ai-bank p4
+        data_dir: data/chemistry/p4
+        image_dir: images/chemistry/p4
+        footer_logo_pt: 700
+        questions_per_request: 2
+      p6:
+        label: "Paper 6"
+        long: "Alternative to practical"
+        kind: structured
+        minutes_per_mark: 1.5
+        # Past papers ingested from the compiled PDFs; AI-written questions (rules in scripts/generator/prompts/chemistry_p6_*) sit alongside them.
+        # Started with: python scripts/syllabus_from_pdf.py chemistry --start-ai-bank p6
+        ai_skills: [readings, tables, graphs, calculations, conclusions, planning, precautions, tests]
+        # How often each section appears in real Chemistry Paper 6 papers (relative weights): AI questions follow
+        # this spread when no section is chosen. Sections not listed are only written when asked for.
+        ai_sections: {"12.5": 6, "6.2": 5, "5.1": 4, "12.2": 4, "7.3": 3, "4.1": 3, "12.3": 3, "12.4": 3,
+                      "12.1": 3, "9.4": 2, "7.1": 2, "6.3": 1, "9.5": 1, "1.2": 1, "11.6": 1, "10.1": 1}
+        data_dir: data/chemistry/p6
+        image_dir: images/chemistry/p6
+        footer_logo_pt: 700
+        questions_per_request: 2
