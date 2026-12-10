@@ -195,3 +195,19 @@ def test_only_mcq_without_text_is_redone():
     assert tag_raw.needs_work(mcq, None) and tag_raw.needs_work(st, None)
     assert tag_raw.needs_work(mcq, {"tags": {"text": ""}}) and not tag_raw.needs_work(mcq, {"tags": {"text": "x"}})
     assert not tag_raw.needs_work(st, {"tags": {}})
+
+
+def test_file_under_sections_from_first_objective():
+    data = {"sections": [{"code": "1.1"}, {"code": "2.3"}],
+            "questions": [{"id": "a", "section": None, "chapter": None},
+                          {"id": "b", "section": "2.3", "chapter": 2},          # from page headings: untouched
+                          {"id": "c", "section": None, "chapter": None},        # objective not in the section list
+                          {"id": "d", "section": None, "chapter": None}]}        # untagged
+    tags = {"a": {"subpoints": ["1.1.5", "2.3.1"]}, "b": {"subpoints": ["1.1.2"]}, "c": {"subpoints": ["9.9.1"]}}
+    assert d.file_under_sections(data, tags) == 1
+    qs = {q["id"]: q for q in data["questions"]}
+    assert (qs["a"]["section"], qs["a"]["chapter"]) == ("1.1", 1)
+    assert qs["b"]["section"] == "2.3" and "section_from" not in qs["b"]
+    assert qs["c"]["section"] is None and qs["d"]["section"] is None
+    tags["a"]["subpoints"] = ["2.3.1"]                      # tags changed: a tag-derived section follows
+    assert d.file_under_sections(data, tags) == 1 and qs["a"]["section"] == "2.3"

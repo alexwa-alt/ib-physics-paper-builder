@@ -203,10 +203,37 @@ def derive_one(q, raw, check, mapping, now=""):
     return out
 
 
+def file_under_sections(data, tags):
+    """Give each section-less question the section of its first learning objective (1.1.5 -> 1.1).
+
+    Papers on the current syllabus carry no topic headings, so extract.py finds no section and the site's Topic filter
+    would be empty. A section filled in here is marked "section_from": "tags" so a later run, after the tags change,
+    may update it; a section from anywhere else (page headings, place.py) is never touched.
+    Returns how many questions changed."""
+    valid = {s["code"] for s in data.get("sections", [])}
+    changed = 0
+    for q in data.get("questions", []):
+        if q.get("section") and q.get("section_from") != "tags":
+            continue
+        subs = (tags.get(q["id"]) or {}).get("subpoints") or []
+        sec = ".".join(subs[0].split(".")[:2]) if subs else None
+        if sec not in valid:
+            sec = None
+        if sec != q.get("section"):
+            changed += 1
+        if sec:
+            q["section"], q["chapter"], q["section_from"] = sec, int(sec.split(".")[0]), "tags"
+        else:
+            q["section"] = q["chapter"] = None
+            q.pop("section_from", None)
+    return changed
+
+
 def derive_bank(cfg, bank, mapping, now=""):
     """Write the bank's tags.json from tagging/raw. Returns (written, skipped_ids, flagged_ids)."""
     paths = bank_paths(cfg, bank["id"])
-    questions = (load_json(paths["questions"]) or {}).get("questions", [])
+    qdata = load_json(paths["questions"]) or {}
+    questions = qdata.get("questions", [])
     raws = raw_tags.load_raw(bank["id"])
     syl = load_json(paths["syllabus"]) or {}
     check = {"kind": bank["kind"], "focus": bank.get("focus"),
@@ -225,6 +252,8 @@ def derive_bank(cfg, bank, mapping, now=""):
             flagged.append(q["id"])
     if tags:
         save_json(paths["tags"], tags)
+        if file_under_sections(qdata, tags):
+            save_json(paths["questions"], qdata, compact=True)
     return len(tags), skipped, flagged
 
 
