@@ -180,7 +180,7 @@ subjects:
         label: "Paper 1A"
         long: "Multiple choice"
         kind: mcq
-        paper: "1A"            # which paper number the ingest script reads for this bank (ingest for it is not written yet)
+        paper: "1A"            # which paper number scripts/ingest_ib_mcq.py reads for this bank
         release_asset: "ib_physics_compiled_part*.pdf"
         data_dir: data/p1a
         image_dir: images/p1a
