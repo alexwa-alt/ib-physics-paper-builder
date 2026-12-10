@@ -22,11 +22,11 @@
  *     folder name, because the file names do not contain it.
  *   - SKIPS translated copies (e.g. _French) because they duplicate the English paper. The log counts them.
  *   - Logs any PDF whose name it does not recognise (a data booklet, say) instead of silently dropping it.
- *   - Orders papers oldest first, May before November, then Paper 1, 2, 3, then TZ1 before TZ2; each question paper is
+ *   - Orders papers oldest first, May before November, then Paper 1, 1A, 1B, 2, 3, then TZ1, TZ2, TZ3; each question paper is
  *     followed by its own markscheme.
  *   - Puts a SECTION page before each group ("Standard Level (SL) / Paper 2") and a SOURCE FILE divider page before
  *     every file, with an ID in plain text, e.g.  ibphys_sl_2024may_qp_p2tz1 , so the ingest scripts can tell where
- *     each paper starts and stops. ID pattern:  ibphys_<sl|hl>_<year><may|nov>_<qp|ms>_p<paper>[tz1|tz2]
+ *     each paper starts and stops. ID pattern:  ibphys_<sl|hl>_<year><may|nov>_<qp|ms>_p<paper, e.g. 2 or 1a>[tz1|tz2|tz3]
  *
  * pdf-lib is a free PDF library. Apps Script cannot merge PDFs by itself, so this file downloads pdf-lib from a CDN
  * (a public file host) each time it runs. If your school network or Google blocks that, the log will say so.
@@ -37,7 +37,7 @@ const CONFIG_ALL = {
     { level: "sl", name: "Standard Level", folderId: "1_AKHcV8GOMJChGeNI8IIGA_vCU8Hf_xI" },
     { level: "hl", name: "Higher Level",   folderId: "1YGqCBaCIEBmCCZI1eAT75fMq5feP1HA1" },
   ],
-  components: ["1", "2", "3"],
+  components: ["1", "1A", "1B", "2", "3"],   // Paper 1A/1B exist from the 2022 November session onwards
   outputFolderId: "",                  // blank = save in My Drive
   outputName: "ib_physics_compiled",   // -> ib_physics_compiled_part1.pdf ...
   maxPartMB: 20,                       // start a new file after this much input (Apps Script has little memory; lower it if a run fails)
@@ -47,6 +47,8 @@ const CONFIG_ALL = {
 };
 const PAPER_TITLES = {
   "1": "Paper 1 - Multiple choice",
+  "1A": "Paper 1A - Multiple choice",
+  "1B": "Paper 1B - Data-based questions",
   "2": "Paper 2 - Structured questions",
   "3": "Paper 3 - Data, practical and options",
 };
@@ -228,26 +230,26 @@ function parseSession_(folderName) {
 }
 
 /**
- * "Physics_paper_2__TZ1_SL_markscheme.pdf" -> {level:"sl", paper:"2", tz:"tz1", kind:"ms"}
+ * "Physics_paper_2__TZ1_SL_markscheme.pdf" -> {level:"sl", paper:"2" (or "1A"), tz:"tz1", kind:"ms"}
  * Any other word after the level (French, Spanish, ...) -> {skip:true}. Not a Physics paper at all -> null.
  */
 function parseName_(name) {
-  const m = name.match(/^Physics_paper_(\d)_+(?:(TZ\d)_+)?(SL|HL)((?:_+[A-Za-z]+)*)\.pdf$/i);
+  const m = name.match(/^Physics_paper_(\d[AB]?)_+(?:(TZ\d)_+)?(SL|HL)((?:_+[A-Za-z]+)*)\.pdf$/i);
   if (!m) return null;
   const rest = m[4].toLowerCase().split(/_+/).filter(Boolean);
   const isMs = rest.indexOf("markscheme") >= 0;
   if (rest.filter(w => w !== "markscheme").length) return { skip: true };   // a translated copy
-  return { level: m[3].toLowerCase(), paper: m[1], tz: m[2] ? m[2].toLowerCase() : "", kind: isMs ? "ms" : "qp" };
+  return { level: m[3].toLowerCase(), paper: m[1].toUpperCase(), tz: m[2] ? m[2].toLowerCase() : "", kind: isMs ? "ms" : "qp" };
 }
 
 function build_(info, sessionKey) {
   return { level: info.level, component: info.paper, kind: info.kind, tz: info.tz, sessionKey,
            year: parseInt(sessionKey.slice(0, 4), 10), term: sessionKey.slice(4) === "may" ? 0 : 1,
-           id: `ibphys_${info.level}_${sessionKey}_${info.kind}_p${info.paper}${info.tz}` };
+           id: `ibphys_${info.level}_${sessionKey}_${info.kind}_p${info.paper.toLowerCase()}${info.tz}` };
 }
 
 function compareFiles_(a, b) {
-  return (a.year - b.year) || (a.term - b.term) || (a.component - b.component) ||
+  return (a.year - b.year) || (a.term - b.term) || (a.component < b.component ? -1 : a.component > b.component ? 1 : 0) ||
          (a.tz < b.tz ? -1 : a.tz > b.tz ? 1 : 0) || (a.kind === b.kind ? 0 : a.kind === "qp" ? -1 : 1);
 }
 
