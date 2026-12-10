@@ -124,3 +124,41 @@ def test_content_rect_ignores_header_and_blank_space():
     rect = I.content_rect(page, I.HEADER_Y, I.FOOTER_Y)
     assert rect.y0 >= I.HEADER_Y and rect.y1 <= I.FOOTER_Y
     assert I.content_rect(page, 700, 770) is None          # nothing down there
+
+
+# ---------- Paper 1B: marks printed as "[2]", the stated maximum, and the cover-date check ----------
+
+def test_bracketed_total_marks_are_read():
+    """Paper 1B's markscheme prints each part's marks as [1] in the Total column (Paper 2 prints a bare 1)."""
+    doc = pymupdf.open()
+    divider(doc, "ibphys_sl_2025may_ms_p1btz1")
+    markscheme(doc, [[(1, "a", 2), (1, "b", 1), (2, "a", 3)]], repeat_number=False)
+    for page in doc:                      # turn "2" into "[2]" in the Total column
+        for w in page.get_text("words"):
+            if w[0] > 748 and w[4].isdigit():
+                page.add_redact_annot(pymupdf.Rect(w[:4]), text=f"[{w[4]}]", fontsize=10)
+        page.apply_redactions()
+    files = I.find_files(doc)
+    segs = I.ms_segments(doc, *files["ibphys_sl_2025may_ms_p1btz1"], [])
+    assert {q: sum(m for _, _, m in s) for q, s in segs.items()} == {1: 3, 2: 3}
+
+
+def test_stated_maximum_total_is_found():
+    doc = pymupdf.open()
+    divider(doc, "ibphys_sl_2025may_ms_p1btz1")
+    doc.new_page(width=842, height=595).insert_text((60, 100), "Candidates are required to answer ALL questions. "
+                                                                "Maximum total = [20 marks].", fontsize=10)
+    assert I.stated_total(doc, *I.find_files(doc)["ibphys_sl_2025may_ms_p1btz1"]) == 20
+
+
+def test_a_paper_filed_under_the_wrong_session_is_flagged():
+    doc = pymupdf.open()
+    divider(doc, "ibphys_sl_2022nov_qp_p1atz1")
+    doc.new_page(width=595, height=842).insert_text((60, 100), "29 April 2025   Physics   Paper 1A", fontsize=10)
+    meta = I.parse_id("ibphys_sl_2022nov_qp_p1atz1")
+    warn = []
+    I.check_cover(doc, *I.find_files(doc)["ibphys_sl_2022nov_qp_p1atz1"], meta, warn, "x")
+    assert len(warn) == 1 and "April 2025" in warn[0] and "wrong Drive folder" in warn[0]
+    ok = []
+    I.check_cover(doc, *I.find_files(doc)["ibphys_sl_2022nov_qp_p1atz1"], dict(meta, year=2025, session="may"), ok, "x")
+    assert ok == []

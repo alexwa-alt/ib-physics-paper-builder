@@ -185,6 +185,17 @@ subjects:
         data_dir: data/p1a
         image_dir: images/p1a
         questions_per_request: 8
+      p1b:
+        label: "Paper 1B"
+        long: "Data-based questions"
+        kind: structured
+        paper: "1B"            # which paper number scripts/ingest_ib.py reads for this bank (SL 20 marks)
+        id_prefix: "p1b-"
+        minutes_per_mark: 1.5
+        release_asset: "ib_physics_compiled_part*.pdf"
+        data_dir: data/p1b
+        image_dir: images/p1b
+        questions_per_request: 2
       p2:
         label: "Paper 2"
         long: "Structured questions"

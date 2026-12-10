@@ -35,7 +35,7 @@ import pymupdf
 from PIL import Image
 
 from common import bank_paths, get_bank, load_config, save_json, to_16_grey, write_manifest
-from ingest_ib import (content_rect, find_files, open_pdfs, parse_id, split_questions,  # noqa: F401 (shared geometry)
+from ingest_ib import (check_cover, content_rect, find_files, open_pdfs, parse_id, split_questions,  # noqa: F401 (shared geometry)
                        wanted_paper)
 
 # In the key a question number is followed by its letter, or by a dash when the paper has no such question.
@@ -153,6 +153,7 @@ def main():
         meta = parse_id(qp_id)
         ms_id = qp_id.replace("_qp_", "_ms_")
         regions = split_questions(doc, *files[qp_id], warnings, qp_id)
+        check_cover(doc, *files[qp_id], meta, warnings, qp_id)
         key = answer_key(doc, *files[ms_id]) if ms_id in files else {}
         if ms_id not in files:
             warnings.append(f"{qp_id}: no markscheme in the PDF, so no answers")

@@ -1,4 +1,4 @@
-"""Add raw IB Physics past papers to a structured bank (Paper 2).
+"""Add raw IB Physics past papers to a structured bank: Paper 2, or Paper 1B (the data-based questions).
 
 Input is the "super PDF" made by scripts/apps_script/compile_papers.gs: every question paper and markscheme one
 after another, each preceded by a divider page that reads "SOURCE FILE" and then an id such as
@@ -12,11 +12,16 @@ No AI is used. For each question paper this script
   * finds the question's rows in the matching markscheme table (Question | Answers | Notes | Total) and crops them,
   * adds the question to site/data/<bank>/questions.json in the same format the other structured banks use.
 
+Paper 1B uses exactly the same layout (short questions with parts, answered in boxes), except that its markscheme
+prints each part's marks as "[1]" in the Total column; both forms are read. Which paper a bank holds is set by
+"paper:" in config.yaml ("2" for physics-p2, "1B" for physics-p1b).
+
 Questions already in the bank (same paper and question number) are skipped, so it is safe to run again.
 New questions have no section yet (papers are in exam order, not topic order). Run the tagger afterwards.
 
 Usage:
   python scripts/ingest_ib.py --bank physics-p2 --pdf input/ib_physics_compiled_part1.pdf [part2.pdf ...]
+  python scripts/ingest_ib.py --bank physics-p1b --pdf input/ib_physics_compiled_part1.pdf [part2.pdf ...]
   python scripts/ingest_ib.py --bank physics-p2 --pdf ... --only ibphys_sl_2025may    # a pilot: one session
   python scripts/ingest_ib.py --bank physics-p2 --pdf ... --dry-run                   # report only, write nothing
 """
@@ -102,6 +107,34 @@ def wanted_paper(bank, fid, only=None):
     if not meta or meta["component"] != str(bank.get("paper", "2")).upper():
         return False
     return not only or fid.startswith(only)
+
+
+MONTHS = ["january", "february", "march", "april", "may", "june", "july", "august", "september", "october",
+          "november", "december"]
+DATE_RE = re.compile(r"\b(?:\d{1,2}\s+)?(" + "|".join(MONTHS) + r")\s+(\d{4})\b", re.I)
+MAX_RE = re.compile(r"Maximum total\s*=\s*\[(\d+)\s*marks?\]", re.I)
+
+
+def check_cover(doc, first, last, meta, warnings, label):
+    """Warn when the date printed on the cover is not the session the file is filed under (a paper put in the wrong
+    Drive folder gets the wrong session in its id, and would be banked under it)."""
+    for pno in range(first, min(first + 3, last + 1)):
+        m = DATE_RE.search(doc[pno].get_text()[:1500])
+        if m:
+            year, term = int(m[2]), "may" if MONTHS.index(m[1].lower()) < 7 else "nov"
+            if (year, term) != (meta["year"], meta["session"]):
+                warnings.append(f"{label}: the cover says {m[1].title()} {year} but the file is filed as "
+                                f"{meta['year']} {meta['session']} - probably in the wrong Drive folder; check before using")
+            return
+
+
+def stated_total(doc, first, last):
+    """The 'Maximum total = [20 marks]' printed at the start of a markscheme, or None."""
+    for pno in range(first, min(first + 4, last + 1)):
+        m = MAX_RE.search(doc[pno].get_text())
+        if m:
+            return int(m[1])
+    return None
 
 
 # ---------- question papers ----------
@@ -234,7 +267,8 @@ def ms_segments(doc, first, last, warn):
                 cur = int(label[0].rstrip("."))
             if cur is None:
                 continue                  # rows before question 1 (none expected)
-            tot = [int(w[4]) for w in words if w[0] >= MS_TOTAL_X and y0 <= w[1] < y1 and re.fullmatch(r"\d{1,2}", w[4])]
+            tot = [int(w[4].strip("[]")) for w in words
+                   if w[0] >= MS_TOTAL_X and y0 <= w[1] < y1 and re.fullmatch(r"\[?\d{1,2}\]?", w[4])]   # "2" or "[2]"
             marks = tot[-1] if tot else 0
             if blocks and blocks[-1][0] == cur:
                 blocks[-1][2] = y1
@@ -294,6 +328,7 @@ def main():
         meta = parse_id(qp_id)
         ms_id = qp_id.replace("_qp_", "_ms_")
         regions = split_questions(doc, *files[qp_id], warnings, qp_id)
+        check_cover(doc, *files[qp_id], meta, warnings, qp_id)
         segs = ms_segments(doc, *files[ms_id], warnings) if ms_id in files else {}
         if ms_id not in files:
             warnings.append(f"{qp_id}: no markscheme in the PDF")
@@ -338,6 +373,12 @@ def main():
                 "refs": [{"sn": sn, "q": q, "paper": qp_id, "session": meta["session"], "year": meta["year"],
                           "component": meta["component"], "level": meta["level"], "tz": meta["tz"]}],
             })
+        if ms_id in files:
+            check_cover(doc, *files[ms_id], meta, warnings, ms_id)
+            stated, got = stated_total(doc, *files[ms_id]), sum(m for s in segs.values() for _, _, m in s)
+            if stated is not None and got != stated:
+                warnings.append(f"{ms_id}: the markscheme says the paper is out of {stated} marks but its rows add up "
+                                f"to {got} - a question or row may be missing")
         extra = sorted(set(segs) - set(regions))
         if extra:
             warnings.append(f"{ms_id}: markscheme has rows for questions {extra} that were not found in the paper")
