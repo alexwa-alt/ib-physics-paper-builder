@@ -1,118 +1,72 @@
 /**
- * Compile a folder of Cambridge past papers into one "super PDF" for the question bank.
+ * Compile the IB Physics past papers in Google Drive into a few big "super PDFs" for the question bank.
  *
  * HOW TO USE (Google Apps Script, https://script.google.com):
  *   1. New project > paste this whole file in > save.
- *   2. Edit the CONFIG block below (folder ID and which paper to compile).
- *   3. Choose the function  compilePapers  in the toolbar > Run. Approve the permissions the first time.
- *   4. The result is saved in the folder CONFIG.outputFolderId (or your My Drive if left blank), named like
- *      "0625_paper6_compiled_part1.pdf". Check View > Logs for a summary and anything skipped.
- *   5. Download it and attach it to the GitHub release "source-pdf" (README: "Adding a subject's PDFs").
+ *   2. Edit CONFIG_ALL below if needed (folder IDs are already filled in; set outputFolderId to a Drive folder you
+ *      can write to, or leave it blank to save in My Drive).
+ *   3. TRY ONE SESSION FIRST: choose the function  compileTrial  in the toolbar > Run. Approve the permissions the
+ *      first time. It makes  ib_trial.pdf  from CONFIG_ALL.trial (default: Standard Level, 2024 May). Open it and check
+ *      the divider pages look right. Check View > Logs for anything skipped or unrecognised.
+ *   4. FOR EVERYTHING: choose  compileAll  > Run. Apps Script stops any run after 6 minutes, so compileAll stops itself
+ *      at about 4, saves what it has, and tells you to run it again. It remembers what is done (in "script
+ *      properties", the script's own saved notes), so keep pressing Run until the log says ALL DONE.
+ *      Run  resetCompileAll  first if you want to start over.
+ *   5. Download all  ib_physics_compiled_part*.pdf  and attach them to ONE release of the private GitHub repo
+ *      (see the README, "Adding a subject's PDFs").
  *
  * WHAT IT DOES
- *   - Walks the folder and all its session sub-folders ("2025 June", ...).
- *   - Recognises both file-name styles: 0625_s25_qp_61.pdf  and  "0625 Physics June 2026 Question Paper  63.pdf".
- *   - Keeps only the component you ask for (CONFIG.componentDigit: "6" = Paper 6, "4" = Paper 4, "2" = Paper 2).
- *   - Orders them oldest first; each question paper is followed by its own mark scheme.
- *   - Puts a divider page in front of every file with its ID in plain text, e.g. "0625_s25_qp_61",
- *     so the extraction script can tell where each paper starts and stops.
- *
- * ONE FILE FOR EVERYTHING (Biology, Chemistry, ...): choose  compileAll  instead and fill in CONFIG_ALL below.
- *   - It does every subject and paper in CONFIG_ALL.jobs in one go, and puts a SECTION page in front of each group
- *     ("Chemistry (0620)  /  Paper 4") so you can see where one paper type ends and the next starts.
- *   - Apps Script stops any run after 6 minutes, so compileAll stops itself at about 4, saves what it has, and tells
- *     you to run it again. It remembers what is done (in "script properties"), so just keep pressing Run until the
- *     log says ALL DONE. Run  resetCompileAll  first if you want to start over.
- *   - Output is  all_papers_compiled_part1.pdf, part2, ...  (the files are cut at about CONFIG_ALL.maxPartMB because
- *     Apps Script runs out of memory on one huge PDF). Put all the parts in ONE GitHub release; the ingest scripts
- *     read the section and file divider pages, so it does not matter where a part ends.
+ *   - Walks each level's folder and its session sub-folders ("2024 May Examination Session", ...).
+ *   - Recognises IB file names such as  Physics_paper_2__TZ1_SL_markscheme.pdf  /  Physics_paper_1_SL.pdf
+ *     (one or two underscores, with or without TZ1/TZ2, question paper or markscheme). The session comes from the
+ *     folder name, because the file names do not contain it.
+ *   - SKIPS translated copies (e.g. _French) because they duplicate the English paper. The log counts them.
+ *   - Logs any PDF whose name it does not recognise (a data booklet, say) instead of silently dropping it.
+ *   - Orders papers oldest first, May before November, then Paper 1, 2, 3, then TZ1 before TZ2; each question paper is
+ *     followed by its own markscheme.
+ *   - Puts a SECTION page before each group ("Standard Level (SL) / Paper 2") and a SOURCE FILE divider page before
+ *     every file, with an ID in plain text, e.g.  ibphys_sl_2024may_qp_p2tz1 , so the ingest scripts can tell where
+ *     each paper starts and stops. ID pattern:  ibphys_<sl|hl>_<year><may|nov>_<qp|ms>_p<paper>[tz1|tz2]
  *
  * pdf-lib is a free PDF library. Apps Script cannot merge PDFs by itself, so this file downloads pdf-lib from a CDN
  * (a public file host) each time it runs. If your school network or Google blocks that, the log will say so.
  */
 
-const CONFIG = {
-  folderId: "1WnJ02guge-ElaqBovoOxMus9UDS4A3Ay",  // the top folder that holds "2025 June" etc.
-  componentDigit: "6",                              // "6" = Paper 6 (practical), "4" = Paper 4, "2" = Paper 2
-  subjectCode: "0625",                              // Physics. Files for other subjects are skipped.
-  outputFolderId: "",                               // blank = save in My Drive
-  maxPartMB: 35,                                    // start a new output file after this much input (memory guard)
-  pdfLibUrl: "https://cdn.jsdelivr.net/npm/pdf-lib@1.17.1/dist/pdf-lib.min.js",
-};
-
-/** Settings for compileAll (several subjects and papers into one set of files). */
 const CONFIG_ALL = {
   jobs: [
-    { subject: "0620", name: "Chemistry", folderId: "1rj6wMFaFGir-CoLTFPU33Jkq-usFkMil" },
-    { subject: "0610", name: "Biology",   folderId: "123gHgurqKAtxuiLWXkwt_Vndfmxu7zX2" },
+    { level: "sl", name: "Standard Level", folderId: "1_AKHcV8GOMJChGeNI8IIGA_vCU8Hf_xI" },
+    { level: "hl", name: "Higher Level",   folderId: "1YGqCBaCIEBmCCZI1eAT75fMq5feP1HA1" },
   ],
-  // Paper 1 and 3 are the Core versions of Paper 2 and 4 (same layout, easier); 6 is the alternative to practical.
-  components: ["1", "2", "3", "4", "6"],
-  outputFolderId: "",                // blank = save in My Drive
-  outputName: "all_papers_compiled", // -> all_papers_compiled_part1.pdf ...
-  maxPartMB: 12,                     // Apps Script has little memory: Biology's picture-heavy files ran out at 35
-  stopAfterSeconds: 240,             // leave time to save before Apps Script's 6 minute limit
+  components: ["1", "2", "3"],
+  outputFolderId: "",                  // blank = save in My Drive
+  outputName: "ib_physics_compiled",   // -> ib_physics_compiled_part1.pdf ...
+  maxPartMB: 20,                       // start a new file after this much input (Apps Script has little memory; lower it if a run fails)
+  stopAfterSeconds: 240,               // leave time to save before Apps Script's 6 minute limit
+  pdfLibUrl: "https://cdn.jsdelivr.net/npm/pdf-lib@1.17.1/dist/pdf-lib.min.js",
+  trial: { level: "sl", session: "2024may" },   // used by compileTrial
 };
 const PAPER_TITLES = {
-  "1": "Paper 1 - Multiple choice (Core)",
-  "2": "Paper 2 - Multiple choice (Extended)",
-  "3": "Paper 3 - Theory (Core)",
-  "4": "Paper 4 - Theory (Extended)",
-  "6": "Paper 6 - Alternative to practical",
+  "1": "Paper 1 - Multiple choice",
+  "2": "Paper 2 - Structured questions",
+  "3": "Paper 3 - Data, practical and options",
 };
 
-const MONTH_TO_SESSION = {
-  feb: "m", february: "m", mar: "m", march: "m",
-  may: "s", jun: "s", june: "s",
-  oct: "w", october: "w", nov: "w", november: "w",
-};
-const KIND = { "question paper": "qp", "mark scheme": "ms", qp: "qp", ms: "ms" };
-
-async function compilePapers() {
-  const PDFLib = loadPdfLib_();
-  const files = collectFiles_(DriveApp.getFolderById(CONFIG.folderId));
-  const wanted = files.filter(f => f.component[0] === CONFIG.componentDigit);
-  wanted.sort(compareFiles_);
-  Logger.log("Found %s matching PDFs (of %s recognised for subject %s).",
-             String(wanted.length), String(files.length), CONFIG.subjectCode);
-  if (!wanted.length) throw new Error("No matching PDFs. Check folderId, subjectCode and componentDigit.");
-
-  const unpaired = findUnpaired_(wanted);
-  if (unpaired.length) Logger.log("WARNING: no partner file for: %s", unpaired.join(", "));
-
-  let part = 1, bytesIn = 0, doc = null, added = [];
-  for (const f of wanted) {
-    // Only start a new part at the start of a question-paper/mark-scheme pair, never in between.
-    if (doc && f.kind === "qp" && bytesIn > CONFIG.maxPartMB * 1024 * 1024) {
-      await save_(doc, part++, added);
-      doc = null; bytesIn = 0; added = [];
-    }
-    if (!doc) doc = await PDFLib.PDFDocument.create();
-    const size = await appendFile_(PDFLib, doc, f);
-    if (size) { bytesIn += size; added.push(f.id); }
-  }
-  if (doc) await save_(doc, part, added);
-}
-
-/**
- * Several subjects and papers into one set of files, with a SECTION page before each group. Safe to run again:
- * groups already saved are skipped (see the notes at the top of this file).
- */
+/** Several levels and papers into one set of files. Safe to run again: groups already saved are skipped. */
 async function compileAll() {
   const started = Date.now();
   const props = PropertiesService.getScriptProperties();
-  // done: groups (subject + paper) completely saved. partial: files of the group in progress that are already saved.
+  // done: groups (level + paper) completely saved. partial: files of the group in progress that are already saved.
   const state = Object.assign({ done: [], part: 1, partial: null }, JSON.parse(props.getProperty("compileAll") || "{}"));
   const PDFLib = loadPdfLib_();
 
-  // every group = one subject + one paper type, e.g. Chemistry Paper 4
+  // every group = one level + one paper number, e.g. Standard Level Paper 2
   const groups = [];
   for (const job of CONFIG_ALL.jobs) {
-    const files = collectFiles_(DriveApp.getFolderById(job.folderId), [], job.subject);
+    const files = collectFiles_(DriveApp.getFolderById(job.folderId), [], job.level, { skipped: [], unknown: [] }, true);
     for (const c of CONFIG_ALL.components) {
-      const wanted = files.filter(f => f.component[0] === c).sort(compareFiles_);
-      const key = `${job.subject}_paper${c}`;
-      Logger.log("%s %s: %s PDFs (%s question papers, %s mark schemes)", job.name, PAPER_TITLES[c], String(wanted.length),
+      const wanted = files.filter(f => f.component === c).sort(compareFiles_);
+      const key = `${job.level}_paper${c}`;
+      Logger.log("%s %s: %s PDFs (%s question papers, %s markschemes)", job.name, PAPER_TITLES[c], String(wanted.length),
                  String(wanted.filter(f => f.kind === "qp").length), String(wanted.filter(f => f.kind === "ms").length));
       const unpaired = findUnpaired_(wanted);
       if (unpaired.length) Logger.log("  WARNING: no partner file for: %s", unpaired.join(", "));
@@ -128,7 +82,7 @@ async function compileAll() {
     if (!doc) return;
     const d = doc;
     doc = null; bytesIn = 0;                          // let the memory go before the (big) save
-    await saveAll_(d, state.part++, ids.length);
+    await saveAll_(d, `${CONFIG_ALL.outputName}_part${state.part++}.pdf`, ids.length);
     ids = [];
     state.done.push(...pendingDone);
     pendingDone = [];
@@ -145,7 +99,7 @@ async function compileAll() {
     cur = { key: g.key, saved: before.slice() };
     let section = before.length ? "continued" : "new";    // the section page to print before the next file
     for (const f of todo) {
-      // start a new part only before a question paper, so a paper and its mark scheme stay together
+      // start a new part only before a question paper, so a paper and its markscheme stay together
       if (doc && f.kind === "qp" && bytesIn > CONFIG_ALL.maxPartMB * 1048576) {
         await saveNow();
         section = "continued";
@@ -164,7 +118,26 @@ async function compileAll() {
     Logger.log("Read %s (%s files)", g.key, String(g.wanted.length));
   }
   await saveNow();
-  Logger.log("ALL DONE. Parts saved: %s. Put every all_papers_compiled_part*.pdf in one GitHub release.", String(state.part - 1));
+  Logger.log("ALL DONE. Parts saved: %s. Put every %s_part*.pdf in one GitHub release.", String(state.part - 1), CONFIG_ALL.outputName);
+}
+
+/** One session only (CONFIG_ALL.trial) into ib_trial.pdf, to check the result before the full run. Keeps no progress. */
+async function compileTrial() {
+  const t = CONFIG_ALL.trial;
+  const job = CONFIG_ALL.jobs.filter(j => j.level === t.level)[0];
+  if (!job) throw new Error("CONFIG_ALL.trial.level must be one of the levels in CONFIG_ALL.jobs.");
+  const PDFLib = loadPdfLib_();
+  const report = { skipped: [], unknown: [] };
+  const files = collectFiles_(DriveApp.getFolderById(job.folderId), [], job.level, report, true)
+    .filter(f => f.sessionKey === t.session).sort(compareFiles_);
+  if (!files.length) throw new Error(`No recognised PDFs for ${t.level} ${t.session}. Session names look like "2024may" / "2019nov".`);
+  const unpaired = findUnpaired_(files);
+  if (unpaired.length) Logger.log("WARNING: no partner file for: %s", unpaired.join(", "));
+  const doc = await PDFLib.PDFDocument.create();
+  await addSectionPage_(PDFLib, doc, { job, c: "", wanted: files, title: `Trial: ${t.session}` }, false);
+  let ids = 0;
+  for (const f of files) if (await appendFile_(PDFLib, doc, f)) ids++;
+  await saveAll_(doc, "ib_trial.pdf", ids);
 }
 
 /** Forget what compileAll has finished, so the next run starts from the beginning. */
@@ -173,21 +146,21 @@ function resetCompileAll() {
   Logger.log("compileAll progress cleared.");
 }
 
-/** A page that says which subject and paper the next files belong to. The ingest scripts ignore it; people read it. */
+/** A page that says which level and paper the next files belong to. The ingest scripts ignore it; people read it. */
 async function addSectionPage_(PDFLib, doc, g, continued) {
   const font = await doc.embedFont(PDFLib.StandardFonts.HelveticaBold);
   const page = doc.addPage([595, 842]);
   page.drawText("SECTION", { x: 60, y: 760, size: 14, font });
-  page.drawText(`${g.job.name} (${g.job.subject})`, { x: 60, y: 710, size: 30, font });
-  page.drawText(PAPER_TITLES[g.c], { x: 60, y: 670, size: 20, font });
+  page.drawText(`${g.job.name} (${g.job.level.toUpperCase()})`, { x: 60, y: 710, size: 30, font });
+  page.drawText(g.title || PAPER_TITLES[g.c], { x: 60, y: 670, size: 20, font });
   page.drawText(continued ? "(continued from the previous file)"
-                           : `${g.wanted.length} files in this section: each question paper, then its mark scheme`,
+                           : `${g.wanted.length} files in this section: each question paper, then its markscheme`,
                 { x: 60, y: 640, size: 10, font });
 }
 
-async function saveAll_(doc, part, fileCount) {
+async function saveAll_(doc, name, fileCount) {
   const bytes = await doc.save();
-  const name = `${CONFIG_ALL.outputName}_part${part}.pdf`;
+  // Signed-byte round trip: Utilities wants signed bytes, pdf-lib gives unsigned.
   const blob = Utilities.newBlob(Utilities.base64Decode(Utilities.base64Encode(bytes)), "application/pdf", name);
   const folder = CONFIG_ALL.outputFolderId ? DriveApp.getFolderById(CONFIG_ALL.outputFolderId) : DriveApp.getRootFolder();
   const out = folder.createFile(blob);
@@ -205,7 +178,7 @@ async function appendFile_(PDFLib, doc, f) {
     const font = await doc.embedFont(PDFLib.StandardFonts.HelveticaBold);
     const page = doc.addPage([595, 842]);
     page.drawText("SOURCE FILE", { x: 60, y: 760, size: 14, font });
-    page.drawText(f.id, { x: 60, y: 720, size: 28, font });
+    page.drawText(f.id, { x: 60, y: 720, size: 24, font });
     page.drawText(f.name.slice(0, 80), { x: 60, y: 690, size: 10, font });
     const pages = await doc.copyPages(src, src.getPageIndices());
     pages.forEach(p => doc.addPage(p));
@@ -216,53 +189,66 @@ async function appendFile_(PDFLib, doc, f) {
   }
 }
 
-async function save_(doc, part, ids) {
-  const bytes = await doc.save();
-  const name = `${CONFIG.subjectCode}_paper${CONFIG.componentDigit}_compiled_part${part}.pdf`;
-  // Signed-byte round trip: Utilities wants signed bytes, pdf-lib gives unsigned.
-  const blob = Utilities.newBlob(Utilities.base64Decode(Utilities.base64Encode(bytes)), "application/pdf", name);
-  const folder = CONFIG.outputFolderId ? DriveApp.getFolderById(CONFIG.outputFolderId) : DriveApp.getRootFolder();
-  const out = folder.createFile(blob);
-  Logger.log("Saved %s (%s MB, %s source files: %s ... %s)\n%s", name,
-             (bytes.length / 1048576).toFixed(1), ids.length, ids[0], ids[ids.length - 1], out.getUrl());
-}
-
 /* ---------- finding and naming files ---------- */
 
-function collectFiles_(folder, out, subject) {
-  out = out || [];
-  subject = subject || CONFIG.subjectCode;
+/**
+ * Collect the recognised PDFs of one level under a folder. The session ("2024may") comes from the nearest folder
+ * called "<year> <May|November> Examination Session". report.skipped / report.unknown count what was left out;
+ * they are logged once at the end (top = true).
+ */
+function collectFiles_(folder, out, level, report, top, sessionKey) {
+  const name = folder.getName();
+  sessionKey = parseSession_(name) || sessionKey || null;
   const files = folder.getFilesByType(MimeType.PDF);
   while (files.hasNext()) {
     const file = files.next();
     const info = parseName_(file.getName());
-    if (info && info.subject === subject) out.push(Object.assign({ file, name: file.getName() }, info));
+    if (!info) { report.unknown.push(`${name}/${file.getName()}`); continue; }
+    if (info.skip) { report.skipped.push(`${name}/${file.getName()}`); continue; }
+    if (info.level !== level) { report.unknown.push(`${name}/${file.getName()} (level ${info.level} in a ${level} folder)`); continue; }
+    if (!sessionKey) { report.unknown.push(`${name}/${file.getName()} (not inside a session folder)`); continue; }
+    out.push(Object.assign({ file, name: file.getName() }, build_(info, sessionKey)));
   }
   const subs = folder.getFolders();
-  while (subs.hasNext()) collectFiles_(subs.next(), out, subject);
+  while (subs.hasNext()) collectFiles_(subs.next(), out, level, report, false, sessionKey);
+  if (top) {
+    Logger.log("%s: %s recognised PDFs; %s translated copies skipped (e.g. French).", level.toUpperCase(),
+               String(out.length), String(report.skipped.length));
+    // desktop.ini and similar are not PDFs, so they never get here
+    if (report.unknown.length) Logger.log("NOT RECOGNISED (left out): %s", report.unknown.join("; "));
+  }
   return out;
 }
 
-/** "0625_s25_qp_61.pdf" or "0625 Physics June 2026 Question Paper  63.pdf" -> {subject, session, yy, kind, component, id} */
-function parseName_(name) {
-  let m = name.match(/^(\d{4})_([msw])(\d{2})_(qp|ms)_(\d{2})\.pdf$/i);
-  if (m) return build_(m[1], m[2].toLowerCase(), m[3], m[4].toLowerCase(), m[5]);
-  m = name.match(/^(\d{4})\s+.*?\b(feb\w*|mar\w*|may|jun\w*|oct\w*|nov\w*)\s+(\d{4})\s+(question paper|mark scheme)\s+(\d{2})\.pdf$/i);
-  if (m) {
-    const session = MONTH_TO_SESSION[m[2].toLowerCase()] || MONTH_TO_SESSION[m[2].toLowerCase().slice(0, 3)];
-    if (session) return build_(m[1], session, m[3].slice(2), KIND[m[4].toLowerCase()], m[5]);
-  }
-  return null;   // examiner reports, grade thresholds, anything else
+/** "2024 May Examination Session" -> "2024may";  "2019 November Examination Session" -> "2019nov"; otherwise null */
+function parseSession_(folderName) {
+  const m = folderName.match(/^(\d{4})\s+(may|november|nov)\b/i);
+  if (!m) return null;
+  return m[1] + (m[2].toLowerCase() === "may" ? "may" : "nov");
 }
 
-function build_(subject, session, yy, kind, component) {
-  return { subject, session, yy, kind, component, id: `${subject}_${session}${yy}_${kind}_${component}` };
+/**
+ * "Physics_paper_2__TZ1_SL_markscheme.pdf" -> {level:"sl", paper:"2", tz:"tz1", kind:"ms"}
+ * Any other word after the level (French, Spanish, ...) -> {skip:true}. Not a Physics paper at all -> null.
+ */
+function parseName_(name) {
+  const m = name.match(/^Physics_paper_(\d)_+(?:(TZ\d)_+)?(SL|HL)((?:_+[A-Za-z]+)*)\.pdf$/i);
+  if (!m) return null;
+  const rest = m[4].toLowerCase().split(/_+/).filter(Boolean);
+  const isMs = rest.indexOf("markscheme") >= 0;
+  if (rest.filter(w => w !== "markscheme").length) return { skip: true };   // a translated copy
+  return { level: m[3].toLowerCase(), paper: m[1], tz: m[2] ? m[2].toLowerCase() : "", kind: isMs ? "ms" : "qp" };
+}
+
+function build_(info, sessionKey) {
+  return { level: info.level, component: info.paper, kind: info.kind, tz: info.tz, sessionKey,
+           year: parseInt(sessionKey.slice(0, 4), 10), term: sessionKey.slice(4) === "may" ? 0 : 1,
+           id: `ibphys_${info.level}_${sessionKey}_${info.kind}_p${info.paper}${info.tz}` };
 }
 
 function compareFiles_(a, b) {
-  const order = { m: 0, s: 1, w: 2 };
-  return (a.yy - b.yy) || (order[a.session] - order[b.session]) ||
-         (a.component - b.component) || (a.kind === b.kind ? 0 : a.kind === "qp" ? -1 : 1);
+  return (a.year - b.year) || (a.term - b.term) || (a.component - b.component) ||
+         (a.tz < b.tz ? -1 : a.tz > b.tz ? 1 : 0) || (a.kind === b.kind ? 0 : a.kind === "qp" ? -1 : 1);
 }
 
 function findUnpaired_(files) {
@@ -278,17 +264,14 @@ function loadPdfLib_() {
   if (typeof setTimeout === "undefined") {
     globalThis.setTimeout = (fn) => { fn(); return 0; };
   }
-  const code = UrlFetchApp.fetch(CONFIG.pdfLibUrl).getContentText();
+  const code = UrlFetchApp.fetch(CONFIG_ALL.pdfLibUrl).getContentText();
   // The library attaches itself to the global object when run as a plain function.
   const lib = new Function(code + "\nreturn (typeof PDFLib !== 'undefined') ? PDFLib : this.PDFLib;")();
-  if (!lib) throw new Error("Could not load pdf-lib from " + CONFIG.pdfLibUrl);
+  if (!lib) throw new Error("Could not load pdf-lib from " + CONFIG_ALL.pdfLibUrl);
   return lib;
 }
 
-/**
- * pdf-lib warns "Trying to parse invalid object" / "Invalid object ref" about small oddities inside some
- * Cambridge PDFs. They don't stop it reading the file, so they are counted per file instead of filling the log.
- */
+/** pdf-lib warns about small oddities inside some PDFs. They don't stop it, so they are counted per file. */
 function quietWarnings_(fn) {
   const original = console.warn;
   let count = 0;
