@@ -26,6 +26,10 @@ on:
         description: "Only papers whose id starts with this, e.g. ibphys_sl_2025may (empty = every paper)"
         type: string
         default: ""
+      from_year:
+        description: "Skip papers older than this year (papers before 2016 use an older layout that is not read reliably yet; empty = every year)"
+        type: string
+        default: "2016"
       dry_run:
         description: "Dry run: report only, save nothing"
         type: boolean
@@ -68,11 +72,12 @@ jobs:
         env:
           BANK: ${{ inputs.bank }}
           ONLY: ${{ inputs.only }}
+          FROM: ${{ inputs.from_year }}
           DRY: ${{ inputs.dry_run }}
         shell: bash          # with pipefail, so a failing script is not hidden by tee
         run: |
           banks="$BANK"; [ "$BANK" = all ] && banks="physics-p1a physics-p1b physics-p2 physics-p3"
-          opts=""; [ -n "$ONLY" ] && opts="$opts --only $ONLY"; [ "$DRY" = true ] && opts="$opts --dry-run"
+          opts=""; [ -n "$ONLY" ] && opts="$opts --only $ONLY"; [ -n "$FROM" ] && opts="$opts --from-year $FROM"; [ "$DRY" = true ] && opts="$opts --dry-run"
           pdfs=$(ls input/ib_physics_compiled_part*.pdf)
           failed=0
           for b in $banks; do
@@ -82,7 +87,7 @@ jobs:
             echo "::endgroup::"
           done
           {
-            echo "## Extract questions ($BANK${ONLY:+, only $ONLY}$([ "$DRY" = true ] && echo ', dry run'))"
+            echo "## Extract questions ($BANK${ONLY:+, only $ONLY}${FROM:+, from $FROM}$([ "$DRY" = true ] && echo ', dry run'))"
             for b in $banks; do
               echo; echo "### $b"; echo '```'
               grep -E "^(  [a-z]|Added|  !)|questions to read|Saved" "log-$b.txt" | head -400

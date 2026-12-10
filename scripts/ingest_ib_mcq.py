@@ -121,6 +121,7 @@ def main():
     ap.add_argument("--bank", required=True, help="an MCQ bank, e.g. physics-p1a")
     ap.add_argument("--pdf", required=True, nargs="+", help="the compiled super PDF (all parts, if there are several)")
     ap.add_argument("--only", help="only paper ids starting with this, e.g. ibphys_sl_2025may")
+    ap.add_argument("--from-year", type=int, help="skip papers older than this year")
     ap.add_argument("--dry-run", action="store_true", help="report what would be added; write nothing")
     args = ap.parse_args()
 
@@ -142,9 +143,9 @@ def main():
     by_ref = {(r["paper"], r["q"]): q for q in existing["questions"] for r in q.get("refs", [])}
     sn = max([r["sn"] for q in existing["questions"] for r in q.get("refs", [])] or [0])
 
-    doc = open_pdfs(args.pdf, lambda fid: wanted_paper(bank, fid, args.only))
+    doc = open_pdfs(args.pdf, lambda fid: wanted_paper(bank, fid, args.only, args.from_year))
     files = find_files(doc)
-    papers = sorted((f for f in files if "_qp_" in f and wanted_paper(bank, f, args.only)),
+    papers = sorted((f for f in files if "_qp_" in f and wanted_paper(bank, f, args.only, args.from_year)),
                     key=lambda f: (parse_id(f)["year"], parse_id(f)["session"] != "may", parse_id(f)["level"],
                                    parse_id(f)["tz"]))
     print(f"{', '.join(args.pdf)}: {len(doc)} pages, {len(files)} source files, {len(papers)} question papers to read")

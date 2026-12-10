@@ -29,7 +29,7 @@ Usage:
   python scripts/ingest_ib.py --bank physics-p1b --pdf input/ib_physics_compiled_part1.pdf [part2.pdf ...]
   python scripts/ingest_ib.py --bank physics-p3 --pdf input/ib_physics_compiled_part1.pdf [part2.pdf ...]
   python scripts/ingest_ib.py --bank physics-p2 --pdf ... --only ibphys_sl_2025may    # a pilot: one session
-  python scripts/ingest_ib.py --bank physics-p2 --pdf ... --dry-run                   # report only, write nothing
+  python scripts/ingest_ib.py --bank physics-p2 --pdf ... --from-year 2016 --dry-run                   # report only, write nothing
 """
 import argparse
 import datetime as dt
@@ -108,9 +108,11 @@ def open_pdfs(paths, keep=None):
     return doc
 
 
-def wanted_paper(bank, fid, only=None):
+def wanted_paper(bank, fid, only=None, from_year=None):
     meta = parse_id(fid)
     if not meta or meta["component"] != str(bank.get("paper", "2")).upper():
+        return False
+    if from_year and meta["year"] < from_year:
         return False
     return not only or fid.startswith(only)
 
@@ -350,6 +352,8 @@ def main():
     ap.add_argument("--bank", required=True, help="a structured bank, e.g. physics-p2")
     ap.add_argument("--pdf", required=True, nargs="+", help="the compiled super PDF (all parts, if there are several)")
     ap.add_argument("--only", help="only paper ids starting with this, e.g. ibphys_sl_2025may")
+    ap.add_argument("--from-year", type=int, help="skip papers older than this year (papers before 2016 are laid out "
+                    "differently and are not read reliably yet)")
     ap.add_argument("--dry-run", action="store_true", help="report what would be added; write nothing")
     args = ap.parse_args()
 
@@ -370,9 +374,9 @@ def main():
     have = {(r["paper"], r["q"]) for q in existing["questions"] for r in q.get("refs", [])}
     sn = max([r["sn"] for q in existing["questions"] for r in q.get("refs", [])] or [0])
 
-    doc = open_pdfs(args.pdf, lambda fid: wanted_paper(bank, fid, args.only))   # question papers and markschemes
+    doc = open_pdfs(args.pdf, lambda fid: wanted_paper(bank, fid, args.only, args.from_year))   # question papers and markschemes
     files = find_files(doc)
-    papers = sorted((f for f in files if "_qp_" in f and wanted_paper(bank, f, args.only)),
+    papers = sorted((f for f in files if "_qp_" in f and wanted_paper(bank, f, args.only, args.from_year)),
                     key=lambda f: (parse_id(f)["year"], parse_id(f)["session"] != "may", parse_id(f)["level"],
                                    parse_id(f)["tz"]))
     print(f"{', '.join(args.pdf)}: {len(doc)} pages, {len(files)} source files, {len(papers)} question papers to read")

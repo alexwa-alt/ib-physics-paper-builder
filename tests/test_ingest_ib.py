@@ -218,3 +218,12 @@ def test_stated_total_without_brackets_and_wrong_level_file():
     ok = []
     I.check_level(doc, *first_last, dict(I.parse_id("ibphys_sl_2023nov_ms_p3tz1"), level="hl"), ok, "x")
     assert ok == []
+
+
+def test_from_year_skips_older_papers():
+    from scripts.ingest_ib import wanted_paper
+    bank = {"paper": "2"}
+    assert wanted_paper(bank, "ibphys_sl_2015may_qp_p2tz1")
+    assert not wanted_paper(bank, "ibphys_sl_2015may_qp_p2tz1", from_year=2016)
+    assert wanted_paper(bank, "ibphys_sl_2016may_qp_p2tz1", from_year=2016)
+    assert not wanted_paper(bank, "ibphys_sl_2016may_qp_p1atz1", from_year=2016)   # wrong paper number still refused
