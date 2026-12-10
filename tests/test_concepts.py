@@ -24,7 +24,8 @@ def test_apply_aliases_keeps_order_and_drops_repeats():
     assert c.apply_aliases(["a_b", "x_y", "a_b_law"], {"a_b_law": "a_b"}) == ["a_b", "x_y"]
 
 
-def test_ai_proposals_are_checked(monkeypatch):
+def test_ai_proposals_are_checked(monkeypatch, tmp_path):
+    monkeypatch.setattr(c, "AI_CACHE", tmp_path / "cache.json")
     from types import SimpleNamespace as NS
     import json
 

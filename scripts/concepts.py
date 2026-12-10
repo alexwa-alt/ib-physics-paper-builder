@@ -103,7 +103,8 @@ different laws, quantities or devices, even if they sound alike. When unsure, le
 Return JSON only: {{"groups": [{{"canonical": "name", "aliases": ["name", ...]}}]}}. Use only the names given.
 
 {names}"""
-AI_CHUNK = 250
+AI_CHUNK = 150
+AI_CACHE = ROOT / "tagging" / "mapping" / "ai-cache.json"   # answers already paid for; a re-run only asks what is missing
 
 
 def ai_aliases(client, counts, model="claude-haiku-5-5", chunk=AI_CHUNK):
@@ -116,15 +117,32 @@ def ai_aliases(client, counts, model="claude-haiku-5-5", chunk=AI_CHUNK):
     parts = [names[i:i + chunk] for i in range(0, len(names), step)]
     parts = [p for p in parts if len(p) >= 2]
 
+    import hashlib, json, threading, time
+    cache = {}
+    if AI_CACHE.exists():
+        try:
+            cache = json.loads(AI_CACHE.read_text(encoding="utf-8"))
+        except ValueError:
+            cache = {}
+    lock = threading.Lock()
+
     def ask(part):
+        key = hashlib.sha1((model + "\n" + "\n".join(f"{n} ({counts[n]})" for n in part)).encode()).hexdigest()
+        if key in cache:
+            return cache[key]
         for attempt in range(3):          # a failed or empty answer is retried, then skipped (never stops the run)
             try:
                 msg = client.messages.create(
-                    model=model, max_tokens=16000, output_config={"effort": "low"}, timeout=300,
+                    model=model, max_tokens=6000, output_config={"effort": "low"}, timeout=180,
                     messages=[{"role": "user", "content": AI_PROMPT.format(
                         names="\n".join(f"{n} ({counts[n]})" for n in part))}])
                 text = "".join(b.text for b in msg.content if getattr(b, "type", "") == "text")
-                return parse_json_text(text).get("groups", [])
+                groups = parse_json_text(text).get("groups", [])
+                with lock:                     # saved as soon as it arrives, so a timeout loses nothing
+                    cache[key] = groups
+                    AI_CACHE.parent.mkdir(parents=True, exist_ok=True)
+                    AI_CACHE.write_text(json.dumps(cache), encoding="utf-8")
+                return groups
             except (ValueError, AttributeError):
                 continue
             except Exception as e:      # network or API trouble
@@ -135,12 +153,13 @@ def ai_aliases(client, counts, model="claude-haiku-5-5", chunk=AI_CHUNK):
     done = [0]
 
     def run(part):
+        t0 = time.time()
         groups = ask(part)
         done[0] += 1
-        print(f"  AI chunk {done[0]}/{len(parts)} done", flush=True)
+        print(f"  AI chunk {done[0]}/{len(parts)} done in {time.time() - t0:.0f}s ({len(groups)} groups)", flush=True)
         return part, groups
 
-    with ThreadPoolExecutor(max_workers=6) as pool:
+    with ThreadPoolExecutor(max_workers=10) as pool:
         results = list(pool.map(run, parts))          # same order as the chunks, so the result is repeatable
     for part, groups in results:
         known = set(part)
