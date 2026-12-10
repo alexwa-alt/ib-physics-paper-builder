@@ -180,7 +180,7 @@ def derive_one(q, raw, check, mapping, now=""):
         if c not in codes:
             codes.append(c)
     out = {"status": "done", "subpoints": codes[:3], "section_ok": True, "suggested_section": None,
-           "difficulty": tags["difficulty"], "text": tags["summary"]}
+           "difficulty": tags["difficulty"], "text": tags.get("text") or tags["summary"]}
     if check["kind"] == "mcq":
         out["type"] = tags["mcq_type"]
     elif check.get("focus") == "theory":

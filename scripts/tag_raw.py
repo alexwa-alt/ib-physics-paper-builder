@@ -316,7 +316,7 @@ def rs_prices(rs):
     return {k: v * factor for k, v in p.items()}
 
 
-MODEL_PRICE_FACTOR = {"claude-sonnet-5-5": 1.0, "claude-haiku-5-5": 0.05}     # Haiku 5.5 is $0.10/$0.50 vs $2/$10
+MODEL_PRICE_FACTOR = {"claude-sonnet-5-5": 1.0, "claude-haiku-5-5": 0.05, "claude-haiku-5-5-latest": 0.05}     # Haiku 5.5 is $0.10/$0.50 vs $2/$10
 
 
 def review(args, path=None):
@@ -395,6 +395,11 @@ def decode_id(cid, cfg):
     return bank_id, [prefix + n for n in nums.split("-")]
 
 
+def needs_work(bank, rec):
+    """No raw record yet, or a multiple-choice record from before the `text` field existed (prompt version 1)."""
+    return rec is None or (bank["kind"] == "mcq" and not rec["tags"].get("text"))
+
+
 def build_full(cfg, mapping, rs, only=None, limit=None, dry=False):
     """[(bank, questions, request)] for every question with no raw record yet."""
     syllabus = load_json(bank_paths(cfg, "physics-p1a")["syllabus"])
@@ -406,7 +411,7 @@ def build_full(cfg, mapping, rs, only=None, limit=None, dry=False):
             continue
         done = raw_tags.load_raw(bank_id)
         todo = [q for q in (load_json(bank_paths(cfg, bank_id)["questions"]) or {}).get("questions", [])
-                if q["id"] not in done]
+                if needs_work(bank, done.get(q["id"]))]
         size = rs["per_request"][bank["kind"]]
         groups = [todo[i:i + size] for i in range(0, len(todo), size)]
         if limit:
@@ -507,6 +512,7 @@ def apply(args):
     client = make_client()
     fp = raw_tags.fingerprint(ROOT / "input" / "syllabus.pdf")
     total = {"in": 0, "out": 0, "cache_read": 0, "cache_write": 0}
+    dollars = 0.0
     counts = {"saved": 0, "rejected": 0, "failed_requests": 0}
     banks, questions = {}, {}
     for batch_id in [i for i in args.batch.split(",") if i]:
@@ -517,7 +523,7 @@ def apply(args):
                 questions[bank_id] = {q["id"]: q for q in load_json(bank_paths(cfg, bank_id)["questions"])["questions"]}
             qs = [questions[bank_id][i] for i in qids if i in questions[bank_id]]
             done = raw_tags.load_raw(bank_id)
-            qs = [q for q in qs if q["id"] not in done]            # a re-collected batch never saves twice
+            qs = [q for q in qs if needs_work(banks[bank_id], done.get(q["id"]))]    # a re-collected batch never saves twice
             if not qs:
                 continue
             r = item.result
@@ -527,13 +533,14 @@ def apply(args):
             usage = usage_dict(r.message.usage)
             for k in total:
                 total[k] += usage[k]
+            dollars += cost_usd(usage, rs_prices(dict(rs, model=r.message.model)))   # each request at its own model's price
             text = "".join(b.text for b in r.message.content if b.type == "text")
             failed = save_answer(banks[bank_id], qs, text, r.message.model, fp, usage, "lean" if rs["lean"] else "full")
             counts["saved"] += len(qs) - len(failed)
             counts["rejected"] += len(failed)
     print(f"Saved raw tags for {counts['saved']} questions; {counts['rejected']} answers failed the checks "
           f"(kept in tagging/raw/*.rejected.jsonl); {counts['failed_requests']} questions were in requests that failed.")
-    print(f"Tokens: {total}  = US${cost_usd(total, rs_prices(rs)):.2f} at batch prices")
+    print(f"Tokens: {total}  = US${dollars:.2f} at batch prices (each request priced for its own model)")
     n = counts["saved"] + counts["rejected"]
     if n:
         print(f"Per question: {total['out'] // n} output tokens.")

@@ -23,7 +23,7 @@ from pydantic import BaseModel, Field, ValidationError, field_validator
 
 ROOT = Path(__file__).resolve().parent.parent
 RAW_DIR = ROOT / "tagging" / "raw"
-PROMPT_VERSION = 1          # raise this whenever instructions() changes meaning; old answers keep their number
+PROMPT_VERSION = 2          # raise this whenever instructions() changes meaning; old answers keep their number
 
 COMMAND_TERMS = [           # the IB command terms (glossary in the subject guide), lower case
     "annotate", "calculate", "comment", "compare", "compare and contrast", "construct", "contrast", "deduce",
@@ -143,6 +143,7 @@ class Part(BaseModel):
 
 
 class RawTags(BaseModel):
+    text: str = ""                   # multiple choice only: plain-text transcription of the stem and options A-D
     summary: str = Field(min_length=10, max_length=900)     # a short plain-text restatement of the question
     concepts: List[str] = Field(min_length=1)   # fine-grained physics ideas, open vocabulary
     keywords: List[str] = []
@@ -181,6 +182,11 @@ class RawTags(BaseModel):
     @classmethod
     def _summary(cls, v):
         return str(v or "").strip()[:900]
+
+    @field_validator("text", mode="before")
+    @classmethod
+    def _transcript(cls, v):
+        return "" if v is None else str(v).strip()[:3000]
 
     @field_validator("context", "difficulty_reason", "syllabus_notes", mode="before")
     @classmethod
@@ -303,7 +309,9 @@ For each question return one JSON object with these fields:
   in it; "none" = that guide does not include the topic (give the nearest code anyway).
 - syllabus_notes: anything unusual.
 - unreadable: true only if the scan cannot be read.
-Multiple-choice questions also need mcq_type: one of {MCQ_TYPES}.
+Multiple-choice questions also need mcq_type: one of {MCQ_TYPES}, and text: a plain-text transcription of the question
+stem and the options A to D, one per line (write superscripts as ^, as in m s^-2; describe a diagram or graph briefly
+in [square brackets]). Structured questions need no text.
 Structured questions also need parts: a list with one entry per part, e.g. (a)(i), each with label, marks,
 command_term (one of {COMMAND_TERMS}), skills (any of {SKILLS}), concepts, and links (as above).
 Paper 3 questions also give option (the option letter, e.g. "B").

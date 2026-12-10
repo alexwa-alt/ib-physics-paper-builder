@@ -179,3 +179,19 @@ def test_concept_aliases_are_applied_without_touching_the_raw_tags():
     m = dict(MAPPING, aliases={"wave_speed_equation": "wave_speed"})
     rec = d.derive_one({"id": "q", "refs": [{"year": 2025}]}, raw, {"kind": "mcq"}, m)
     assert rec["concepts"] == ["wave_speed"] and raw["tags"]["concepts"] == ["wave_speed_equation", "wave_speed"]
+
+
+def test_mcq_text_is_kept_and_used_for_site_text():
+    raw = {"model": "m", "tags": r.validate_raw(good(text="Which is right?\nA. x\nB. y\nC. z\nD. w"), "mcq")[0]}
+    rec = d.derive_one({"id": "q", "refs": [{"year": 2025}]}, raw, {"kind": "mcq"}, MAPPING)
+    assert rec["text"].startswith("Which is right?")
+    plain = {"model": "m", "tags": r.validate_raw(good(), "mcq")[0]}
+    assert d.derive_one({"id": "q", "refs": [{"year": 2025}]}, plain, {"kind": "mcq"}, MAPPING)["text"].startswith("A ball")
+
+
+def test_only_mcq_without_text_is_redone():
+    import tag_raw
+    mcq, st = {"kind": "mcq"}, {"kind": "structured"}
+    assert tag_raw.needs_work(mcq, None) and tag_raw.needs_work(st, None)
+    assert tag_raw.needs_work(mcq, {"tags": {"text": ""}}) and not tag_raw.needs_work(mcq, {"tags": {"text": "x"}})
+    assert not tag_raw.needs_work(st, {"tags": {}})
