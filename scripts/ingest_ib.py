@@ -1,0 +1,360 @@
+"""Add raw IB Physics past papers to a structured bank (Paper 2).
+
+Input is the "super PDF" made by scripts/apps_script/compile_papers.gs: every question paper and markscheme one
+after another, each preceded by a divider page that reads "SOURCE FILE" and then an id such as
+ibphys_sl_2025may_qp_p2tz1  (level, session, question paper or markscheme, paper number, time zone).
+
+No AI is used. For each question paper this script
+  * finds where each question starts (the bold question number at the left margin, e.g. "3."),
+  * crops each page to its content (dropping the running header, barcode, hatched margin and "Turn over"),
+    so a question that runs over several pages becomes several images, and a question that starts part-way down a
+    page is cut at the next question's number,
+  * finds the question's rows in the matching markscheme table (Question | Answers | Notes | Total) and crops them,
+  * adds the question to site/data/<bank>/questions.json in the same format the other structured banks use.
+
+Questions already in the bank (same paper and question number) are skipped, so it is safe to run again.
+New questions have no section yet (papers are in exam order, not topic order). Run the tagger afterwards.
+
+Usage:
+  python scripts/ingest_ib.py --bank physics-p2 --pdf input/ib_physics_compiled_part1.pdf [part2.pdf ...]
+  python scripts/ingest_ib.py --bank physics-p2 --pdf ... --only ibphys_sl_2025may    # a pilot: one session
+  python scripts/ingest_ib.py --bank physics-p2 --pdf ... --dry-run                   # report only, write nothing
+"""
+import argparse
+import datetime as dt
+import json
+import re
+import sys
+
+import pymupdf
+from PIL import Image
+
+from common import bank_paths, get_bank, load_config, save_json, to_16_grey, write_manifest
+
+# A divider page: "SOURCE FILE" then the id. A "SECTION" page (a heading before each group) is also a boundary.
+ID_RE = re.compile(r"ibphys_(?P<level>sl|hl)_(?P<year>\d{4})(?P<term>may|nov)_(?P<kind>qp|ms)_p(?P<paper>\d[ab]?)(?P<tz>tz\d)?")
+DIVIDER_RE = re.compile(r"\s*SOURCE FILE\s*\n\s*(" + ID_RE.pattern + r")\b")
+MARK_RE = re.compile(r"\[(\d{1,2})\]")          # "[2]" at the end of a question part
+QNUM_RE = re.compile(r"\d{1,2}\.")               # a bold "3." at the left margin starts a question
+
+# Question paper page geometry (points, A4 portrait). The running header (page number, session code) sits above
+# HEADER_Y; the barcode and "Turn over" below FOOTER_Y; a hatched strip fills the outer margin (left on even pages,
+# right on odd pages), so the crop is kept between LEFT_X and RIGHT_X.
+HEADER_Y, FOOTER_Y, LEFT_X, RIGHT_X = 60, 775, 36, 562
+PAD = 8
+# Markscheme table: landscape A4. Question number column ends near x=75, the Total column starts near x=748.
+MS_NUM_X, MS_TOTAL_X, MS_LEFT, MS_RIGHT = 75, 748, 44, 807
+# Print size recorded for each image (mm), scaled so mixed banks look consistent on the site.
+QP_SCALE, MS_SCALE = 0.82, 0.70
+
+
+def parse_id(fid):
+    """'ibphys_sl_2025may_qp_p2tz1' -> metadata, or None."""
+    m = ID_RE.fullmatch(fid)
+    if not m:
+        return None
+    d = m.groupdict()
+    return {"level": d["level"], "year": int(d["year"]), "session": d["term"], "kind": d["kind"],
+            "component": d["paper"].upper(), "tz": d["tz"] or ""}
+
+
+# ---------- reading the compiled PDF ----------
+
+def find_files(doc):
+    """{file id: (first page, last page)} (0-based, inclusive, divider page excluded). SECTION pages end the
+    file before them and belong to no file."""
+    marks = []
+    for p in doc:
+        head = p.get_text()[:200]
+        m = DIVIDER_RE.match(head)
+        if m:
+            marks.append((p.number, m[1]))
+        elif head.lstrip().startswith("SECTION"):
+            marks.append((p.number, None))
+    out = {}
+    for i, (pno, fid) in enumerate(marks):
+        if fid is None:
+            continue
+        end = marks[i + 1][0] - 1 if i + 1 < len(marks) else len(doc) - 1
+        out[fid] = (pno + 1, end)
+    return out
+
+
+def open_pdfs(paths, keep=None):
+    """One document from one or more compiled PDFs. With keep (a function of a file id), only the files it accepts
+    are copied in, with their divider page, so a 350 MB set never has to fit in memory all at once."""
+    def part_number(path):
+        m = re.search(r"(\d+)(?!.*\d)", str(path).rsplit("/", 1)[-1])
+        return (int(m[1]) if m else 0, str(path))
+    if len(paths) == 1 and keep is None:
+        return pymupdf.open(paths[0])
+    doc = pymupdf.open()
+    for path in sorted(paths, key=part_number):          # part2 before part10
+        with pymupdf.open(path) as part:
+            for fid, (first, last) in find_files(part).items():
+                if keep is None or keep(fid):
+                    doc.insert_pdf(part, from_page=first - 1, to_page=last)
+    return doc
+
+
+def wanted_paper(bank, fid, only=None):
+    meta = parse_id(fid)
+    if not meta or meta["component"] != str(bank.get("paper", "2")).upper():
+        return False
+    return not only or fid.startswith(only)
+
+
+# ---------- question papers ----------
+
+def is_blank(page):
+    t = page.get_text()
+    return "Please do not write on this page" in t or ("BLANK PAGE" in t and len(t) < 300)
+
+
+def question_starts(page):
+    """[(question number, y)] for each bold question number at the left margin, top to bottom."""
+    out = []
+    for b in page.get_text("dict")["blocks"]:
+        for line in b.get("lines", []):
+            spans = line["spans"]
+            if not spans:
+                continue
+            t = spans[0]["text"].strip()
+            x0, y0 = line["bbox"][:2]
+            if QNUM_RE.fullmatch(t) and x0 < 60 and HEADER_Y - 8 <= y0 <= FOOTER_Y and "Bold" in spans[0]["font"]:
+                out.append((int(t[:-1]), y0))
+    return sorted(out, key=lambda s: s[1])
+
+
+def split_questions(doc, first, last, warnings, label):
+    """{question number: [(page number, y0, y1)]} in page order. y0..y1 is the part of the page that belongs to the
+    question. Raises nothing: problems are added to warnings and the questions found so far are kept."""
+    regions, expected, current = {}, 1, None
+    for pno in range(first, last + 1):
+        page = doc[pno]
+        if is_blank(page):
+            continue
+        starts = []
+        for n, y in question_starts(page):
+            if n == expected:
+                starts.append((n, y))
+                expected += 1
+            elif n > expected:
+                warnings.append(f"{label}: page {pno + 1} has a number {n}. but question {expected} was expected - "
+                                f"later questions may be missing")
+        edges = [(HEADER_Y, current)] + [(y - 4, n) for n, y in starts] + [(FOOTER_Y, None)]
+        for (y0, q), (y1, _) in zip(edges, edges[1:]):
+            if q is not None and y1 - y0 > 3:
+                regions.setdefault(q, []).append((pno, y0, y1))
+        if starts:
+            current = starts[-1][0]
+    return regions
+
+
+def content_rect(page, y0, y1):
+    """The part of the page, between y0 and y1, that holds the question: text, drawings and pictures."""
+    top, bottom = max(y0, HEADER_Y), min(y1, FOOTER_Y)
+    boxes = []
+    for b in page.get_text("blocks"):
+        r = pymupdf.Rect(b[:4])
+        txt = b[4]
+        if r.y0 >= top - 1 and r.y1 <= bottom + 1 and r.x1 > LEFT_X and r.x0 < RIGHT_X and "Turn over" not in txt:
+            boxes.append(r)
+    for d in page.get_drawings():
+        r = d["rect"]
+        if r.y0 >= top and r.y1 <= bottom and r.x0 >= LEFT_X - 2 and r.x1 <= RIGHT_X + 2:
+            boxes.append(r)
+    for info in page.get_image_info():
+        r = pymupdf.Rect(info["bbox"])
+        if r.y0 >= top and r.y1 <= bottom and r.x0 >= LEFT_X - 2 and r.x1 <= RIGHT_X + 2:
+            boxes.append(r)
+    if not boxes:
+        return None
+    u = pymupdf.Rect(boxes[0])
+    for r in boxes[1:]:
+        u |= r
+    # the full width keeps every page of a question the same width, so they line up when stacked
+    return pymupdf.Rect(LEFT_X, max(u.y0 - PAD, top), RIGHT_X, min(u.y1 + PAD + 6, bottom))
+
+
+def region_marks(page, y0, y1):
+    """Sum of the [n] marks printed in this part of the page."""
+    clip = pymupdf.Rect(LEFT_X, max(y0, HEADER_Y), RIGHT_X, min(y1, FOOTER_Y))
+    return sum(int(m) for m in MARK_RE.findall(page.get_text(clip=clip)))
+
+
+# ---------- markschemes ----------
+
+def table_borders(page):
+    """y of the long horizontal lines of a markscheme table, top to bottom."""
+    return sorted({round((d["rect"].y0 + d["rect"].y1) / 2, 1) for d in page.get_drawings()
+                   if d["rect"].width > 250 and d["rect"].height < 3})
+
+
+def ms_pages(doc, first, last):
+    """[(page number, 'Question' heading word or None)] for the pages that hold markscheme rows. The first page of a
+    question's rows repeats the heading row (Question | Answers | Notes | Total); pages that carry a long row on
+    have no heading, only the table borders."""
+    out = []
+    for pno in range(first, last + 1):
+        page = doc[pno]
+        words = page.get_text("words")
+        head = {w[4]: w for w in words if w[1] < 140 and w[4] in ("Question", "Answers", "Notes", "Total")}
+        if {"Question", "Answers", "Total"} <= set(head):
+            out.append((pno, head["Question"]))
+        elif len(table_borders(page)) >= 2 and page.get_text().lstrip()[:1] in ("\u2013", "-", "\u2212"):
+            out.append((pno, None))               # starts with the "- 7 -" page number line
+    return out
+
+
+def ms_segments(doc, first, last, warn):
+    """{question number: [(page number, Rect, marks in the Total column)]} in page order.
+    A row is the space between two horizontal table borders. The question number is printed in the first column of
+    the question's first row (2024 papers repeat it on every row); rows without one carry on the question above."""
+    out = {}
+    cur = None
+    for pno, qword in ms_pages(doc, first, last):
+        page = doc[pno]
+        words = page.get_text("words")
+        borders = table_borders(page)
+        if qword is not None:
+            below = [b for b in borders if b > qword[1] + 5]   # the border under the heading row, then the rows
+            header_top = max([b for b in borders if b < qword[1] + 2] or [qword[1] - 4])
+        else:                                                  # a page that carries rows on: no heading row
+            below = borders
+            header_top = borders[0]
+        if len(below) < 2:
+            warn.append(f"markscheme page {pno + 1}: table borders not found")
+            continue
+        rows = [(a, b) for a, b in zip(below, below[1:]) if b - a > 6]
+        blocks = []        # [question, top, bottom, marks]
+        for y0, y1 in rows:
+            label = [w[4] for w in words if w[0] < MS_NUM_X and y0 <= w[1] < y1 and re.fullmatch(r"\d{1,2}\.?", w[4])]
+            if label:
+                cur = int(label[0].rstrip("."))
+            if cur is None:
+                continue                  # rows before question 1 (none expected)
+            tot = [int(w[4]) for w in words if w[0] >= MS_TOTAL_X and y0 <= w[1] < y1 and re.fullmatch(r"\d{1,2}", w[4])]
+            marks = tot[-1] if tot else 0
+            if blocks and blocks[-1][0] == cur:
+                blocks[-1][2] = y1
+                blocks[-1][3] += marks
+            else:
+                blocks.append([cur, y0, y1, marks])
+        for i, (q, y0, y1, marks) in enumerate(blocks):
+            top = header_top if i == 0 else y0       # the first block keeps the table's heading row (if any)
+            out.setdefault(q, []).append((pno, pymupdf.Rect(MS_LEFT - 3, top - 1, MS_RIGHT + 3, y1 + 1), marks))
+    return out
+
+
+# ---------- rendering ----------
+
+def render(doc, pno, rect, dpi, path, scale):
+    pix = doc[pno].get_pixmap(clip=rect, dpi=dpi)
+    img = Image.frombytes("RGB", (pix.width, pix.height), pix.samples)
+    img = to_16_grey(img)  # 16 shades of grey: about a third of the size, same look (see common.py)
+    img.save(path, optimize=True)
+    return {"w_mm": round(img.width / dpi * 25.4 * scale, 1), "h_mm": round(img.height / dpi * 25.4 * scale, 1)}
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--bank", required=True, help="a structured bank, e.g. physics-p2")
+    ap.add_argument("--pdf", required=True, nargs="+", help="the compiled super PDF (all parts, if there are several)")
+    ap.add_argument("--only", help="only paper ids starting with this, e.g. ibphys_sl_2025may")
+    ap.add_argument("--dry-run", action="store_true", help="report what would be added; write nothing")
+    args = ap.parse_args()
+
+    cfg = load_config()
+    bank = get_bank(cfg, args.bank)
+    if bank["kind"] != "structured":
+        sys.exit(f"{args.bank} is not a structured bank")
+    paths = bank_paths(cfg, bank["id"])
+    dpi = cfg["render_dpi"]
+    prefix, folder = paths["image_prefix"], paths["images"]
+
+    existing = {"questions": [], "sections": [], "chapters": []}
+    if paths["questions"].exists():
+        existing = json.loads(paths["questions"].read_text())
+    have = {(r["paper"], r["q"]) for q in existing["questions"] for r in q.get("refs", [])}
+    sn = max([r["sn"] for q in existing["questions"] for r in q.get("refs", [])] or [0])
+
+    doc = open_pdfs(args.pdf, lambda fid: wanted_paper(bank, fid, args.only))   # question papers and markschemes
+    files = find_files(doc)
+    papers = sorted((f for f in files if "_qp_" in f and wanted_paper(bank, f, args.only)),
+                    key=lambda f: (parse_id(f)["year"], parse_id(f)["session"] != "may", parse_id(f)["level"],
+                                   parse_id(f)["tz"]))
+    print(f"{', '.join(args.pdf)}: {len(doc)} pages, {len(files)} source files, {len(papers)} question papers to read")
+
+    warnings, added, skipped = [], [], 0
+    if not args.dry_run:
+        folder.mkdir(parents=True, exist_ok=True)
+
+    for qp_id in papers:
+        meta = parse_id(qp_id)
+        ms_id = qp_id.replace("_qp_", "_ms_")
+        regions = split_questions(doc, *files[qp_id], warnings, qp_id)
+        segs = ms_segments(doc, *files[ms_id], warnings) if ms_id in files else {}
+        if ms_id not in files:
+            warnings.append(f"{qp_id}: no markscheme in the PDF")
+        print(f"  {qp_id}: {len(regions)} questions, markscheme rows for questions {sorted(segs)}")
+        for q in sorted(regions):
+            ref = f"{qp_id} Q{q}"
+            if (qp_id, q) in have:
+                skipped += 1
+                continue
+            sn += 1
+            qimgs, total = [], 0
+            for k, (pno, y0, y1) in enumerate(regions[q], 1):
+                rect = content_rect(doc[pno], y0, y1)
+                if rect is None:
+                    continue                      # only white space between this question and the next
+                total += region_marks(doc[pno], y0, y1)
+                name = f"{sn}_{k}.png"
+                info = render(doc, pno, rect, dpi, folder / name, QP_SCALE) if not args.dry_run else {"w_mm": 0, "h_mm": 0}
+                qimgs.append({"image": f"{prefix}/{name}", **info})
+            if not qimgs:
+                warnings.append(f"{ref}: no content found, left out")
+                sn -= 1
+                continue
+            mimgs, mark_sum = [], 0
+            for k, (pno, rect, marks) in enumerate(segs.get(q, []), 1):
+                name = f"{sn}_ms{k}.png"
+                info = render(doc, pno, rect, dpi, folder / name, MS_SCALE) if not args.dry_run else {"w_mm": 0, "h_mm": 0}
+                mimgs.append({"image": f"{prefix}/{name}", **info})
+                mark_sum += marks
+            if not mimgs:
+                status = "missing"
+                warnings.append(f"{ref}: no markscheme rows found")
+            else:
+                status = "ok"
+                if mark_sum != total:
+                    warnings.append(f"{ref}: markscheme marks add up to {mark_sum}, paper's [n] marks add up to {total} - check")
+            added.append({
+                "id": f'{bank.get("id_prefix", "p2-")}{sn}',
+                "pages": qimgs, "ms": mimgs, "ms_status": status, "total": total,
+                "chapter": None, "section": None,
+                "levels": [], "answer": None,
+                "refs": [{"sn": sn, "q": q, "paper": qp_id, "session": meta["session"], "year": meta["year"],
+                          "component": meta["component"], "level": meta["level"], "tz": meta["tz"]}],
+            })
+        extra = sorted(set(segs) - set(regions))
+        if extra:
+            warnings.append(f"{ms_id}: markscheme has rows for questions {extra} that were not found in the paper")
+
+    print(f"\nAdded {len(added)} questions, skipped {skipped} already in the bank, {len(warnings)} warnings")
+    for w in warnings:
+        print("  !", w)
+    if args.dry_run or not added:
+        return
+    existing["questions"] += added
+    existing["generated"] = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
+    save_json(paths["questions"], existing, compact=True)
+    save_json(paths["data"] / "ingest_review.json",
+              {"generated": existing["generated"], "added": len(added), "warnings": warnings})
+    write_manifest(cfg)
+    print(f"Saved {paths['questions']}")
+
+
+if __name__ == "__main__":
+    main()

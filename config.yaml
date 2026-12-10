@@ -1,5 +1,5 @@
 # ---------------------------------------------------------------
-# IGCSE question bank - configuration
+# IB Physics question bank - configuration
 # ---------------------------------------------------------------
 # Subjects > banks. Each bank is one compiled PDF (e.g. Biology Paper 6).
 # A bank's id is "<subject>-<bank>", e.g. physics-p2 or biology-p6.
@@ -30,7 +30,7 @@ gemini:
   # bank with the fewest AI questions, on whatever topic it needs most. Drafts still wait for a teacher's approval.
   # Uses the generator: gemini: settings below, and the secrets GEMINI_API_KEY and SITE_PASSWORD.
   auto_generate:
-    enabled: true
+    enabled: false          # off until the IB bank is tagged and the generator rules exist
     count: 8                # questions asked for per run (Paper 4/6 banks write at most 6)
     max_runs_per_day: 3     # these runs don't count towards the website's generator: max_runs_per_day
 
@@ -86,7 +86,7 @@ generator:
   max_calls_per_run: 12     # per engine (writer and reviewer each): a hard cap on spending
   examples: 4               # past-paper questions shown to the writer as style examples (as short text)
   structured:               # Paper 6 (alternative to practical) questions: long, so fewer per call
-    banks: [physics-p6, physics-p4, chemistry-p6, chemistry-p4, biology-p6, biology-p4]   # structured banks AI can write for
+    banks: []               # structured banks AI can write for (none yet: IB Paper 2 writing rules come later)
     batch_size: 2
     max_questions_per_run: 6
     marks: [5, 12]          # Paper 6: total marks per question (real ones are mostly 6-11)
@@ -135,287 +135,55 @@ theory_types:
 
 subjects:
   physics:
-    name: Physics
-    code: "0625"
+    name: IB Physics
+    code: "ibphys"            # the id prefix on the compile script's divider pages (ibphys_sl_2025may_qp_p2tz1)
     data_root: data           # inside site/; the syllabus objectives are saved here
     syllabus:
-      pdf: input/syllabus.pdf # 2023-2025 syllabus
-      # Physics's outline is written out; other subjects read theirs from the PDF.
+      # The IB Physics guide first examined in 2025 (Themes A-E). Every question, old or new, is filed under it.
+      # Codes are numbers so the existing code can read them: theme A = 1, B = 2 ... E = 5, so A.3 is "1.3".
+      # The IB code is at the start of each title. "(HL)" marks topics that are Higher Level only.
+      # CHECK these against the official subject guide, then add it as input/syllabus.pdf for the objective wording.
+      pdf: input/syllabus.pdf
       chapters:
-        - {num: 1, title: "Motion, forces and energy"}
-        - {num: 2, title: "Thermal physics"}
-        - {num: 3, title: "Waves"}
-        - {num: 4, title: "Electricity and magnetism"}
-        - {num: 5, title: "Nuclear physics"}
-        - {num: 6, title: "Space physics"}
+        - {num: 1, title: "Theme A: Space, time and motion"}
+        - {num: 2, title: "Theme B: The particulate nature of matter"}
+        - {num: 3, title: "Theme C: Wave behaviour"}
+        - {num: 4, title: "Theme D: Fields"}
+        - {num: 5, title: "Theme E: Nuclear and quantum physics"}
       sections:
-        - {code: "1.1", title: "Physical quantities and measurement techniques"}
-        - {code: "1.2", title: "Motion"}
-        - {code: "1.3", title: "Mass and weight"}
-        - {code: "1.4", title: "Density"}
-        - {code: "1.5", title: "Forces"}
-        - {code: "1.6", title: "Momentum"}
-        - {code: "1.7", title: "Energy, work and power"}
-        - {code: "1.8", title: "Pressure"}
-        - {code: "2.1", title: "Kinetic particle model of matter"}
-        - {code: "2.2", title: "Thermal properties and temperature"}
-        - {code: "2.3", title: "Transfer of thermal energy"}
-        - {code: "3.1", title: "General properties of waves"}
-        - {code: "3.2", title: "Light"}
-        - {code: "3.3", title: "Electromagnetic spectrum"}
-        - {code: "3.4", title: "Sound"}
-        - {code: "4.1", title: "Simple phenomena of magnetism"}
-        - {code: "4.2", title: "Electrical quantities"}
-        - {code: "4.3", title: "Electric circuits"}
-        - {code: "4.4", title: "Electrical safety"}
-        - {code: "4.5", title: "Electromagnetic effects"}
-        - {code: "5.1", title: "The nuclear model of the atom"}
-        - {code: "5.2", title: "Radioactivity"}
-        - {code: "6.1", title: "Earth and the Solar System"}
-        - {code: "6.2", title: "Stars and the Universe"}
+        - {code: "1.1", title: "A.1 Kinematics"}
+        - {code: "1.2", title: "A.2 Forces and momentum"}
+        - {code: "1.3", title: "A.3 Work, energy and power"}
+        - {code: "1.4", title: "A.4 Rigid body mechanics (HL)"}
+        - {code: "1.5", title: "A.5 Galilean and special relativity (HL)"}
+        - {code: "2.1", title: "B.1 Thermal energy transfers"}
+        - {code: "2.2", title: "B.2 Greenhouse effect"}
+        - {code: "2.3", title: "B.3 Gas laws"}
+        - {code: "2.4", title: "B.4 Thermodynamics (HL)"}
+        - {code: "2.5", title: "B.5 Current and circuits"}
+        - {code: "3.1", title: "C.1 Simple harmonic motion"}
+        - {code: "3.2", title: "C.2 Wave model"}
+        - {code: "3.3", title: "C.3 Wave phenomena"}
+        - {code: "3.4", title: "C.4 Standing waves and resonance"}
+        - {code: "3.5", title: "C.5 Doppler effect"}
+        - {code: "4.1", title: "D.1 Gravitational fields"}
+        - {code: "4.2", title: "D.2 Electric and magnetic fields"}
+        - {code: "4.3", title: "D.3 Motion in electromagnetic fields"}
+        - {code: "4.4", title: "D.4 Induction (HL)"}
+        - {code: "5.1", title: "E.1 Structure of the atom"}
+        - {code: "5.2", title: "E.2 Quantum physics (HL)"}
+        - {code: "5.3", title: "E.3 Radioactive decay"}
+        - {code: "5.4", title: "E.4 Fission"}
+        - {code: "5.5", title: "E.5 Fusion and stars"}
     banks:
       p2:
         label: "Paper 2"
-        long: "Multiple choice"
-        kind: mcq
-        release_asset: question_bank.pdf
-        data_dir: data
-        image_dir: images
-        questions_per_request: 8
-        answers_start_page: 665
-        # This bank's contents page (printed page numbers). Optional: without
-        # it, sections are read from the page headers instead.
-        chapters:
-          - {num: 1, title: "Motion, forces and energy"}
-          - {num: 2, title: "Thermal physics"}
-          - {num: 3, title: "Waves"}
-          - {num: 4, title: "Electricity and magnetism"}
-          - {num: 5, title: "Nuclear physics"}
-          - {num: 6, title: "Space physics"}
-        sections:
-          - {code: "1.1", title: "Physical quantities and measurement techniques", start_page: 7}
-          - {code: "1.2", title: "Motion", start_page: 23}
-          - {code: "1.3", title: "Mass and weight", start_page: 59}
-          - {code: "1.4", title: "Density", start_page: 75}
-          - {code: "1.5", title: "Forces", start_page: 90}
-          - {code: "1.6", title: "Momentum", start_page: 142}
-          - {code: "1.7", title: "Energy, work and power", start_page: 156}
-          - {code: "1.8", title: "Pressure", start_page: 198}
-          - {code: "2.1", title: "Kinetic particle model of matter", start_page: 223}
-          - {code: "2.2", title: "Thermal properties and temperature", start_page: 242}
-          - {code: "2.3", title: "Transfer of thermal energy", start_page: 281}
-          - {code: "3.1", title: "General properties of waves", start_page: 307}
-          - {code: "3.2", title: "Light", start_page: 332}
-          - {code: "3.3", title: "Electromagnetic spectrum", start_page: 382}
-          - {code: "3.4", title: "Sound", start_page: 392}
-          - {code: "4.1", title: "Simple phenomena of magnetism", start_page: 409}
-          - {code: "4.2", title: "Electrical quantities", start_page: 435}
-          - {code: "4.3", title: "Electric circuits", start_page: 475}
-          - {code: "4.4", title: "Electrical safety", start_page: 529}
-          - {code: "4.5", title: "Electromagnetic effects", start_page: 536}
-          - {code: "5.1", title: "The nuclear model of the atom", start_page: 595}
-          - {code: "5.2", title: "Radioactivity", start_page: 608}
-          - {code: "6.1", title: "Earth and the Solar System", start_page: 659}
-          - {code: "6.2", title: "Stars and the Universe", start_page: 661}
-      p4:
-        label: "Paper 4"
-        long: "Theory (Extended)"
+        long: "Structured questions"
         kind: structured
-        focus: theory          # tagged with theory_types rather than skills
-        id_prefix: "p4-"
-        minutes_per_mark: 1.0  # for the suggested time on the cover page
-        release_asset: physics_p4.pdf
-        data_dir: data/physics/p4
-        image_dir: images/physics/p4
-        footer_logo_pt: 700
-        questions_per_request: 2
-      p6:
-        label: "Paper 6"
-        long: "Alternative to practical"
-        kind: structured
-        minutes_per_mark: 1.5
-        release_asset: p6_question_bank.pdf
-        data_dir: data/p6
-        image_dir: images/p6
-        footer_logo_pt: 700   # ignore the publisher's logo below this line
-        questions_per_request: 2
-        answers_start_page: 693
-        chapters:
-          - {num: 1, title: "General physics"}
-          - {num: 2, title: "Thermal physics"}
-          - {num: 3, title: "Properties of waves, including light and sound"}
-          - {num: 4, title: "Electricity and magnetism"}
-          - {num: 5, title: "Atomic physics"}
-        sections:
-          - {code: "1.1", title: "Length and time", start_page: 4}
-          - {code: "1.2", title: "Motion", start_page: 56}
-          - {code: "1.3", title: "Mass and weight", start_page: 64}
-          - {code: "1.4", title: "Density", start_page: 65}
-          - {code: "1.5", title: "Forces", start_page: 90}
-          - {code: "1.6", title: "Momentum", start_page: 216}
-          - {code: "1.7", title: "Energy, work and power", start_page: 217}
-          - {code: "1.8", title: "Pressure", start_page: 234}
-          - {code: "2.1", title: "Simple kinetic molecular model of matter", start_page: 242}
-          - {code: "2.2", title: "Thermal properties and temperature", start_page: 243}
-          - {code: "2.3", title: "Thermal processes", start_page: 253}
-          - {code: "3.1", title: "General wave properties", start_page: 394}
-          - {code: "3.2", title: "Light", start_page: 394}
-          - {code: "3.3", title: "Electromagnetic spectrum", start_page: 529}
-          - {code: "3.4", title: "Sound", start_page: 529}
-          - {code: "4.1", title: "Simple phenomena of magnetism", start_page: 532}
-          - {code: "4.2", title: "Electrical quantities", start_page: 534}
-          - {code: "4.3", title: "Electric circuits", start_page: 625}
-          - {code: "4.4", title: "Digital electronics", start_page: 689}
-          - {code: "4.5", title: "Dangers of electricity", start_page: 689}
-          - {code: "4.6", title: "Electromagnetic effects", start_page: 689}
-          - {code: "5.1", title: "The nuclear atom", start_page: 691}
-          - {code: "5.2", title: "Radioactivity", start_page: 691}
-
-  biology:
-    name: Biology
-    code: "0610"
-    data_root: data/biology
-    syllabus:
-      pdf: input/biology_syllabus.pdf
-    banks:
-      p2:
-        label: "Paper 2"
-        long: "Multiple choice"
-        kind: mcq
-        release_asset: biology_p2.pdf
-        data_dir: data/biology/p2
-        image_dir: images/biology/p2
-        footer_logo_pt: 700
-        questions_per_request: 8
-        # The compiled book prints one question's picture under another question's reference (checked in the PDF):
-        # Q10 here is the same "ingestion" picture as Q11 (sn 424), and Q38 is the predator-prey graph of Q37.
-        # Their answer-key letters belong to the questions that are missing, so they must not set this answer.
-        drop_refs: ["0610_m17_qp_22 Q10", "0610_s17_qp_21 Q38"]
-      p4:
-        label: "Paper 4"
-        long: "Theory (Extended)"
-        kind: structured
-        focus: theory          # tagged with theory_types rather than skills
-        id_prefix: "p4-"
-        minutes_per_mark: 1.0  # for the suggested time on the cover page
-        release_asset: biology_p4.pdf
-        # AI questions (rules in scripts/generator/prompts/biology_p4_*): real Biology Paper 4 questions are larger
-        # than Physics ones (mostly 10-16 marks). This bank numbers its topics its own way ("19" for the syllabus's
-        # 19.1-19.4), so AI questions are written by syllabus section and filed under the matching topic here.
-        ai_marks: [6, 15]
-        own_sections: true
-        data_dir: data/biology/p4
-        image_dir: images/biology/p4
-        footer_logo_pt: 700
-        questions_per_request: 2
-        answers_start_page: 929
-        # This bank's contents page lists topics only (no subtopics), so each
-        # topic is entered as a single section whose code is the topic number.
-        chapters:
-          - {num: 1, title: "Characteristics and classification of living organisms"}
-          - {num: 2, title: "Organisation of the organism"}
-          - {num: 3, title: "Movement into and out of cells"}
-          - {num: 4, title: "Enzymes"}
-          - {num: 5, title: "Plant nutrition"}
-          - {num: 6, title: "Human nutrition"}
-          - {num: 7, title: "Transport in plants"}
-          - {num: 8, title: "Transport in animals"}
-          - {num: 9, title: "Diseases and immunity"}
-          - {num: 10, title: "Gas exchange in humans"}
-          - {num: 11, title: "Respiration"}
-          - {num: 12, title: "Excretion in humans"}
-          - {num: 13, title: "Coordination and response"}
-          - {num: 14, title: "Drugs"}
-          - {num: 15, title: "Reproduction"}
-          - {num: 16, title: "Inheritance"}
-          - {num: 17, title: "Variation and selection"}
-          - {num: 18, title: "Organisms and their environment"}
-          - {num: 19, title: "Human influences on ecosystems"}
-          - {num: 20, title: "Biotechnology and genetic modification"}
-        # start_page: where each topic's title page ("Chapter N") really is in biology_p4.pdf. The book's own contents
-        # page is out of date (its numbers drift by up to 20 pages), which filed the first questions of 12 topics
-        # under the topic before. The extractor also files by the title pages themselves (extract.py).
-        sections:
-          - {code: "1", title: "Characteristics and classification of living organisms", start_page: 7}
-          - {code: "2", title: "Organisation of the organism", start_page: 13}
-          - {code: "3", title: "Movement into and out of cells", start_page: 17}
-          - {code: "4", title: "Enzymes", start_page: 21}
-          - {code: "5", title: "Plant nutrition", start_page: 25}
-          - {code: "6", title: "Human nutrition", start_page: 43}
-          - {code: "7", title: "Transport in plants", start_page: 89}
-          - {code: "8", title: "Transport in animals", start_page: 137}
-          - {code: "9", title: "Diseases and immunity", start_page: 183}
-          - {code: "10", title: "Gas exchange in humans", start_page: 233}
-          - {code: "11", title: "Respiration", start_page: 257}
-          - {code: "12", title: "Excretion in humans", start_page: 287}
-          - {code: "13", title: "Coordination and response", start_page: 305}
-          - {code: "14", title: "Drugs", start_page: 389}
-          - {code: "15", title: "Reproduction", start_page: 409}
-          - {code: "16", title: "Inheritance", start_page: 465}
-          - {code: "17", title: "Variation and selection", start_page: 567}
-          - {code: "18", title: "Organisms and their environment", start_page: 607}
-          - {code: "19", title: "Human influences on ecosystems", start_page: 653}
-          - {code: "20", title: "Biotechnology and genetic modification", start_page: 817}
-      p6:
-        label: "Paper 6"
-        long: "Alternative to practical"
-        kind: structured
-        minutes_per_mark: 1.5
-        release_asset: biology_p6.pdf
-        # AI questions (rules in scripts/generator/prompts/biology_p6_*). No "drawings": drawing a specimen needs a
-        # photograph, which can't be printed. Sections are numbered differently from the syllabus ("1.1 Diffusion"
-        # is syllabus 3.1), handled as for Paper 4. Real questions are long (mostly 13-22 marks).
-        ai_skills: [readings, tables, graphs, calculations, conclusions, planning, precautions, tests]
-        ai_marks: [8, 18]
-        own_sections: true
-        data_dir: data/biology/p6
-        image_dir: images/biology/p6
-        footer_logo_pt: 700
-        questions_per_request: 2
-
-  chemistry:
-    name: Chemistry
-    code: "0620"
-    data_root: data/chemistry
-    syllabus:
-      pdf: input/chemistry_syllabus.pdf
-    banks:
-      p2:
-        label: "Paper 2"
-        long: "Multiple choice"
-        kind: mcq
-        # Past papers (2021 onwards) are ingested by scripts/ingest_mcq.py; AI-written questions teachers approve sit alongside them.
-        # Started with: python scripts/syllabus_from_pdf.py chemistry --start-ai-bank p2
-        data_dir: data/chemistry/p2
-        image_dir: images/chemistry/p2
-        footer_logo_pt: 700
-        questions_per_request: 8
-      p4:
-        label: "Paper 4"
-        long: "Theory (Extended)"
-        kind: structured
-        focus: theory          # tagged with theory_types rather than skills
-        id_prefix: "p4-"
-        minutes_per_mark: 1.0  # for the suggested time on the cover page
-        # Past papers ingested from the compiled PDFs; AI-written questions (rules in scripts/generator/prompts/chemistry_p4_*) sit alongside them.
-        # Started with: python scripts/syllabus_from_pdf.py chemistry --start-ai-bank p4
-        data_dir: data/chemistry/p4
-        image_dir: images/chemistry/p4
-        footer_logo_pt: 700
-        questions_per_request: 2
-      p6:
-        label: "Paper 6"
-        long: "Alternative to practical"
-        kind: structured
-        minutes_per_mark: 1.5
-        # Past papers ingested from the compiled PDFs; AI-written questions (rules in scripts/generator/prompts/chemistry_p6_*) sit alongside them.
-        # Started with: python scripts/syllabus_from_pdf.py chemistry --start-ai-bank p6
-        ai_skills: [readings, tables, graphs, calculations, conclusions, planning, precautions, tests]
-        # How often each section appears in real Chemistry Paper 6 papers (relative weights): AI questions follow
-        # this spread when no section is chosen. Sections not listed are only written when asked for.
-        ai_sections: {"12.5": 6, "6.2": 5, "5.1": 4, "12.2": 4, "7.3": 3, "4.1": 3, "12.3": 3, "12.4": 3,
-                      "12.1": 3, "9.4": 2, "7.1": 2, "6.3": 1, "9.5": 1, "1.2": 1, "11.6": 1, "10.1": 1}
-        data_dir: data/chemistry/p6
-        image_dir: images/chemistry/p6
-        footer_logo_pt: 700
+        paper: "2"             # which paper number scripts/ingest_ib.py reads for this bank
+        id_prefix: "p2-"
+        minutes_per_mark: 1.5  # for the suggested time on the cover page (SL: 50 marks, HL: 90 marks)
+        release_asset: "ib_physics_compiled_part*.pdf"   # all the parts made by scripts/apps_script/compile_papers.gs
+        data_dir: data/p2
+        image_dir: images/p2
         questions_per_request: 2
