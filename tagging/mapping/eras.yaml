@@ -1,0 +1,44 @@
+# Which syllabus each question was set under, and how old topics relate to the current guide.
+# This is ordinary data, not AI output: edit it, re-run scripts/derive_tags.py, and the site's tags change at once
+# with no new AI cost. CHECK everything marked "verify" against the guides in input/.
+
+eras:
+  # first_year / last_year are the exam years the guide covered (the year on the paper).
+  - {id: current,  first_year: 2025, last_year: 2100, guide: input/syllabus.pdf,           codes: current}
+  - {id: guide2016, first_year: 2016, last_year: 2024, guide: input/syllabus-2016-old.pdf, codes: old}
+  # Not yet extracted or read; kept so the full bank back to 1999 only needs new papers and a mapping, not new code.
+  - {id: guide2009, first_year: 2009, last_year: 2015, guide: null, codes: old}   # verify dates
+  - {id: guide1999, first_year: 1999, last_year: 2008, guide: null, codes: old}   # verify dates
+
+# Old (2016) topics, for the prompts and the staff view. Core = 1-8, additional higher level (AHL) = 9-12.
+old_topics:
+  "1": "Measurements and uncertainties"
+  "2": "Mechanics"
+  "3": "Thermal physics"
+  "4": "Waves"
+  "5": "Electricity and magnetism"
+  "6": "Circular motion and gravitation"
+  "7": "Atomic, nuclear and particle physics"
+  "8": "Energy production"
+  "9": "Wave phenomena (AHL)"
+  "10": "Fields (AHL)"
+  "11": "Electromagnetic induction (AHL)"
+  "12": "Quantum and nuclear physics (AHL)"
+  "A": "Option A: Relativity"
+  "B": "Option B: Engineering physics"
+  "C": "Option C: Imaging"
+  "D": "Option D: Astrophysics"
+
+# Concepts the CURRENT guide has dropped. A part whose concepts are all in this list counts as legacy even if the
+# AI linked it to the nearest current objective. Start empty; fill it from the pilot review.
+retired_concepts: []
+
+# concept -> current objectives, used to cross-check the AI's own links (disagreements are listed for review).
+# Filled in after the pilot, once the open concept list exists.
+concept_map: {}
+
+# How much of a question must be covered by the current guide for each label (share of marks, or of parts).
+currency:
+  current_min: 0.9
+  partly_min: 0.4
+  min_confidence: 0.5          # links below this are ignored
