@@ -44,6 +44,17 @@ OLD_CODE = re.compile(r"^(\d{1,2}\.\d{1,2}|[A-G]\.\d{1,2})$")
 SLUG = re.compile(r"^[a-z][a-z0-9_]{2,47}$")
 
 
+def as_list(v):
+    """Models sometimes send a single string, null, or a comma/semicolon-separated string instead of a list."""
+    if v is None or v == "":
+        return []
+    if isinstance(v, str):
+        return [x.strip() for x in re.split(r"[;\n]", v) if x.strip()]
+    if isinstance(v, (list, tuple)):
+        return [x if isinstance(x, str) else str(x) for x in v if x not in (None, "")]
+    return [str(v)]
+
+
 def slug(text):
     """'Simple harmonic motion' -> 'simple_harmonic_motion'. Open vocabulary, but always the same spelling rules."""
     s = re.sub(r"[^a-z0-9]+", "_", str(text).lower()).strip("_")
@@ -56,6 +67,11 @@ class Link(BaseModel):
     coverage: Coverage = "full"      # full: the objective is what is tested; partial: some of it / needs more;
     confidence: float = Field(0.7, ge=0, le=1)     # none: nearest objective, but the question is not really in it
     note: str = ""
+
+    @field_validator("note", mode="before")
+    @classmethod
+    def _note(cls, v):
+        return "" if v is None else str(v)
 
     @field_validator("code")
     @classmethod
@@ -108,6 +124,11 @@ class Part(BaseModel):
         v = str(v).strip().lower()
         return v if v in COMMAND_TERMS else "other"
 
+    @field_validator("concepts", "skills", mode="before")
+    @classmethod
+    def _lists(cls, v):
+        return as_list(v)
+
     @field_validator("concepts")
     @classmethod
     def _concepts(cls, v):
@@ -116,7 +137,7 @@ class Part(BaseModel):
 
 class RawTags(BaseModel):
     summary: str = Field(min_length=10, max_length=900)     # a short plain-text restatement of the question
-    concepts: List[str] = Field(min_length=1, max_length=10)   # fine-grained physics ideas, open vocabulary
+    concepts: List[str] = Field(min_length=1)   # fine-grained physics ideas, open vocabulary
     keywords: List[str] = []
     context: str = ""                # real-world setting, e.g. "satellite orbit", "photocell", "ski jump"
     maths: List[str] = []
@@ -131,6 +152,11 @@ class RawTags(BaseModel):
     syllabus_notes: str = ""         # anything unusual: "uses a topic dropped from the current guide"
     unreadable: bool = False         # the scan could not be read; tags are then not trusted
 
+    @field_validator("concepts", "keywords", "formulas", "maths", mode="before")
+    @classmethod
+    def _lists(cls, v):
+        return as_list(v)
+
     @field_validator("concepts")
     @classmethod
     def _concepts(cls, v):
@@ -138,6 +164,21 @@ class RawTags(BaseModel):
         if not out:
             raise ValueError("no usable concept")
         return out[:10]
+
+    @field_validator("links", mode="before")
+    @classmethod
+    def _links_dict(cls, v):
+        return v if isinstance(v, dict) else {}
+
+    @field_validator("summary", mode="before")
+    @classmethod
+    def _summary(cls, v):
+        return str(v or "").strip()[:900]
+
+    @field_validator("context", "difficulty_reason", "syllabus_notes", mode="before")
+    @classmethod
+    def _text(cls, v):
+        return "" if v is None else str(v)
 
     @field_validator("links")
     @classmethod
@@ -152,7 +193,7 @@ class RawTags(BaseModel):
     @field_validator("maths")
     @classmethod
     def _maths(cls, v):
-        return [m for m in dict.fromkeys(v) if m in MATHS]
+        return [m for m in dict.fromkeys(slug(x) for x in v) if m in MATHS]
 
     @field_validator("mcq_type")
     @classmethod
@@ -181,6 +222,15 @@ def validate_raw(item, kind):
 # ------------------------------------------------------------------ storage
 def raw_path(bank_id):
     return RAW_DIR / f"{bank_id}.jsonl"
+
+
+def append_rejected(bank_id, qid, reason, answer, path=None):
+    """Keep an answer that failed the checks (with the reason) so the checks can be tuned without paying again."""
+    path = Path(path) if path else RAW_DIR / f"{bank_id}.rejected.jsonl"
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with path.open("a", encoding="utf-8") as f:
+        f.write(json.dumps({"id": qid, "reason": reason, "answer": answer}, ensure_ascii=False,
+                           separators=(",", ":")) + "\n")
 
 
 def load_raw(bank_id, path=None):

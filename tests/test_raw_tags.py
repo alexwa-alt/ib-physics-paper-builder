@@ -140,3 +140,16 @@ def test_a_new_guide_only_changes_the_mapping():
 def test_instructions_name_the_guides():
     text = r.instructions({"guide2025": "current guide", "guide2016": "guide for 2016-2024"})
     assert '"guide2025": current guide' in text and '"guide2016"' in text
+
+
+def test_sloppy_shapes_are_tolerated():
+    rec, why = r.validate_raw(good(formulas="v = u + at; s = ut", keywords=None, context=None,
+                                   concepts=[f"idea number {i}" for i in range(14)], maths="algebra"), "mcq")
+    assert why is None and rec["formulas"] == ["v = u + at", "s = ut"] and rec["keywords"] == []
+    assert rec["context"] == "" and len(rec["concepts"]) == 10 and rec["maths"] == ["algebra"]
+
+
+def test_rejected_answers_are_kept(tmp_path):
+    p = tmp_path / "x.rejected.jsonl"
+    r.append_rejected("b", "q1", "why", {"id": "q1"}, path=p)
+    assert json.loads(p.read_text())["reason"] == "why"

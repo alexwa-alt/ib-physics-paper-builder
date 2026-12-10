@@ -114,6 +114,8 @@ def save_answer(bank, qs, text, model, fingerprint):
         rec, why = raw_tags.validate_raw(item, bank["kind"]) if item else (None, "no answer for this question")
         if rec is None:
             failed[q["id"]] = why
+            if item:
+                raw_tags.append_rejected(bank["id"], q["id"], why, item)
             continue
         raw_tags.append_raw(bank["id"], q["id"], rec, model=model, syllabus_fingerprint=fingerprint,
                             raw_answer=item, now=now())
@@ -168,8 +170,9 @@ def pilot(args):
         short = bank_id.split("-", 1)[1]
         data = load_json(bank_paths(cfg, bank_id)["questions"])
         done = raw_tags.load_raw(bank_id)
-        qs = [q for q in (data or {}).get("questions", []) if q["id"] not in done]
-        qs = pick(qs, max(1, round(SHARE.get(short, 3) * scale))) if qs else []
+        every = (data or {}).get("questions", [])
+        # The same sample every time, so a re-run only redoes the ones that were rejected or failed.
+        qs = [q for q in pick(every, max(1, round(SHARE.get(short, 3) * scale))) if q["id"] not in done] if every else []
         for i in range(0, len(qs), PER_REQUEST):
             content, tk = request_content(bank, qs[i:i + PER_REQUEST], mapping, syllabus)
             jobs.append((bank, qs[i:i + PER_REQUEST], content))
