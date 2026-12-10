@@ -1,0 +1,9 @@
+# Built by scripts/concepts.py. Edit force / keep_separate by hand; aliases are rebuilt.
+keep_separate: []
+force: {}
+aliases:
+  binding_energy_per_nucleon_curve: binding_energy_per_nucleon
+  keplers_third_law: kepler_third_law
+  kinetic_energy_momentum_relation: kinetic_energy_from_momentum
+  radioactive_decay_law: radioactive_decay
+  wave_speed_equation: wave_speed

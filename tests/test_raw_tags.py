@@ -153,3 +153,27 @@ def test_rejected_answers_are_kept(tmp_path):
     p = tmp_path / "x.rejected.jsonl"
     r.append_rejected("b", "q1", "why", {"id": "q1"}, path=p)
     assert json.loads(p.read_text())["reason"] == "why"
+
+
+def test_skills_rule_rescues_uncertainty_parts_but_not_content_ones():
+    m = dict(MAPPING, skills_still_examined=["uncertainties", "planning"])
+    unc = {"concepts": ["zero_error"], "links": {}, "parts": [
+        dict(part("a", 2, []), skills=["uncertainties"]), dict(part("b", 2, [], concepts=("zero_error",)), skills=["planning"])]}
+    assert d.currency(unc, m)[0] == "current"
+    content = {"concepts": ["concave_mirror"], "links": {}, "parts": [dict(part("a", 4, []), skills=["graphs"])]}
+    assert d.currency(content, m)[0] == "legacy"                      # graphs are tied to the (removed) topic
+    retired = {"concepts": ["ray_tracing_lens"], "links": {}, "parts": [dict(part("a", 4, [], concepts=("ray_tracing_lens",)), skills=["uncertainties"])]}
+    assert d.currency(retired, dict(m, retired_concepts=["ray_tracing_lens"]))[0] == "legacy"
+
+
+def test_practical_mcq_counts_as_a_skill():
+    m = dict(MAPPING, skills_still_examined=["uncertainties"])
+    assert d.currency({"concepts": ["x_y"], "links": {}, "parts": [], "mcq_type": "practical"}, m)[0] == "current"
+    assert d.currency({"concepts": ["x_y"], "links": {}, "parts": [], "mcq_type": "conceptual"}, m)[0] == "legacy"
+
+
+def test_concept_aliases_are_applied_without_touching_the_raw_tags():
+    raw = {"model": "m", "tags": r.validate_raw(good(concepts=["wave_speed_equation", "wave_speed"]), "mcq")[0]}
+    m = dict(MAPPING, aliases={"wave_speed_equation": "wave_speed"})
+    rec = d.derive_one({"id": "q", "refs": [{"year": 2025}]}, raw, {"kind": "mcq"}, m)
+    assert rec["concepts"] == ["wave_speed"] and raw["tags"]["concepts"] == ["wave_speed_equation", "wave_speed"]

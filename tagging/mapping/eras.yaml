@@ -38,6 +38,12 @@ old_topics:
 # AI linked it to the nearest current objective. Start empty; fill it from the pilot review.
 retired_concepts: []
 
+# Skills examined under every guide whatever the topic (the syllabus file lists content objectives only). A part that
+# tests one of these and has no content coverage still counts as covered. "graphs", "conclusions" and "calculations"
+# are deliberately absent: they are tied to a topic, so the topic's own coverage decides. An MCQ of type "practical"
+# counts as the skill "practical".
+skills_still_examined: [uncertainties, readings, tables, planning, precautions]
+
 # concept -> current objectives, used to cross-check the AI's own links (disagreements are listed for review).
 # Filled in after the pilot, once the open concept list exists.
 concept_map: {}

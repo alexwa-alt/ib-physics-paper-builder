@@ -40,7 +40,21 @@ CT_TO_TYPE = {   # command term -> the Paper 2 "types" ids in config.yaml (theor
 
 
 def load_mapping(path=MAPPING):
-    return yaml.safe_load(Path(path).read_text(encoding="utf-8"))
+    m = yaml.safe_load(Path(path).read_text(encoding="utf-8"))
+    import concepts
+    table = concepts.load_table()                    # tagging/mapping/concepts.yaml, built by scripts/concepts.py
+    m.setdefault("aliases", {**table.get("aliases", {}), **table.get("force", {})})
+    return m
+
+
+def canonical(tags, aliases):
+    """A copy of the raw tags with concept names replaced by their canonical names (raw tags are never changed)."""
+    if not aliases:
+        return tags
+    import concepts
+    out = dict(tags, concepts=concepts.apply_aliases(tags["concepts"], aliases))
+    out["parts"] = [dict(p, concepts=concepts.apply_aliases(p["concepts"], aliases)) for p in tags.get("parts") or []]
+    return out
 
 
 def era_of(year, mapping):
@@ -82,15 +96,18 @@ def _best(links, min_conf):
     return best
 
 
-def _score(links, concepts, retired, min_conf):
-    """0, 0.5 or 1: how far the current guide covers this part."""
-    best = _best(links, min_conf)
-    if not best:
-        return 0.0
-    top = max(({"full": 1.0, "partial": 0.5, "none": 0.0}[l["coverage"]] for l in best.values()))
+def _score(links, concepts, retired, min_conf, skills=(), examined=()):
+    """0, 0.5 or 1: how far the current guide covers this part.
+
+    Skills rule: the syllabus file lists content objectives only, but skills such as handling uncertainties, taking
+    readings or planning an investigation are examined whatever the topic. A part with no content coverage that
+    tests one of `examined` (eras.yaml: skills_still_examined) therefore counts as covered."""
     if concepts and all(c in retired for c in concepts):
         return 0.0
-    return top
+    if set(skills) & set(examined):
+        return 1.0
+    best = _best(links, min_conf)
+    return max(({"full": 1.0, "partial": 0.5, "none": 0.0}[l["coverage"]] for l in best.values()), default=0.0)
 
 
 def currency(tags, mapping):
@@ -98,18 +115,20 @@ def currency(tags, mapping):
     cfg = mapping.get("currency", {})
     retired = set(mapping.get("retired_concepts") or [])
     mc = cfg.get("min_confidence", 0.5)
+    examined = mapping.get("skills_still_examined") or []
     parts = tags.get("parts") or []
     if parts:
         weights = [p["marks"] if p.get("marks") else None for p in parts]
         if any(w is None for w in weights):
             weights = [1] * len(parts)
-        scores = [_score(links_for(p, mapping) or links_for(tags, mapping), p["concepts"] or tags["concepts"], retired, mc)
+        scores = [_score(links_for(p, mapping) or links_for(tags, mapping), p["concepts"] or tags["concepts"], retired, mc, p["skills"], examined)
                   for p in parts]
         total = sum(weights) or 1
         share = sum(w * s for w, s in zip(weights, scores)) / total
         gone = [p["label"] for p, s in zip(parts, scores) if s == 0]
     else:
-        share = _score(links_for(tags, mapping), tags["concepts"], retired, mc)
+        skills = ["practical"] if tags.get("mcq_type") == "practical" else []
+        share = _score(links_for(tags, mapping), tags["concepts"], retired, mc, skills, examined + ["practical"])
         gone = []
     if share >= cfg.get("current_min", 0.9):
         label = "current"
@@ -140,7 +159,7 @@ def cross_check(tags, mapping):
 
 def derive_one(q, raw, check, mapping, now=""):
     """One question's tags.json record from its raw record; None if the raw answer says it is unusable."""
-    tags = raw["tags"]
+    tags = canonical(raw["tags"], mapping.get("aliases"))
     if tags.get("unreadable"):
         return None
     year = question_year(q)
