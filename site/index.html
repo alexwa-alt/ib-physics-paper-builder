@@ -109,6 +109,18 @@ AI-written questions have their own &#x27;AI-written&#x27; session, so you can i
       <div class="chips" id="f-types"></div>
     </fieldset>
 
+    <fieldset id="f-status-wrap" hidden>
+      <legend>Syllabus status <span class="help" data-help="Whether the current IB Physics guide still covers the question (judged by AI during tagging, by the share of marks that match the current guide). Older questions stay available, but sit in their own labelled group.">Syllabus status</span></legend>
+      <label class="check"><input type="radio" name="f-status" value="current" checked> Current only</label>
+      <label class="check"><input type="radio" name="f-status" value="partly"> Current + partly current</label>
+      <label class="check"><input type="radio" name="f-status" value="all"> Everything, including legacy</label>
+    </fieldset>
+
+    <fieldset id="f-option-wrap" hidden>
+      <legend>Paper 3 option <span class="help" data-help="Which Paper 3 option the question belongs to. Questions on the core, or not yet tagged, are left out while any option is ticked.">Paper 3 option</span></legend>
+      <div class="chips" id="f-option"></div>
+    </fieldset>
+
     <fieldset>
       <legend>Difficulty <span class="help" data-help="Easier, Standard or Harder compared with typical questions on this paper. It is an AI estimate made during tagging, so treat it as a guide, not a rule. Untagged questions are left out while any of these is ticked.">Difficulty</span></legend>
       <div class="chips" id="f-diffs"></div>

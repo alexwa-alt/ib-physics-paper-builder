@@ -43,6 +43,13 @@
   };
   let SKILL_LABEL = DEFAULT_MANIFEST.skills;
   let THEORY_LABEL = DEFAULT_MANIFEST.theory_types;
+  // Syllabus status: how much of a question the current IB guide still covers (worked out in tagging).
+  // A question with no currency rating (untagged, or a bank that has none) counts as current.
+  const STATUS_LABEL = { current: "Current", partly: "Partly current", legacy: "Legacy" };
+  const STATUS_CHOICES = { current: ["current"], partly: ["current", "partly"], all: ["current", "partly", "legacy"] };
+  const currencyOf = (q) => q.tag?.currency || "current";
+  const statusOK = (q, choice) => (STATUS_CHOICES[choice] || STATUS_CHOICES.current).includes(currencyOf(q));
+  const hasCurrency = () => state.questions.some((q) => q.tag?.currency);
   const DIFF_LABEL = { 1: "Easier", 2: "Standard", 3: "Harder" };
   const PAGE_SIZE = 40;
 
@@ -74,7 +81,7 @@
   function emptyFilters() {
     return { text: "", sections: new Set(), levels: new Set(), sessions: new Set(),
              types: new Set(), diffs: new Set(), yearFrom: 0, yearTo: 9999,
-             subpoint: "", hidePaper: false, pool: "students", decision: "undecided", shareK: 1, shareN: 1 };
+             subpoint: "", hidePaper: false, status: "current", option: new Set(), pool: "students", decision: "undecided", shareK: 1, shareN: 1 };
   }
 
   // ------------------------------------------------------------ storage
@@ -418,6 +425,10 @@
     const sessions = [...new Set(state.questions.flatMap((q) => q.sessions))].sort();
     $("#f-sessions").innerHTML = sessions.map((k) => chip("sessions", k, SESSION_LABEL[k] || k.toUpperCase())).join("");
     $("#f-types").innerHTML = Object.entries(kindLabels()).map(([k, v]) => chip("types", k, v)).join("");
+    const options = [...new Set(state.questions.map((q) => q.tag?.option).filter(Boolean))].sort();
+    $("#f-option-wrap").hidden = !options.length;
+    $("#f-option").innerHTML = options.map((o) => chip("option", o, `Option ${o}`)).join("");
+    $("#f-status-wrap").hidden = !hasCurrency();
     $("#f-diffs").innerHTML = Object.entries(DIFF_LABEL).map(([k, v]) => chip("diffs", k, v)).join("");
 
     const years = [...new Set(state.questions.flatMap((q) => q.years))].sort();
@@ -468,6 +479,8 @@
     f.yearFrom = Math.min(yf, yt);
     f.yearTo = Math.max(yf, yt);
     f.hidePaper = $("#f-hide-paper").checked;
+    f.status = document.querySelector("[name=f-status]:checked")?.value || "current";
+    f.option = new Set([...document.querySelectorAll('[data-group="option"]:checked')].map((b) => b.value));
     f.subpoint = $("#f-subpoint").value;
     f.pool = document.querySelector("[name=f-pool]:checked")?.value || "students";
     f.decision = document.querySelector("[name=f-decision]:checked")?.value || "undecided";
@@ -487,7 +500,8 @@
     if (has("#f-year-from", f.yearFrom)) $("#f-year-from").value = f.yearFrom;
     if (has("#f-year-to", f.yearTo)) $("#f-year-to").value = f.yearTo;
     $("#f-hide-paper").checked = f.hidePaper;
-    for (const [name, v] of [["f-pool", f.pool], ["f-decision", f.decision]]) {
+    document.querySelectorAll('[data-group="option"]').forEach((b) => { b.checked = f.option.has(b.value); });
+    for (const [name, v] of [["f-status", f.status], ["f-pool", f.pool], ["f-decision", f.decision]]) {
       const box = document.querySelector(`[name=${name}][value=${v}]`);
       if (box) box.checked = true;
     }
@@ -526,7 +540,7 @@
     }
     $("#reset-filters").addEventListener("click", () => {
       document.querySelectorAll("#filters input[type=checkbox]").forEach((b) => { b.checked = false; b.indeterminate = false; });
-      document.querySelectorAll("[name=f-pool][value=students], [name=f-decision][value=undecided]").forEach((b) => { b.checked = true; });
+      document.querySelectorAll("[name=f-status][value=current], [name=f-pool][value=students], [name=f-decision][value=undecided]").forEach((b) => { b.checked = true; });
       $("#f-text").value = "";
       $("#f-year-from").value = state.yearMin;
       $("#f-year-to").value = state.yearMax;
@@ -560,6 +574,8 @@
     if (f.sessions.size && !q.sessions.some((s) => f.sessions.has(s))) return false;
     if (!q.years.some((y) => y >= f.yearFrom && y <= f.yearTo)) return false;
     if (f.types.size && !q.kinds.some((k) => f.types.has(k))) return false;
+    if (!statusOK(q, f.status)) return false;
+    if (f.option.size && !f.option.has(q.tag?.option || "")) return false;
     if (f.diffs.size && !(q.tag && f.diffs.has(String(q.tag.difficulty)))) return false;
     if (f.subpoint && !(q.tag && q.tag.subpoints.includes(f.subpoint))) return false;
     if (!state.review && f.hidePaper && state.paper.includes(q.id)) return false;
@@ -641,6 +657,10 @@
       ? `<span class="answer">Answer <b>${esc(q.answer || "?")}</b></span>` : "";
     const explain = q.generated && state.showAnswers && q.explanation
       ? `<p class="explain"><b>Why:</b> ${esc(q.explanation)}</p>` : "";
+    if (q.tag?.currency && q.tag.currency !== "current") {
+      head.splice(1, 0, `<span class="status-badge ${q.tag.currency}" title="${esc(q.tag.currency_why || "")}">${STATUS_LABEL[q.tag.currency]}</span>`);
+    }
+    if (q.tag?.option) head.push(`<span class="slip-refs">Option ${esc(q.tag.option)}</span>`);
     if (q.generated) head.splice(1, 0, `<span class="ai-badge" title="Written by AI and checked by a teacher">AI-written</span>`);
     if (q.reserved) head.splice(1, 0, `<span class="reserved-badge" title="${esc("Reserved for staff: students can't see this question" + (q.releaseOn ? `. Planned for use on ${q.useDate}; it will be released to students on ${q.releaseOn}.` : q.useDate ? `. Planned for use on ${q.useDate}; it stays reserved until you release it.` : ""))}">Staff only</span>`);
 
@@ -668,9 +688,26 @@
   function update(keepLimit = false) {
     readFilters();
     state.filtered = sortList(state.questions.filter(matches));
+    // With older material included, keep it in labelled groups after the current questions (sort order kept inside each).
+    if (!state.review && state.f.status !== "current") {
+      const rank = { current: 0, partly: 1, legacy: 2 };
+      state.filtered = state.filtered.map((q, i) => [q, i]).sort((a, b) => rank[currencyOf(a[0])] - rank[currencyOf(b[0])] || a[1] - b[1]).map((x) => x[0]);
+    }
     if (!keepLimit) state.limit = PAGE_SIZE;
     render();
     refreshUnitBox();
+  }
+
+  const GROUP_NOTE = {
+    current: "Covered by the current IB Physics guide",
+    partly: "Partly covered by the current guide (some parts are from the older course)",
+    legacy: "Legacy: from the older course and no longer examined. Treat with care.",
+  };
+  function groupHeading(q, prev) {
+    if (state.review || state.f.status === "current" || !hasCurrency()) return "";
+    const c = currencyOf(q);
+    if (prev && currencyOf(prev) === c) return "";
+    return `<h2 class="group-head ${c}">${STATUS_LABEL[c]} <span class="muted">${esc(GROUP_NOTE[c])}</span></h2>`;
   }
 
   function render() {
@@ -682,7 +719,7 @@
         (n !== total ? ` of ${total.toLocaleString()} waiting` : " waiting");
     } else $("#result-count").textContent = `${n.toLocaleString()} question${n === 1 ? "" : "s"}`;
     $("#list").innerHTML = n
-      ? list.slice(0, state.limit).map(state.review ? reviewSlipHTML : slipHTML).join("")
+      ? list.slice(0, state.limit).map((q, i, arr) => groupHeading(q, i ? arr[i - 1] : null) + (state.review ? reviewSlipHTML : slipHTML)(q)).join("")
       : state.review
         ? `<div class="empty"><p>No drafts match these filters.</p><p>${state.questions.length ? "Try clearing a filter on the left, or choose <b>All</b> under Decision." : "No drafts are waiting in this bank."}</p></div>`
         : `<div class="empty"><p>No questions match these filters.</p><p>Try clearing a filter on the left.</p></div>`;
@@ -692,7 +729,7 @@
     if (state.review) { renderDecisions(); return; }
 
     const f = state.f;
-    const usesTags = f.types.size || f.diffs.size || f.subpoint;
+    const usesTags = f.types.size || f.diffs.size || f.subpoint || f.option.size || (f.status !== "current" && hasCurrency());
     const untagged = state.questions.length - state.questions.filter((q) => q.tag).length;
     const note = $("#tag-note");
     note.hidden = !(usesTags && untagged > 0);
