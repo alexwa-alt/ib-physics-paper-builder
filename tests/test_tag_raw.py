@@ -64,3 +64,65 @@ def test_review_lists_currency(env, tmp_path):
     cfg = common.load_config()
     md = tag_raw.review_markdown(cfg, [common.get_bank(cfg, "physics-p1")], env.mapping)
     assert "### p1-1" in md and "**current**" in md and "guide2025: A.1.2 (full, 0.7)" in md
+
+
+def test_custom_ids_fit_and_round_trip():
+    cfg = common.load_config()
+    for short, prefix, n in (("p1", "p1-", 1720), ("p1a", "q", 325), ("p3", "p3-", 610)):
+        bank = dict(common.get_bank(cfg, f"physics-{short}"))
+        qs = [{"id": f"{prefix}{n - i}"} for i in range(8)]
+        cid = tag_raw.custom_id(bank, qs)
+        assert len(cid) <= 64 and cid.replace("_", "").replace("-", "").isalnum()
+        assert tag_raw.decode_id(cid, cfg) == (f"physics-{short}", [q["id"] for q in qs])
+
+
+def test_pricing_and_estimates():
+    rs = tag_raw.raw_settings({})
+    u = {"in": 1_000_000, "out": 1_000_000, "cache_read": 1_000_000, "cache_write": 0, "n": 1}
+    assert tag_raw.cost_usd(u, tag_raw.rs_prices(rs)) == pytest.approx(1 + 5 + 0.05)
+    assert tag_raw.cost_usd(u, tag_raw.rs_prices(rs), batch=False) == pytest.approx(2 * 6.05)
+    haiku = dict(rs, model="claude-haiku-5-5")
+    assert tag_raw.cost_usd(u, tag_raw.rs_prices(haiku)) == pytest.approx(6.05 / 20)
+
+
+def test_markscheme_pages_can_be_left_out(env, tmp_path):
+    Image.new("L", (300, 120), 255).save(tmp_path / "m.png")
+    q = {"id": "p2-1", "pages": [{"image": "a.png"}], "ms": [{"image": "m.png"}], "total": 5, "levels": ["sl"],
+         "refs": [{"year": 2019, "session": "may", "component": "2"}]}
+    bank = {"id": "physics-p2", "kind": "structured"}
+    syl = {"objectives": []}
+    with_ms, t1 = tag_raw.request_content(bank, [q], env.mapping, syl, tag_raw.raw_settings({}))
+    no_ms, t2 = tag_raw.request_content(bank, [q], env.mapping, syl, tag_raw.raw_settings({"raw_tagging": {"markscheme_pages": False}}))
+    assert sum(c["type"] == "image" for c in with_ms) == 2 and sum(c["type"] == "image" for c in no_ms) == 1 and t2 < t1
+    assert with_ms[0]["cache_control"]["ttl"] == "1h"                         # the shared head is the cached part
+
+
+def test_head_is_identical_for_every_request(env):
+    syl = {"objectives": []}
+    a, _ = tag_raw.request_content(env.bank, [env.q], env.mapping, syl)
+    other = dict(env.q, id="p1-2", refs=[{"year": 2025, "session": "nov", "component": "1"}])
+    b, _ = tag_raw.request_content(env.bank, [other], env.mapping, syl)
+    assert a[0] == b[0]                                                       # same bytes, so the cache can be hit
+
+
+def test_agreement_metrics():
+    t = r.validate_raw(good(), "mcq")[0]
+    same = tag_raw.agreement(t, dict(t), env_mapping())
+    assert all(v == 1.0 for v in same.values())
+    other = dict(t, concepts=["something_else"], difficulty=3)
+    m = tag_raw.agreement(t, other, env_mapping())
+    assert m["concepts"] == 0 and m["difficulty"] == 0
+
+
+def env_mapping():
+    return derive_tags.load_mapping()
+
+
+def good(**kw):
+    base = {"summary": "A ball is dropped and its speed is found.", "concepts": ["free_fall"], "difficulty": 1,
+            "mcq_type": "calculation", "links": {"guide2025": [{"code": "A.1.2"}]}}
+    base.update(kw)
+    return base
+
+
+r = raw_tags

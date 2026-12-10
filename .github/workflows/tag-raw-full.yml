@@ -1,0 +1,128 @@
+name: 2e. Raw tagging, full run with Claude (paid, batch)
+
+# The full raw-tagging run (PLAN-TAGGING.md): every question without raw tags goes to Claude's Message Batches API (half
+# price), the job waits for Anthropic to finish (usually under an hour, at most 24), then saves the answers to tagging/raw/
+# and commits them. Settings (model, effort, mark-scheme pages, questions per request) are in config.yaml, raw_tagging:.
+# ALWAYS run it first with "dry run" ticked: it prints the estimated cost per bank and sends nothing.
+# "trial" sends only that many requests per bank, to test the whole route cheaply before the real run.
+# If anything goes wrong after sending, the batch id is in the log: run again with it in "batch" to collect the
+# results without paying twice (Anthropic keeps them 29 days).
+on:
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Only show the estimated cost; send nothing"
+        type: boolean
+        default: true
+      max_usd:
+        description: "Spending cap in US dollars (blank = config.yaml); stops before sending if the estimate is higher"
+        default: ""
+      bank:
+        description: "Only this bank, e.g. physics-p1 (blank = all)"
+        default: ""
+      trial:
+        description: "Trial: only this many requests from each bank (blank = everything)"
+        default: ""
+      model:
+        description: "Model (blank = config.yaml)"
+        default: ""
+      effort:
+        description: "Effort (blank = config.yaml)"
+        type: choice
+        options: ["", low, medium, high]
+        default: ""
+      no_markscheme:
+        description: "Do not send mark-scheme pages"
+        type: boolean
+        default: false
+      batch:
+        description: "Leave blank (an existing batch id to collect; used when the job restarts itself)"
+        default: ""
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  send-and-wait:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    environment: claude
+    outputs:
+      batch: ${{ steps.send.outputs.batch || inputs.batch }}
+      done: ${{ steps.wait.outputs.done }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt "anthropic>=2.15,<3"
+      - name: Send the questions to Claude
+        id: send
+        if: inputs.batch == ''
+        env:
+          CLAUDE_API_KEY: ${{ secrets.CLAUDE_API_KEY }}
+          DRY: ${{ inputs.dry_run }}
+          NOMS: ${{ inputs.no_markscheme }}
+          BANK: ${{ inputs.bank }}
+          TRIAL: ${{ inputs.trial }}
+          MODEL: ${{ inputs.model }}
+          EFFORT: ${{ inputs.effort }}
+          MAXUSD: ${{ inputs.max_usd }}
+        shell: bash
+        run: |
+          extra=""
+          [ "$DRY" = true ] && extra="$extra --dry-run"
+          [ "$NOMS" = true ] && extra="$extra --no-markscheme"
+          [ -n "$BANK" ] && extra="$extra --bank $BANK"
+          [ -n "$TRIAL" ] && extra="$extra --limit $TRIAL"
+          [ -n "$MODEL" ] && extra="$extra --model $MODEL"
+          [ -n "$EFFORT" ] && extra="$extra --effort $EFFORT"
+          [ -n "$MAXUSD" ] && extra="$extra --max-usd $MAXUSD"
+          python scripts/tag_raw.py submit $extra 2>&1 | tee log.txt
+          { echo "## Raw tagging: send"; echo '```'; cat log.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+      - name: Wait for Claude to finish
+        id: wait
+        if: (steps.send.outputs.batch || inputs.batch) != ''
+        env:
+          CLAUDE_API_KEY: ${{ secrets.CLAUDE_API_KEY }}
+        run: python scripts/tag_raw.py wait --batch "${{ steps.send.outputs.batch || inputs.batch }}" --max-minutes 320
+      - name: Carry on waiting in a new job
+        if: steps.wait.outputs.done == 'false'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh workflow run tag-raw-full.yml --ref "${{ github.ref_name }}" -f dry_run=false \
+            -f batch="${{ steps.send.outputs.batch || inputs.batch }}"
+
+  save:
+    needs: send-and-wait
+    if: needs.send-and-wait.outputs.done == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    environment: claude
+    concurrency:
+      group: data-writes
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt "anthropic>=2.15,<3"
+      - name: Save the raw tags
+        env:
+          CLAUDE_API_KEY: ${{ secrets.CLAUDE_API_KEY }}
+        run: |
+          python scripts/tag_raw.py apply --batch "${{ needs.send-and-wait.outputs.batch }}" 2>&1 | tee log.txt
+          { echo "## Raw tagging: results"; echo '```'; cat log.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+      - name: Commit results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add tagging
+          if git diff --staged --quiet; then echo "Nothing new"; exit 0; fi
+          git commit -m "Raw tags from Claude (batch ${{ needs.send-and-wait.outputs.batch }})"
+          bash scripts/push_retry.sh
