@@ -7,6 +7,7 @@ tags are never changed and a merge can be undone by editing the yaml.
 
   python scripts/concepts.py            # rebuild the alias table and tagging/concepts-report.md
   python scripts/concepts.py --raw-dir tagging/experiments/x/raw   # look at an experiment instead
+  CLAUDE_API_KEY=... python scripts/concepts.py --ai   # also ask Claude Haiku (text only, a few cents) to propose merges
 
 Rules, in order (the most frequent concept in a group is its canonical name; ties go to the shorter name):
   1. Split a name into words, drop filler words (of, the, and, in, ...), reduce plurals and -ing / -ed endings.
@@ -94,6 +95,54 @@ def cluster(counts, keep_separate=(), force=None):
     return aliases
 
 
+AI_PROMPT = """Below are concept names used to tag IB Physics exam questions, each with how many times it is used.
+Find groups of names that mean EXACTLY the same physics idea (spelling variants, word order, a trailing "equation" or
+"law", singular/plural, abbreviations). For each group choose the clearest name as canonical.
+Do NOT merge a general idea with a more specific one (kinetic_energy is not rotational_kinetic_energy), or two
+different laws, quantities or devices, even if they sound alike. When unsure, leave names alone.
+Return JSON only: {{"groups": [{{"canonical": "name", "aliases": ["name", ...]}}]}}. Use only the names given.
+
+{names}"""
+AI_CHUNK = 350
+
+
+def ai_aliases(client, counts, model="claude-haiku-5-5", chunk=AI_CHUNK):
+    """{alias: canonical} proposed by the AI. Names are sorted by their word set so near-duplicates sit together;
+    chunks overlap by a tenth so a group is not cut in two. Only names that exist are accepted."""
+    from common import parse_json_text
+    names = sorted(counts, key=lambda c: (" ".join(sorted(words(c))), c))
+    step = max(1, int(chunk * 0.9))
+    out = {}
+    for i in range(0, len(names), step):
+        part = names[i:i + chunk]
+        if len(part) < 2:
+            break
+        msg = client.messages.create(
+            model=model, max_tokens=16000, output_config={"effort": "low"},
+            messages=[{"role": "user", "content": AI_PROMPT.format(
+                names="\n".join(f"{n} ({counts[n]})" for n in part))}])
+        text = "".join(b.text for b in msg.content if getattr(b, "type", "") == "text")
+        try:
+            groups = parse_json_text(text).get("groups", [])
+        except (ValueError, AttributeError):
+            continue
+        known = set(part)
+        for g in groups:
+            canon = g.get("canonical") if isinstance(g, dict) else None
+            if canon not in known:
+                continue
+            for a in g.get("aliases") or []:
+                if a in known and a != canon and a not in out:
+                    out[a] = canon
+    # resolve chains (a -> b -> c) so every alias points at a final name
+    for a in list(out):
+        seen = {a}
+        while out[a] in out and out[a] not in seen:
+            seen.add(out[a])
+            out[a] = out[out[a]]
+    return {a: c for a, c in out.items() if a != c}
+
+
 def load_table(path=PATH):
     if Path(path).exists():
         return yaml.safe_load(Path(path).read_text(encoding="utf-8")) or {}
@@ -120,10 +169,20 @@ def report(counts, aliases):
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--raw-dir")
+    ap.add_argument("--ai", action="store_true", help="also ask Claude Haiku for merge proposals")
     args = ap.parse_args()
     counts = collect(args.raw_dir)
     table = load_table()
     aliases = cluster(counts, table.get("keep_separate", []), table.get("force", {}))
+    if args.ai:
+        from tag_claude import make_client
+        apart = {frozenset(p) for p in table.get("keep_separate", [])}
+        for a, c in ai_aliases(make_client(), counts).items():
+            if a not in aliases and frozenset((a, c)) not in apart:
+                aliases[a] = c
+        for a in list(aliases):                       # chains again, now that two sources are combined
+            while aliases[a] in aliases and aliases[aliases[a]] != aliases[a] and aliases[a] != a:
+                aliases[a] = aliases[aliases[a]]
     out = {"keep_separate": table.get("keep_separate", []), "force": table.get("force", {}),
            "aliases": dict(sorted(aliases.items()))}
     PATH.parent.mkdir(parents=True, exist_ok=True)

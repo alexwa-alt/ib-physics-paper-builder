@@ -22,3 +22,23 @@ def test_keep_separate_and_force_win():
 
 def test_apply_aliases_keeps_order_and_drops_repeats():
     assert c.apply_aliases(["a_b", "x_y", "a_b_law"], {"a_b_law": "a_b"}) == ["a_b", "x_y"]
+
+
+def test_ai_proposals_are_checked(monkeypatch):
+    from types import SimpleNamespace as NS
+    import json
+
+    class Fake:
+        messages = None
+        def __init__(self):
+            self.messages = self
+        def create(self, **kw):
+            body = {"groups": [{"canonical": "mass_defect", "aliases": ["nuclear_mass_defect", "made_up_name"]},
+                               {"canonical": "not_a_name", "aliases": ["wave_speed"]},
+                               {"canonical": "a_b", "aliases": ["a_b_c"]}, {"canonical": "a_b_c", "aliases": ["a_b_d"]}]}
+            return NS(content=[NS(type="text", text=json.dumps(body))])
+
+    counts = {"mass_defect": 3, "nuclear_mass_defect": 1, "wave_speed": 2, "a_b": 1, "a_b_c": 1, "a_b_d": 1}
+    got = c.ai_aliases(Fake(), counts)
+    assert got["nuclear_mass_defect"] == "mass_defect" and "made_up_name" not in got and "wave_speed" not in got
+    assert got["a_b_d"] == "a_b" and got["a_b_c"] == "a_b"                      # chains are resolved
