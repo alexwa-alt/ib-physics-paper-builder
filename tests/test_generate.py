@@ -1,11 +1,15 @@
 import json
 import random
 
+import pytest
+
 import generate
 import store
 from claude import Fixed
 from common import load_config
 from conftest import FakeEngine, mcq
+
+pytestmark = pytest.mark.usefixtures("ib_site")
 
 Q1 = mcq(stem="Which instrument is most suitable for measuring the diameter of a thin wire?",
          options=["metre rule", "micrometer screw gauge", "measuring tape", "measuring cylinder"], answer="B",
@@ -32,11 +36,11 @@ def test_batch_repairs_and_reviews():
                       {"n": 3, "ok": True}]},
         {"verdicts": [{"n": 1, "ok": True}]},
     ])
-    request = {"bank": "physics-p2", "count": 3, "section": "1.1", "level": ""}
+    request = {"bank": "physics-p1a", "count": 3, "section": "1.1", "level": ""}
     drafts, stats = generate.generate(cfg, request, writer, reviewer, store.empty(), random.Random(1))
     assert len(drafts) == 3
     assert stats == [{"written": 3, "failed_checks": 1, "failed_review": 1, "kept": 3}]
-    assert {d["section"] for d in drafts} == {"1.1"} and all(d["bank"] == "physics-p2" for d in drafts)
+    assert {d["section"] for d in drafts} == {"1.1"} and all(d["bank"] == "physics-p1a" for d in drafts)
     # the fixed rules come first in every writer call (so they can be cached) and repairs are "light"
     assert all(isinstance(c["contents"][0], Fixed) for c in writer.sent)
     assert [c["light"] for c in writer.sent] == [False, True, True]
@@ -49,7 +53,7 @@ def test_question_dropped_after_failed_repair():
     cfg = load_config()
     writer = FakeEngine([{"questions": [Q1, Q2_BAD]}, {"questions": [Q2_BAD]}])
     reviewer = FakeEngine([{"verdicts": [{"n": 1, "ok": True}]}])
-    request = {"bank": "physics-p2", "count": 2, "section": "1.1"}
+    request = {"bank": "physics-p1a", "count": 2, "section": "1.1"}
     drafts, _ = generate.generate(cfg, request, writer, reviewer, store.empty(), random.Random(1))
     assert [d["stem"] for d in drafts] == [Q1["stem"]]
 
@@ -61,7 +65,7 @@ def test_batches_and_caching_flag():
     reviewer = FakeEngine([{"verdicts": [{"n": 1, "ok": True}]}, {"verdicts": [{"n": 1, "ok": True}]}])
     writer.cache_fixed = reviewer.cache_fixed = False
     cfg["generator"]["batch_size"] = 1
-    request = {"bank": "physics-p2", "count": 2, "section": "1.1"}
+    request = {"bank": "physics-p1a", "count": 2, "section": "1.1"}
     drafts, stats = generate.generate(cfg, request, writer, reviewer, store.empty(), random.Random(1))
     assert len(stats) == 2 and writer.cache_fixed and reviewer.cache_fixed
 
@@ -70,7 +74,7 @@ def test_dry_run_writes_json_and_images(tmp_path, monkeypatch):
     writer = FakeEngine([{"questions": [Q1, Q3]}])
     reviewer = FakeEngine([{"verdicts": [{"n": 1, "ok": True}, {"n": 2, "ok": True}]}])
     monkeypatch.setattr(generate, "make_engines", lambda g, e: (writer, reviewer, [{"input": 0, "output": 0}]))
-    rc = generate.main(["--bank", "physics-p2", "--count", "2", "--section", "1.1", "--dry-run", "--out",
+    rc = generate.main(["--bank", "physics-p1a", "--count", "2", "--section", "1.1", "--dry-run", "--out",
                         str(tmp_path)])
     assert rc == 0
     out = json.loads((tmp_path / "drafts.json").read_text())
@@ -88,13 +92,13 @@ def test_writes_to_encrypted_store(tmp_path, monkeypatch):
     reviewer = FakeEngine([{"verdicts": [{"n": 1, "ok": True}, {"n": 2, "ok": True}]}])
     monkeypatch.setattr(generate, "make_engines", lambda g, e: (writer, reviewer, [{"input": 0, "output": 0}]))
     key = vault.key_from_lock(lock)
-    req = vault.seal_request(key, {"kind": "generate", "bank": "physics-p2", "count": 2, "section": "1.1",
+    req = vault.seal_request(key, {"kind": "generate", "bank": "physics-p1a", "count": 2, "section": "1.1",
                                    "sent": __import__("time").time() * 1000})
     assert generate.main(["--request", req]) == 0
     raw = b"".join(f.read_bytes() for f in tmp_path.glob("**/*.enc"))
     assert raw and b"micrometer" not in raw              # unreadable without the password
     data = store.load(key)
-    drafts = data["banks"]["physics-p2"]["drafts"]
+    drafts = data["banks"]["physics-p1a"]["drafts"]
     assert [d["id"] for d in drafts] == ["gen-0001", "gen-0002"]
     assert data["runs"][-1]["drafted"] == 2
 
@@ -117,7 +121,7 @@ def test_reserved_questions_are_checked_but_never_sent_to_the_ai():
                                 "A metre rule\nB micrometer screw gauge\nC measuring tape\nD measuring cylinder"}}
     writer = FakeEngine([{"questions": [Q1, Q3]}, {"questions": [Q3]}])
     reviewer = FakeEngine([{"verdicts": [{"n": 1, "ok": True}]}, {"verdicts": [{"n": 1, "ok": True}]}])
-    request = {"bank": "physics-p2", "count": 2, "section": "1.1"}
+    request = {"bank": "physics-p1a", "count": 2, "section": "1.1"}
     drafts, _ = generate.generate(cfg, request, writer, reviewer, store.empty(), random.Random(1), private=[reserved])
     assert Q1["stem"] not in [d["stem"] for d in drafts]          # a near-copy of the reserved question is refused
     sent = json.dumps([str(c["contents"]) for c in writer.sent + reviewer.sent])

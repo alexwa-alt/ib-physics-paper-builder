@@ -14,6 +14,8 @@ import pytest
 
 
 @pytest.mark.skipif(not shutil.which("node"), reason="Node.js is not installed")
+@pytest.mark.skipif(not list((Path(__file__).parent.parent / "site" / "data").glob("*/questions.json")),
+                    reason="no IB question banks have been built into site/data yet")
 def test_unit_tests_are_balanced():
     script = Path(__file__).with_name("unit_test_check.mjs")
     out = subprocess.run(["node", str(script)], capture_output=True, text=True, timeout=600)

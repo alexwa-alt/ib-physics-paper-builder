@@ -28,15 +28,15 @@ def engines():
     return make
 
 
-def test_writes_for_the_neediest_bank_and_stops_at_the_daily_limit(tmp_path, monkeypatch, chemistry_p2_empty):
+def test_writes_for_the_neediest_bank_and_stops_at_the_daily_limit(tmp_path, monkeypatch, p1a_empty):
     cfg, key = setup(tmp_path, monkeypatch)
-    # every bank but chemistry-p2 already holds plenty of AI questions
-    monkeypatch.setattr(fill, "have", lambda c, d, b, p=(): 0 if b == "chemistry-p2" else 50)
+    # every bank but physics-p1a already holds plenty of AI questions
+    monkeypatch.setattr(fill, "have", lambda c, d, b, p=(): 0 if b == "physics-p1a" else 50)
     make = engines()
     assert auto.run(cfg, key=key, make_engines=make) >= 1
     data = store.load(key)
-    assert data["banks"]["chemistry-p2"]["drafts"]
-    assert all(b == "chemistry-p2" or not s["drafts"] for b, s in data["banks"].items())
+    assert data["banks"]["physics-p1a"]["drafts"]
+    assert all(b == "physics-p1a" or not s["drafts"] for b, s in data["banks"].items())
     assert data["runs"][-1]["fill"] == "auto" and store.runs_today(data) == []   # not in the website's limit
     assert auto.run(cfg, key=key, make_engines=make) >= 1
     assert auto.run(cfg, key=key, make_engines=make) == 0                        # 2 runs a day

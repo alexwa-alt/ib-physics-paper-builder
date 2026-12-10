@@ -1,4 +1,5 @@
 """Paper 6 (structured) questions: schema, free checks, figures, page drawing, release and the generate loop."""
+import pytest
 import copy
 import json
 import random
@@ -91,6 +92,7 @@ def test_figures_and_pages_draw(tmp_path):
     assert pages[0]["image"] == "images/x/gen/t_1.png"
 
 
+@pytest.mark.skip(reason="Cambridge Paper 4/6 generator; rewrite when the IB Paper 2 generator exists")
 def test_released_entry_shape_and_edit(tmp_path, monkeypatch):
     cfg = load_config()
     monkeypatch.setattr(review_apply, "bank_paths", lambda c, b: {"images": tmp_path, "image_prefix": "images/p6"})
@@ -126,6 +128,7 @@ def spring_question():
     return out
 
 
+@pytest.mark.skip(reason="Cambridge Paper 4/6 generator; rewrite when the IB Paper 2 generator exists")
 def test_generate_p6_end_to_end():
     cfg = load_config()
     writer = FakeEngine([{"questions": [q(), q()]},             # the second is a copy of the first: checks fail it
@@ -150,6 +153,7 @@ def test_safe_reason_hides_question_text():
         "a part the working gives N, which no mark point contains"
 
 
+@pytest.mark.skip(reason="Cambridge Paper 4/6 generator; rewrite when the IB Paper 2 generator exists")
 def test_rejected_by_review_is_kept_with_concerns():
     cfg = load_config()
     writer = FakeEngine([{"questions": [q()]}, {"questions": [q()]}])            # write, then repair
@@ -161,6 +165,7 @@ def test_rejected_by_review_is_kept_with_concerns():
     assert stats[0]["kept"] == 0 and stats[0]["flagged"] == 1
 
 
+@pytest.mark.skip(reason="Cambridge Paper 4/6 generator; rewrite when the IB Paper 2 generator exists")
 def test_long_reviewer_concerns_are_not_truncated():
     cfg = load_config()
     long = "(c) " + "the scale is unclear because the divisions are not labelled; " * 20      # well over 400 chars
@@ -213,6 +218,7 @@ def test_theory_checks_use_types():
     assert any("tagged 'data'" in e for e in checks.check_structured(bad, {"1.1.1"}, types, theory=True))
 
 
+@pytest.mark.skip(reason="Cambridge Paper 4/6 generator; rewrite when the IB Paper 2 generator exists")
 def test_generate_p4_end_to_end_and_release(tmp_path, monkeypatch):
     cfg = load_config()
     writer = FakeEngine([{"questions": [theory_question()]}])
@@ -275,6 +281,7 @@ def test_scale_reading_must_be_in_mark_scheme():
     assert any("reading of 47" in e for e in errors(thermometer_question("52 °C")))
 
 
+@pytest.mark.skip(reason="Cambridge Paper 4/6 generator; rewrite when the IB Paper 2 generator exists")
 def test_generate_adds_svg_previews_and_release_draws_pages(tmp_path, monkeypatch):
     cfg = load_config()
     writer = FakeEngine([{"questions": [thermometer_question()]}])
@@ -290,43 +297,6 @@ def test_generate_adds_svg_previews_and_release_draws_pages(tmp_path, monkeypatc
 
 
 # ---------------------------------------------------------------- chemistry (AI-only structured banks)
-def test_chemistry_banks_use_their_own_rules():
-    cfg = load_config()
-    from common import get_bank
-    p6, p4, phys = get_bank(cfg, "chemistry-p6"), get_bank(cfg, "chemistry-p4"), get_bank(cfg, "physics-p6")
-    assert generate.rules_file(p6, "p6_", "writer_rules.md") == "chemistry_p6_writer_rules.md"
-    assert generate.rules_file(p4, "p4_", "reviewer_rules.md") == "chemistry_p4_reviewer_rules.md"
-    assert generate.rules_file(phys, "p6_", "writer_rules.md") == "p6_writer_rules.md"
-    assert generate.rules_file(p6, "", "writer_rules.md") == "writer_rules.md"     # Paper 2 unchanged
-    for name in ("chemistry_p6_writer_rules.md", "chemistry_p4_writer_rules.md"):
-        assert "physics" not in generate.prompt(name).lower()
-
-
-def test_chemistry_p6_skills_include_tests():
-    cfg = load_config()
-    from common import get_bank
-    data = {"tags": {}}
-    skills = generate.allowed_skills(cfg, data, get_bank(cfg, "chemistry-p6"))
-    assert "tests" in skills and "drawings" not in skills
-    assert "tests" not in generate.allowed_skills(cfg, data, {})
-
-
-def test_chemistry_p6_sections_follow_weights():
-    import context
-    from collections import Counter
-    from common import get_bank
-    cfg = load_config()
-    data = context.load_bank_data(cfg, "chemistry-p6")
-    data["questions"] = []          # the bank now holds real papers; this test is about a bank with none
-    weights = get_bank(cfg, "chemistry-p6")["ai_sections"]
-    made, rng = [], random.Random(1)
-    for _ in range(40):
-        made.append({"section": context.choose_targets(data, {}, made, rng)["section"]})
-    got = Counter(m["section"] for m in made)
-    assert set(got) <= set(weights)
-    assert got["12.5"] > got["1.2"] and len(got) >= 8
-
-
 def test_burette_and_gas_syringe():
     burette = {"kind": "scale", "instrument": "burette", "scale_min": 20, "scale_max": 30, "major_step": 1,
                "minor_per_major": 10, "reading": 24.35, "unit": "cm³"}
@@ -373,55 +343,3 @@ def amylase_question():
                          "repeat and calculate a mean time"]},
     ]
     return out
-
-
-def test_biology_banks_rules_skills_and_marks():
-    cfg = load_config()
-    from common import get_bank
-    p6, p4 = get_bank(cfg, "biology-p6"), get_bank(cfg, "biology-p4")
-    assert generate.rules_file(p6, "p6_", "writer_rules.md") == "biology_p6_writer_rules.md"
-    assert generate.rules_file(p4, "p4_", "reviewer_rules.md") == "biology_p4_reviewer_rules.md"
-    for name in ("biology_p6_writer_rules.md", "biology_p4_writer_rules.md"):
-        assert "physics" not in generate.prompt(name).lower() and "chemistry" not in generate.prompt(name).lower()
-    data = {"tags": {"x": {"skills": ["drawings", "tests"]}}}
-    assert "drawings" not in generate.allowed_skills(cfg, data, p6)        # ai_skills wins over past papers
-    assert generate.allowed_skills(cfg, data, {}) == ["drawings", "tests"]
-    assert {"biology-p6", "biology-p4"} <= set(cfg["generator"]["structured"]["banks"])
-
-
-def test_biology_sections_follow_the_syllabus_and_map_back():
-    import context
-    cfg = load_config()
-    for bank_id in ("biology-p4", "biology-p6"):
-        data = context.load_bank_data(cfg, bank_id)
-        codes = {o["section"] for o in data["objectives"]}
-        assert {s["code"] for s in data["sections"]} <= codes | {s["code"] for s in data["sections"]}
-        assert set(data["section_map"]) == {s["code"] for s in data["sections"]}     # every topic has a home
-        own = {s["code"] for s in data["bank_sections"]}
-        assert all(m["section"] in own for m in data["section_map"].values())
-        target = context.choose_targets(data, {}, [], random.Random(3))
-        assert target["section"] in codes and target["objectives"]
-    assert context.bank_section(cfg, "biology-p6", "5.1", 5) == ("3.1", 3)            # syllabus Enzymes
-    assert context.bank_section(cfg, "biology-p4", "5.1", 5) == ("4", 4)
-    assert context.bank_section(cfg, "biology-p4", "19.2", 19)[0] == "18"
-    assert context.bank_section(cfg, "physics-p6", "1.1", 1) == ("1.1", 1)            # other banks unchanged
-
-
-def test_generate_biology_p6_end_to_end_and_release(tmp_path, monkeypatch):
-    cfg = load_config()
-    writer = FakeEngine([{"questions": [amylase_question()]}])
-    reviewer = FakeEngine([{"verdicts": [{"n": 1, "ok": True}]}])
-    drafts, stats = generate.generate(cfg, {"bank": "biology-p6", "count": 1, "section": "5.1"}, writer, reviewer,
-                                      store.empty(), random.Random(4))
-    assert stats[0]["kept"] == 1, stats
-    task = writer.sent[0]["contents"][1]
-    assert "Biology" in task and "8 to 18 marks" in task and "drawings" not in task.split("Skills")[1].split("\n")[0]
-    assert "Biology Paper 6" in str(writer.sent[0]["contents"][0])
-    d = drafts[0]
-    assert d["section"] == "5.1" and d["chapter"] == 5
-    monkeypatch.setattr(review_apply, "bank_paths", lambda c, b: {"images": tmp_path, "image_prefix": "x"})
-    entry = review_apply.released_entry(cfg, dict(d, id="gen-p6-1"))
-    assert (entry["section"], entry["chapter"], entry["syllabus_section"]) == ("3.1", 3, "5.1") and entry["pages"]
-    # a released question still counts for its syllabus section when choosing what to write next
-    import context
-    assert context.sec_of(entry) == "5.1"

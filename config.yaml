@@ -176,6 +176,15 @@ subjects:
         - {code: "5.4", title: "E.4 Fission"}
         - {code: "5.5", title: "E.5 Fusion and stars"}
     banks:
+      p1a:
+        label: "Paper 1A"
+        long: "Multiple choice"
+        kind: mcq
+        paper: "1A"            # which paper number the ingest script reads for this bank (ingest for it is not written yet)
+        release_asset: "ib_physics_compiled_part*.pdf"
+        data_dir: data/p1a
+        image_dir: images/p1a
+        questions_per_request: 8
       p2:
         label: "Paper 2"
         long: "Structured questions"

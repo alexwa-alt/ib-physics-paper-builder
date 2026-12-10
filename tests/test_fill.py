@@ -44,13 +44,16 @@ def test_publish_retries_on_top_of_someone_elses_push(tmp_path, monkeypatch):
     assert len(calls) == 2 and real_fetch_reset is sync.git
 
 
-def chem(i):
-    return mcq(stem=f"Which statement about substance number {i} is correct?",
-               options=[f"it melts at {i}0 °C", f"it boils at {i}5 °C", f"it is element {i}", f"it is a mixture {i}"],
-               answer="A", subpoints=["1.1.1"], explanation="Only the first statement matches the data given.")
+def chem(i):   # (kept under this name: test_auto imports it) a made-up multiple choice question. Each one is built
+    # from its own words, so the generator's "too close to another question" check passes.
+    t = [f"{k}{i}" for k in ("alpha", "bravo", "cobalt", "delta", "echo", "foxtrot", "golf", "hotel")]
+    return mcq(stem=f"Trolley {t[0]} pushes cart {t[1]} along track {t[2]} under force {t[3]}. "
+                    f"Which statement about gadget {t[4]} is correct?",
+               options=[f"{t[5]} rises", f"{t[6]} falls", f"{t[7]} stays zero", f"{t[0]} doubles"],
+               answer="A", subpoints=["1.1.1"], explanation=f"Only {t[5]} matches the data.")
 
 
-def test_fill_stops_at_target_and_budget(tmp_path, monkeypatch, chemistry_p2_empty):
+def test_fill_stops_at_target_and_budget(tmp_path, monkeypatch, p1a_empty):
     cfg = load_config()
     monkeypatch.setattr(store, "STAFF", tmp_path)
     monkeypatch.setattr(store, "load_generated", lambda c, b: {"questions": []})   # ignore the real released questions
@@ -66,21 +69,22 @@ def test_fill_stops_at_target_and_budget(tmp_path, monkeypatch, chemistry_p2_emp
         w.cost = r.cost = lambda prices: 0.5
         return w, r, [{"input": 0, "output": 0}]
 
-    assert fill.fill(cfg, key, "chemistry-p2", 5, 100, "claude", "f1", 5, make_engines=engines) == "done"
+    assert fill.fill(cfg, key, "physics-p1a", 5, 100, "claude", "f1", 5, make_engines=engines) == "done"
     data = store.load(key)
-    assert len(data["banks"]["chemistry-p2"]["drafts"]) >= 5
+    assert len(data["banks"]["physics-p1a"]["drafts"]) >= 5
     assert all(r["fill"] == "f1" for r in data["runs"]) and store.runs_today(data) == []   # not in the daily limit
     # a cap of $2.50 stops a new fill after three rounds of $1
-    assert fill.fill(cfg, key, "chemistry-p2", 500, 2.5, "claude", "f2", 5, make_engines=engines) == "budget"
+    assert fill.fill(cfg, key, "physics-p1a", 500, 2.5, "claude", "f2", 5, make_engines=engines) == "budget"
     assert fill.spent(store.load(key), "f2") == 3.0
 
 
 def test_all_banks_lists_every_bank_ai_can_write_for():
     cfg = load_config()
-    banks = fill.ai_banks(cfg)
-    assert {"physics-p2", "biology-p2", "chemistry-p2", "physics-p6", "chemistry-p4", "biology-p6"} <= set(banks)
-    cfg["generator"]["structured"]["banks"].remove("biology-p6")
-    assert "biology-p6" not in fill.ai_banks(cfg)   # structured, but not in generator: structured: banks
+    assert set(fill.ai_banks(cfg)) == {"physics-p1a"}       # multiple choice only, until IB structured writing exists
+    cfg["generator"]["structured"]["banks"].append("physics-p2")
+    assert "physics-p2" in fill.ai_banks(cfg)
+    cfg["generator"]["structured"]["banks"].remove("physics-p2")
+    assert "physics-p2" not in fill.ai_banks(cfg)   # structured, but not in generator: structured: banks
 
 
 def test_fill_many_goes_bank_by_bank_and_stops_on_budget_or_time(monkeypatch):
