@@ -1,0 +1,1089 @@
+{
+ "p1b-8": {
+  "status": "done",
+  "subpoints": [
+   "2.1.2"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "A student measures the volume and mass of a water sample. The question asks how to read the volume accurately, to calculate the density with its uncertainty, and to judge from a density-temperature graph whether the water is pure.",
+  "skills": [
+   "precautions",
+   "calculations",
+   "uncertainties",
+   "graphs",
+   "conclusions"
+  ],
+  "marks": 6,
+  "era": "guide2025",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "parts (b)(ii), (c) are not in the current guide",
+  "level_now": null,
+  "concepts": [
+   "density_measurement",
+   "uncertainty_propagation",
+   "significant_figures",
+   "meniscus_reading",
+   "density_temperature_graph"
+  ],
+  "keywords": [
+   "density",
+   "uncertainty",
+   "measuring cylinder",
+   "meniscus",
+   "parallax",
+   "pure water"
+  ],
+  "old_topics": [
+   "1.2"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p1b-9": {
+  "status": "done",
+  "subpoints": [
+   "3.3.6",
+   "3.3.2"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Students investigate refraction in a semicircular glass block. They read angles from a protractor, complete a table, find the gradient and maximum gradient of a sin-sin graph, and determine the refractive index with its uncertainty.",
+  "skills": [
+   "precautions",
+   "readings",
+   "tables",
+   "calculations",
+   "graphs",
+   "uncertainties"
+  ],
+  "marks": 8,
+  "era": "guide2025",
+  "currency": "partly",
+  "currency_share": 0.88,
+  "currency_why": "only partly covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "snells_law",
+   "refractive_index_determination",
+   "graph_gradient_uncertainty",
+   "protractor_reading",
+   "ray_along_radius"
+  ],
+  "keywords": [
+   "refraction",
+   "semicircular block",
+   "Snell's law",
+   "gradient",
+   "uncertainty bars",
+   "protractor"
+  ],
+  "old_topics": [
+   "1.2",
+   "1.3",
+   "4.4"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p1b-10": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 3,
+  "text": "Students use two coils and a magnetic needle to find the horizontal component of the Earth's field. They choose the coil separation from field graphs, explain the east-west axis, and find B_H from a 24° deflection.",
+  "skills": [
+   "graphs",
+   "conclusions",
+   "calculations"
+  ],
+  "marks": 6,
+  "era": "guide2025",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "helmholtz_coils",
+   "uniform_magnetic_field",
+   "earth_magnetic_field",
+   "vector_addition_of_fields",
+   "magnetic_field_of_coil"
+  ],
+  "keywords": [
+   "Helmholtz coils",
+   "Earth's magnetic field",
+   "uniform field",
+   "deflection angle",
+   "tangent",
+   "superposition"
+  ],
+  "old_topics": [
+   "5.4"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p1b-11": {
+  "status": "done",
+  "subpoints": [
+   "2.5.9"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "A student measures a wire's length, diameter (six readings) and resistance, then finds the resistivity with uncertainties. Parts cover choosing instruments, mean and fractional uncertainties, and the final value to suitable significant figures.",
+  "skills": [
+   "precautions",
+   "planning",
+   "calculations",
+   "uncertainties"
+  ],
+  "marks": 11,
+  "era": "guide2025",
+  "currency": "partly",
+  "currency_share": 0.82,
+  "currency_why": "parts (c)(i) are not in the current guide",
+  "level_now": null,
+  "concepts": [
+   "resistivity",
+   "fractional_uncertainty",
+   "uncertainty_propagation",
+   "micrometer_use",
+   "mean_of_readings",
+   "significant_figures"
+  ],
+  "keywords": [
+   "resistivity",
+   "uncertainty",
+   "micrometer",
+   "wire diameter",
+   "significant figures",
+   "percentage uncertainty"
+  ],
+  "old_topics": [
+   "1.2",
+   "5.3"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p1b-12": {
+  "status": "done",
+  "subpoints": [
+   "2.3.5",
+   "2.3.4"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "A student tests Boyle's law PV=K using P and V data, plotting P against 1/V. Parts cover plotting a point, best-fit line, judging the relationship, finding K and its unit, and the number of molecules.",
+  "skills": [
+   "graphs",
+   "conclusions",
+   "calculations"
+  ],
+  "marks": 9,
+  "era": "guide2025",
+  "currency": "partly",
+  "currency_share": 0.56,
+  "currency_why": "parts (a)(i), (a)(ii), (b)(ii) are not in the current guide",
+  "level_now": null,
+  "concepts": [
+   "boyle_law",
+   "ideal_gas_law",
+   "graph_plotting",
+   "line_of_best_fit",
+   "graph_gradient",
+   "number_of_molecules"
+  ],
+  "keywords": [
+   "Boyle's law",
+   "P vs 1/V",
+   "best-fit line",
+   "gradient",
+   "ideal gas",
+   "number of molecules"
+  ],
+  "old_topics": [
+   "1.1",
+   "3.2"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p1b-13": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Students use pressurized air to drive a nail into wood and measure the depth d against pressure P. Parts cover measurement technique, control variables, uncertainty, linearising d = k√P, plotting with error bars, units of k and method evaluation.",
+  "skills": [
+   "precautions",
+   "planning",
+   "calculations",
+   "uncertainties",
+   "conclusions",
+   "graphs"
+  ],
+  "marks": 13,
+  "era": "guide2025",
+  "currency": "partly",
+  "currency_share": 0.46,
+  "currency_why": "parts (b)(ii), (b)(iv), (c)(i), (c)(iii), (d) are not in the current guide",
+  "level_now": null,
+  "concepts": [
+   "linearisation",
+   "uncertainty_bars",
+   "percentage_uncertainty",
+   "unit_analysis",
+   "control_variables",
+   "proportionality_test"
+  ],
+  "keywords": [
+   "nail",
+   "pressure",
+   "error bar",
+   "square root",
+   "proportional",
+   "control variable",
+   "units"
+  ],
+  "old_topics": [
+   "1.1",
+   "1.2"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p1b-14": {
+  "status": "done",
+  "subpoints": [
+   "3.3.11"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "In a double-slit experiment with variable slit separation d, the question asks how to reduce the absolute uncertainty in the fringe separation s (measure across many fringes and divide), how the fractional uncertainty in s changes with smaller d, which variable to plot against s for a straight line (1/d), and how to quote λ = 611.089 nm with ±5% uncertainty to appropriate significant figures.",
+  "skills": [
+   "uncertainties",
+   "planning",
+   "conclusions",
+   "graphs",
+   "calculations"
+  ],
+  "marks": 7,
+  "era": "guide2025",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "double_slit_interference",
+   "fringe_separation",
+   "absolute_uncertainty",
+   "fractional_uncertainty",
+   "linearising_graph",
+   "significant_figures",
+   "measurement_technique"
+  ],
+  "keywords": [
+   "double slit",
+   "fringe separation",
+   "uncertainty",
+   "significant figures",
+   "linearize graph",
+   "1/d",
+   "percentage uncertainty",
+   "ruler",
+   "wavelength determination"
+  ],
+  "old_topics": [],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p1b-15": {
+  "status": "done",
+  "subpoints": [
+   "2.1.2"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Students measure the density of a water sample from its volume and mass, with uncertainties. The question asks for a way to read the volume accurately, the density with its absolute uncertainty in kg m^-3, and whether the sample is pure at 35 °C using a density-temperature graph.",
+  "skills": [
+   "precautions",
+   "calculations",
+   "uncertainties",
+   "graphs",
+   "conclusions"
+  ],
+  "marks": 6,
+  "era": "guide2025",
+  "currency": "partly",
+  "currency_share": 0.67,
+  "currency_why": "parts (c) are not in the current guide",
+  "level_now": null,
+  "concepts": [
+   "density_measurement",
+   "percentage_uncertainty",
+   "significant_figures",
+   "meniscus_reading",
+   "water_density_temperature"
+  ],
+  "keywords": [
+   "density",
+   "uncertainty",
+   "measuring cylinder",
+   "meniscus",
+   "parallax",
+   "pure water"
+  ],
+  "old_topics": [
+   "1.2"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p1b-16": {
+  "status": "done",
+  "subpoints": [
+   "3.3.6"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Students investigate refraction in a semicircular glass block, reading angles from a protractor and completing a table. They then use a sin θr against sin θi graph to find the gradient, the maximum gradient line, and the refractive index with its uncertainty.",
+  "skills": [
+   "planning",
+   "precautions",
+   "readings",
+   "tables",
+   "calculations",
+   "graphs",
+   "uncertainties"
+  ],
+  "marks": 8,
+  "era": "guide2025",
+  "currency": "partly",
+  "currency_share": 0.88,
+  "currency_why": "only partly covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "snells_law",
+   "refractive_index_graphical",
+   "uncertainty_bars",
+   "max_min_gradient",
+   "protractor_reading"
+  ],
+  "keywords": [
+   "refraction",
+   "semicircular block",
+   "refractive index",
+   "protractor",
+   "best-fit line",
+   "uncertainty"
+  ],
+  "old_topics": [
+   "1.2",
+   "4.4"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p1b-17": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Students use a pair of coils and a magnetic needle to find the Earth's horizontal magnetic field. They choose the coil separation from field graphs, explain the axis orientation, and find BH from a 24° deflection.",
+  "skills": [
+   "graphs",
+   "conclusions",
+   "calculations"
+  ],
+  "marks": 6,
+  "era": "guide2025",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "helmholtz_coils",
+   "uniform_magnetic_field",
+   "earth_magnetic_field",
+   "vector_addition_of_fields",
+   "superposition_of_magnetic_fields"
+  ],
+  "keywords": [
+   "Helmholtz coils",
+   "Earth's magnetic field",
+   "magnetic needle",
+   "deflection",
+   "uniform field",
+   "superposition"
+  ],
+  "old_topics": [
+   "5.4"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p1b-18": {
+  "status": "done",
+  "subpoints": [
+   "2.5.9"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Resistivity of a wire is found from measured length, several diameter readings and resistance. Students outline the measurement method, choose instruments, find the mean diameter and the uncertainties, then calculate ρ with its uncertainty.",
+  "skills": [
+   "precautions",
+   "readings",
+   "calculations",
+   "uncertainties"
+  ],
+  "marks": 11,
+  "era": "guide2025",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "resistivity",
+   "fractional_uncertainty",
+   "mean_of_readings",
+   "uncertainty_propagation",
+   "measuring_instruments",
+   "significant_figures"
+  ],
+  "keywords": [
+   "resistivity",
+   "micrometer",
+   "uncertainty",
+   "significant figures",
+   "wire diameter",
+   "vernier"
+  ],
+  "old_topics": [
+   "1.2",
+   "5.1"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p1b-19": {
+  "status": "done",
+  "subpoints": [
+   "2.3.5",
+   "2.3.4"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Students test Boyle's law (PV = K) using pressure and volume data. They plot a missing P against 1/V point, draw a best-fit line, explain how the graph supports PV = K, determine K and its unit, and find the number of molecules at 291 K.",
+  "skills": [
+   "graphs",
+   "conclusions",
+   "calculations"
+  ],
+  "marks": 9,
+  "era": "guide2025",
+  "currency": "partly",
+  "currency_share": 0.89,
+  "currency_why": "only partly covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "boyle_law",
+   "ideal_gas_law",
+   "graph_plotting",
+   "line_of_best_fit",
+   "graph_gradient",
+   "number_of_molecules"
+  ],
+  "keywords": [
+   "ideal gas",
+   "P against 1/V",
+   "best-fit line",
+   "gradient",
+   "Boltzmann constant",
+   "Boyle's law"
+  ],
+  "old_topics": [
+   "1.2",
+   "3.2"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p1b-20": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Students use pressurized air to drive a nail into wood and record depth d against gauge pressure P. They discuss measurement and control variables, show non-proportionality, plot d against √P with an uncertainty bar, find the units of k and critique the method.",
+  "skills": [
+   "precautions",
+   "planning",
+   "readings",
+   "uncertainties",
+   "calculations",
+   "conclusions",
+   "graphs"
+  ],
+  "marks": 13,
+  "era": "guide2025",
+  "currency": "partly",
+  "currency_share": 0.62,
+  "currency_why": "parts (b)(iv), (c)(i), (c)(iii) are not in the current guide",
+  "level_now": null,
+  "concepts": [
+   "pressure",
+   "uncertainty_bars",
+   "linearising_data",
+   "dimensional_analysis",
+   "control_variables",
+   "proportionality_test"
+  ],
+  "keywords": [
+   "nail depth",
+   "pressure",
+   "uncertainty bar",
+   "linearization",
+   "SI units",
+   "control variable"
+  ],
+  "old_topics": [
+   "1.1",
+   "1.2"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p1b-21": {
+  "status": "done",
+  "subpoints": [
+   "3.3.11"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Students use a double-slit experiment with variable slit separation d to find wavelength. Questions cover reducing absolute uncertainty in fringe separation s, the effect of smaller d on fractional uncertainty, the graph variable to plot, and a result with an uncertainty given to appropriate significant figures.",
+  "skills": [
+   "uncertainties",
+   "planning",
+   "conclusions",
+   "graphs"
+  ],
+  "marks": 7,
+  "era": "guide2025",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "double_slit_interference",
+   "fringe_separation",
+   "absolute_uncertainty",
+   "fractional_uncertainty",
+   "linearising_graph",
+   "significant_figures"
+  ],
+  "keywords": [
+   "double slit",
+   "fringe separation",
+   "uncertainty",
+   "significant figures",
+   "linear graph",
+   "wavelength"
+  ],
+  "old_topics": [
+   "1.2",
+   "1.3",
+   "4.4"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p1b-22": {
+  "status": "done",
+  "subpoints": [
+   "2.1.2"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "A sphere's diameter is measured with a digital caliper that has a zero error of -0.3 mm and a reading of 20.6 mm. The question asks for the corrected diameter, its percentage uncertainty, a way to improve the procedure, and the percentage and absolute uncertainty in density ρ = 6M/(πD³) given M = 54.0 ± 0.2 g.",
+  "skills": [
+   "readings",
+   "calculations",
+   "uncertainties",
+   "planning",
+   "precautions"
+  ],
+  "marks": 6,
+  "era": "guide2025",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "zero_error",
+   "percentage_uncertainty",
+   "uncertainty_propagation_powers",
+   "density_measurement",
+   "digital_caliper",
+   "absolute_uncertainty",
+   "measurement_technique"
+  ],
+  "keywords": [
+   "digital caliper",
+   "zero error",
+   "percentage uncertainty",
+   "density of sphere",
+   "propagation of uncertainty",
+   "repeat measurements",
+   "significant figures"
+  ],
+  "old_topics": [],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p1b-23": {
+  "status": "done",
+  "subpoints": [
+   "1.1.6",
+   "3.1.4",
+   "1.2.4"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "A pen oscillating at 6.3 Hz marks a trace on paper fixed to a cart accelerating from rest down an 8.0° ramp. Find the time from M to N, the cart's acceleration from the trace, and compare it with g sin8° and explain the difference.",
+  "skills": [
+   "calculations",
+   "readings",
+   "conclusions"
+  ],
+  "marks": 7,
+  "era": "guide2025",
+  "currency": "current",
+  "currency_share": 0.93,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "simple_harmonic_motion",
+   "uniformly_accelerated_motion",
+   "inclined_plane",
+   "period_frequency",
+   "friction_losses"
+  ],
+  "keywords": [
+   "dynamics cart",
+   "ramp",
+   "SHM trace",
+   "acceleration",
+   "incline"
+  ],
+  "old_topics": [
+   "2.1",
+   "2.2",
+   "4.1"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p1b-24": {
+  "status": "done",
+  "subpoints": [
+   "5.3.12"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "A student plots foam volume against time with error bars, draws a best-fit line and estimates the initial volume. They test whether the foam decay models radioactive decay (constant half-life) and predict the time when volume has fallen by 7/8.",
+  "skills": [
+   "graphs",
+   "readings",
+   "conclusions",
+   "calculations"
+  ],
+  "marks": 7,
+  "era": "guide2025",
+  "currency": "partly",
+  "currency_share": 0.86,
+  "currency_why": "parts (a)(i) are not in the current guide",
+  "level_now": null,
+  "concepts": [
+   "exponential_decay",
+   "half_life",
+   "line_of_best_fit",
+   "error_bars",
+   "radioactive_decay_model"
+  ],
+  "keywords": [
+   "foam",
+   "half-life",
+   "exponential decay",
+   "best-fit line",
+   "error bars",
+   "extrapolation"
+  ],
+  "old_topics": [
+   "1.3",
+   "7.1"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p1b-25": {
+  "status": "done",
+  "subpoints": [
+   "1.2.5",
+   "1.1.9",
+   "2.1.2"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 3,
+  "text": "Students find a liquid's density from the apparent mass loss of a sphere (buoyancy) and its viscosity from terminal velocity using a Stokes-type equation. Questions cover precision, calculation, a best-fit line on a position-time graph, uncertainty propagation and a conclusion.",
+  "skills": [
+   "readings",
+   "calculations",
+   "graphs",
+   "conclusions",
+   "uncertainties"
+  ],
+  "marks": 12,
+  "era": "guide2025",
+  "currency": "partly",
+  "currency_share": 0.71,
+  "currency_why": "parts (d), (g) are not in the current guide",
+  "level_now": null,
+  "concepts": [
+   "buoyancy_upthrust",
+   "stokes_drag_viscosity",
+   "terminal_velocity",
+   "uncertainty_propagation",
+   "line_of_best_fit",
+   "precision_of_measurement"
+  ],
+  "keywords": [
+   "viscosity",
+   "buoyancy",
+   "terminal velocity",
+   "Stokes law",
+   "uncertainty",
+   "best fit"
+  ],
+  "old_topics": [
+   "1.2",
+   "2.2"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p1b-26": {
+  "status": "done",
+  "subpoints": [
+   "2.1.14"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "A student tests the Stefan-Boltzmann law using stellar data, completing a table, using a log-log graph's gradient and intercept, then concluding and suggesting improvements.",
+  "skills": [
+   "tables",
+   "calculations",
+   "graphs",
+   "conclusions",
+   "planning"
+  ],
+  "marks": 8,
+  "era": "guide2025",
+  "currency": "current",
+  "currency_share": 0.94,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "stefan_boltzmann_law",
+   "log_log_graph_linearisation",
+   "gradient_intercept_analysis",
+   "luminosity_radius_temperature"
+  ],
+  "keywords": [
+   "Stefan-Boltzmann",
+   "log graph",
+   "luminosity",
+   "stars",
+   "gradient",
+   "intercept"
+  ],
+  "old_topics": [
+   "1.2",
+   "8.2"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p1b-27": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Density of a metal sphere is found from caliper diameter (with zero error) and mass. Asks for D, percentage uncertainties, a procedural improvement and the density with absolute uncertainty.",
+  "skills": [
+   "readings",
+   "calculations",
+   "uncertainties",
+   "precautions"
+  ],
+  "marks": 6,
+  "era": "guide2025",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "zero_error",
+   "vernier_caliper_measurement",
+   "percentage_uncertainty",
+   "uncertainty_propagation_powers",
+   "density"
+  ],
+  "keywords": [
+   "digital caliper",
+   "zero error",
+   "percentage uncertainty",
+   "density",
+   "sphere"
+  ],
+  "old_topics": [
+   "1.2"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p1b-28": {
+  "status": "done",
+  "subpoints": [
+   "1.1.6",
+   "3.1.4",
+   "1.2.4"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "A pen on an oscillating strip draws a sinusoidal trace on paper fixed to a cart accelerating from rest down an 8.0° ramp. Find the time from M to N using the 6.3 Hz frequency, then the cart's acceleration from the trace, and compare it with g sinθ.",
+  "skills": [
+   "calculations",
+   "readings",
+   "conclusions"
+  ],
+  "marks": 7,
+  "era": "guide2025",
+  "currency": "partly",
+  "currency_share": 0.86,
+  "currency_why": "only partly covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "simple_harmonic_motion",
+   "period_frequency",
+   "uniform_acceleration",
+   "s_equals_half_a_t_squared",
+   "component_of_g_on_incline",
+   "friction_losses"
+  ],
+  "keywords": [
+   "dynamics cart",
+   "incline",
+   "pen trace",
+   "oscillating strip",
+   "acceleration",
+   "friction"
+  ],
+  "old_topics": [
+   "2.1",
+   "2.2",
+   "4.1"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p1b-29": {
+  "status": "done",
+  "subpoints": [
+   "5.3.12",
+   "5.3.11"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "A foam's volume decays with time, shown on a V–t graph with error bars. Draw a best-fit line, estimate the initial volume, test whether it models radioactive decay (constant half-life), and predict the time for a 7/8 decrease.",
+  "skills": [
+   "graphs",
+   "readings",
+   "conclusions",
+   "planning",
+   "calculations"
+  ],
+  "marks": 7,
+  "era": "guide2025",
+  "currency": "partly",
+  "currency_share": 0.71,
+  "currency_why": "parts (a)(i) are not in the current guide",
+  "level_now": null,
+  "concepts": [
+   "exponential_decay",
+   "half_life",
+   "line_of_best_fit",
+   "extrapolation",
+   "analogue_model_radioactive_decay",
+   "error_bars"
+  ],
+  "keywords": [
+   "foam",
+   "half-life",
+   "decay model",
+   "best-fit",
+   "extrapolate",
+   "error bars"
+  ],
+  "old_topics": [
+   "1.2",
+   "7.1"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p1b-30": {
+  "status": "done",
+  "subpoints": [
+   "1.2.5",
+   "1.1.9"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Students find a liquid's density from the apparent mass loss of an immersed sphere (buoyancy), then find its viscosity from the terminal velocity of the sphere dropped in the liquid. The question asks about precision, buoyancy force and density, a line of best fit on a position-time graph, how to verify terminal velocity, a viscosity calculation with uncertainty in an appropriate number of significant figures and units, and a conclusion against a literature value.",
+  "skills": [
+   "readings",
+   "calculations",
+   "graphs",
+   "conclusions",
+   "uncertainties"
+  ],
+  "marks": 12,
+  "era": "guide2025",
+  "currency": "partly",
+  "currency_share": 0.83,
+  "currency_why": "parts (d) are not in the current guide",
+  "level_now": null,
+  "concepts": [
+   "buoyancy",
+   "upthrust",
+   "terminal_velocity",
+   "viscous_drag",
+   "stokes_law",
+   "precision_of_instrument",
+   "line_of_best_fit",
+   "position_time_graph",
+   "uncertainty_propagation",
+   "significant_figures"
+  ],
+  "keywords": [
+   "buoyancy",
+   "viscosity",
+   "terminal velocity",
+   "Stokes' law",
+   "best fit line",
+   "precision",
+   "uncertainty",
+   "density of liquid",
+   "sphere in liquid",
+   "literature value"
+  ],
+  "old_topics": [],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p1b-31": {
+  "status": "done",
+  "subpoints": [
+   "2.1.14"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "A student tests the Stefan–Boltzmann law using stellar data, completing a table, linking the log–log graph gradient to the law, calculating σ from the intercept, concluding, and suggesting improvements to the temperature range.",
+  "skills": [
+   "calculations",
+   "tables",
+   "graphs",
+   "conclusions",
+   "planning"
+  ],
+  "marks": 8,
+  "era": "guide2025",
+  "currency": "current",
+  "currency_share": 0.94,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "stefan_boltzmann_law",
+   "log_log_graph",
+   "gradient_as_exponent",
+   "intercept_to_constant",
+   "luminosity",
+   "data_range"
+  ],
+  "keywords": [
+   "Stefan-Boltzmann",
+   "logarithm",
+   "stars",
+   "gradient",
+   "intercept",
+   "luminosity"
+  ],
+  "old_topics": [
+   "1.1",
+   "1.2",
+   "8.2"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ }
+}

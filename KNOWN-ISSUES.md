@@ -31,3 +31,10 @@ repeats are few by pixel match (about 50 groups); merge the rest with the text-b
 
 ## Not read yet
 - Papers before 2016 use another layout (questions numbered A1, B2 per option). Workflow 1 skips them (from_year = 2016).
+
+## Raw tagging leftovers (December 2026)
+- 19 questions have no raw tags because the AI's answers failed the checks twice: 18 in Paper 3 (no parts, or an empty part
+  label; probably unusual layouts) and 1 in old Paper 1 (no question type). Their answers are kept in
+  `tagging/raw/*.rejected.jsonl`. They appear untagged on the site until fixed (rerun workflow 2e, or tag by hand).
+- The syllabus-status rating (`currency`) is derived by `scripts/derive_tags.py` but the site does not use it yet.
+- Concept names are open vocabulary (about 3,300 distinct). `scripts/concepts.py --ai` merges near-duplicates for a few cents.
