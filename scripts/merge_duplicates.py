@@ -13,7 +13,11 @@ Two questions are merged only when ALL of these agree (so nothing is merged on a
 The lowest id is kept. Its refs gain the other questions' refs (so every paper still shows), its levels become the
 union (Core + Extended) and the other questions are removed with their tags, placements and image files.
 
+Before any tagging there is no transcribed text, so add --by-image: the match then needs the same answer letter and a
+pixel-for-pixel identical picture (question number ignored). Run it again with text after tagging to catch the rest.
+
 Usage:
+  python scripts/merge_duplicates.py --bank physics-p1 --by-image   # report only, before tagging
   python scripts/merge_duplicates.py --bank chemistry-p2            # report only
   python scripts/merge_duplicates.py --bank chemistry-p2 --apply    # make the change
 """
@@ -21,6 +25,7 @@ import argparse
 import os
 import re
 import sys
+from pathlib import Path
 
 import numpy as np
 from PIL import Image
@@ -118,6 +123,12 @@ def normalise(text):
     return " ".join(TOKEN.findall((text or "").lower()))
 
 
+def _id_number(q):
+    """The number at the end of an id ("q12" -> 12, "p1-12" -> 12), so ids sort in the order they were made."""
+    m = re.search(r"(\d+)$", q["id"])
+    return int(m.group(1)) if m else 0
+
+
 def find_groups(questions, tags, same_picture):
     """Groups (lists of ids, lowest first) of questions that can safely be merged.
     same_picture(question_a, question_b) -> bool is the image comparison (passed in so tests need no images)."""
@@ -129,7 +140,7 @@ def find_groups(questions, tags, same_picture):
     groups = []
     for members in buckets.values():
         clusters = []
-        for q in sorted(members, key=lambda m: int(m["id"][1:])):
+        for q in sorted(members, key=_id_number):
             for c in clusters:
                 if same_picture(c[0], q):
                     c.append(q)
@@ -137,6 +148,49 @@ def find_groups(questions, tags, same_picture):
             else:
                 clusters.append([q])
         groups += [[m["id"] for m in c] for c in clusters if len(c) > 1]
+    return groups
+
+
+# ---------------------------------------------------------------- image-only matching (before any tagging)
+# Without transcribed text the match must rest on the picture alone, so it is strict: the same answer letter, a
+# near-identical shape signature (a cheap filter), and then every pixel of the two crops must agree (question
+# number removed, so "5." in the SL paper and "12." in the HL paper do not matter). The scaled check is NOT used here:
+# it assumes the text is already known to be identical.
+SIGNATURE = 16            # the signature is a SIGNATURE x SIGNATURE grid of light/dark cells
+SIZE_SLACK = 3            # pixels; the same question cropped twice is the same size to within this
+SIGNATURE_BITS = 14       # at most this many cells may differ for two questions to be compared pixel by pixel
+
+
+def signature(ink):
+    """A 256-bit fingerprint (as an int) of a cropped ink array: its shape at 16x16."""
+    img = Image.fromarray((ink * 255).astype("uint8")).resize((SIGNATURE, SIGNATURE), Image.BILINEAR)
+    cells = np.asarray(img).ravel() > 40
+    return int("".join("1" if c else "0" for c in cells), 2)
+
+
+def find_groups_by_image(questions, ink_of, identical):
+    """Groups of questions that are the same picture. ink_of(question) -> cropped ink array without the number;
+    identical(question_a, question_b) -> bool is the strict pixel comparison (both passed in so tests need no files).
+    Only questions with an answer letter and the same answer letter are ever grouped."""
+    groups = []
+    by_answer = {}
+    for q in sorted(questions, key=_id_number):
+        if q.get("answer"):
+            by_answer.setdefault(q["answer"], []).append(q)
+    for members in by_answer.values():
+        clusters = []                                  # [signature, [questions]]
+        for q in members:
+            ink = ink_of(q)
+            sig = signature(ink)
+            for c in clusters:
+                head = ink_of(c[1][0]).shape                   # crops of one question differ by a pixel or two at most
+                if (abs(head[0] - ink.shape[0]) <= SIZE_SLACK and abs(head[1] - ink.shape[1]) <= SIZE_SLACK
+                        and bin(c[0] ^ sig).count("1") <= SIGNATURE_BITS and identical(c[1][0], q)):
+                    c[1].append(q)
+                    break
+            else:
+                clusters.append([sig, [q]])
+        groups += [[m["id"] for m in c[1]] for c in clusters if len(c[1]) > 1]
     return groups
 
 
@@ -165,6 +219,8 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--bank", required=True)
     ap.add_argument("--apply", action="store_true", help="write the change (default: report only)")
+    ap.add_argument("--by-image", action="store_true",
+                    help="match on the picture alone (use before tagging, when no question text exists yet)")
     args = ap.parse_args()
     cfg = load_config()
     if get_bank(cfg, args.bank).get("kind") != "mcq":
@@ -184,7 +240,28 @@ def main():
                 or same_picture_scaled(pa, pb))
 
     before = qdata["questions"]
-    groups = find_groups(before, tags, same_picture)
+    if args.by_image:
+        import tempfile
+        tmp = Path(tempfile.mkdtemp())
+        cache = {}
+
+        def ink_of(q):
+            if q["id"] not in cache:
+                cache[q["id"]] = _ink(site / q["image"])
+            return cache[q["id"]]
+
+        def identical(a, b):
+            paths = []
+            for q in (a, b):
+                p = tmp / f"{q['id']}.png"
+                if not p.exists():
+                    Image.fromarray((ink_of(q) * 255).astype("uint8")).save(p)
+                paths.append(p)
+            return visually_identical(paths[0], paths[1], d["max_diff_pixels"], d["max_diff_per_patch"])
+
+        groups = find_groups_by_image(before, ink_of, identical)
+    else:
+        groups = find_groups(before, tags, same_picture)
     papers = sum(len(q["refs"]) for q in before)      # counted before merging: merge() edits the questions in place
     images = {q["id"]: q["image"] for q in before}
     kept, removed = merge(before, tags, placements, groups)
@@ -196,8 +273,9 @@ def main():
     assert sum(len(q["refs"]) for q in kept) == papers, "a paper reference was lost"
     qdata["questions"] = kept
     save_json(paths["questions"], qdata, compact=True)
-    save_json(paths["tags"], tags)
-    save_json(paths["placements"], placements)
+    for key, obj in (("tags", tags), ("placements", placements)):
+        if paths[key].exists():                  # an untagged bank has no such file: do not create an empty one
+            save_json(paths[key], obj)
     for rid in removed:
         f = site / images[rid]
         if f.exists():

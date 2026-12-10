@@ -83,3 +83,23 @@ def test_scaled_check_accepts_matching_diagram_and_rejects_different_one(tmp_pat
     assert md.same_picture_scaled(a, _page(tmp_path / "b.png", scale=1.25, number=True, diagram="circle"))
     assert not md.same_picture_scaled(a, _page(tmp_path / "c.png", scale=1.25, number=True, diagram="square"))
     assert not md.same_picture_scaled(a, _page(tmp_path / "d.png"))        # one has a diagram, the other none
+
+
+def test_image_only_grouping_needs_same_answer_and_identical_picture():
+    import numpy as np
+    page_a = np.zeros((60, 80), dtype=bool); page_a[10:20, 10:70] = True
+    page_b = np.zeros((60, 80), dtype=bool); page_b[30:50, 10:30] = True
+    ink = {"p1-1": page_a, "p1-2": page_a.copy(), "p1-3": page_a.copy(), "p1-4": page_b}
+    qs = [{"id": "p1-1", "answer": "B"}, {"id": "p1-2", "answer": "B"}, {"id": "p1-3", "answer": "C"},
+          {"id": "p1-4", "answer": "B"}, {"id": "p1-5", "answer": None}]
+    ink["p1-5"] = page_a.copy()
+    groups = md.find_groups_by_image(qs, lambda q: ink[q["id"]], lambda a, b: True)
+    assert groups == [["p1-1", "p1-2"]]                     # not p1-3 (other answer), p1-4 (other shape), p1-5 (no answer)
+    # the strict pixel check has the last word
+    assert md.find_groups_by_image(qs, lambda q: ink[q["id"]], lambda a, b: False) == []
+
+
+def test_ids_with_a_prefix_sort_in_the_order_they_were_made():
+    assert md._id_number({"id": "p1-12"}) == 12 and md._id_number({"id": "q7"}) == 7
+    qs = [{"id": "p1-10"}, {"id": "p1-9"}]
+    assert [q["id"] for q in sorted(qs, key=md._id_number)] == ["p1-9", "p1-10"]
