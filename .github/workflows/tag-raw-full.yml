@@ -35,6 +35,13 @@ on:
         description: "Do not send mark-scheme pages"
         type: boolean
         default: false
+      max_year:
+        description: "Only questions set in this year or earlier (blank = all)"
+        default: ""
+      force:
+        description: "Send even though another batch is running (only when the two cover different questions)"
+        type: boolean
+        default: false
       batch:
         description: "Leave blank (an existing batch id to collect; used when the job restarts itself)"
         default: ""
@@ -70,6 +77,8 @@ jobs:
           MODEL: ${{ inputs.model }}
           EFFORT: ${{ inputs.effort }}
           MAXUSD: ${{ inputs.max_usd }}
+          MAXYEAR: ${{ inputs.max_year }}
+          FORCE: ${{ inputs.force }}
         shell: bash
         run: |
           extra=""
@@ -80,6 +89,8 @@ jobs:
           [ -n "$MODEL" ] && extra="$extra --model $MODEL"
           [ -n "$EFFORT" ] && extra="$extra --effort $EFFORT"
           [ -n "$MAXUSD" ] && extra="$extra --max-usd $MAXUSD"
+          [ -n "$MAXYEAR" ] && extra="$extra --max-year $MAXYEAR"
+          [ "$FORCE" = true ] && extra="$extra --force"
           python scripts/tag_raw.py submit $extra 2>&1 | tee log.txt
           { echo "## Raw tagging: send"; echo '```'; cat log.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
       - name: Wait for Claude to finish

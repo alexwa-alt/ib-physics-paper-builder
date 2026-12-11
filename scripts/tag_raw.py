@@ -400,7 +400,7 @@ def needs_work(bank, rec):
     return rec is None or (bank["kind"] == "mcq" and not rec["tags"].get("text"))
 
 
-def build_full(cfg, mapping, rs, only=None, limit=None, dry=False):
+def build_full(cfg, mapping, rs, only=None, limit=None, dry=False, max_year=None):
     """[(bank, questions, request)] for every question with no raw record yet."""
     syllabus = load_json(bank_paths(cfg, "physics-p1a")["syllabus"])
     if not syllabus or not syllabus.get("complete"):
@@ -411,7 +411,7 @@ def build_full(cfg, mapping, rs, only=None, limit=None, dry=False):
             continue
         done = raw_tags.load_raw(bank_id)
         todo = [q for q in (load_json(bank_paths(cfg, bank_id)["questions"]) or {}).get("questions", [])
-                if needs_work(bank, done.get(q["id"]))]
+                if needs_work(bank, done.get(q["id"])) and (not max_year or (question_year(q) or 0) <= max_year)]
         size = rs["per_request"][bank["kind"]]
         groups = [todo[i:i + size] for i in range(0, len(todo), size)]
         if limit:
@@ -446,7 +446,7 @@ def submit(args):
     cfg, mapping = load_config(), load_mapping()
     rs = raw_settings(cfg, model=args.model, effort=args.effort, **cli_overrides(args))
     syllabus = load_json(bank_paths(cfg, "physics-p1a")["syllabus"])
-    jobs = build_full(cfg, mapping, rs, args.bank, args.limit, dry=args.dry_run)
+    jobs = build_full(cfg, mapping, rs, args.bank, args.limit, dry=args.dry_run, max_year=args.max_year)
     if not jobs:
         print("Nothing to tag: every question has raw tags.")
         gh_output(batch="")
@@ -578,6 +578,7 @@ def main():
     sm.add_argument("--bank")
     sm.add_argument("--limit", type=int, help="a trial: only this many requests from each bank")
     sm.add_argument("--max-usd", type=float)
+    sm.add_argument("--max-year", type=int, help="only questions set in this year or earlier")
     sm.add_argument("--force", action="store_true")
     sm.set_defaults(fn=submit)
     w = sub.add_parser("wait")
