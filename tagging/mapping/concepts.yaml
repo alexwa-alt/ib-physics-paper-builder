@@ -2,79 +2,88 @@
 keep_separate: []
 force: {}
 aliases:
+  absolute_apparent_magnitude: apparent_absolute_magnitude
+  absolute_space_time: newtonian_absolute_space_time
   absolute_temperature_scale: absolute_temperature
   absolute_zero_extrapolation: absolute_zero
   absolute_zero_intercept: absolute_zero
   absorption_spectrum: absorption_spectra
   ac_average_power: average_power_ac
   ac_mean_power: average_power_ac
+  ac_power_rms: rms_ac_power
   accelerating_potential: accelerating_potential_difference
   accelerating_reference_frame: accelerating_frame
   accelerating_universe: accelerating_expansion
-  acceleration_as_gradient: acceleration_as_gradient_of_velocity_time_graph
-  acceleration_as_gradient_of_velocity_graph: acceleration_as_gradient_of_velocity_time_graph
-  acceleration_as_gradient_of_velocity_time: acceleration_as_gradient_of_velocity_time_graph
-  acceleration_as_rate_of_change_of_velocity: acceleration_as_gradient_of_velocity_time_graph
-  acceleration_as_velocity_gradient: acceleration_as_gradient_of_velocity_time_graph
-  acceleration_decrease: acceleration_decreasing
-  acceleration_definition: acceleration
+  acceleration_as_gradient_of_velocity_graph: acceleration_as_gradient
+  acceleration_as_gradient_of_velocity_time: acceleration_as_gradient
+  acceleration_as_gradient_of_velocity_time_graph: acceleration_as_gradient
+  acceleration_as_rate_of_change_of_velocity: acceleration_as_gradient
+  acceleration_as_velocity_gradient: acceleration_as_gradient
+  acceleration_decrease: decreasing_acceleration
+  acceleration_decreasing: decreasing_acceleration
+  acceleration_direction_restoring: restoring_acceleration
+  acceleration_displacement_graph: shm_acceleration_displacement_relation
   acceleration_displacement_relation: shm_acceleration_displacement_relation
+  acceleration_displacement_relationship: shm_acceleration_displacement_relation
   acceleration_due_to_gravity: free_fall_acceleration
+  acceleration_from_rate_of_change_of_velocity: acceleration_definition
   acceleration_from_spacing: uniform_acceleration_from_spacing
+  acceleration_from_velocity_change: acceleration_definition
   acceleration_from_velocity_gradient: acceleration_from_gradient
-  acceleration_from_velocity_time_graph: acceleration_from_gradient
   acceleration_gradient: acceleration_from_gradient
-  acceleration_in_electric_field: uniform_acceleration_in_electric_field
   acceleration_in_shm: shm_acceleration
   acceleration_of_free_fall: free_fall_acceleration
+  acceleration_on_incline: uniform_acceleration_on_incline
   acceleration_proportional_to_displacement: shm_acceleration_displacement_relation
   acceleration_proportional_to_negative_displaceme: shm_acceleration_displacement_relation
-  accommodation_of_eye: accommodation
+  acceptance_angle: optic_fibre_acceptance_angle
+  accommodation: eye_accommodation
+  accommodation_of_eye: eye_accommodation
   accuracy_and_precision: accuracy_vs_precision
   action_reaction_forces: action_reaction_pairs
   activity_and_decay_constant: activity_decay_constant
   activity_and_half_life: activity_half_life
+  activity_and_nuclei_count: activity_proportional_to_nuclei
   activity_decay_constant_relation: activity_decay_constant
   activity_decay_curve: activity_decay
   activity_decay_graph: activity_decay
   activity_decay_law: activity_decay
   activity_decay_with_time: activity_decay
   activity_depends_on_nuclei_number: activity_proportional_to_nuclei
+  activity_graph: activity_decay
   activity_half_life_relation: activity_half_life
   activity_proportional_to_atoms: activity_proportional_to_nuclei
   activity_proportional_to_n: activity_proportional_to_nuclei
   activity_proportional_to_number_of_nuclei: activity_proportional_to_nuclei
-  additive_colour_mixing: colour_addition
+  activity_vs_time_graph: activity_decay
   adiabatic_change: adiabatic_process
   adiabatic_vs_isothermal: isothermal_adiabatic_processes
-  air_column_resonance: resonance_air_column
+  advantages_of_digital_data: digital_advantages
   air_conduction_hearing: air_conduction
   air_resistance_drag: air_resistance
   air_resistance_effect: air_resistance
-  air_resistance_effect_on_trajectory: air_resistance_projectile
+  air_resistance_effect_on_trajectory: air_resistance_trajectory
   air_resistance_effects: air_resistance
+  air_resistance_energy_loss: energy_dissipation_by_air_resistance
   air_resistance_on_projectile: air_resistance_projectile
-  air_resistance_trajectory: air_resistance_projectile
   albedo_definition: albedo
-  albedo_feedback: ice_albedo_feedback
-  alpha_decay_changes: alpha_decay_nucleon_changes
   alpha_decay_energy_release: alpha_decay_energy
   alpha_decay_energy_spectrum: alpha_spectrum
   alpha_decay_equation: alpha_decay
   alpha_discrete_spectrum: alpha_spectrum
   alpha_energy_spectrum: alpha_spectrum
-  alpha_particle_deflection: alpha_scattering
-  alpha_particle_ionization: alpha_ionizing_power
+  alpha_ionizing_power: alpha_ionisation
+  alpha_particle_ionization: alpha_ionisation
   alpha_penetration: alpha_particle_range
-  ammeter_connection: ammeter_series_connection
+  alpha_range_in_air: alpha_particle_range
   ammeter_internal_resistance: ammeter_resistance
-  ammeter_placement: ammeter_voltmeter_placement
-  amount_of_gas_proportional_to_pv: pressure_volume_amount_relation
-  amplifier_gain: op_amp_gain
+  amplifier_saturation: op_amp_saturation
   amplitude_and_intensity: intensity_amplitude_relation
+  amplitude_definition: amplitude
+  amplitude_dependence_of_period: period_independent_of_amplitude
   amplitude_intensity: intensity_amplitude_relation
   amplitude_intensity_relation: intensity_amplitude_relation
-  amplitude_superposition: superposition_amplitude
+  amplitude_of_oscillation: shm_amplitude
   analogue_meter: analogue_meter_reading
   analogue_to_digital: analogue_to_digital_conversion
   analogue_versus_digital_storage: digital_vs_analogue_storage
@@ -92,80 +101,86 @@ aliases:
   angular_velocity_to_speed: angular_velocity_linear_speed
   anti_reflective_coating: anti_reflection_coating
   antiparticles: antiparticle
-  antiphase_displacement: antiphase_oscillation
-  apparent_absolute_magnitude: absolute_apparent_magnitude
-  area_of_circle: circle_area
   area_to_volume_ratio: surface_area_to_volume_ratio
-  area_uncertainty_propagation: area_uncertainty
+  area_uncertainty: area_uncertainty_propagation
+  area_under_acceleration_time_graph: acceleration_time_graph_area
   area_under_force_time_graph: force_time_graph_area
   area_under_graph_as_displacement: displacement_as_area
-  area_under_graph_equals_change_in_velocity: change_in_velocity_from_area
-  area_under_graph_gives_change_in_velocity: change_in_velocity_from_area
+  area_under_graph_as_distance: speed_time_graph_area_as_distance
   area_under_graph_velocity: velocity_from_area_under_graph
   area_under_v_t: velocity_time_graph_area
   area_under_v_t_graph: velocity_time_graph_area
   area_under_velocity_time_graph: velocity_time_graph_area
   area_under_vt_graph: velocity_time_graph_area
   area_volume_ratio: surface_area_to_volume_ratio
-  area_volume_scaling: surface_area_to_volume_ratio
-  aristotelian_motion: aristotle_natural_motion
-  aristotelian_natural_motion: aristotle_natural_motion
-  aristotle_motion: aristotle_natural_motion
-  aristotle_theory_of_motion: aristotle_natural_motion
+  area_volume_scaling: scaling_surface_area_to_volume
+  aristotelian_natural_motion: aristotelian_motion
+  aristotle_motion: aristotelian_motion
+  aristotle_natural_motion: aristotelian_motion
+  aristotle_theory_of_motion: aristotelian_motion
+  aristotle_vs_galileo_motion: aristotle_vs_galileo
   asteroids: asteroid_belt
+  astronomical_scale: astronomical_scales
   astronomical_telescope_in_normal_adjustment: astronomical_telescope_normal_adjustment
-  astronomical_units: astronomical_unit
+  astronomical_unit: astronomical_units
+  atmosphere_scattering: atmospheric_scattering
+  atomic_emission_spectra: atomic_spectra
+  atomic_energy_level_transitions: atomic_transitions
+  atomic_line_spectra: atomic_spectra
+  atomic_mass_standard: unified_atomic_mass_unit
   atomic_mass_unit: unified_atomic_mass_unit
   atomic_mass_unit_definition: unified_atomic_mass_unit
-  atomic_separation_estimate: atomic_spacing_estimate
+  atomic_radius_estimate: atomic_size
+  atomic_separation_estimate: atomic_size
+  atomic_spacing_estimate: atomic_size
   atomic_transition: atomic_transitions
   attenuation_decibels: attenuation_decibel
   attenuation_in_fibre: optical_fibre_attenuation
+  attraction_of_parallel_currents: parallel_currents_attract
   atwood_style_connected_masses: atwood_machine
   atwood_style_system: atwood_machine
   audible_range: audible_frequency_range
   average_acceleration_definition: average_acceleration
   average_force_from_impulse: average_force
   average_force_impulse: average_force
-  average_kinetic_energy: average_kinetic_energy_temperature
-  average_kinetic_energy_of_gas_molecules: average_kinetic_energy_temperature
-  average_kinetic_energy_of_molecules: average_kinetic_energy_temperature
+  average_kinetic_energy_of_gas_molecules: average_kinetic_energy
+  average_kinetic_energy_of_molecules: average_kinetic_energy
+  average_kinetic_energy_temperature: average_kinetic_energy
+  average_net_force: average_force
+  average_particle_speed: average_speed_over_cycle
   average_power_dissipated: average_power
   average_power_in_ac_circuit: average_power_ac
-  average_power_in_resistor: average_power
-  average_resultant_force: average_net_force
-  average_speed_of_oscillation: shm_average_speed
-  average_speed_shm: shm_average_speed
+  average_resultant_force: average_force
+  average_speed_distance: average_speed
+  average_speed_of_oscillation: average_speed_over_cycle
+  average_speed_oscillation: average_speed_over_cycle
+  average_speed_over_period: average_speed_over_cycle
+  average_speed_shm: average_speed_over_cycle
   average_speed_vs_velocity: average_velocity_vs_speed
   average_velocity_displacement: average_velocity
   average_velocity_from_position_time: average_velocity
   average_vs_instantaneous: average_vs_instantaneous_speed
   avogadro_number: avogadro_constant
   background_radiation_correction: background_count_correction
-  balance_of_electric_and_gravitational_force: electric_force_balance
+  balance_of_electric_and_gravitational_force: electric_force_balances_weight
+  balanced_forces: force_balance
   banked_circular_motion: banked_curve
-  banked_curve_centripetal_force: banked_curve
   banked_curve_circular_motion: banked_curve
   banked_road_circular_motion: banked_curve
   banked_track: banked_curve
   barium_meal_contrast: barium_meal
   barium_meal_x_ray_contrast: barium_meal
-  barrier_width_dependence: barrier_width_effect
-  baryon_structure: baryon_quark_structure
-  baryons_mesons: baryon_meson_quark_structure
   base_si_units: si_base_units
-  beam_collimation: electron_beam_collimation
   beat_frequency: beats
   beats_frequency_difference: beats
   bernoulli_principle: bernoulli_equation
+  best_fit_line: line_of_best_fit
   best_fit_line_gradient: gradient_of_best_fit_line
-  beta_continuous_spectrum: beta_decay_continuous_spectrum
-  beta_decay_energy_spectrum: beta_decay_continuous_spectrum
+  beta_continuous_spectrum: continuous_beta_spectrum
+  beta_decay_continuous_spectrum: continuous_beta_spectrum
   beta_decay_equation: beta_decay
-  beta_decay_spectrum: beta_decay_continuous_spectrum
+  beta_decay_spectrum: continuous_beta_spectrum
   beta_minus_decay_equation: beta_minus_decay
-  beta_radiation_properties: beta_radiation
-  beta_spectrum_neutrino: beta_energy_spectrum_neutrino
   big_bang: big_bang_model
   big_bang_theory: big_bang_model
   binary_number: binary_numbers
@@ -176,144 +191,143 @@ aliases:
   binding_energy_per_nucleon_curve: binding_energy_per_nucleon
   biomechanics_lever: lever_biomechanics
   bit_resolution: bit_depth
-  bits_and_bytes: data_storage_bits_bytes
-  black_body_equilibrium_temperature: black_body_equilibrium
+  bits_per_sample: bit_depth
+  black_body_equilibrium: black_body_equilibrium_temperature
   black_holes: black_hole
   blackbody_radiation: black_body_radiation
   blackbody_spectrum: black_body_spectrum
+  blood_flow_rate: blood_flow
+  body_efficiency: human_body_efficiency
   boiling_vs_evaporation: evaporation_vs_boiling
-  boltzmann_entropy_microstates: boltzmann_entropy
+  bouncing_ball: bouncing_ball_graphs
+  bouncing_ball_motion: bouncing_ball_graphs
   boyle_law: boyles_law
-  boyles_law_isothermal: boyles_law
-  bragg_condition: bragg_diffraction
-  breaking_tension_threshold: breaking_condition
+  bragg_scattering: bragg_diffraction
+  brahe_observations: tycho_brahe_observations
   bremsstrahlung_radiation: bremsstrahlung
-  bremsstrahlung_spectrum: bremsstrahlung
   brewsters_angle: brewster_angle
+  bulk_motion_vs_thermal_energy: bulk_versus_thermal_motion
+  bulk_versus_random_motion: bulk_versus_thermal_motion
   buoyancy_archimedes: archimedes_principle
   buoyancy_archimedes_principle: archimedes_principle
   buoyancy_force: buoyancy
   buoyancy_upthrust: buoyancy
   calorimetry_method_of_mixtures: calorimetry
   calorimetry_mixing: calorimetry
+  capacitance_combination: capacitor_combination
   capacitance_definition: capacitance
-  capacitance_depends_on_area_and_separation: capacitance_dependence_on_area_and_separation
+  capacitance_dependence_on_geometry: capacitance_geometry
+  capacitance_dependence_on_separation: capacitance_plate_separation
   capacitor_charge_voltage_relation: capacitor_charge_voltage
   capacitor_charging_graph: capacitor_charging
-  capacitor_combination: capacitor_combinations
+  capacitor_combinations: capacitor_combination
   capacitor_dielectric: capacitance_with_dielectric
   capacitor_discharging: capacitor_discharge
   capacitor_energy_storage: capacitor_energy
   capacitor_series_parallel: capacitors_series_parallel
   capacitor_stored_energy: capacitor_energy
   capacitors_in_series_and_parallel: capacitors_series_parallel
-  carbon_emissions_from_fossil_fuels: carbon_emissions_fossil_fuels
+  carbon_emissions_fossil_fuels: carbon_emissions_from_fossil_fuels
   carbon_sink: carbon_dioxide_sinks
   carbon_sinks: carbon_dioxide_sinks
-  ccd_charge: ccd_pixel_charge
+  carnot_limit: carnot_efficiency
+  catching_up_problem: relative_motion_catch_up
+  ccd_detector: ccd
   ccd_pixel_charge_storage: ccd_pixel_charge
   ccd_pixel_resolution: ccd_resolution
   ccd_pixels: ccd_pixel
   cd_digital_storage: cd_data_storage
   cd_storage: cd_data_storage
   cellular_phone_system: cellular_network
-  centre_of_mass: centre_of_mass_position
-  centre_of_mass_frame: centre_of_momentum_frame
+  centre_of_mass_position: centre_of_mass
+  centre_of_momentum_frame: centre_of_mass_frame
   centripetal_force_from_magnetic_force: magnetic_force_centripetal
   centripetal_force_from_normal_reaction: centripetal_force_normal_reaction
   centripetal_force_from_tension: centripetal_force_tension
   centripetal_friction: centripetal_force_friction
   centripetal_tension: centripetal_force_tension
+  cepheid_variable: cepheid_variables
   chadwick_experiment: chadwick_neutron_discovery
+  chain_reaction_neutron_balance: neutron_balance
+  change_in_momentum: momentum_change
   change_in_momentum_vector: momentum_change_vector
   change_in_velocity_as_area: velocity_change_as_area
-  changing_flux: changing_magnetic_flux
+  change_in_velocity_vector: velocity_change_vector
   changing_flux_emf: induced_emf_changing_flux
-  characteristic_lines: characteristic_x_ray_lines
-  characteristic_spectrum: characteristic_x_ray_lines
-  characteristic_x_ray_spectra: characteristic_x_ray_lines
-  characteristic_x_ray_spectrum: characteristic_x_ray_lines
-  characteristic_x_rays: characteristic_x_ray_lines
-  characteristic_xray_lines: characteristic_x_ray_lines
-  characteristic_xray_spectrum: characteristic_x_ray_lines
-  characteristic_xrays: characteristic_x_ray_lines
+  changing_magnetic_flux: magnetic_flux_change
+  characteristic_lines: characteristic_x_ray_spectrum
+  characteristic_spectrum: characteristic_x_ray_spectrum
+  characteristic_x_ray_lines: characteristic_x_ray_spectrum
+  characteristic_x_ray_spectra: characteristic_x_ray_spectrum
+  characteristic_xray_lines: characteristic_x_ray_spectrum
+  characteristic_xray_spectrum: characteristic_x_ray_spectrum
+  characteristic_xrays: characteristic_x_rays
   charge_accelerated_through_pd: accelerating_charge_through_pd
-  charge_carrier_count: charge_carriers
+  charge_at_rest_no_magnetic_force: magnetic_force_on_stationary_charge
   charge_conservation_in_circuits: charge_conservation_in_series
-  charge_conservation_in_decay: conservation_of_charge_in_decay
-  charge_in_crossed_fields: charged_particle_in_crossed_fields
   charge_of_alpha_particle: alpha_particle_charge
   charge_on_capacitor: capacitor_charge
   charge_quantisation: charge_quantization
-  charge_sharing_conductors: charge_sharing_by_contact
-  charge_sharing_identical_spheres: charge_sharing
+  charge_sharing_by_contact: charge_sharing
   charge_sign_deflection: charge_sign_from_deflection
   charge_to_mass_ratio_of_electron: charge_to_mass_ratio
   charge_transfer_earthing: earthing_charge_flow
-  charged_particle_circular_motion_in_magnetic_fie: charged_particle_circular_motion
-  charged_particle_circular_motion_magnetic: charged_particle_circular_motion
-  charged_particle_circular_motion_magnetic_field: charged_particle_circular_motion
-  charged_particle_deflection: deflection_of_charged_particles
-  charged_particle_deflection_in_fields: deflection_of_charged_particles
+  charged_particle_circular_motion_in_magnetic_fie: charged_particle_circular_motion_magnetic_field
+  charged_particle_circular_motion_magnetic: charged_particle_circular_motion_magnetic_field
+  charged_particle_deflection_in_fields: charged_particle_deflection
   charged_particle_electric_field: charged_particle_in_electric_field
   charged_particle_magnetic_field: charged_particle_in_magnetic_field
   charged_particle_radius: radius_of_charged_particle_path
   charged_particle_radius_in_magnetic_field: radius_of_charged_particle_path
   charles_law_constant_pressure: charles_law
   chemical_composition_from_spectra: chemical_composition
-  circuit_current_direction: current_direction_in_circuit
+  circle_area: area_of_circle
   circuit_diagrams: circuit_diagram
-  circular_aperture: circular_aperture_diffraction
-  circular_arc_length: circular_motion_arc_length
-  circular_motion_at_constant_speed: uniform_circular_motion
-  circular_motion_constant_speed: uniform_circular_motion
+  circular_motion_arc_length: circular_arc_length
+  circular_motion_at_constant_speed: constant_speed_circular_motion
+  circular_motion_constant_speed: constant_speed_circular_motion
+  circular_motion_linear_speed: circular_motion_speed
   circular_motion_magnetic_force: circular_motion_in_magnetic_field
   circular_motion_of_charged_particle: charged_particle_circular_motion
   circular_motion_radius: radius_of_circular_path
   circular_motion_vertical: vertical_circular_motion
-  circular_orbit_gravitation: circular_orbit
-  circular_orbit_gravity: circular_orbit
+  circular_orbit_gravitation: circular_orbit_gravity
   circular_path_in_magnetic_field: circular_motion_in_magnetic_field
   circular_path_radius: radius_of_circular_path
   cladding: optic_fibre_cladding
   closed_open_pipe: open_closed_pipe
-  closed_open_pipe_harmonics: open_closed_pipe_harmonics
+  closed_open_pipe_harmonics: open_closed_pipe
+  closed_pipe: standing_waves_closed_pipe
+  closed_pipe_harmonics: standing_waves_closed_pipe
+  closed_pipe_resonance: standing_waves_closed_pipe
   closed_pipe_standing_wave: standing_waves_closed_pipe
   closed_pipe_standing_waves: standing_waves_closed_pipe
-  closed_tube_standing_wave: standing_waves_closed_tube
-  closest_approach: distance_of_closest_approach
-  closing_speed: relative_closing_speed
-  closing_speed_vs_relative_speed: relative_closing_speed
-  cmb_anisotropies: cmb_anisotropy
-  cochlea: cochlea_function
+  closed_tube_standing_wave: standing_waves_closed_pipe
+  closing_speed_vs_relative_speed: closing_speed
+  cmb_anisotropy: cmb_anisotropies
+  coherent_reflection: coherent_reflections
   coherent_source: coherent_sources
   coil_rotation_emf: rotating_coil_emf
-  colliders: collider
+  collider: colliders
   collision_frequency_at_wall: wall_collision_frequency
   colour_by_subtraction: colour_subtraction
-  combined_resistance: resistor_combinations
-  combined_resistor_networks: resistor_combinations
-  combustion_co2_emissions: fossil_fuel_co2_emissions
   comet_orbit: comet_orbits
   commutator_function: commutator
   commutator_in_dc_motor: commutator
   component_of_force: force_components
-  component_of_g_on_incline: weight_component_on_incline
-  compound_lens_system: lens_combination
   compression_and_rarefaction: compression_rarefaction
   compression_in_longitudinal_wave: longitudinal_wave_compression
-  concave_mirror: concave_mirror_ray_diagram
   conduction_and_insulation: conduction_insulation
-  conduction_electrons: conduction_free_electrons
+  conduction_free_electrons: conduction_electrons
   conduction_in_metals: metallic_conduction
-  conduction_mechanism: thermal_conduction_mechanism
   conduction_of_thermal_energy: thermal_conduction
   conductor_charge_distribution: charge_distribution_on_conductor
-  conductor_electric_field: electric_field_inside_conductor
+  conductor_electric_field: electric_field_in_conductor
   conductor_insulator: conductors_insulators
   conductor_vs_insulator: conductors_insulators
   conductors_vs_insulators: conductors_insulators
   conical_pendulum_forces: conical_pendulum
+  conjugate_foci: conjugate_lens_positions
   connected_bodies_newton_second_law: newtons_second_law_connected_bodies
   connected_bodies_newtons_second_law: newtons_second_law_connected_bodies
   conservation_laws_in_particle_reactions: conservation_laws_particle_physics
@@ -325,9 +339,8 @@ aliases:
   conservation_of_angular_momentum: angular_momentum_conservation
   conservation_of_baryon_number: baryon_number_conservation
   conservation_of_charge: charge_conservation
-  conservation_of_charge_nuclear: conservation_of_charge_in_decay
+  conservation_of_charge_in_decay: charge_conservation_in_decay
   conservation_of_charge_nucleon_number: conservation_of_charge_and_nucleon_number
-  conservation_of_charge_number: charge_conservation
   conservation_of_energy: energy_conservation
   conservation_of_energy_in_heat_exchange: energy_conservation_in_heat_exchange
   conservation_of_energy_in_transformer: transformer_energy_conservation
@@ -335,14 +348,13 @@ aliases:
   conservation_of_energy_projectile: energy_conservation_projectile
   conservation_of_energy_thermal: thermal_energy_conservation
   conservation_of_energy_with_friction: energy_conservation_with_friction
-  conservation_of_kinetic_energy: kinetic_energy_conservation
   conservation_of_lepton_number: lepton_number_conservation
-  conservation_of_linear_momentum: linear_momentum_conservation
-  conservation_of_momentum: momentum_conservation
+  conservation_of_linear_momentum: conservation_of_momentum
   conservation_of_momentum_and_energy: energy_momentum_conservation
   conservation_of_momentum_energy: energy_momentum_conservation
   conservation_of_nucleon_and_charge: conservation_of_charge_and_nucleon_number
   conservation_of_nucleon_and_charge_number: conservation_of_charge_and_nucleon_number
+  conservation_of_nucleon_and_proton_number: nucleon_and_proton_number_conservation
   conservation_of_nucleon_number: nucleon_number_conservation
   conservation_of_nucleon_number_and_charge: conservation_of_charge_and_nucleon_number
   conservation_of_proton_number: proton_number_conservation
@@ -350,18 +362,19 @@ aliases:
   constancy_of_light_speed: constancy_of_speed_of_light
   constancy_speed_of_light: constancy_of_speed_of_light
   constant_acceleration_from_rest: uniform_acceleration_from_rest
-  constant_acceleration_kinematics: constant_acceleration
   constant_acceleration_motion: constant_acceleration
+  constant_gravitational_acceleration: free_fall_acceleration
   constant_horizontal_velocity: horizontal_velocity_constant
   constant_potential_inside_conductor: equipotential_inside_conductor
-  constant_speed_circular_motion: uniform_circular_motion
+  constant_speed_equilibrium: equilibrium_constant_velocity
+  constant_speed_motion: constant_velocity
+  constant_speed_of_light: constancy_of_speed_of_light
   constant_velocity_equilibrium: equilibrium_constant_velocity
   constant_velocity_motion: constant_velocity
   constellations: constellation
   constructive_and_destructive_interference: constructive_destructive_interference
   contact_forces: contact_force
   contact_normal_force: normal_contact_force
-  continuous_beta_spectrum: beta_decay_continuous_spectrum
   continuous_xray_spectrum: continuous_x_ray_spectrum
   contrast_in_images: image_contrast
   contrast_in_imaging: image_contrast
@@ -369,91 +382,86 @@ aliases:
   control_of_variables: control_variables
   control_rod_function: control_rods
   control_rod_role: control_rods
+  controlled_chain_reaction: chain_reaction_control
   controlled_variables: control_variables
   controlling_variables: control_variables
   convection_conduction: conduction_convection
   convection_currents: convection
+  convection_in_stars: stellar_convection
   converging_lens_ray_diagram: ray_diagram_converging_lens
-  convex_lens: converging_lens
-  convex_lens_ray_diagram: ray_diagram_converging_lens
   cooling_rate: rate_of_cooling
   cosmic_background_radiation: cosmic_microwave_background
   coulomb_force_between_point_charges: coulomb_force_between_charges
+  coulomb_force_inverse_square: coulomb_force
+  coulomb_law: coulombs_law
   coulomb_law_field: coulombs_law_field
-  coulombs_law: coulomb_law
+  coulomb_law_inverse_square: coulombs_law
+  coulomb_torsion_balance: torsion_balance
   coulombs_law_field_form: coulombs_law_field
   count_rate_background_correction: background_count_correction
-  count_rate_decay: count_rate
-  critical_angle_snells_law: critical_angle
+  count_rate_decay: radioactive_decay_count_rate
+  coupling_gel_reflection: coupling_gel
   cross_sectional_area_of_wire: cross_sectional_area
-  crossed_electric_and_magnetic_fields: crossed_electric_magnetic_fields
-  crossed_fields: crossed_electric_magnetic_fields
+  crossed_electric_and_magnetic_fields: crossed_fields
+  crossed_electric_magnetic_fields: crossed_fields
+  crossed_polarisers: crossed_polarizers
   ct_scanning: ct_scan
   current_as_charge_flow: electric_current_as_charge_flow
   current_as_charge_flow_rate: electric_current_as_charge_flow
   current_carrier_density: charge_carrier_density
-  current_carriers: charge_carriers
   current_charge_carrier_density: charge_carrier_density
-  current_charge_carriers: charge_carriers
-  current_continuity_in_series: current_continuity
   current_definition: electric_current
   current_direction_convention: conventional_current_direction
+  current_direction_in_circuit: circuit_current_direction
   current_direction_reversal: current_reversal
-  current_from_charge_flow: current_from_moving_charges
+  current_from_charge_flow: electric_current_charge_flow
   current_in_series_circuit: series_circuit_current
-  current_loop_forces: magnetic_force_on_current_loop
-  current_loop_magnetic_force: magnetic_force_on_current_loop
   curvature_of_spacetime: spacetime_curvature
   curved_spacetime: spacetime_curvature
   cyclic_heat_engine: heat_engine_cycle
-  cyclic_process: thermodynamic_cycle
-  cyclotron_frequency: cyclotron
-  cyclotron_period: orbital_period_cyclotron
+  cyclic_process_net_work: net_work_cycle
   damped_oscillations: damped_oscillation
   damped_resonance: damping_and_resonance
-  damping_by_induction: electromagnetic_damping
-  damping_effect_on_resonance: damping_and_resonance
-  damping_effects: damping
   data_analysis_graphs: data_analysis
   data_storage_calculation: data_storage
-  dc_motor_operation: dc_motor
+  data_storage_capacity: digital_storage_capacity
   de_broglie_hypothesis: de_broglie_wavelength
   decay_chain: decay_chains
   decay_constant_and_half_life: decay_constant_half_life_relation
   decay_constant_from_graph: decay_constant
   decay_constant_half_life: decay_constant_half_life_relation
-  decay_equation: nuclear_decay_equation
-  decay_equations: nuclear_decay_equation
+  decay_equation: nuclear_decay_equations
+  decay_equations: nuclear_decay_equations
   decay_graph: radioactive_decay_graph
   decay_law: radioactive_decay_law
-  decay_probability: radioactive_decay_probability
-  decay_product_growth: daughter_nuclei_growth
   decay_series: radioactive_decay_series
+  decay_time_unpredictability: random_radioactive_decay
   decibel: decibel_scale
   decibel_attenuation: attenuation_decibel
-  decibel_intensity_level: intensity_level_decibel
-  decreasing_acceleration: acceleration_decreasing
+  decibel_intensity_level: decibel_scale
   defining_shm_equation: shm_defining_equation
   definition_of_ampere: ampere_definition
+  deflection_of_charged_particles: charged_particle_deflection
   degraded_energy: energy_degradation
-  density_and_mass: density
-  density_anomaly_water: density_anomaly_of_water
+  density_and_mass: mass_density
+  density_anomaly_of_water: density_anomaly_water
+  density_calculation: mass_density
   density_definition: density
-  density_mass_calculation: density
-  density_mass_relation: density
-  density_mass_volume: mass_volume_density
+  density_mass_calculation: mass_density
+  density_mass_per_volume: mass_density
+  density_mass_relation: mass_density
+  density_mass_volume: mass_density
   density_of_gas: gas_density
   density_of_gases: gas_density
-  deviation_from_rutherford_scattering: deviation_from_rutherford
-  deviations_from_rutherford: deviation_from_rutherford
-  dielectric: dielectric_effect
+  derived_vs_fundamental_units: fundamental_vs_derived_units
+  deviation_from_rutherford: deviation_from_rutherford_scattering
+  deviations_from_rutherford: deviation_from_rutherford_scattering
   dielectric_capacitor: capacitance_with_dielectric
+  dielectric_effect: dielectric
   dielectric_effect_on_capacitance: capacitance_with_dielectric
   dielectric_in_capacitor: capacitance_with_dielectric
-  diffraction_aperture: single_aperture_diffraction
   diffraction_at_circular_aperture: circular_aperture_diffraction
   diffraction_circular_aperture: circular_aperture_diffraction
-  diffraction_envelope: single_slit_diffraction_envelope
   diffraction_grating_equation: diffraction_grating
   diffraction_grating_order: diffraction_order
   diffraction_grating_orders: diffraction_order
@@ -463,11 +471,9 @@ aliases:
   diffraction_limit_resolution: diffraction_limit
   diffraction_limited_resolution: diffraction_limit
   diffraction_minima: diffraction_minimum
-  diffraction_of_waves: diffraction
-  digital_advantages: advantages_of_digital_data
+  diffraction_of_waves: wave_diffraction
   digital_bit_rate: bit_rate
   digital_data_bit_rate: bit_rate
-  digital_storage_capacity: data_storage_capacity
   digital_vs_analogue_signals: digital_vs_analogue
   diode_bridge: diode_bridge_rectifier
   diode_bridge_circuit: diode_bridge_rectifier
@@ -485,187 +491,189 @@ aliases:
   dispersion_refractive_index: refractive_index_dispersion
   displacement_acceleration_relation: shm_acceleration_displacement_relation
   displacement_and_acceleration: shm_acceleration_displacement_relation
+  displacement_antinode: antinode
+  displacement_antinodes: antinode
   displacement_from_velocity: velocity_from_displacement_graph
   displacement_from_velocity_graph: velocity_from_displacement_graph
   displacement_from_velocity_time: displacement_from_velocity_time_graph
   displacement_nodes_antinodes: nodes_and_antinodes
-  displacement_time_graph_reading: displacement_time_graph
-  displacement_velocity_acceleration_relations: shm_displacement_velocity_acceleration_relations
   displacement_velocity_graph: velocity_from_displacement_graph
+  distance_of_closest_approach: closest_approach
   distance_speed_time: speed_distance_time
   distance_time_gradient: distance_time_graph_gradient
   distance_to_galaxy: galaxy_distance
   distance_versus_displacement: displacement_vs_distance
   distance_vs_displacement: displacement_vs_distance
+  doppler_effect_light: doppler_shift_light
   doppler_effect_relativistic: relativistic_doppler_effect
   doppler_moving_observer: doppler_effect_moving_observer
-  doppler_shift: doppler_effect
-  doppler_shift_light: doppler_effect_light
+  doppler_shift_electromagnetic: doppler_shift_light
+  doppler_shift_of_photons: doppler_shift_light
   doppler_shift_sound: doppler_effect_sound
   doppler_wavefronts: doppler_effect_wavefronts
   dosimetry: radiation_dosimetry
   double_slit_fringe_separation: double_slit_fringe_spacing
   double_slit_intensity_pattern: double_slit_intensity
+  double_slit_modulated_by_single_slit: double_slit_modulation
   drag: drag_force
   drift_speed: drift_velocity
   driven_oscillation: driven_oscillations
+  driven_oscillation_resonance: driven_oscillations
   duane_hunt_law: minimum_wavelength_duane_hunt
   dynamic_friction_coefficient: coefficient_of_dynamic_friction
   e_over_m_measurement: thomson_e_over_m
-  ear_pressure_amplification: middle_ear_amplification
+  ear_pressure_amplification: middle_ear_pressure_amplification
+  ear_structure: human_ear_structure
+  early_universe: early_universe_temperature
+  earth_energy_balance: energy_balance_of_earth
   earth_orbit_and_visibility: earth_orbit_visibility
-  earthed_conductor_induced_charge: induced_charge_earthed_conductor
   earthing_and_charge_flow: earthing_charge_flow
   earthing_charge_transfer: earthing_charge_flow
   earthing_grounding: earthing
   echo_timing: echo_ranging
   echolocation: echo_ranging
   echolocation_reflection: echo_ranging
-  eddington_experiment: eddington_eclipse_experiment
-  eddy_current_braking: electromagnetic_braking
+  eddington_eclipse_experiment: eddington_experiment
   effective_capacitance: equivalent_capacitance
-  efficiency_of_human_body: body_efficiency
+  efficiency_of_human_body: human_body_efficiency
   efficiency_power: power_efficiency
   elastic_collision_with_wall: elastic_wall_collision
   elastic_collisions: elastic_collision
   elastic_collisions_with_walls: elastic_wall_collision
   elastic_energy: elastic_potential_energy
   elastic_wall_collisions: elastic_wall_collision
-  electric_current_charge_carriers: charge_carriers
   electric_current_definition: electric_current
   electric_deflection_of_electrons: electric_field_deflection
   electric_dipole: electric_dipole_field
   electric_field: electric_field_strength
-  electric_field_acceleration: uniform_acceleration_in_electric_field
+  electric_field_acceleration: acceleration_in_electric_field
   electric_field_between_parallel_plates: uniform_electric_field_between_plates
   electric_field_between_plates: uniform_electric_field_between_plates
-  electric_field_direction_for_negative_charge: field_direction_for_negative_charge
-  electric_field_direction_from_charge_sign: field_direction_from_charge_sign
-  electric_field_in_conductor: electric_field_inside_conductor
-  electric_field_inside_conductor_zero: electric_field_inside_conductor
+  electric_field_inside_conductor: electric_field_in_conductor
+  electric_field_inside_conductor_zero: electric_field_in_conductor
   electric_field_inverse_square: inverse_square_law_electric_field
-  electric_field_line_density: field_line_density
-  electric_field_of_point_charge: electric_field_point_charge
-  electric_field_of_point_charges: electric_field_point_charge
-  electric_field_point_charges: electric_field_point_charge
+  electric_field_of_point_charge: point_charge_field
+  electric_field_of_point_charges: electric_field_point_charges
+  electric_field_point_charge: point_charge_field
   electric_field_potential_gradient: electric_field_from_potential_gradient
-  electric_field_strength_point_charge: electric_field_point_charge
-  electric_field_strength_vector: electric_field_vector
+  electric_field_strength_point_charge: point_charge_field
   electric_field_uniform: uniform_electric_field
-  electric_force_balance_weight: electric_force_balance
-  electric_force_balances_weight: electric_force_balance
-  electric_force_balancing_weight: electric_force_balance
+  electric_force_balance: electric_force_balances_weight
+  electric_force_balance_weight: electric_force_balances_weight
+  electric_force_balancing_weight: electric_force_balances_weight
   electric_force_from_field: electric_field_force
-  electric_force_weight_balance: electric_force_balance
+  electric_force_weight_balance: electric_force_balances_weight
   electric_magnetic_field_transformation: electric_and_magnetic_field_transformation
+  electric_potential_difference_work: work_done_by_potential_difference
   electric_potential_energy_work: work_energy_electric_potential
   electric_potential_graph: electric_potential
   electric_potential_inside_conductor: equipotential_inside_conductor
   electric_potential_of_point_charge: electric_potential_point_charge
-  electric_potential_of_point_charges: electric_potential_point_charge
+  electric_potential_of_point_charges: electric_potential_point_charges
   electric_potential_of_sphere: electric_potential_sphere
-  electric_potential_point_charges: electric_potential_point_charge
   electric_potential_scalar: electric_potential
   electric_potential_scalar_superposition: electric_potential_superposition
-  electric_power: electrical_power
   electric_power_dissipation: electrical_power_dissipation
   electric_resistance: electrical_resistance
-  electric_vs_magnetic_force_relativity: relativity_of_electromagnetic_fields
+  electric_vs_magnetic_force_relativity: relativity_of_electric_magnetic_force
   electrical_energy_heating: electrical_heating
   electrical_energy_transfer: electrical_energy
   electrical_heating_energy: electrical_heating
-  electrical_power_energy: electrical_power_energy_transfer
+  electrical_power_energy: electrical_power
+  electrical_power_energy_transfer: electrical_power
   electrical_power_formula: electrical_power
-  electromagnetic_doppler_shift: doppler_shift_electromagnetic
+  electromagnetic_braking: eddy_current_braking
+  electromagnetic_doppler_shift: doppler_shift_light
   electromagnetic_induction_generator: electromagnetic_generator
   electromagnetic_spectrum_ordering: electromagnetic_spectrum_order
-  electromagnetic_vs_mechanical_waves: mechanical_vs_em_waves
   electromagnetic_wave_nature: em_wave_nature
   electromagnetic_wave_production: em_wave_production
   electromagnetic_wave_properties: em_wave_properties
+  electromagnetic_wave_speed: em_wave_speed
+  electron_accelerating_potential: electron_accelerated_through_pd
   electron_acceleration_pd: electron_acceleration
   electron_acceleration_potential: electron_acceleration
-  electron_acceleration_potential_difference: electron_acceleration
+  electron_acceleration_potential_difference: electron_accelerated_through_pd
   electron_acceleration_through_pd: electron_acceleration
   electron_acceleration_through_potential: electron_acceleration
   electron_charge: elementary_charge
   electron_charge_mass_ratio: charge_to_mass_ratio
   electron_deflection_parallel_plates: electric_field_deflection
-  electron_in_box: electron_in_a_box
-  electron_in_box_model: electron_in_a_box
+  electron_drift: drift_velocity
+  electron_in_a_box: electron_in_box
+  electron_in_box_model: electron_in_box
+  electron_negative_charge_force_direction: negative_charge_force_direction
   electron_volt: electronvolt
   electron_volt_unit: electronvolt
   electron_wave_particle_duality: wave_particle_duality
-  electronvolt_conversion: energy_unit_conversion_ev
+  electronvolt_conversion: unit_conversion_ev_joule
   electronvolt_energy_unit: electronvolt
   electronvolt_unit: electronvolt
   electrostatic_charging_by_friction: charging_by_friction
+  electrostatic_equilibrium_conductors: electrostatic_equilibrium_conductor
   electrostatic_force_between_charges: coulomb_force_between_charges
   elementary_particles: elementary_particle
   elliptical_orbits: elliptical_orbit
   em_spectrum: electromagnetic_spectrum
   em_spectrum_order: electromagnetic_spectrum_order
-  em_wave_speed: electromagnetic_wave_speed
-  em_wave_speed_in_vacuum: electromagnetic_wave_speed
-  emf_amplitude_proportional_to_rotation_rate: emf_amplitude_proportional_to_angular_speed
+  em_wave_speed_in_vacuum: em_wave_speed
+  emf_amplitude_proportional_to_angular_speed: emf_amplitude_proportional_to_rotation_rate
   emf_and_internal_resistance: emf_internal_resistance
   emf_and_terminal_pd: emf_terminal_voltage
   emf_and_terminal_voltage: emf_terminal_voltage
   emf_cell: emf_of_cell
   emf_circuit: emf_in_circuits
+  emf_conservation_in_circuit: energy_conservation_in_circuit
   emf_from_coil_rotation: rotating_coil_emf
-  emf_from_flux_gradient: flux_gradient_emf
   emf_rotating_coil: rotating_coil_emf
-  emf_sinusoidal_generator: sinusoidal_emf
   emf_sinusoidal_variation: sinusoidal_emf
   emf_terminal_pd: emf_terminal_voltage
   emf_with_internal_resistance: emf_internal_resistance
+  emission_line_spectrum: line_emission_spectrum
   emission_spectra: emission_spectrum
   emission_spectra_and_transitions: emission_spectrum
   emission_spectra_transitions: emission_spectrum
-  emission_spectrum_lines: emission_line_spectrum
+  emission_spectrum_lines: line_emission_spectrum
   emission_spectrum_transitions: emission_spectrum
-  energy_balance_earth: earth_energy_balance
-  energy_balance_of_earth: earth_energy_balance
-  energy_balance_of_planet: energy_balance_planet
+  energy_balance_of_planet: energy_balance_of_earth
+  energy_balance_planet: energy_balance_of_earth
   energy_chains_in_power_stations: power_station_energy_chain
   energy_conservation_calorimetry: calorimetry
   energy_conservation_circuit: energy_conservation_in_circuit
-  energy_conservation_gravitational: energy_conservation_in_gravitational_field
-  energy_conservation_gravity: energy_conservation_in_gravitational_field
+  energy_conservation_collision: energy_conservation_in_collisions
+  energy_conservation_gravitational: energy_conservation_gravity
   energy_conservation_in_calorimetry: calorimetry
-  energy_conservation_in_collisions: energy_conservation_collision
+  energy_conservation_in_circle: energy_conservation_in_circular_motion
   energy_conservation_in_fall: energy_conservation_in_free_fall
-  energy_conservation_shm: energy_conservation_in_shm
+  energy_conservation_in_gravitational_field: energy_conservation_gravity
   energy_conservation_thermal: thermal_energy_conservation
   energy_conversion_efficiency: efficiency_of_energy_conversion
-  energy_converters: energy_conversion_devices
-  energy_dissipation_by_air_resistance: air_resistance_energy_loss
   energy_dissipation_in_resistors: energy_dissipation_in_resistor
   energy_dissipation_per_cycle: energy_loss_per_cycle
   energy_exchange_in_shm: shm_energy_exchange
   energy_exchange_shm: shm_energy_exchange
-  energy_for_phase_change: phase_change_latent_heat
+  energy_for_phase_change: phase_change_energy
   energy_from_power: power_energy_relation
+  energy_in_shm: shm_energy
   energy_in_simple_harmonic_motion: simple_harmonic_motion_energy
-  energy_level_quantization: energy_levels
   energy_level_transition: energy_level_transitions
   energy_loss: energy_losses
-  energy_loss_drag: drag_force_energy_loss
   energy_loss_in_bounce: bounce_energy_loss
-  energy_loss_in_collision: kinetic_energy_loss_in_collisions
   energy_loss_per_bounce: bounce_energy_loss
   energy_loss_rate: rate_of_energy_loss
   energy_momentum_relation: relativistic_energy_momentum_relation
   energy_of_satellite_orbit: satellite_orbit_energy
-  energy_of_shm: energy_in_shm
+  energy_of_shm: shm_energy
   energy_per_charge: energy_per_unit_charge
+  energy_per_decay: energy_released_in_decay
+  energy_per_fission: fission_energy_release
+  energy_per_kg_fuel: specific_energy_of_fuel
   energy_proportional_amplitude_squared: energy_proportional_to_amplitude_squared
   energy_relation_in_orbit: energy_in_orbits
-  energy_release: energy_released
   energy_release_fission: fission_energy_release
   energy_release_in_nuclear_reactions: nuclear_reaction_energy
   energy_release_nuclear_reaction: nuclear_reaction_energy
+  energy_released: energy_release
   energy_released_fusion: nuclear_fusion_energy_release
   energy_source_origin: energy_source_origins
   energy_stored_capacitor: capacitor_energy
@@ -678,7 +686,8 @@ aliases:
   energy_transfers: energy_transfer
   energy_transfers_power_station: energy_transfer_in_power_station
   energy_transformation: energy_transformations
-  energy_transformations_power_station: energy_transfer_in_power_station
+  energy_unit_conversion_ev: unit_conversion_ev_joule
+  engine_efficiency: heat_engine_efficiency
   entropy_change_in_phase_change: phase_change_entropy
   entropy_increase_second_law: second_law_entropy
   entropy_of_phase_change: phase_change_entropy
@@ -689,23 +698,26 @@ aliases:
   equations_of_uniform_acceleration: uniform_acceleration
   equilibrium_at_constant_velocity: equilibrium_constant_velocity
   equilibrium_condition: equilibrium_conditions
+  equilibrium_of_charged_particle: equilibrium_of_suspended_charges
   equilibrium_of_constant_velocity: equilibrium_constant_velocity
   equilibrium_on_slope: equilibrium_on_incline
   equilibrium_point: equilibrium_position
   equilibrium_tension: tension_equilibrium
+  equipartition_of_kinetic_energy: equipartition_of_energy
   equipotential_conductor: equipotential_inside_conductor
   equipotential_lines: equipotential_surfaces
-  equivalence_of_gravitational_acceleration: gravitational_acceleration_independent_of_mass
   equivalent_dose: dose_equivalent
   equivalent_resistance_of_networks: equivalent_resistance
   equivalent_resistance_series_parallel: equivalent_resistance
   error_bars_on_graphs: error_bars
   estimation_order_of_magnitude: order_of_magnitude_estimation
-  ether_hypothesis: ether
-  events_same_location: events_at_same_position
-  evidence_for_quarks: quark_evidence
+  ether: luminiferous_ether
+  ether_hypothesis: luminiferous_ether
+  evaporation_factors: evaporation
+  evaporation_rate: evaporation
+  evaporation_rate_factors: evaporation
+  events_at_same_position: events_same_location
   exchange_particle: exchange_particles
-  expansion_of_holes: thermal_expansion_of_hole
   expansion_of_universe: expanding_universe
   experiment_design: experimental_design
   experimental_errors: experimental_error
@@ -715,17 +727,13 @@ aliases:
   explosions: explosion
   exponential_attenuation_of_xrays: exponential_attenuation
   exponential_decay_activity: activity_decay
-  exponential_decay_count_rate: count_rate
+  exponential_decay_count_rate: radioactive_decay_count_rate
+  exponential_decay_graph: exponential_decay
   exponential_decay_of_activity: activity_decay
-  exponential_intensity_decay: exponential_decay
+  exponential_relationship_linearisation: linearisation_exponential
   exposure: radiation_exposure
   external_forces: external_force
-  eye_accommodation: accommodation
-  eye_ring_position: eye_ring
-  eye_structure: human_eye
-  eyepiece_and_objective: objective_eyepiece_lenses
   faraday_induction: faraday_law
-  faraday_induction_rotating_coil: rotating_coil_emf
   faraday_law_induction: faraday_law
   faraday_law_of_induction: faraday_law
   faradays_law: faraday_law
@@ -734,80 +742,80 @@ aliases:
   fermions_bosons: fermions_and_bosons
   feynman_diagrams: feynman_diagram
   fibre_attenuation: optical_fibre_attenuation
+  fibre_attenuation_decibel: optical_fibre_attenuation
   fibre_dispersion: optic_fibre_dispersion
-  field_as_potential_gradient: electric_field_as_potential_gradient
-  field_direction_for_charge_sign: field_direction_from_charge_sign
+  field_between_plates: uniform_electric_field_between_plates
+  field_cancellation_location: field_cancellation
+  field_cancellation_point: field_cancellation
+  field_direction_for_charge_sign: electric_field_direction_from_charge_sign
+  field_direction_for_negative_charge: electric_field_direction_for_negative_charge
+  field_direction_from_charge_sign: electric_field_direction_from_charge_sign
   field_direction_from_equipotentials: equipotential_field_direction
-  field_direction_from_potential_gradient: field_direction_from_potential
-  field_direction_negative_charge: field_direction_for_negative_charge
+  field_direction_negative_charge: electric_field_direction_for_negative_charge
   field_direction_of_point_charges: field_direction_point_charges
-  field_forces: field_of_force
-  field_inside_conductor: electric_field_inside_conductor
+  field_inside_conductor: electric_field_in_conductor
   field_line_density_and_strength: field_line_density
   field_line_density_strength: field_line_density
-  field_line_direction: field_direction
-  field_lines_and_direction: field_direction
-  field_null_point: zero_field_point
+  field_line_direction_for_positive_charge: field_direction_from_positive_charge
+  field_null_point: null_point_field
+  field_of_force: force_field
   field_of_long_straight_wire: magnetic_field_of_long_straight_wire
-  field_potential_gradient: field_strength_potential_gradient
+  field_potential_gradient: potential_gradient_field_strength
   field_strength_from_line_density: field_line_density
-  field_strength_inverse_square: gravitational_field_strength_inverse_square
   field_strength_line_density: field_line_density
+  field_strength_potential_gradient: potential_gradient_field_strength
   field_zero_point: zero_field_point
-  finite_age_of_universe: age_of_universe
-  finite_age_universe: age_of_universe
-  first_law_of_thermodynamics: first_law_thermodynamics
+  filament_lamp_characteristic: filament_lamp_iv_characteristic
+  filament_lamp_vi_characteristic: filament_lamp_iv_characteristic
+  finite_age_universe: finite_age_of_universe
+  first_law_thermodynamics: first_law_of_thermodynamics
+  first_minimum_position: first_minimum
   fission_energy: fission_energy_release
   fission_versus_fusion: fusion_vs_fission
-  fixed_end_inversion: wave_reflection_fixed_end
-  fixed_end_reflection: wave_reflection_fixed_end
+  fixed_end_inversion: fixed_end_reflection
   flemings_left_hand_rule: fleming_left_hand_rule
   fluid_continuity: continuity_equation
   fluid_drag: drag_force
   fluid_flow_continuity: continuity_equation
-  fluid_pressure_rho_g_h: fluid_pressure
   fluid_resistance_drag: drag_force
   flux_and_emf_phase: phase_relationship_flux_emf
   flux_change_induced_emf: induced_emf_changing_flux
   flux_change_rate: rate_of_change_of_flux
-  flux_gradient_induced_emf: flux_gradient_emf
+  flux_gradient_emf: emf_from_flux_gradient
+  flux_gradient_induced_emf: emf_from_flux_gradient
   flux_linkage: magnetic_flux_linkage
   fm_vs_am: am_vs_fm
   force_as_rate_of_momentum_change: force_as_rate_of_change_of_momentum
-  force_balance_electric_gravity: electric_force_balance
-  force_between_parallel_wires: force_between_parallel_currents
-  force_between_wires: force_between_parallel_currents
-  force_direction_fleming_left_hand: force_direction_left_hand_rule
+  force_balance_electric_gravity: electric_force_balances_weight
+  force_between_parallel_currents: force_between_parallel_wires
+  force_between_wires: force_between_parallel_wires
+  force_component_perpendicular_to_field: perpendicular_component_of_force
+  force_direction_fleming_left_hand: magnetic_force_direction_fleming_left_hand
   force_direction_for_negative_charge: negative_charge_force_direction
   force_displacement_area: force_displacement_graph_area
   force_equilibrium: equilibrium_of_forces
-  force_field: field_of_force
   force_on_charge: charge_force_relationship
   force_on_charge_in_electric_field: electric_force_on_charge
+  force_on_conductor: magnetic_force_on_conductor
   force_on_current: magnetic_force_on_current
-  force_on_current_carrying_wire: force_on_current_carrying_conductor
+  force_on_current_conductor: magnetic_force_on_conductor
   force_on_current_in_field: magnetic_force_on_current
   force_on_current_in_magnetic_field: magnetic_force_on_current
   force_on_current_wire: magnetic_force_on_current
-  force_parallel_to_velocity_zero: parallel_velocity_zero_force
   force_range: range_of_force
   force_time_graph_impulse: impulse_force_time_graph
   force_units: units_of_force
   forced_oscillations: forced_oscillation
   forces_on_incline: inclined_plane_forces
-  fossil_fuel_combustion_co2: fossil_fuel_co2_emissions
   fossil_fuel_use: fossil_fuels
-  fossil_vs_nuclear: fossil_fuel_vs_nuclear
-  frame_of_reference: reference_frames
-  frames_of_reference: reference_frames
+  frame_of_reference: reference_frame
+  frames_of_reference: reference_frame
   franklin_one_fluid_theory: franklin_one_fluid_model
   free_body_diagrams: free_body_diagram
-  free_electron_conduction: conduction_free_electrons
+  free_electron_conduction: conduction_electrons
   free_end_reflection: wave_reflection_free_end
   free_fall_acceleration_equals_g: free_fall_acceleration
   free_fall_independent_of_mass: free_fall_mass_independence
-  free_fall_motion: free_fall
-  free_fall_velocity: free_fall_speed
   frequency_amplitude: amplitude_frequency_from_graph
   frequency_and_period: period_frequency_relation
   frequency_conservation_at_boundary: frequency_unchanged_at_boundary
@@ -819,7 +827,6 @@ aliases:
   frequency_invariance_across_boundary: frequency_unchanged_across_boundary
   frequency_invariance_at_boundary: frequency_unchanged_at_boundary
   frequency_of_circular_motion: circular_motion_frequency
-  frequency_of_rotation_from_period: frequency_of_rotation
   frequency_of_sound_wave: sound_wave_frequency
   frequency_of_visible_light: visible_light_frequency
   frequency_period: period_frequency_relation
@@ -830,55 +837,53 @@ aliases:
   friction_balancing_weight: friction_balances_weight
   friction_coefficient: coefficient_of_friction
   friction_energy_dissipation: energy_dissipation_by_friction
-  friction_force_direction: friction_direction
   friction_in_circular_motion: circular_motion_friction
-  friction_limit_on_circular_motion: circular_motion_friction
+  friction_limit_on_circular_motion: friction_limit_circular_motion
   friction_on_slope: friction_on_incline
   friction_providing_centripetal_force: centripetal_force_friction
-  friction_thermal_energy: thermal_energy_from_friction
-  friction_work_energy: work_energy_friction
   fringe_separation: fringe_spacing
-  fringe_shift: interference_fringe_shift
-  fringe_spacing_dependence_on_wavelength: wavelength_dependence_of_fringes
   fuel_energy_density: energy_density_of_fuel
   full_wave_bridge_rectification: diode_bridge_rectifier
   full_wave_rectifier: full_wave_rectification
   fundamental_frequency_of_string: fundamental_frequency
+  fundamental_harmonic: fundamental_mode
   fundamental_si_units: fundamental_units
+  fusion: nuclear_fusion
   fusion_conditions: nuclear_fusion_conditions
   fusion_energy: nuclear_fusion_energy_release
-  fusion_in_stars: nuclear_fusion
+  fusion_in_stars: nuclear_fusion_in_stars
   galactic_rotation_curve: galaxy_rotation_curve
   galactic_rotation_curves: galaxy_rotation_curve
-  galaxy_recession: galaxy_recession_velocity
   galaxy_rotation_curves: galaxy_rotation_curve
   galilean_transformations: galilean_transformation
-  galileo_free_fall: free_fall
   gamma_factor: lorentz_factor
-  gamma_ray_spectra: gamma_ray_spectrum
-  gamma_spectrum: gamma_ray_spectrum
+  gamma_ray_spectra: gamma_spectrum
+  gamma_ray_spectrum: gamma_spectrum
   gas_constant: ideal_gas_constant
   gas_law: gas_laws
+  gas_mixing: gas_mixing_pressure
   gas_pressure_from_kinetic_theory: gas_pressure_kinetic_theory
-  gas_pressure_from_molecular_collisions: pressure_from_molecular_collisions
-  gas_pressure_from_particle_collisions: pressure_from_molecular_collisions
-  gas_pressure_molecular_collisions: pressure_from_molecular_collisions
-  gas_pressure_temperature: gas_pressure_temperature_law
-  gas_pressure_temperature_relation: gas_pressure_temperature_law
+  gas_pressure_from_particle_collisions: gas_pressure_from_molecular_collisions
+  gas_pressure_molecular_collisions: gas_pressure_from_molecular_collisions
+  gas_pressure_temperature_law: gas_pressure_temperature
+  gas_pressure_temperature_relation: gas_pressure_temperature
   geiger_marsden_rutherford_experiment: geiger_marsden_experiment
-  general_relativity_curved_spacetime: spacetime_curvature
+  geiger_nuttall_relationship: geiger_nuttall_law
   generator_emf_frequency_dependence: emf_frequency_dependence
-  generator_emf_orientation: generator_emf
+  geodesic_motion: geodesic
   geostationary_satellite: geostationary_orbit
   geostationary_satellites: geostationary_orbit
+  gluon_strong_interaction: gluon
   gluons: gluon
-  gradient: graph_gradient
+  gradient_acceleration: acceleration_from_gradient
   gradient_and_uncertainty: gradient_uncertainty
-  gradient_as_acceleration: acceleration_as_gradient_of_velocity_time_graph
+  gradient_as_acceleration: acceleration_as_gradient
   gradient_as_speed: speed_as_gradient
   gradient_intercept: gradient_and_intercept
-  gradient_interpretation: graph_gradient_interpretation
+  gradient_intercept_analysis: gradient_analysis
+  gradient_interpretation: graph_gradient
   gradient_is_acceleration: acceleration_from_gradient
+  gradient_meaning: graph_gradient
   gradient_of_best_fit: gradient_of_best_fit_line
   gradient_of_graph: graph_gradient
   gradient_of_position_time_graph: position_time_graph_gradient
@@ -888,108 +893,106 @@ aliases:
   graph_gradient_and_intercept: gradient_and_intercept
   graph_gradient_as_velocity: velocity_as_gradient_of_displacement
   graph_gradient_intercept: gradient_and_intercept
+  graph_gradient_interpretation: graph_gradient
+  graph_gradient_meaning: graph_gradient
   graph_gradient_tangent: tangent_gradient
   graph_gradient_uncertainty: gradient_uncertainty
   graph_intercept_gradient: gradient_and_intercept
-  graph_linearisation: linearising_graph
-  graph_linearization: linearising_graph
+  graph_intercept_interpretation: graph_intercept
+  graph_linearisation: linearising_graphs
+  graph_linearization: linearising_graphs
   grating_line_spacing: grating_spacing
+  grating_resolution: grating_resolvance
   grating_slit_spacing: grating_spacing
   gravitational_acceleration: free_fall_acceleration
+  gravitational_acceleration_independent_of_mass: acceleration_independent_of_mass
   gravitational_attraction_as_centripetal_force: gravitational_force_as_centripetal_force
   gravitational_energy_to_thermal_energy: gravitational_potential_energy_to_thermal_energy
-  gravitational_equipotential_lines: gravitational_equipotential
-  gravitational_equipotential_surfaces: gravitational_equipotential
-  gravitational_equipotentials: gravitational_equipotential
+  gravitational_equipotential: gravitational_equipotential_surfaces
+  gravitational_equipotential_lines: gravitational_equipotential_surfaces
+  gravitational_equipotentials: gravitational_equipotential_surfaces
   gravitational_field: gravitational_field_strength
-  gravitational_field_scaling: gravitational_field_strength_scaling
   gravitational_field_strength_at_surface: gravitational_field_strength
   gravitational_field_strength_definition: gravitational_field_strength
-  gravitational_field_strength_moon: gravitational_field_strength_on_moon
+  gravitational_field_strength_on_moon: gravitational_field_strength_moon
   gravitational_field_strength_surface: gravitational_field_strength
   gravitational_force_as_centripetal: gravitational_force_as_centripetal_force
   gravitational_force_in_orbit: gravitational_force_orbit
-  gravitational_light_bending: light_bending_in_gravity
   gravitational_pe_to_thermal_energy: gravitational_potential_energy_to_thermal_energy
-  gravitational_potential_change: gravitational_potential_energy_change
   gravitational_potential_definition: gravitational_potential
+  gravitational_potential_distance_graph: potential_vs_distance_graph
+  gravitational_potential_energy_gain: gravitational_potential_energy_increase
   gravitational_potential_energy_to_power: gravitational_potential_energy_power
   gravitational_potential_energy_to_thermal: gravitational_potential_energy_to_thermal_energy
   gravitational_potential_energy_two_bodies: gravitational_potential_energy_two_body
   gravitational_potential_graph: gravitational_potential
   gravitational_potential_to_kinetic: gravitational_pe_to_ke
-  gravity_bends_light: light_bending_in_gravity
+  gravitational_vs_inertial_mass: inertial_vs_gravitational_mass
+  gravity_as_curvature: gravity_as_warped_spacetime
+  gravity_bends_light: gravitational_light_bending
   greenhouse_effect_mechanism: greenhouse_effect
   greenhouse_effect_model: greenhouse_effect
   grounding_earthing: earthing
   hadrons_leptons: hadrons_and_leptons
-  half_life_decay: radioactive_decay_half_life
   half_life_decay_constant: decay_constant_half_life_relation
   half_life_from_decay_constant: decay_constant_half_life_relation
   half_life_from_graph: half_life
   half_thickness: half_value_thickness
   harmonic_frequency: harmonic_frequencies
-  harmonics_closed_and_open_pipes: open_closed_pipe_harmonics
-  harmonics_closed_open_pipe: open_closed_pipe_harmonics
-  harmonics_closed_open_tube: open_closed_pipe_harmonics
-  harmonics_closed_pipe: closed_pipe_harmonics
-  harmonics_of_open_pipe: open_pipe_harmonics
-  harmonics_on_string: string_harmonics
-  harmonics_open_closed_pipe: open_closed_pipe_harmonics
-  harmonics_open_pipe: open_pipe_harmonics
-  harmonics_standing_waves: standing_wave_harmonics
+  harmonics_closed_and_open_pipes: open_closed_pipe
+  harmonics_closed_open_pipe: open_closed_pipe
+  harmonics_closed_open_tube: open_closed_pipe
+  harmonics_closed_pipe: standing_waves_closed_pipe
+  harmonics_of_open_pipe: harmonics_open_pipe
+  harmonics_on_string: standing_waves_harmonics
+  harmonics_open_closed_pipe: open_closed_pipe
+  harmonics_standing_waves: standing_waves_harmonics
   harmonics_wavelength: harmonic_wavelength_relation
   hearing_loss_with_age: hearing_loss_ageing
-  hearing_threshold: threshold_of_hearing
-  hearing_threshold_curve: threshold_of_hearing
+  hearing_threshold_curve: hearing_threshold
   heat_as_energy: heat_as_energy_transfer
   heat_capacity_container: container_heat_capacity
-  heat_loss_rate: heat_loss_to_surroundings
+  heat_exchange_calorimetry: calorimetry
   heat_losses: heat_loss
   heat_rejection: waste_heat
-  heat_transfer_direction: heat_flow_direction
-  heating_curve_slope: heating_curve_gradient
+  heating_curve_gradient: heating_curve_slope
   heating_effect_resistance: heating_effect
   heisenberg_energy_time: heisenberg_uncertainty_energy_time
   heisenberg_uncertainty: heisenberg_uncertainty_principle
   hertzsprung_russell_diagram: hr_diagram
+  higgs_boson_discovery: higgs_boson
   history_of_electromagnetism: electromagnetism_history
-  horizontal_launch: horizontal_projectile_motion
-  horizontal_motion_constant_velocity: horizontal_velocity_constant
+  history_of_science: history_of_physics
+  hooke_law: hookes_law
   horizontal_projectile: horizontal_projectile_motion
   horizontal_projectile_vertical_independence: independence_of_horizontal_and_vertical_motion
-  horizontal_projection: horizontal_projectile_motion
   horizontal_vertical_independence: independence_of_horizontal_and_vertical_motion
   hot_big_bang: big_bang_model
   hot_big_bang_evidence: big_bang_evidence
-  human_body_efficiency: body_efficiency
-  human_ear_hearing: human_ear
+  human_ear: human_ear_structure
   human_ear_sensitivity: ear_sensitivity
-  human_ear_structure: ear_structure
-  huygens_wavelets: huygens_principle
   hydrogen_line_spectra: hydrogen_spectrum
   hydrogen_line_spectrum: hydrogen_spectrum
+  hydrogen_shell_burning: nuclear_burning_shells
   hydrogen_spectrum_energy_levels: hydrogen_energy_levels
   i_v_characteristics: iv_characteristic
-  ideal_ammeter_resistance: ideal_ammeter
   ideal_ammeter_short_circuit: ammeter_short_circuit
   ideal_gas: ideal_gas_law
   ideal_gas_constants: ideal_gas_constant
-  ideal_gas_density: gas_density
   ideal_gas_internal_energy: internal_energy_ideal_gas
   ideal_gas_isotherm: ideal_gas_isothermal
-  ideal_gas_kinetic_model: kinetic_theory_of_gases
-  ideal_gas_kinetic_theory: kinetic_theory_of_gases
+  ideal_gas_kinetic_model: kinetic_model_of_ideal_gas
+  ideal_gas_kinetic_theory: kinetic_model_of_ideal_gas
   ideal_gas_law_combined: combined_gas_law
-  ideal_gas_pressure_temperature: gas_pressure_temperature_law
+  ideal_gas_model_validity: ideal_gas_model
   ideal_op_amp_properties: ideal_op_amp
-  ideal_transformer_ratio: ideal_transformer
-  ideal_transformer_turns_ratio: ideal_transformer
+  ideal_transformer_current: transformer_current
+  ideal_transformer_ratio: ideal_transformer_turns_ratio
   ideal_voltmeter_infinite_resistance: ideal_voltmeter
   ideal_voltmeter_resistance: ideal_voltmeter
+  ideal_vs_real_gas: real_vs_ideal_gas
   image_at_infinity: virtual_image_at_infinity
-  image_formation_by_refraction: image_formation
-  impulse: impulse_momentum_theorem
+  impulse_as_area: impulse_as_area_under_force_time_graph
   impulse_as_area_under_force_time: impulse_as_area_under_force_time_graph
   impulse_average_force: average_force
   impulse_equals_change_in_momentum: impulse_momentum_change
@@ -1001,76 +1004,77 @@ aliases:
   inclined_plane_equilibrium: equilibrium_on_incline
   inclined_plane_friction: friction_on_incline
   inclined_plane_motion: inclined_plane
-  inclined_plane_weight_component: weight_component_on_incline
+  inclined_plane_weight_component: weight_components_on_incline
   independence_of_horizontal_vertical_motion: independence_of_horizontal_and_vertical_motion
   independence_of_motion_components: independence_of_components
   independent_components: independence_of_components
   independent_components_of_motion: independence_of_components
   independent_horizontal_vertical_motion: independence_of_horizontal_and_vertical_motion
-  induced_charge_on_earthed_plate: induced_charge_earthed_conductor
-  induced_current_braking: electromagnetic_braking
+  induced_charge_earthed_conductor: earthed_conductor_induced_charge
+  induced_current_braking: eddy_current_braking
+  induced_current_in_loop: induced_current
   induced_emf_average: average_induced_emf
   induced_emf_frequency_dependence: emf_frequency_dependence
   induced_emf_from_changing_flux: induced_emf_changing_flux
-  induced_emf_from_flux_gradient: flux_gradient_emf
+  induced_emf_from_flux_gradient: emf_from_flux_gradient
   induced_emf_graph: induced_emf
-  induced_transmutation: induced_nuclear_reaction
   inelastic_collision_rotation: inelastic_rotational_collision
   inertial_frames: inertial_frame
   inertial_reference_frame: inertial_frame
-  inertial_vs_gravitational_mass: gravitational_vs_inertial_mass
   infinite_universe: infinite_static_universe
-  infrared_absorption_molecules: infrared_absorption_by_molecules
+  infrared_absorption_by_molecules: infrared_absorption
+  infrared_absorption_molecules: infrared_absorption
   infrared_region: infrared
   instantaneous_speed_from_graph: instantaneous_speed
   instantaneous_velocity_as_gradient: velocity_as_gradient_of_displacement
   instantaneous_vs_average_speed: average_vs_instantaneous_speed
-  intensifying_screen: intensifying_screens
+  intensifying_screens: intensifying_screen
   intensity_amplitude: intensity_amplitude_relation
   intensity_amplitude_relationship: intensity_amplitude_relation
-  intensity_amplitude_squared: intensity_proportional_to_amplitude_squared
-  intensity_amplitude_squared_relation: intensity_proportional_to_amplitude_squared
+  intensity_amplitude_squared: intensity_amplitude_relation
+  intensity_amplitude_squared_relation: intensity_amplitude_relation
   intensity_and_amplitude: intensity_amplitude_relation
   intensity_and_photocurrent: photocurrent_intensity
   intensity_and_photon_number: intensity_photon_number
   intensity_and_photon_rate: intensity_photon_rate
-  intensity_and_power: power_intensity
   intensity_angle_of_incidence: angle_of_incidence_intensity
-  intensity_decibel: intensity_level_decibel
-  intensity_envelope: single_slit_envelope
   intensity_inverse_square: inverse_square_law_intensity
   intensity_inverse_square_law: inverse_square_law_intensity
+  intensity_level: sound_intensity_level
+  intensity_level_decibel: decibel_scale
   intensity_of_diffraction_pattern: diffraction_intensity_pattern
-  intensity_photon_flux: photon_flux_intensity
+  intensity_photon_flux: photon_flux
   intensity_power_per_area: intensity_power_area
+  intensity_proportional_to_amplitude_squared: intensity_amplitude_relation
   intensity_reflection: reflected_intensity
   intensity_transmission: transmitted_intensity
-  interference: wave_interference
-  interference_two_sources: two_source_interference
+  interaction_range: range_of_interaction
+  interatomic_potential_energy_curve: interatomic_potential_energy
   intermolecular_potential_energy_curve: intermolecular_potential_energy
   internal_energy_definition: internal_energy
+  internal_energy_kinetic_potential: molecular_kinetic_and_potential_energy
   internal_energy_monatomic: internal_energy_monatomic_gas
   internal_energy_monatomic_ideal_gas: internal_energy_monatomic_gas
   internal_energy_of_ideal_gas: internal_energy_ideal_gas
-  internal_energy_potential_kinetic: internal_energy_kinetic_potential
-  internal_energy_to_kinetic_energy: internal_energy_to_kinetic
+  internal_energy_potential_kinetic: molecular_kinetic_and_potential_energy
+  internal_energy_to_kinetic: internal_energy_to_kinetic_energy
   internal_resistance_emf: emf_internal_resistance
   internal_resistance_from_gradient: internal_resistance_gradient
   invariance_of_physical_events: invariance_of_events
   invariant_interval: spacetime_interval
   invariant_spacetime_interval: spacetime_interval
+  inverse_distance_relationship: inverse_distance_potential
   inverse_proportion: inverse_proportionality
   inverse_proportion_test: inverse_proportionality_test
-  inverse_square_field: gravitational_field_strength_inverse_square
+  inverse_square_gravitation: inverse_square_law_gravity
   inverse_square_gravity: inverse_square_law_gravity
   inverse_square_intensity: inverse_square_law_intensity
-  inverse_square_scaling: inverse_square_law_scaling
-  inverting_amplifier_gain: inverting_amplifier
+  inverse_square_law_scaling: inverse_square_scaling
   ionic_conduction_current: ionic_conduction
-  ionisation_energy: ionization_energy
   ionization: ionisation
+  ionization_energy: ionisation_energy
+  ionizing_and_penetrating_power: ionising_power_and_penetration
   ionizing_radiation: ionising_radiation
-  ionizing_radiation_cell_damage: radiation_damage_cells
   irreversibility: irreversible_processes
   isobaric_process_charles_law: charles_law
   isothermal_adiabatic: isothermal_adiabatic_processes
@@ -1080,21 +1084,24 @@ aliases:
   isovolumetric_process: isochoric_process
   iv_characteristic_graph: iv_characteristic
   iv_characteristics: iv_characteristic
-  joule_experiment: joule_paddle_wheel_experiment
+  joule_heating: resistor_heating
   joule_mechanical_equivalent: mechanical_equivalent_of_heat
-  joule_paddle_experiment: joule_paddle_wheel_experiment
+  joule_paddle_experiment: joule_experiment
+  joule_paddle_wheel_experiment: joule_experiment
   kaons: kaon
   kelvin_celsius_scale_conversion: kelvin_celsius_conversion
   kelvin_celsius_temperature_change: temperature_change_kelvin_celsius
-  kelvin_scale: kelvin_temperature_scale
-  kelvin_temperature: kelvin_temperature_scale
-  kelvin_temperature_and_kinetic_energy: kelvin_temperature_kinetic_energy
+  kelvin_temperature: kelvin_scale
+  kelvin_temperature_and_kinetic_energy: mean_kinetic_energy_temperature
   kelvin_temperature_conversion: kelvin_conversion
+  kelvin_temperature_kinetic_energy: mean_kinetic_energy_temperature
+  kelvin_temperature_meaning: kelvin_scale
+  kelvin_temperature_scale: kelvin_scale
   kepler_elliptical_orbit: elliptical_orbit
   kepler_elliptical_orbits: elliptical_orbit
-  kepler_third_law: keplers_third_law
   keplers_laws: kepler_laws
   keplers_laws_of_orbits: kepler_laws
+  keplers_third_law: kepler_third_law
   kinematic_equations: suvat_equations
   kinematics_equations: suvat_equations
   kinematics_free_fall: free_fall_kinematics
@@ -1102,8 +1109,10 @@ aliases:
   kinematics_uniform_deceleration: uniform_deceleration
   kinematics_v_squared_equals_2as: v_squared_equals_2as
   kinetic_and_potential_energy: kinetic_energy_from_potential
+  kinetic_energy_conservation: conservation_of_kinetic_energy
   kinetic_energy_electron: electron_kinetic_energy
   kinetic_energy_flow: kinetic_energy_flux
+  kinetic_energy_flow_rate: kinetic_energy_flux
   kinetic_energy_from_explosion: kinetic_energy_in_explosion
   kinetic_energy_from_momentum: kinetic_energy_momentum_relation
   kinetic_energy_graph: kinetic_energy
@@ -1112,239 +1121,221 @@ aliases:
   kinetic_energy_loss_collision: kinetic_energy_loss_in_collisions
   kinetic_energy_loss_in_collision: kinetic_energy_loss_in_collisions
   kinetic_energy_momentum: kinetic_energy_momentum_relation
+  kinetic_energy_of_moving_air: kinetic_energy_of_air
   kinetic_energy_orbit: orbital_kinetic_energy
   kinetic_energy_relativistic: relativistic_kinetic_energy
   kinetic_energy_shm: kinetic_energy_in_shm
-  kinetic_energy_temperature: kinetic_energy_temperature_relation
-  kinetic_model_ideal_gas: kinetic_theory_of_gases
+  kinetic_energy_temperature: temperature_kinetic_energy
+  kinetic_energy_temperature_relation: temperature_kinetic_energy
+  kinetic_model_ideal_gas: kinetic_model_of_ideal_gas
   kinetic_model_of_gas: kinetic_theory_of_gases
   kinetic_model_of_gases: kinetic_theory_of_gases
-  kinetic_model_of_ideal_gas: kinetic_theory_of_gases
-  kinetic_temperature: kinetic_theory_temperature
-  kinetic_temperature_relation: kinetic_theory_temperature
+  kinetic_temperature: kinetic_temperature_relation
   kinetic_theory_assumptions: kinetic_model_assumptions
-  kinetic_theory_collision_rate: molecular_collision_rate
   kinetic_theory_gas_pressure: gas_pressure_kinetic_theory
-  kinetic_theory_ideal_gas: kinetic_theory_of_gases
+  kinetic_theory_ideal_gas: kinetic_model_of_ideal_gas
   kinetic_theory_model: kinetic_theory
   kirchhoff_loop_rule: kirchhoff_voltage_law
-  kirchhoff_voltage_relation: kirchhoff_voltage_law
   kirchhoffs_laws: kirchhoff_laws
   kirchhoffs_voltage_law: kirchhoff_voltage_law
-  ladder_problem: ladder_paradox
   laminar_flow_profile: laminar_flow_velocity_profile
-  lamp_brightness_power: bulb_brightness
   larmor_frequency_resonance: larmor_frequency
-  laser_light: laser_light_properties
-  laser_operation: laser_production
   laser_population_inversion: population_inversion
-  laser_properties: laser_light_properties
   latent_heat_fusion: latent_heat_of_fusion
-  latent_heat_of_vaporisation: latent_heat_of_vaporization
+  latent_heat_of_vaporisation: specific_latent_heat_vaporization
+  latent_heat_of_vaporization: specific_latent_heat_vaporization
   latent_heat_phase_change: phase_change_latent_heat
-  latent_heat_vaporization: latent_heat_of_vaporization
+  latent_heat_vaporization: specific_latent_heat_vaporization
   law_of_radioactive_decay: radioactive_decay_law
   laws_of_reflection: law_of_reflection
   least_time_path: least_time_principle
-  length_contraction_charge_density: length_contraction_of_charge_density
+  length_contraction_of_charge_density: length_contraction_charge_density
   lens_equation: thin_lens_equation
-  lens_focal_length: focal_length
-  lens_magnification: lateral_magnification
   lenzs_law: lenz_law
+  lepton: leptons
   lepton_conservation: lepton_number_conservation
-  leptons: lepton
   lever_mechanical_advantage: mechanical_advantage
   levers_biomechanics: lever_biomechanics
-  light_bending: light_bending_in_gravity
-  light_bending_gravity: light_bending_in_gravity
-  light_bending_in_curved_spacetime: light_bending_in_gravity
-  light_intensity_photon_flux: photon_flux_intensity
-  light_signal_worldline: light_worldline
-  light_signal_worldlines: light_worldline
+  lift_components: lift_force_components
+  light_bending_gravity: gravitational_light_bending
+  light_bending_in_curved_spacetime: gravitational_light_bending
+  light_bending_in_gravity: gravitational_light_bending
+  light_signal_worldline: light_signal_worldlines
   light_speed_invariance: speed_of_light_invariance
-  light_speed_postulate: second_postulate_speed_of_light
   light_travel_time: light_signal_travel_time
+  light_world_lines: light_signal_worldlines
+  light_worldline: light_signal_worldlines
   light_year_conversion: parsec_light_year_conversion
   light_year_parsec_conversion: parsec_light_year_conversion
-  line_emission_spectrum: emission_line_spectrum
-  line_of_best_fit: best_fit_line
-  line_of_best_fit_uncertainty: uncertainty_in_line_of_best_fit
-  linear_deceleration: uniform_deceleration
+  limit_of_zero_wavelength: short_wavelength_limit
+  line_spectra: spectral_lines
+  linear_attenuation_coefficient: attenuation_coefficient
   linear_graph_intercept_gradient: gradient_and_intercept
+  linear_magnification: magnification
+  linear_momentum_conservation: conservation_of_momentum
   linear_speed_and_angular_speed: angular_velocity_linear_speed
   linear_speed_from_angular_velocity: angular_velocity_linear_speed
-  linear_thermometer_scale: thermometer_linear_scale
-  linearisation_of_graph: linearising_graph
+  linearisation_of_graph: linearising_graphs
   linearising_exponential_relationship: linearisation_exponential
-  linearising_graphs: linearising_graph
-  linearising_power_law: power_law_linearisation
+  linearising_graph: linearising_graphs
   linearising_relationships: linearisation
   linearization: linearisation
-  linearizing_graph: linearising_graph
-  linearizing_graphs: linearising_graph
-  log_linearisation: log_log_graph_linearisation
-  log_linearisation_of_power_law: power_law_linearisation
+  linearizing_graph: linearising_graphs
+  linearizing_graphs: linearising_graphs
   log_log_graph_gradient: log_graph_gradient
-  log_plots: logarithmic_plots
+  log_log_graph_linearisation: log_linearisation
+  logarithmic_plots: log_plots
   longitudinal_sound_wave: longitudinal_sound_waves
-  longitudinal_transverse_waves: longitudinal_vs_transverse_waves
+  longitudinal_transverse_waves: transverse_vs_longitudinal_waves
+  longitudinal_vs_transverse_waves: transverse_vs_longitudinal_waves
   longitudinal_wave: longitudinal_waves
   longitudinal_wave_compressions: longitudinal_wave_compression
   longitudinal_wave_displacement_graph: longitudinal_wave_displacement
-  lorentz_force_on_moving_charge: magnetic_force_on_moving_charge
-  luminiferous_ether: ether
-  luminosity_and_radius: luminosity_radius_relation
+  luminosity_and_radius: stellar_radius_from_luminosity
   luminosity_apparent_brightness: apparent_brightness_luminosity
   luminosity_period_relation: period_luminosity_relation
-  magnetic_braking: electromagnetic_braking
+  luminosity_radius_relation: stellar_radius_from_luminosity
+  magnetic_braking: eddy_current_braking
   magnetic_damping: electromagnetic_damping
   magnetic_field: magnetic_field_strength
   magnetic_field_around_current_wire: magnetic_field_around_wire
   magnetic_field_around_straight_wire: magnetic_field_around_wire
-  magnetic_field_deflection: magnetic_deflection
   magnetic_field_from_moving_charge: magnetic_field_of_moving_charge
+  magnetic_field_gradient: gradient_magnetic_field
   magnetic_field_long_wire: magnetic_field_of_long_straight_wire
   magnetic_field_of_bar_magnet: bar_magnet_field
+  magnetic_field_of_current_loop: magnetic_field_of_current
   magnetic_field_of_current_wire: magnetic_field_of_current
   magnetic_field_of_long_wire: magnetic_field_of_long_straight_wire
   magnetic_field_of_straight_wire: magnetic_field_of_long_straight_wire
+  magnetic_field_of_wire: magnetic_field_of_long_straight_wire
   magnetic_field_straight_wire: magnetic_field_of_long_straight_wire
   magnetic_field_strength_definition: magnetic_field_strength
-  magnetic_field_superposition: superposition_of_magnetic_fields
-  magnetic_flux_density_units: magnetic_flux_density
   magnetic_flux_graph: magnetic_flux
-  magnetic_force_between_parallel_wires: force_between_parallel_currents
-  magnetic_force_between_wires: force_between_parallel_currents
+  magnetic_force_between_parallel_wires: force_between_parallel_wires
+  magnetic_force_between_wires: force_between_parallel_wires
   magnetic_force_circular_motion: circular_motion_in_magnetic_field
-  magnetic_force_circular_path: circular_motion_in_magnetic_field
-  magnetic_force_current_conductor: force_on_current_conductor
-  magnetic_force_direction_fleming_left_hand: force_direction_left_hand_rule
+  magnetic_force_current_conductor: magnetic_force_on_conductor
   magnetic_force_from_relativity: magnetic_force_relativity
   magnetic_force_moving_charge: magnetic_force_on_moving_charge
   magnetic_force_on_charge: magnetic_force_on_moving_charge
-  magnetic_force_on_charges: lorentz_force_on_charges
-  magnetic_force_on_conductor: force_on_current_conductor
-  magnetic_force_on_current_carrying_wire: force_on_current_carrying_conductor
-  magnetic_force_on_current_conductor: force_on_current_conductor
+  magnetic_force_on_current_conductor: magnetic_force_on_conductor
+  magnetic_force_on_current_loop: current_loop_magnetic_force
   magnetic_force_on_current_wire: magnetic_force_on_current
   magnetic_force_provides_centripetal_force: magnetic_force_centripetal
-  main_sequence_mass_luminosity: mass_luminosity_relation
-  main_sequence_star: main_sequence
-  main_sequence_stars: main_sequence
+  main_sequence_stars: main_sequence_star
   malus_law_for_polarizers: malus_law
   malus_law_polarizer_test: malus_law
   malus_law_transmission: malus_law
   malus_law_unpolarized: malus_law
   mass_amount_proportionality: amount_of_gas
   mass_defect_energy: mass_defect
-  mass_defect_fusion_energy: mass_defect_fusion
-  mass_density: density
+  mass_defect_energy_release: mass_defect
+  mass_defect_fusion: mass_defect
+  mass_defect_fusion_energy: mass_defect
+  mass_dependence_of_internal_energy: internal_energy_depends_on_mass
   mass_independence_of_acceleration: acceleration_independent_of_mass
   mass_independence_of_free_fall: free_fall_mass_independence
-  mass_independence_of_gravity_acceleration: gravitational_acceleration_independent_of_mass
+  mass_independence_of_gravity_acceleration: acceleration_independent_of_mass
   mass_independence_of_period: period_independent_of_mass
+  mass_invariance: rest_mass_invariance
   mass_luminosity: mass_luminosity_relation
   mass_moles_relation: moles_and_mass
+  mass_of_subatomic_particles: particle_masses
   mass_proportional_to_amount_of_gas: amount_of_gas
   mass_radius_relation: mass_from_radius
   mass_spectrometry: mass_spectrometer
-  mass_spring_oscillation: mass_spring_system
-  mass_spring_oscillator: mass_spring_system
+  mass_spring_oscillation: mass_spring_oscillator
   mass_to_charge_ratio: charge_to_mass_ratio
-  mass_vs_weight: weight_and_mass
-  material_dispersion_optic_fibre: material_dispersion
+  mass_volume_density: mass_density
   matter_antimatter_annihilation: annihilation
   max_kinetic_energy_photoelectron: photoelectron_max_kinetic_energy
-  max_velocity_shm: max_speed_shm
-  maximum_acceleration: max_acceleration_shm
+  max_speed_shm: maximum_speed_shm
+  max_velocity_shm: maximum_speed_shm
   maximum_acceleration_shm: max_acceleration_shm
-  maximum_diffraction_order: diffraction_order
   maximum_friction_limit: limiting_friction
   maximum_gradient: maximum_gradient_line
   maximum_kinetic_energy_graph: maximum_kinetic_energy
-  maximum_speed_shm: max_speed_shm
   maximum_static_friction: limiting_friction
   maxwell_electromagnetic_theory: maxwell_electromagnetism
-  mean_kinetic_energy: kinetic_energy_temperature_relation
-  mean_kinetic_energy_temperature: kinetic_energy_temperature_relation
+  mean_kinetic_energy: mean_kinetic_energy_temperature
   mean_of_readings: mean_value
   mean_power_ac: average_power_ac
+  mechanical_vs_em_waves: electromagnetic_vs_mechanical_waves
   medical_laser_use: laser_medical_use
-  meson_structure: meson_quark_structure
-  mesons: meson
-  mesons_and_baryons: baryon_meson_quark_structure
+  meson: mesons
+  meson_quark_structure: meson_structure
+  mesons_and_baryons: baryons_mesons
+  metallic_conduction_model: metallic_conduction
   micrometer: micrometer_use
+  middle_ear_amplification: middle_ear_pressure_amplification
   middle_ear_impedance_matching: ear_impedance_matching
-  middle_ear_lever_action: ossicle_lever_action
-  middle_ear_pressure_amplification: middle_ear_amplification
   minimum_wavelength_cutoff: cutoff_wavelength
   minimum_wavelength_x_ray: minimum_wavelength
+  mobile_phone_environment: mobile_phone_environmental_impact
   mobile_phone_system: mobile_phone_network
   models_in_physics: scientific_models
   moderation: neutron_moderation
   moderator_and_control_rods: control_rods_moderator
   moderator_in_thermal_reactor: moderator
-  moderator_neutron_slowing: moderator
+  moderator_neutron_slowing: neutron_moderation
   moderator_role: moderator
-  moderator_slowing_neutrons: moderator
-  moderator_thermal_neutrons: moderator
+  moderator_slowing_neutrons: neutron_moderation
+  moderator_thermal_neutrons: neutron_moderation
+  moderator_thermalisation: neutron_moderation
   moderators: moderator
   molar_mass_and_particle_number: molar_mass_particle_number
   molar_mass_of_isotope: isotope_molar_mass
   mole_and_avogadro: avogadro_constant
+  mole_and_molar_mass: molar_mass_and_moles
   mole_avogadro_number: avogadro_constant
+  mole_number_and_molar_mass: molar_mass_and_moles
+  molecular_collision_frequency: molecular_collision_rate
   molecular_escape_from_liquid_surface: molecular_escape
-  molecular_kinetic_model: kinetic_theory
-  molecular_model: molecular_model_of_matter
   molecular_model_phase_change: phase_change_molecular_model
   molecular_potential_and_kinetic_energy: molecular_kinetic_and_potential_energy
-  molecular_speed_mass_dependence: rms_speed_mass_dependence
   molecular_speed_temperature: molecular_speed_and_temperature
-  molecular_structure_states: molecular_structure_of_phases
-  molecular_theory: molecular_model_of_matter
   molecular_theory_phases: molecular_structure_of_phases
   moles_from_molar_mass: molar_mass_and_moles
   moment_arm: lever_arm
-  moment_of_inertia_point_masses: moment_of_inertia_point_mass
+  moment_of_inertia_point_mass: moment_of_inertia
+  moment_of_inertia_point_masses: moment_of_inertia
+  moments: torque_moments
   moments_about_a_point: moments_about_pivot
   moments_equilibrium: rotational_equilibrium
   moments_of_force: moment_of_force
-  moments_torque: moments
-  momentum_change: change_in_momentum
-  momentum_change_collisions: momentum_change_in_collision
+  moments_torque: torque_moments
+  momentum_change_collisions: momentum_change
+  momentum_change_in_collision: momentum_change
   momentum_change_rate: rate_of_change_of_momentum
-  momentum_change_with_direction: momentum_change_vector
+  momentum_change_with_direction: momentum_direction_change
   momentum_components: momentum_vector_components
-  momentum_conservation_in_collisions: momentum_conservation_collisions
+  momentum_conservation: conservation_of_momentum
+  momentum_conservation_collisions: momentum_conservation_in_collisions
   momentum_conservation_in_decay: momentum_conservation_decay
-  momentum_direction_change: momentum_change_vector
   momentum_energy_conservation: energy_momentum_conservation
   momentum_energy_relation: relativistic_energy_momentum_relation
   momentum_from_kinetic_energy: kinetic_energy_momentum_relation
+  momentum_gradient_as_force: force_as_rate_of_change_of_momentum
   momentum_kinetic_energy_relation: kinetic_energy_momentum_relation
-  momentum_time_graph_gradient_as_force: momentum_gradient_as_force
+  momentum_position_uncertainty: momentum_uncertainty
+  momentum_time_graph_gradient_as_force: force_as_rate_of_change_of_momentum
   momentum_vector_change: momentum_change_vector
-  monochromatic: monochromatic_source
-  motor_effect_torque: motor_effect
+  motor_torque_on_current_loop: torque_on_current_loop
   moving_charge_magnetic_field: magnetic_field_of_moving_charge
   moving_charges_as_currents: current_as_moving_charge
   moving_charges_current: current_from_moving_charges
-  moving_source_frequency: frequency_shift
-  moving_source_frequency_shift: frequency_shift
-  moving_source_sound: moving_source
-  multi_slit_interference: multiple_slit_interference
+  mri_imaging: nuclear_magnetic_resonance_imaging
+  mutual_inductance: mutual_induction
   natural_frequency_from_resonance: natural_frequency
   nature_of_science_models: scientific_models
   near_point_far_point: near_and_far_point
-  net_force_constant_velocity: net_force_zero_constant_velocity
   net_force_effect_on_motion: net_force_effects
   net_force_for_acceleration: net_force_and_acceleration
   net_work_per_cycle: net_work_cycle
   neutrinos: neutrino
-  neutron_balance_steady_reaction: neutron_balance
   neutron_discovery_evidence: neutron_discovery
-  neutron_induced_fission_chain_reaction: chain_reaction
-  neutron_induced_reaction: induced_nuclear_reaction
+  neutron_induced_fission_chain_reaction: nuclear_fission_chain_reaction
   neutron_proton_ratio_stability: neutron_proton_ratio
   neutron_star_degeneracy: neutron_degeneracy_pressure
   newton_cooling_curve: newton_cooling
@@ -1353,53 +1344,56 @@ aliases:
   newton_gravitation_law: newtons_law_of_gravitation
   newton_law_gravitation: newtons_law_of_gravitation
   newton_law_of_gravitation: newtons_law_of_gravitation
+  newton_model_universe: newtonian_universe_model
   newton_second_law: newtons_second_law
   newton_second_law_connected_bodies: newtons_second_law_connected_bodies
-  newton_second_law_momentum_form: newtons_second_law_momentum_form
-  newton_second_law_rotation: rotational_newton_second_law
+  newton_second_law_rotation: newtons_second_law_rotation
   newton_second_law_system: newtons_second_law
-  newton_second_law_variable_mass: newtons_second_law_variable_mass
-  newton_static_universe: newtonian_universe
   newton_third_law: newtons_third_law
-  newton_third_law_pairs: newtons_third_law_pairs
+  newton_third_law_pairs: newtons_third_law
   newton_universal_gravitation: newtons_law_of_gravitation
+  newton_universe_assumptions: newtonian_universe_assumptions
   newtonian_gravitation: newtons_law_of_gravitation
   newtons_gravitation: newtons_law_of_gravitation
   newtons_law_gravitation: newtons_law_of_gravitation
   newtons_second_law_for_connected_bodies: newtons_second_law_connected_bodies
   newtons_second_law_in_lift: newtons_second_law_lift
   newtons_second_law_momentum: newton_second_law_momentum
-  newtons_second_law_rotation: rotational_newton_second_law
+  newtons_second_law_momentum_form: newton_second_law_momentum_form
   newtons_second_law_system: newtons_second_law
   newtons_second_law_systems: newtons_second_law
+  newtons_second_law_variable_mass: newton_second_law_variable_mass
+  newtons_third_law_action_reaction: action_reaction_pairs
+  newtons_third_law_pairs: newtons_third_law
   newtons_third_law_rocket_thrust: newton_third_law_rocket
-  node_separation: standing_wave_node_spacing
+  nmr_imaging: nuclear_magnetic_resonance_imaging
+  node_antinode: nodes_and_antinodes
+  node_separation: node_spacing
   nodes_antinodes: nodes_and_antinodes
   non_ohmic: non_ohmic_resistance
+  non_ohmic_conductor_iv_graph: non_ohmic_conductor
   non_ohmic_resistor: non_ohmic_resistance
   non_renewable_energy_resources: non_renewable_energy
   non_renewable_energy_sources: non_renewable_energy
+  non_renewable_resources: renewable_vs_nonrenewable
   normal_adjustment: astronomical_telescope_normal_adjustment
   normal_reaction_force: normal_force
+  ntc_thermistor: thermistor_ntc
   nuclear_atom: nuclear_model_of_atom
   nuclear_atom_model: nuclear_model_of_atom
   nuclear_binding_energy: binding_energy
   nuclear_binding_energy_curve: binding_energy
-  nuclear_decay_equations: nuclear_decay_equation
+  nuclear_decay_equation: nuclear_decay_equations
   nuclear_density_constancy: nuclear_density_constant
   nuclear_equations: nuclear_equation
-  nuclear_fission_chain_reaction: chain_reaction
   nuclear_fission_energy: fission_energy_release
   nuclear_fission_energy_release: fission_energy_release
   nuclear_fuel_enrichment: fuel_enrichment
   nuclear_fusion_energy: nuclear_fusion_energy_release
-  nuclear_fusion_in_stars: nuclear_fusion
   nuclear_fusion_reaction: nuclear_fusion
-  nuclear_fusion_reactor: fusion_reactors
-  nuclear_fusion_stars: nuclear_fusion
+  nuclear_fusion_stars: nuclear_fusion_in_stars
   nuclear_gamma_emission: gamma_emission
-  nuclear_magnetic_resonance_imaging: nmr_imaging
-  nuclear_model: rutherford_nuclear_model
+  nuclear_model: rutherford_model
   nuclear_moderator: moderator
   nuclear_radius_a_one_third: nuclear_radius
   nuclear_radius_estimate: nuclear_radius_estimation
@@ -1416,19 +1410,14 @@ aliases:
   nuclear_size: nuclear_radius
   nuclear_size_estimate: nuclear_radius_estimation
   nuclear_size_scaling: nuclear_radius
-  nuclear_stability: stability_of_nuclei
-  nuclear_stability_curve: stability_of_nuclei
-  nuclear_stability_neutron_proton_ratio: neutron_proton_ratio
-  nuclear_vs_fossil: fossil_fuel_vs_nuclear
-  nucleon_and_proton_number_conservation: conservation_of_nucleon_and_proton_number
-  nucleon_composition: nuclear_composition
-  nucleon_structure_quarks: quark_structure_of_nucleon
+  nuclear_stability_curve: nuclear_stability
+  nuclear_vs_fossil: fossil_vs_nuclear
+  nucleon_number_density: nuclear_density
+  nucleon_structure: nucleon_structure_quarks
   nucleons: nucleon
-  nucleus_size: nuclear_radius
   nuclide_isotope: nuclide_isotope_definitions
   nuclide_notation: nuclear_notation
   nuclide_notation_conservation: nuclear_notation_conservation
-  null_point_field: zero_field_point
   ohmic_and_non_ohmic_behaviour: non_ohmic_behaviour
   ohmic_and_non_ohmic_conductors: non_ohmic_conductor
   ohmic_and_nonohmic_iv: ohmic_vs_nonohmic_iv
@@ -1437,84 +1426,91 @@ aliases:
   ohms_law_in_circuits: ohms_law_circuit
   ohms_law_resistance: ohms_law
   ohms_law_resistance_definition: ohms_law
+  oil_drop_equilibrium: millikan_oil_drop
   op_amp_ideal_properties: ideal_op_amp
   op_amp_non_inverting: non_inverting_amplifier
   op_amp_non_inverting_amplifier: non_inverting_amplifier
+  op_amp_open_loop_gain: op_amp_gain
   op_amp_properties: ideal_op_amp
   open_and_closed_pipes: open_closed_pipe
   open_circuit_fault: open_circuit
+  open_closed_pipe_harmonics: open_closed_pipe
   open_closed_universe: open_closed_flat_universe
   open_cluster: open_clusters
   open_flat_closed_universe: open_closed_flat_universe
+  open_pipe_harmonics: harmonics_open_pipe
   open_pipe_resonance: standing_waves_open_pipe
-  open_vs_closed_pipe: open_closed_pipe
   optic_fibre: optical_fibre
-  optic_fibre_acceptance_angle: acceptance_angle
   optic_fibre_attenuation: optical_fibre_attenuation
   optical_fibre_cladding: optic_fibre_cladding
+  orbit_radius: orbital_radius
   orbital_eccentricity: earth_orbit_eccentricity
-  orbital_motion: planetary_motion
+  orbital_energy_conservation: energy_conservation_in_orbit
+  orbital_period_cyclotron: cyclotron_period
   orbital_period_radius: orbital_period_radius_relation
   orbital_period_radius_relationship: orbital_period_radius_relation
   orbital_speed_and_radius: orbital_speed_radius_relation
   orbital_speed_radius: orbital_speed_radius_relation
   orbital_speed_scaling: orbital_speed_radius_relation
-  orbital_total_energy: total_orbital_energy
+  orbital_total_energy: orbital_energy
   order_of_diffraction: diffraction_order
   order_of_events: event_ordering
   order_of_magnitude_estimate: order_of_magnitude_estimation
   order_of_maximum: maximum_order
   orders_of_magnitude: order_of_magnitude
-  ossicle_amplification: middle_ear_amplification
-  ossicles_lever_action: ossicle_lever_action
-  ossicles_lever_system: ossicle_lever
-  pair_annihilation: annihilation
+  ossicle_lever_action: ossicles_lever_action
+  parabolic_trajectory: parabolic_path
   paradigm_shift_nature_of_science: nature_of_science_paradigm_shift
   parallax: stellar_parallax
   parallel_capacitors: capacitors_in_parallel
   parallel_cells: cells_in_parallel
   parallel_circuit: parallel_circuits
+  parallel_circuit_current_division: parallel_circuit_current
+  parallel_circuit_current_sharing: parallel_circuit_current
   parallel_current_division: current_division
-  parallel_currents_attract: attraction_of_parallel_currents
+  parallel_plate_capacitance: parallel_plate_capacitor
   parallel_resistance: parallel_resistors
   parallel_resistor_power: parallel_resistors_power
+  parallel_resistors_current_division: current_division
+  parallel_velocity_zero_force: force_parallel_to_velocity_zero
   parsec_distance_definition: parsec_distance
   parsec_unit: parsec
   particle_average_speed_over_cycle: average_speed_over_cycle
-  particle_creation_energy: particle_creation
   particle_detectors: particle_detection
-  particle_in_a_box: electron_in_a_box
-  particle_in_box: electron_in_a_box
-  particle_oscillation_average_speed: shm_average_speed
+  particle_in_box: particle_in_a_box
+  particle_nature_of_cathode_rays: cathode_rays
+  particle_oscillation_average_speed: average_speed_over_cycle
   particle_speed_average_over_cycle: average_speed_over_cycle
-  particle_speed_in_wave: transverse_wave_particle_velocity
-  particle_velocity_in_wave: transverse_wave_particle_velocity
+  particle_speed_in_wave: particle_velocity_in_wave
+  particle_velocity_from_wave_shape: particle_velocity_in_wave
+  particle_versus_wave_velocity: wave_velocity_vs_particle_velocity
+  path_difference_interference: path_difference
   path_difference_wavelength_relation: wavelength_and_path_difference
   pauli_exclusion: pauli_exclusion_principle
-  peak_and_rms_voltage: peak_vs_rms_voltage
-  peak_demand_response: power_demand_response
-  peak_emf_frequency_dependence: emf_frequency_dependence
-  peak_to_rms_voltage: peak_vs_rms_voltage
-  peak_versus_rms_values: peak_vs_rms_voltage
-  peak_vs_rms_values: peak_vs_rms_voltage
+  peak_and_rms_voltage: peak_vs_rms_values
+  peak_to_rms_voltage: peak_vs_rms_values
+  peak_versus_rms_values: peak_vs_rms_values
+  peak_vs_rms_voltage: peak_vs_rms_values
+  pendulum: simple_pendulum
+  pendulum_period: simple_pendulum
+  penetrating_radiation: penetration_of_radiation
   penetration: penetration_of_radiation
-  percentage_uncertainty_product: propagation_of_percentage_uncertainty
-  percentage_uncertainty_propagation: propagation_of_percentage_uncertainty
+  penetration_and_ionization: ionising_power_and_penetration
+  percentage_uncertainty_propagation: percentage_uncertainty
   period_and_angular_frequency: angular_frequency_period_relation
   period_and_frequency: period_frequency_relation
   period_and_wavelength: wavelength_and_period
   period_frequency: period_frequency_relation
-  period_from_phase: phase_and_period
+  period_from_phase: wave_phase_and_period
   period_luminosity: period_luminosity_relation
   period_of_oscillation: oscillation_period
   period_of_wave: wave_period
   period_wavelength_relation: wavelength_and_period
   permittivity_of_dielectric: dielectric_permittivity
-  permittivity_permeability_product: permeability_permittivity_relation
+  phase_and_period: wave_phase_and_period
   phase_change_constant_temperature: phase_change_at_constant_temperature
-  phase_change_energy: phase_change_latent_heat
   phase_change_graph: phase_change
-  phase_change_molecular: phase_change_molecular_model
+  phase_change_plateaus: phase_change_plateau
   phase_difference_from_path: path_difference_phase
   phase_difference_from_path_length: path_difference_phase
   phase_difference_from_path_separation: path_difference_phase
@@ -1522,267 +1518,284 @@ aliases:
   phase_difference_wave: phase_difference
   phase_in_standing_wave: standing_wave_phase
   phase_in_standing_waves: standing_wave_phase
-  phase_inversion_fixed_end: wave_reflection_fixed_end
-  phase_of_shm: shm_phase_relationships
+  phase_inversion_fixed_end: fixed_end_reflection
+  phase_inversion_on_reflection: phase_inversion
+  phase_of_shm: shm_phase_relationship
   phase_relation: phase_relationship
-  phase_relationship_in_shm: shm_phase_relationships
+  phase_relationship_in_shm: shm_phase_relationship
   phase_relationship_in_standing_wave: standing_wave_phase
   phase_relationship_induced_emf: induced_emf_phase
+  photoelectric_current_intensity: photoelectric_current
   photoelectric_gradient_planck_constant: planck_constant_from_graph
+  photoelectron_intensity_current: photoelectric_current
   photoelectron_kinetic_energy_graph: photoelectron_kinetic_energy
-  photon_emission_spectrum: emission_spectrum
+  photon_emission_atomic_transition: atomic_transitions
   photon_emission_transition: photon_emission_transitions
   photon_energy_and_wavelength: photon_energy_wavelength_relation
-  photon_energy_frequency_relation: photon_energy_frequency
+  photon_energy_frequency: photon_energy_hf
+  photon_energy_frequency_relation: photon_energy_hf
   photon_energy_from_transition: photon_energy_transition
   photon_energy_from_wavelength: photon_energy_wavelength_relation
-  photon_energy_hf: photon_energy_frequency
-  photon_energy_in_gravitational_field: photon_energy_gravitational_field
+  photon_energy_gravitational_field: photon_energy_in_gravitational_field
   photon_energy_level_transition: photon_energy_transition
   photon_energy_transitions: photon_energy_transition
   photon_energy_wavelength: photon_energy_wavelength_relation
-  photon_number_quantum_efficiency: quantum_efficiency
+  photon_flux_intensity: photon_flux
+  photon_frequency_e_equals_hf: photon_energy_e_equals_hf
   photon_wavelength_relation: photon_wavelength
   photovoltaic_cells: photovoltaic_cell
   photovoltaic_efficiency: solar_panel_efficiency
-  pipe_harmonics: harmonics_in_pipes
+  photovoltaic_energy_conversion: solar_energy_conversion
+  physical_pendulum_period: physical_pendulum
   pit_depth_destructive_interference: destructive_interference_pit_depth
   pit_depth_interference: destructive_interference_pit_depth
-  pit_depth_quarter_wavelength: destructive_interference_pit_depth
+  pixel_charge_storage: charge_stored_per_pixel
   planck_constant: planck_constant_from_graph
+  planck_constant_determination: planck_constant_from_graph
   planck_constant_from_gradient: planck_constant_from_graph
   planck_constant_gradient: planck_constant_from_graph
+  plane_mirror_reflection: plane_mirror
   plane_of_polarization: plane_polarization
   planet_distances: planetary_distances
-  planet_size: planetary_sizes
-  planet_sizes: planetary_sizes
-  planetary_brightness_variation: planetary_brightness
-  planetary_energy_balance: energy_balance_planet
-  planetary_motion_observed: planetary_motion
-  planetary_temperature: planetary_surface_temperature
-  plotting_data_point: plotting_data
-  plotting_points: plotting
+  planet_sizes: planet_size
+  planetary_energy_balance: energy_balance_of_earth
+  planetary_sizes: planet_size
   plum_pudding_model: thomson_plum_pudding_model
-  point_charge_field_direction: field_direction_point_charges
   point_charge_field_strength: point_charge_field
-  polar_orbit: polar_orbiting_satellites
-  polar_orbiting_satellite: polar_orbiting_satellites
-  polaris: pole_star
+  point_charge_potential: electric_potential_point_charge
+  poiseuille_flow_r4: poiseuille_flow
+  polar_orbiting_satellite: polar_orbit
+  polar_orbiting_satellites: polar_orbit
   polarisation: polarization
   polarisation_by_filter: polarizing_filter
-  polarisation_by_reflection: polarization_by_reflection
+  polarisation_by_reflection: polarization
   polarisation_malus_law: malus_law
   polarisation_of_light: polarization_of_light
   polarisation_transverse_waves: polarization
+  polarising_filter: polarizing_filter
   polarization_by_filter: polarizing_filter
+  polarization_by_reflection: polarization
   polarization_malus_law: malus_law
-  polarization_reflection: polarization_by_reflection
+  polarization_reflection: polarization
   polarization_transverse_waves: polarization
   polarized_light: polarization_of_light
   polaroid_filter: polarizing_filter
   postulates_of_relativity: postulates_of_special_relativity
   postulates_special_relativity: postulates_of_special_relativity
+  potential_difference: electric_potential_difference
+  potential_difference_across_branches: potential_difference_across_parallel_branch
   potential_difference_kinetic_energy: kinetic_energy_from_potential_difference
-  potential_difference_work: work_by_potential_difference
+  potential_difference_work: work_done_by_potential_difference
   potential_divider_series: potential_divider
+  potential_divider_voltage_drop: potential_divider
   potential_energy_difference: potential_difference_energy
   potential_energy_in_shm: potential_energy_shm
-  potential_energy_of_molecules: molecular_potential_energy
-  potential_gradient_field_strength: field_strength_potential_gradient
   potential_gradient_vector: potential_gradient
   potential_inside_conductor: equipotential_inside_conductor
   potential_inverse_distance: inverse_distance_potential
-  potential_of_point_charge: point_charge_potential
+  potential_of_point_charge: electric_potential_point_charge
   potential_superposition: superposition_of_potentials
   potential_vs_distance: potential_vs_distance_graph
   power_and_efficiency: power_efficiency
-  power_and_energy_rate: power_energy_relation
+  power_and_energy: power_energy_relation
+  power_and_energy_rate: power_energy_rate
   power_and_energy_transfer: power_energy_transfer
-  power_and_force: power_force_velocity
+  power_and_force: power_of_force
   power_as_energy_over_time: power_as_energy_per_time
   power_as_energy_rate: power_as_energy_per_time
   power_as_energy_transfer_rate: power_as_energy_per_time
   power_as_rate_of_energy: power_as_energy_per_time
   power_as_rate_of_energy_transfer: power_as_energy_per_time
-  power_as_work_over_time: power_as_rate_of_work
-  power_as_work_rate: power_as_rate_of_work
+  power_as_rate_of_work: power_as_energy_per_time
+  power_as_work_over_time: power_as_energy_per_time
+  power_as_work_rate: power_as_energy_per_time
   power_conservation_in_transformer: power_conservation_transformer
-  power_cubic_wind_speed: wind_power_proportional_to_v_cubed
+  power_cubic_wind_speed: power_proportional_to_speed_cubed
   power_dissipated: power_dissipation
   power_dissipated_in_resistor: power_dissipation_in_resistor
   power_dissipation_in_resistors: power_dissipation_in_resistor
   power_dissipation_resistor: power_dissipation_in_resistor
   power_energy: power_energy_relation
-  power_energy_rate: power_energy_relation
-  power_energy_time: power_energy_relation
   power_flow_rate: power_from_flow_rate
   power_from_energy: power_energy_relation
-  power_from_energy_rate: power_energy_relation
+  power_from_energy_rate: power_energy_rate
   power_from_flow: power_from_flow_rate
   power_from_force_and_velocity: power_force_velocity
   power_from_force_velocity: power_force_velocity
   power_from_gravity: power_of_gravity
-  power_from_intensity: power_intensity
-  power_from_water_flow: power_from_flow_rate
   power_from_wind: wind_power
+  power_gravitational_pe: gravitational_potential_power
   power_heating: heating_power
-  power_in_resistors: power_in_resistor
+  power_in_resistor: resistor_power
+  power_intensity: power_from_intensity
   power_intensity_area: intensity_power_area
   power_law_relation: power_law
   power_law_relationship: power_law
-  power_law_uncertainty: uncertainty_in_powers
+  power_law_uncertainty: uncertainty_propagation_powers
   power_loss_in_transmission: power_transmission_losses
-  power_of_force: power_force_velocity
+  power_mechanical: mechanical_power
+  power_of_heater: heating_power
   power_output_mgv: power_mgv
   power_per_unit_area: intensity_power_area
   power_plant_efficiency: power_station_efficiency
-  power_proportional_to_speed_cubed: wind_power_proportional_to_v_cubed
   power_proportionalities: proportionality_powers
-  power_scaling_v_cubed: wind_power_proportional_to_v_cubed
+  power_scaling_v_cubed: power_proportional_to_speed_cubed
   power_station_energy_conversion: energy_conversion_in_power_station
   power_station_energy_transfer: energy_transfer_in_power_station
   power_station_energy_transfers: energy_transfer_in_power_station
-  power_station_energy_transformations: energy_transfer_in_power_station
+  power_station_energy_transformations: energy_transformations_power_station
   power_thermal: thermal_power
   power_unit: power_units
   precision_of_measurement: measurement_precision
   precision_vs_accuracy: accuracy_vs_precision
-  pressure_amplification: middle_ear_amplification
   pressure_depth_rhogh: fluid_pressure_depth
-  pressure_equalisation: pressure_equalization
+  pressure_equalization: pressure_equalisation
   pressure_equals_force_over_area: pressure_force_area
   pressure_force_over_area: pressure_force_area
   pressure_force_relation: pressure_from_force
   pressure_from_force_over_area: pressure_force_area
   pressure_from_kinetic_theory: kinetic_theory_pressure
+  pressure_from_molecular_collisions: gas_pressure_from_molecular_collisions
   pressure_kinetic_theory: kinetic_theory_pressure
+  pressure_scaling: pressure_proportionality
   pressure_temperature_law: pressure_law
   pressure_temperature_law_constant_volume: pressure_law_constant_volume
   pressure_temperature_relation_constant_volume: pressure_law_constant_volume
   pressure_temperature_volume_relation: pressure_volume_temperature_relation
-  pressure_volume_amount_ratio: pressure_volume_amount_relation
+  pressure_volume_amount_ratio: amount_of_gas_proportional_to_pv
+  pressure_volume_amount_relation: amount_of_gas_proportional_to_pv
   pressure_volume_diagram: pv_diagram
   pressure_volume_temperature_relationship: pressure_volume_temperature_relation
   primary_energy_source: primary_energy_sources
   primary_maxima: principal_maxima
   principal_focus: focal_point
-  principal_maxima_sharpness: principal_maxima_sharpening
-  principal_maxima_width: principal_maximum_width
+  principal_maxima_sharpening: principal_maxima_sharpness
   principle_of_equivalence: equivalence_principle
-  principle_of_moments: moments
+  principle_of_moments: torque_moments
   principle_of_superposition: superposition_principle
-  probability_of_decay: radioactive_decay_probability
+  prism_refraction: refraction_prism
+  probability_of_decay: decay_probability
   projectile_air_resistance: air_resistance_projectile
-  projectile_horizontal_component: horizontal_velocity_component
-  projectile_motion_horizontal_component: horizontal_velocity_component
+  projectile_motion_horizontal_component: projectile_horizontal_component
   projectile_motion_vertical: vertical_projectile_motion
   projectile_vertical: vertical_projectile
   projectile_vertical_motion: vertical_projectile_motion
+  projectile_with_drag: projectile_motion_with_drag
   propagating_uncertainties: uncertainty_propagation
+  propagation_of_percentage_uncertainty: percentage_uncertainty
   propagation_of_uncertainties: uncertainty_propagation
   propagation_of_uncertainty: uncertainty_propagation
   proportionality_from_graph: proportionality_graph
   proportionality_reasoning: proportional_reasoning
   proton_and_nucleon_number: nucleon_number_and_proton_number
+  pt_graph_gradient: pressure_temperature_graph_gradient
   ptolemaic_epicycles: epicycles
   pulsars: pulsar
   pulse_echo: echo_ranging
-  pulse_reflection_fixed_end: wave_reflection_fixed_end
-  pv_cycle: pv_diagram_cycle
-  pv_diagram_area: work_done_pv_area
-  pv_diagram_work_area: work_done_pv_area
+  pulse_reflection_fixed_end: fixed_end_reflection
+  pulse_superposition: superposition_of_pulses
+  pv_cycle_heat_engine: heat_engine_cycle
+  pv_diagram_cycle: pv_cycle
   pv_diagram_work_as_area: work_as_area_under_pv_curve
   pv_diagram_work_done: pv_diagram_work
   pv_diagrams: pv_diagram
   pv_equals_nrt: ideal_gas_equation
-  pv_work: pressure_volume_work
-  pv_work_area: work_done_pv_area
+  pv_work_area: work_area_under_pv
+  q_factor: quality_factor
   quantisation_of_angular_momentum: angular_momentum_quantization
   quantization_of_energy: energy_quantization
   quantized_angular_momentum: angular_momentum_quantization
   quantized_energy: energy_quantization
-  quantized_energy_levels: energy_levels
-  quark_composition_of_hadrons: quark_composition
+  quark_content_of_hadrons: quark_content
+  quark_evidence: evidence_for_quarks
+  quark_flavour_content: quark_content
   quark_structure_baryon_meson: baryon_meson_quark_structure
-  quark_structure_of_mesons: meson_quark_structure
-  quark_structure_of_nucleons: quark_structure_of_nucleon
-  quarks: quark_structure
+  quark_structure_of_mesons: meson_structure
+  quark_structure_of_nucleon: nucleon_structure_quarks
+  quark_structure_of_nucleons: nucleon_structure_quarks
   quarter_wavelength_path_difference: path_difference_quarter_wavelength
   radial_field_point_charge: point_charge_field
   radiated_intensity: intensity_of_radiation
+  radiated_power_scaling: radiated_power
   radiation_absorption: absorption_of_radiation
   radiation_intensity: intensity_of_radiation
   radiation_penetration: penetration_of_radiation
+  radiation_penetration_ionization: ionising_power_and_penetration
   radiation_therapy: radiotherapy
-  radio_interferometry: radio_telescope_interferometry
   radio_telescope_array: radio_telescope_arrays
   radioactive_activity_decay: activity_decay
   radioactive_decay: radioactive_decay_law
   radioactive_decay_activity: activity_decay
   radioactive_decay_constant: decay_constant
-  radioactive_decay_count_rate: count_rate
   radioactive_decay_curve: decay_curve
-  radioactive_decay_equation: nuclear_decay_equation
-  radioactive_decay_equations: nuclear_decay_equation
+  radioactive_decay_equation: nuclear_decay_equations
+  radioactive_decay_equations: nuclear_decay_equations
   radioactive_decay_exponential: exponential_decay
-  radioactive_decay_random: radioactive_decay_randomness
+  radioactive_decay_half_life: half_life_decay
+  radioactive_decay_probability: decay_probability
+  radioactive_decay_random: random_radioactive_decay
+  radioactive_decay_randomness: random_radioactive_decay
+  radioactive_decay_sequences: radioactive_decay_series
   radioactive_half_life: half_life
-  radioactive_half_life_decay: radioactive_decay_half_life
+  radioactive_half_life_decay: half_life_decay
   radioactive_tracers: radioactive_tracer
-  radioisotope_tracers: radioactive_tracer
   radiometric_dating: radioactive_dating
   radius_mass_relation: mass_from_radius
   random_and_systematic_errors: random_and_systematic_error
-  random_nature_of_decay: radioactive_decay_randomness
-  random_radioactive_decay: radioactive_decay_randomness
+  random_decay: random_radioactive_decay
+  random_nature_of_decay: random_radioactive_decay
+  random_spontaneous_decay: random_radioactive_decay
   random_vs_systematic_error: random_and_systematic_error
-  randomness_of_decay: radioactive_decay_randomness
+  randomness_of_decay: random_radioactive_decay
   range_mass_uncertainty_principle: range_mass_uncertainty
   range_of_force_from_mass: range_of_force_mass
   range_of_force_from_uncertainty: range_of_force
   range_of_force_uncertainty: range_of_force
   range_of_force_uncertainty_principle: range_of_force
-  range_of_interaction: interaction_range
   rate_of_change_flux: rate_of_change_of_flux
+  rate_of_heat_loss: heat_loss_rate
   rate_of_kinetic_energy_change: rate_of_change_of_kinetic_energy
   rate_of_thermal_energy_transfer: thermal_energy_transfer_rate
-  ray_diagram_convex_lens: ray_diagram_converging_lens
-  ray_diagram_lens: thin_lens_ray_diagram
-  ray_diagram_lenses: thin_lens_ray_diagram
+  ray_diagram_convex_lens: convex_lens_ray_diagram
+  ray_diagram_lens: ray_diagram_lenses
   ray_diagrams: ray_diagram
   rayleigh_criterion_resolution: rayleigh_criterion
   reaction_force_at_hinge: hinge_reaction_force
   reactor_components: nuclear_reactor_components
+  reactor_efficiency: nuclear_reactor_efficiency
   reading_a_scale: reading_scale
   real_gas_deviations: real_gas_deviation
-  real_vs_ideal_gas: ideal_vs_real_gas
-  real_vs_virtual_image: real_virtual_image
+  real_virtual_image: real_and_virtual_images
+  real_vs_virtual_image: real_and_virtual_images
+  receding_source: source_receding
   recession_speed: recession_velocity
   recessional_speed: recession_velocity
   recessional_velocity: recession_velocity
-  recoil_speed: recoil
   red_giants: red_giant
   redshift_doppler: doppler_redshift
-  reference_frame: reference_frames
+  redshift_wavelength_shift: redshift
+  redshift_z: redshift
+  reference_frames: reference_frame
   reflected_doppler_shift: doppler_effect_reflection
-  reflected_intensity_fraction: reflected_power_fraction
+  reflected_power_fraction: reflected_intensity_fraction
   reflection_at_boundaries: reflection_at_boundary
-  reflection_at_fixed_end: wave_reflection_fixed_end
+  reflection_at_fixed_end: fixed_end_reflection
   reflection_of_sound: sound_reflection
-  reflection_of_waves: wave_reflection
-  reflection_polarization: polarization_by_reflection
+  reflection_of_waves: reflection
+  reflection_polarization: polarization
   reflection_refraction: reflection_and_refraction
-  refraction_apparent_depth: apparent_depth
   refraction_at_boundaries: refraction_at_boundary
-  refraction_critical_angle: critical_angle
-  refraction_in_prism: prism_refraction
-  refraction_of_waves: wave_refraction
-  refraction_snell: snell_law
-  refraction_snell_law: snell_law
-  refraction_snells_law: snell_law
+  refraction_glass_block: refraction_through_glass_block
+  refraction_in_prism: refraction_prism
+  refraction_of_wavefronts: refraction
+  refraction_of_waves: refraction
+  refraction_snell: snells_law
+  refraction_snell_law: snells_law
+  refraction_snells_law: snells_law
   refraction_sound: refraction_of_sound
   refraction_through_multiple_layers: refraction_through_layers
-  refraction_wavefronts: refraction_of_wavefronts
+  refraction_wavefronts: refraction
+  refraction_wavelength_dependence: refractive_index_wavelength_dependence
   refractive_index_and_speed: refractive_index
   refractive_index_and_wave_speed: refractive_index
   refractive_index_from_speed: refractive_index
@@ -1790,104 +1803,90 @@ aliases:
   refractive_index_speed_of_light: refractive_index
   refractive_index_wave_speed: refractive_index
   refrigerator_coefficient_of_performance: coefficient_of_performance
+  relative_closing_speed: closing_speed
   relative_speed: relative_velocity
-  relative_speed_frequency_shift: frequency_shift
   relativistic_doppler: relativistic_doppler_effect
   relativistic_electromagnetism: relativity_of_electromagnetism
   relativistic_energy: relativistic_total_energy
   relativistic_energy_momentum: relativistic_energy_momentum_relation
-  relativistic_invariant_mass: invariant_mass
   relativistic_momentum_energy: relativistic_energy_momentum_relation
-  relativity_of_electric_magnetic_force: relativity_of_electromagnetic_fields
+  relativity_of_electromagnetic_fields: relativity_of_electromagnetism
   relativity_postulates: postulates_of_special_relativity
   relaxation_times: relaxation_time
-  renewable_energy_sources: renewable_energy
   renewable_vs_nonrenewable_sources: renewable_vs_nonrenewable
   repeated_measurements: repeat_measurements
+  resistance_and_cross_section: resistance_cross_section
   resistance_and_geometry: resistance_geometry
   resistance_and_length: resistance_length_graph
-  resistance_and_resistivity: resistivity_and_resistance
-  resistance_cross_section: resistance_and_cross_section
-  resistance_dependence_on_cross_section: resistance_and_cross_section
-  resistance_dependence_on_dimensions: resistance_length_dependence
-  resistance_dependence_on_geometry: resistance_length_dependence
   resistance_dependence_on_length_and_area: resistance_length_area_dependence
-  resistance_from_iv: resistance_from_graph
-  resistance_from_iv_graph: resistance_from_graph
-  resistance_from_resistivity: resistivity_and_resistance
-  resistance_from_v_i_graph: resistance_from_graph
+  resistance_from_iv: resistance_from_iv_graph
+  resistance_from_resistivity: resistance_and_resistivity
+  resistance_from_v_i_graph: resistance_from_iv_graph
+  resistance_of_wire: resistance
   resistance_power_ratio: power_ratio_resistance
   resistance_power_relation: power_and_resistance
-  resistance_resistivity_relation: resistivity_and_resistance
+  resistance_resistivity_relation: resistance_and_resistivity
   resistance_temperature: resistance_temperature_graph
-  resistance_units: units_of_resistance
+  resistance_temperature_variation: resistance_vs_temperature
   resistance_wire_dimensions: resistance_dimensions
-  resistive_heating: ohmic_heating
+  resistive_heating: resistor_heating
+  resistivity_and_resistance: resistance_and_resistivity
   resistivity_of_wire: resistivity
-  resistivity_resistance: resistivity_and_resistance
-  resistor_heating: ohmic_heating
-  resistor_network: series_parallel_resistor_networks
-  resistor_networks: series_parallel_resistor_networks
-  resistor_power: power_in_resistor
+  resistivity_relation: resistance_and_resistivity
+  resistor_network: resistor_networks
   resistor_power_dissipation: power_dissipation_in_resistor
   resistors_in_parallel: parallel_resistors
-  resistors_in_series: series_resistors
+  resistors_in_series: series_resistance
   resistors_parallel: parallel_resistors
   resistors_series_parallel: series_parallel_resistors
   resolution_and_wavelength: resolution_wavelength
   resolution_circular_aperture: circular_aperture_resolution
   resolution_of_forces: resolving_forces
   resolution_of_image: image_resolution
-  resolution_of_two_sources: resolution
+  resolution_of_images: image_resolution
   resolving_force: force_resolution
-  resolving_force_components: net_force_components
-  resolving_tension: tension_resolution
-  resolving_velocity_components: velocity_components
-  resonance_frequency: natural_frequency
-  resonance_in_pipes: standing_waves_in_pipes
+  resonance_air_column: air_column_resonance
   resonance_larmor_frequency: larmor_frequency
   resonance_natural_frequency: natural_frequency
-  resonant_frequency: natural_frequency
+  resonant_frequency: resonance_frequency
   restoring_force_oscillation: restoring_force
-  resultant_force_and_acceleration: net_force_and_acceleration
   resultant_force_components: net_force_components
-  resultant_force_direction: net_force_direction
+  resultant_force_system: resultant_force
   resultant_force_zero_at_constant_velocity: net_force_zero_constant_velocity
   resultant_force_zero_constant_velocity: net_force_zero_constant_velocity
   retarding_potential: stopping_potential
   right_hand_grip_rule: right_hand_rule
-  right_hand_rule_direction: force_direction_right_hand_rule
-  rms_ac_power: ac_power_rms
-  rms_and_peak_voltage: peak_vs_rms_voltage
+  rms_and_peak_voltage: peak_vs_rms_values
+  rms_current_equivalence: rms_current
   rms_molecular_speed: molecular_speed_and_temperature
   rms_speed_of_gas: rms_speed_ideal_gas
   rms_speed_temperature_relationship: rms_speed_temperature
-  rms_to_peak_values: peak_vs_rms_voltage
-  rms_value: rms_values
+  rms_to_peak_values: peak_vs_rms_values
   rms_value_of_sinusoidal_emf: rms_emf
-  rocket_propulsion_momentum: rocket_thrust_momentum
+  rms_values: rms_value
+  rod_force_varies_with_position: rod_force
   rolling_angular_velocity: angular_velocity_rolling
-  rutherford_model: rutherford_nuclear_model
-  rutherford_scattering_deviation: deviation_from_rutherford
-  sankey_diagram_reading: sankey_diagram
-  satellite_orbital_decay: orbital_decay
-  scalar_potential_summation: superposition_of_potentials
-  scalar_vs_vector: vector_vs_scalar
+  rotational_newton_second_law: newtons_second_law_rotation
+  rutherford_nuclear_model: rutherford_model
+  rutherford_scattering_deviation: deviation_from_rutherford_scattering
   scale_factor_graph: scale_factor
   scale_factor_of_universe: scale_factor
-  scale_factor_vs_time: scale_factor
   scale_reading: reading_scale
   scaling_area: area_scaling
-  scaling_area_volume: surface_area_to_volume_ratio
+  scaling_area_volume: scaling_surface_area_to_volume
   scaling_of_surface_gravity: surface_gravity_scaling
-  scaling_surface_area_to_volume: surface_area_to_volume_ratio
-  scaling_surface_area_volume: surface_area_to_volume_ratio
+  scaling_surface_area_volume: scaling_surface_area_to_volume
   scientific_method_in_physics: scientific_method
-  second_law_heat_flow_direction: heat_flow_direction
-  second_law_of_thermodynamics: second_law_thermodynamics
+  second_law_thermodynamics: second_law_of_thermodynamics
+  second_postulate_speed_of_light: light_speed_postulate
+  secondary_cell_charging: secondary_cell_recharging
+  semiconductor_electron_hole_pairs: electron_hole_pairs
   series_and_parallel_resistors: series_parallel_resistors
   series_capacitors: capacitors_in_series
+  series_circuit_graph_method: series_circuit_graphical_solution
   series_circuit_potential_divider: potential_divider_circuit
+  series_circuit_potential_division: potential_divider_circuit
+  series_circuit_voltage_division: potential_divider_circuit
   series_circuits: series_circuit
   series_parallel_capacitors: capacitors_series_parallel
   series_parallel_cells: cells_series_parallel
@@ -1895,143 +1894,134 @@ aliases:
   series_parallel_combination: series_parallel_resistor_combination
   series_parallel_resistance: series_parallel_resistors
   series_parallel_resistor_circuits: series_parallel_circuits
-  series_resistance: series_resistors
   series_resistance_combination: series_resistor_combination
-  series_resistor: series_resistors
-  series_resistor_circuit: series_circuit_resistance
+  series_resistor: series_resistance
+  series_resistor_voltage_divider: potential_divider
+  series_resistors: series_resistance
   series_resistors_potential_division: potential_divider
   series_resistors_voltage_division: potential_divider
-  sharp_maxima: principal_maxima_sharpening
   shm_acceleration_displacement: shm_acceleration_displacement_relation
   shm_acceleration_displacement_graph: shm_acceleration_displacement_relation
   shm_acceleration_proportional_to_displacement: shm_acceleration_displacement_relation
   shm_acceleration_restoring: restoring_acceleration
   shm_acceleration_velocity_phase_relation: shm_acceleration_velocity_phase
-  shm_condition: shm_conditions
+  shm_angular_frequency: angular_frequency
+  shm_average_speed: average_speed_over_cycle
+  shm_condition: simple_harmonic_motion_conditions
+  shm_conditions: simple_harmonic_motion_conditions
   shm_displacement_equation: shm_displacement
   shm_displacement_relation: shm_displacement
-  shm_energy: energy_in_shm
-  shm_energy_conservation: energy_conservation_in_shm
-  shm_energy_graphs: energy_in_shm
-  shm_frequency: frequency_of_oscillation
+  shm_displacement_velocity_acceleration_phase: displacement_velocity_acceleration_relations
+  shm_displacement_velocity_acceleration_relations: displacement_velocity_acceleration_relations
+  shm_energy_conservation: energy_conservation_shm
+  shm_energy_graphs: shm_energy
   shm_kinetic_energy: kinetic_energy_in_shm
   shm_mass_spring: mass_spring_system
   shm_mass_spring_period: mass_spring_period
   shm_max_acceleration: max_acceleration_shm
-  shm_max_speed: max_speed_shm
-  shm_of_surface_particles: shm_of_particles
-  shm_period_mass: mass_spring_period
+  shm_max_speed: maximum_speed_shm
   shm_period_mass_spring: mass_spring_period
-  shm_phase_relationship: shm_phase_relationships
+  shm_phase_relationships: shm_phase_relationship
   shm_potential_energy: potential_energy_shm
   shm_restoring_force: restoring_force
-  shm_speed_displacement_relation: shm_speed_displacement
-  shm_total_energy: energy_in_shm
-  shm_velocity: shm_velocity_graph
+  shm_speed: speed_in_shm
+  shm_speed_displacement: shm_speed_displacement_relation
+  shm_velocity: shm_velocity_time_graph
   shm_velocity_acceleration_phase: shm_acceleration_velocity_phase
-  shm_velocity_at_extremes: velocity_at_extremes
   shm_velocity_displacement_relation: shm_velocity_displacement
-  shm_velocity_time_graph: velocity_time_graph_shm
+  shm_velocity_graph: shm_velocity_time_graph
   short_circuit_fault: short_circuit
   sign_conventions: sign_convention
   sign_of_charge_from_deflection: charge_sign_from_deflection
-  sign_of_point_charges: sign_of_charges
+  sign_of_charges: sign_of_point_charges
+  signal_noise: signal_to_noise_ratio
   signal_pulse_broadening: pulse_broadening
-  simple_harmonic_motion_condition: shm_conditions
-  simple_harmonic_motion_conditions: shm_conditions
+  simple_harmonic_motion_condition: simple_harmonic_motion_conditions
   simple_harmonic_motion_defining_equation: shm_defining_equation
   simple_harmonic_motion_definition: simple_harmonic_motion
   simple_pendulum_period: simple_pendulum
   simultaneity_relativity: relativity_of_simultaneity
+  single_slit_diffraction_envelope: diffraction_envelope
+  sinusoidal_ac_waveform: sinusoidal_ac
   sinusoidal_emf_from_rotating_coil: rotating_coil_emf
   sinusoidal_emf_rotating_coil: rotating_coil_emf
   sinusoidal_induced_emf: sinusoidal_emf
   sketching_graphs: graph_sketching
   sliding_friction: kinetic_friction
-  slit_width_diffraction_envelope: single_slit_diffraction_envelope
+  slit_width_diffraction_envelope: diffraction_envelope
   smoothing_capacitor: capacitor_smoothing
-  snells_law: snell_law
-  snells_law_derivation: snell_law_derivation
-  snells_law_refraction: snell_law
+  snell_law: snells_law
+  snell_law_derivation: snells_law_derivation
+  snells_law_refraction: snells_law
   solar_cell: photovoltaic_cell
-  solar_constant_average_intensity: solar_constant_average
-  solar_eclipse_test: eddington_eclipse_experiment
-  solar_energy_sources: solar_energy
+  solar_constant_average: solar_constant_average_intensity
+  solar_eclipse_test: eddington_experiment
   solar_heating_panels: solar_heating_panel
-  solar_intensity_inverse_square: inverse_square_law_intensity
+  solar_panel_energy_conversion: solar_energy_conversion
   solar_panel_vs_pv: solar_panel_vs_photovoltaic
   solar_pv_efficiency: solar_panel_efficiency
-  solar_radiation_intensity: solar_intensity
-  solar_thermal_collector: solar_thermal_collection
+  solar_thermal_collection: solar_thermal_collector
   solenoid_magnetic_field: solenoid_field
   sound_diffraction: diffraction_of_sound
   sound_echo_timing: echo_ranging
-  sound_frequency_shift: frequency_shift
-  sound_intensity_level_decibel: intensity_level_decibel
-  source_receding: receding_source
+  sound_intensity_level_decibel: decibel_scale
   space_time_curvature: spacetime_curvature
   space_time_diagram: spacetime_diagram
   spacetime_diagrams: spacetime_diagram
   special_relativity_postulates: postulates_of_special_relativity
   specific_charge: charge_to_mass_ratio
   specific_charge_of_electron: charge_to_mass_ratio
-  specific_energy_units: specific_energy
-  specific_heat_capacity_calorimetry: calorimetry
   specific_heat_capacity_heating: specific_heat_capacity
+  specific_latent_heat_fusion: latent_heat_of_fusion
   specific_latent_heat_of_fusion: latent_heat_of_fusion
-  specific_latent_heat_vaporisation: latent_heat_of_vaporization
-  specific_latent_heat_vaporization: latent_heat_of_vaporization
+  specific_latent_heat_vaporisation: specific_latent_heat_vaporization
   spectra_chemical_composition: chemical_composition
-  spectral_classes: spectral_class
-  spectral_lines: line_spectra
+  spectral_class: spectral_classes
   spectrometer_diffraction_grating: diffraction_grating_spectrometer
   speed_at_impact: impact_speed
   speed_displacement_relation: displacement_speed_relation
-  speed_distance_relationship: speed_distance_relation
+  speed_distance_relation: speed_distance_relationship
   speed_from_period: period_and_speed
-  speed_in_shm: shm_speed
-  speed_limit_of_light: speed_of_light
-  speed_of_electromagnetic_radiation: electromagnetic_wave_speed
-  speed_of_light_c_for_photons: speed_limit_c
+  speed_limit_of_light: speed_of_light_limit
+  speed_of_electromagnetic_radiation: em_wave_speed
   speed_of_light_in_media: speed_of_light_in_medium
   speed_of_light_in_vacuum: speed_of_light
-  speed_of_light_limit: speed_of_light
   speed_of_light_relation: speed_of_light
   speed_of_sound_kundts_tube: kundt_tube_speed_of_sound
   speed_of_wave_medium_independent: wave_speed_medium_independent
   speed_radius_relationship: speed_radius_relation
-  speed_time_graph_area_as_distance: area_under_graph_as_distance
   speed_time_relationship: speed_time_relation
-  sphere_volume_scaling: volume_of_sphere_scaling
   spherical_mirror_reflection: spherical_mirror
   spherical_mirror_reflector: spherical_mirror
-  spring_constant_from_gradient: spring_constant
-  spring_constant_gradient: spring_constant
+  spontaneous_decay: random_radioactive_decay
+  spring_constant_from_gradient: spring_constant_gradient
   spring_constant_independence: spring_constant_independent_of_mass
   spring_elastic_potential_energy: elastic_potential_energy
-  spring_energy_shm: energy_in_shm
   spring_in_parallel: springs_in_parallel
-  spring_mass_oscillation: mass_spring_system
-  spring_mass_oscillator: mass_spring_system
+  spring_mass_oscillation: mass_spring_oscillator
+  spring_mass_oscillator: mass_spring_oscillator
   spring_mass_period: mass_spring_period
   spring_mass_system: mass_spring_system
-  standard_candle: standard_candles
+  standard_candles: standard_candle
   standard_model_particles: standard_model
   standing_sound_waves_closed_pipe: standing_waves_closed_pipe
   standing_vs_travelling_waves: travelling_vs_standing_waves
   standing_wave: standing_waves
   standing_wave_boundary_condition: standing_wave_boundary_conditions
-  standing_wave_closed_open_pipe: standing_waves_closed_pipe
+  standing_wave_closed_open_pipe: standing_waves_closed_open_pipe
   standing_wave_closed_pipe: standing_waves_closed_pipe
-  standing_wave_closed_tube: standing_waves_closed_tube
-  standing_wave_nodes: nodes
+  standing_wave_closed_tube: standing_waves_closed_pipe
+  standing_wave_electron: standing_electron_waves
+  standing_wave_fundamental: fundamental_mode
+  standing_wave_harmonics: standing_waves_harmonics
+  standing_wave_node_spacing: node_spacing
   standing_wave_open_pipe: standing_waves_open_pipe
   standing_wave_pipe: standing_waves_in_pipes
   standing_wave_quantisation: standing_wave_quantization
   standing_wave_string: standing_waves_on_string
-  standing_waves_closed_open_pipe: standing_waves_closed_pipe
-  standing_waves_harmonics: standing_wave_harmonics
-  standing_waves_in_atom: standing_waves_atom
+  standing_waves_atom: standing_waves_in_atom
+  standing_waves_closed_tube: standing_waves_closed_pipe
+  standing_waves_in_air_column: air_column_resonance
   standing_waves_in_rods: standing_waves_in_rod
   standing_waves_in_tube: standing_waves_in_tubes
   standing_waves_on_strings: standing_waves_on_string
@@ -2039,7 +2029,6 @@ aliases:
   standing_waves_pipes: standing_waves_in_pipes
   standing_waves_rod: standing_waves_in_rod
   standing_waves_string: standing_waves_on_string
-  star_colour: stellar_colour
   star_types: stellar_types
   static_friction_balancing_weight: friction_balances_weight
   static_friction_coefficient: coefficient_of_static_friction
@@ -2047,241 +2036,261 @@ aliases:
   static_friction_limiting: limiting_friction
   static_friction_provides_centripetal_force: centripetal_force_friction
   static_infinite_universe: infinite_static_universe
-  steam_turbine_generator: turbine_generator
+  stationary_charge_no_magnetic_force: magnetic_force_on_stationary_charge
   stefan_boltzmann_radiation: stefan_boltzmann_law
-  stellar_cluster: stellar_clusters
-  stellar_fusion: nuclear_fusion
-  stellar_luminosity: luminosity
-  stellar_luminosity_radius: luminosity_radius_relation
+  stellar_clusters: stellar_cluster
+  stellar_colour: star_colour
+  stellar_fusion: nuclear_fusion_in_stars
+  stellar_luminosity_radius: stellar_radius_from_luminosity
   stellar_luminosity_radius_temperature: stellar_radius_from_luminosity_temperature
-  stellar_radius_from_luminosity: luminosity_radius_relation
-  stellar_radius_luminosity: luminosity_radius_relation
-  stellar_spectral_class: spectral_class
-  stellar_spectral_classes: spectral_class
-  stellar_surface_temperature: stellar_temperature
-  step_up_transformer: transformer_step_up
-  storage_capacity: data_storage_capacity
-  streamline_flow: laminar_flow
-  strong_interaction_gluon: gluon_strong_interaction
+  stellar_nucleosynthesis: nucleosynthesis
+  stellar_radius_luminosity: stellar_radius_from_luminosity
+  stellar_spectral_class: spectral_classes
+  stellar_spectral_classes: spectral_classes
+  stokes_drag: viscous_drag
+  stokes_drag_viscosity: viscous_drag
+  storage_capacity: digital_storage_capacity
+  straight_line_equation: linear_graph_equation
+  string_fundamental_harmonic: fundamental_mode
+  string_harmonics: standing_waves_harmonics
+  string_tension: tension_in_string
+  strong_force: strong_nuclear_force
+  strong_interaction_gluon: gluon
   strong_nuclear_force_evidence: nuclear_force_evidence
-  sun_apparent_path: apparent_motion_of_sun
-  superposition_amplitudes: superposition_amplitude
-  superposition_of_amplitudes: superposition_amplitude
+  superposition_amplitude: amplitude_superposition
+  superposition_of_amplitudes: superposition_amplitudes
   superposition_of_electric_fields: electric_field_superposition
   superposition_of_fields: field_superposition
+  superposition_of_magnetic_fields: magnetic_field_superposition
   superposition_of_potential: superposition_of_potentials
   superposition_of_waves: superposition
   superposition_potential: superposition_of_potentials
   surface_area_to_volume: surface_area_to_volume_ratio
+  surface_area_to_volume_scaling: scaling_surface_area_to_volume
   surface_gravitational_field_strength: gravitational_field_strength
   surface_gravity_field_strength: gravitational_field_strength
   symmetric_trajectory: symmetry_of_trajectory
-  symmetry_of_charges: symmetry_of_charge_distribution
-  systematic_error_zero_error: zero_error
   systematic_vs_random_error: random_and_systematic_error
   telescope_adjustment: astronomical_telescope_normal_adjustment
   telescope_normal_adjustment: astronomical_telescope_normal_adjustment
-  temperature_and_average_kinetic_energy: average_kinetic_energy_temperature
-  temperature_and_kinetic_energy: kinetic_energy_temperature_relation
+  temperature_and_average_kinetic_energy: average_kinetic_energy
+  temperature_and_kinetic_energy: temperature_kinetic_energy
+  temperature_and_molecular_speed: molecular_speed_and_temperature
   temperature_as_average_kinetic_energy: temperature_as_mean_kinetic_energy
   temperature_change_same_in_kelvin_and_celsius: temperature_change_kelvin_celsius
-  temperature_conversion: kelvin_conversion
-  temperature_difference_and_heat_flow: temperature_difference_heat_flow
-  temperature_difference_direction_of_transfer: temperature_difference_direction_of_heat_flow
+  temperature_difference_and_heat_flow: temperature_difference_drives_heat_flow
+  temperature_difference_direction_of_heat_flow: temperature_difference_drives_heat_flow
+  temperature_difference_direction_of_transfer: temperature_difference_drives_heat_flow
   temperature_difference_drives_heat_transfer: temperature_difference_drives_heat_flow
   temperature_difference_drives_transfer: temperature_difference_drives_heat_flow
-  temperature_kinetic_energy: kinetic_energy_temperature_relation
+  temperature_difference_heat_flow: temperature_difference_drives_heat_flow
   temperature_kinetic_theory: kinetic_theory_temperature
-  temperature_molecular_kinetic_energy: molecular_kinetic_energy
-  temperature_scales: temperature_scale
+  temperature_scale: temperature_scales
   temperature_time_graph_gradient: temperature_time_gradient
-  tension_breaking_condition: breaking_condition
-  tension_in_string: string_tension
+  tension_component: tension_components
   tension_in_string_as_centripetal_force: tension_as_centripetal_force
-  tension_resolving_components: tension_components
+  tension_in_wire: tension_in_string
   terminal_pd_vs_emf: emf_terminal_voltage
-  terminal_speed: terminal_velocity
   therapeutic_radiation: radiotherapy
   thermal_capacity: heat_capacity
+  thermal_conduction_mechanism: conduction_mechanism
   thermal_energy_definition: thermal_energy
   thermal_energy_flow_direction: thermal_energy_transfer_direction
-  thermal_energy_loss_rate: rate_of_energy_loss
+  thermal_energy_from_friction: friction_thermal_energy
   thermal_energy_losses: thermal_energy_loss
-  thermistor_ntc: ntc_thermistor
-  thermodynamic_process_types: thermodynamic_processes
+  thermal_energy_vs_temperature: thermal_energy_temperature
+  thermistor_resistance_temperature: resistance_vs_temperature
+  thermodynamic_cycle: cyclic_process
+  thermometer_linear_scale: linear_thermometer_scale
   thin_lens: thin_lens_equation
-  thin_lens_focal_length: focal_length
   thin_lens_power: lens_power
+  thin_lens_ray_diagram: ray_diagram_lenses
   thin_walled_contact_area: contact_area_of_thin_walls
   thomson_charge_to_mass_ratio: charge_to_mass_ratio
+  thomson_e_over_m_experiment: thomson_e_over_m
   thomson_model: thomson_plum_pudding_model
+  three_force_equilibrium: equilibrium_of_three_forces
+  threshold_of_hearing: hearing_threshold
   time_difference_of_arrival: arrival_time_difference
   time_distance_speed: speed_distance_time
   time_energy_uncertainty: energy_time_uncertainty
-  toppling: torque_toppling
+  time_period: period
   torque_about_fulcrum: moments_about_pivot
   torque_and_angular_acceleration: torque_angular_acceleration
   torque_equilibrium: rotational_equilibrium
   torque_friction: friction_torque
-  torque_moments: moments
-  total_energy_of_orbit: total_orbital_energy
-  total_energy_orbit: total_orbital_energy
+  torque_toppling: toppling
+  total_energy_conservation_shm: energy_conservation_shm
+  total_energy_momentum_relation: relativistic_energy_momentum_relation
+  total_energy_of_orbit: orbital_energy
+  total_energy_orbit: orbital_energy
   total_energy_relativistic: relativistic_total_energy
-  transformer: transformers
-  transformer_current: transformer_current_relation
+  total_orbital_energy: orbital_energy
+  transformer_current_relation: transformer_current
+  transformer_losses: transformer_power_losses
   transformer_power_conservation: power_conservation_transformer
-  transformer_power_losses: transformer_losses
-  transformer_turns_ratio: turns_ratio
+  transformer_step_up: step_up_transformer
+  transformers: transformer
+  translational_equilibrium: equilibrium_of_forces
   transmission_loss: power_transmission_losses
   transmission_losses: power_transmission_losses
   transmission_power_loss: power_transmission_losses
   transmission_power_losses: power_transmission_losses
-  transverse_and_longitudinal_waves: longitudinal_vs_transverse_waves
-  transverse_longitudinal_waves: longitudinal_vs_transverse_waves
-  transverse_vs_longitudinal: longitudinal_vs_transverse_waves
-  transverse_vs_longitudinal_waves: longitudinal_vs_transverse_waves
+  transverse_and_longitudinal_waves: transverse_vs_longitudinal_waves
+  transverse_longitudinal_waves: transverse_vs_longitudinal_waves
+  transverse_pulse_particle_velocity: particle_velocity_in_wave
+  transverse_vs_longitudinal: transverse_vs_longitudinal_waves
   transverse_wave: transverse_waves
   transverse_wave_displacement_graph: transverse_wave_displacement
   transverse_wave_graph: transverse_waves
-  transverse_wave_motion_direction: transverse_wave_direction
-  travelling_wave: travelling_waves
-  travelling_wave_graphs: travelling_waves
-  travelling_wave_properties: wave_properties
-  turbine_generator_power_station: turbine_generator
+  transverse_wave_particle_velocity: particle_velocity_in_wave
+  travelling_wave_equation: travelling_wave
+  travelling_wave_graphs: travelling_wave
+  travelling_waves: travelling_wave
   turbine_generator_principle: turbine_generator
   turning_point: turning_points
   turntable_gyroscope_demo: turntable_gyroscope_demonstration
-  tycho_brahe_observations: brahe_observations
   type_ia_supernovae: type_ia_supernova
   ultrasound_echo_ranging: echo_ranging
+  ultrasound_impedance_matching: impedance_matching
   ultrasound_scan: ultrasound_a_scan
-  ultrasound_scanning: ultrasound_a_scan
   ultrasound_scans: ultrasound_a_scan
   uncertainty_bars: error_bars
   uncertainty_error_bars: error_bars
+  uncertainty_in_line_of_best_fit: line_of_best_fit_uncertainty
   uncertainty_in_measurement: measurement_uncertainty
+  uncertainty_in_powers: uncertainty_propagation_powers
+  uncertainty_in_products_quotients: uncertainty_propagation_product
   uncertainty_of_intercept: intercept_uncertainty
   uncertainty_propagation_power: uncertainty_propagation_powers
   uncertainty_propagation_power_law: uncertainty_propagation_powers
-  uncertainty_propagation_product: uncertainty_in_products_quotients
+  uncertainty_propagation_products_and_powers: uncertainty_propagation_powers
   uncertainty_range: uncertainty_principle_range
   uncertainty_ranges: uncertainty_principle_range
   uniform_acceleration_equations: uniform_acceleration
   uniform_acceleration_free_fall: free_fall_acceleration
   uniform_acceleration_gravity: free_fall_acceleration
-  uniform_acceleration_motion: uniform_acceleration
   uniform_acceleration_suvat: uniform_acceleration
   uniform_acceleration_under_gravity: free_fall_acceleration
   uniform_field_between_parallel_plates: uniform_electric_field_between_plates
   uniform_field_between_plates: uniform_electric_field_between_plates
   uniform_field_from_potential_gradient: uniform_field_potential_gradient
-  uniform_field_parallel_plates: parallel_plate_field
-  unit_conversion_ev: energy_unit_conversion_ev
-  unit_conversion_ev_j: energy_unit_conversion_ev
-  unit_conversion_ev_joule: energy_unit_conversion_ev
-  unit_conversion_ev_to_joule: energy_unit_conversion_ev
-  unit_conversion_joule_electronvolt: energy_unit_conversion_ev
+  uniform_gravitational_acceleration: free_fall_acceleration
+  unit_conversion_ev: unit_conversion_ev_joule
+  unit_conversion_ev_j: unit_conversion_ev_joule
+  unit_conversion_ev_to_joule: unit_conversion_ev_joule
+  unit_conversion_joule_electronvolt: unit_conversion_ev_joule
   units_analysis: unit_analysis
   units_deduction: unit_deduction
   units_of_constants: units_of_constant
   units_of_energy_quantities: energy_units
   units_of_pressure: pressure_units
+  units_of_resistance: resistance_units
   universal_gravitation: newtons_law_of_gravitation
   universe_expansion: expanding_universe
-  universe_finite_age: age_of_universe
+  universe_finite_age: finite_age_of_universe
+  unpolarised_light: unpolarized_light
   unpolarised_light_intensity: unpolarized_light_intensity
   unpolarized_light_halving: unpolarised_light_intensity_halving
   unpolarized_light_intensity_halving: unpolarised_light_intensity_halving
   uplink_downlink_frequency: uplink_downlink_frequencies
   upthrust_buoyancy: buoyancy
-  uranium_enrichment: fuel_enrichment
   v_t_graph: velocity_time_graph
   v_t_graph_area: velocity_time_graph_area
-  variable_rod_force: rod_force_varies_with_position
+  v_t_graph_gradient: velocity_time_graph_gradient
+  variable_mass_systems: variable_mass
+  variable_rod_force: rod_force
   vector_addition_fields: vector_addition_of_fields
+  vector_addition_graphically: vector_addition
   vector_and_scalar_quantities: scalar_vector_quantities
   vector_change_in_momentum: momentum_change_vector
-  vector_change_in_velocity: change_in_velocity_vector
+  vector_change_in_velocity: velocity_change_vector
   vector_components_of_momentum: momentum_vector_components
-  vector_cross_product_direction: cross_product_direction
   vector_direction_of_momentum: momentum_vector_direction
-  vector_direction_signs: vector_direction_sign
+  vector_direction_sign: vector_direction
+  vector_direction_signs: vector_direction
   vector_momentum_change: momentum_change_vector
   vector_quantity: vector_quantities
-  vector_resolution: resolving_vectors
   vector_scalar_quantities: scalar_vector_quantities
-  vector_superposition_of_fields: field_superposition
-  vector_versus_scalar: vector_vs_scalar
+  vector_versus_scalar: scalar_vs_vector
+  vector_vs_scalar: scalar_vs_vector
   vector_vs_scalar_quantities: scalar_vector_quantities
   velocity_acceleration_phase: shm_acceleration_velocity_phase
+  velocity_acceleration_relationship: acceleration_velocity_relation
   velocity_and_acceleration_in_shm: shm_velocity_acceleration
   velocity_as_derivative_of_displacement: velocity_as_gradient_of_displacement
   velocity_as_gradient_of_displacement_time: velocity_as_gradient_of_displacement
+  velocity_at_extremes: shm_velocity_at_extremes
   velocity_at_turning_points: turning_point_velocity
   velocity_change: change_in_velocity
-  velocity_displacement_phase: velocity_displacement_phase_relation
+  velocity_displacement_phase: shm_velocity_displacement_phase
+  velocity_displacement_phase_relation: shm_velocity_displacement_phase
   velocity_displacement_relation: displacement_velocity_relation
   velocity_from_acceleration: acceleration_velocity_graph
   velocity_from_acceleration_graph: acceleration_velocity_graph
   velocity_from_displacement_time_graph: displacement_from_velocity_time_graph
-  velocity_in_shm: shm_velocity_graph
-  velocity_resolution: resolving_velocity
+  velocity_in_shm: shm_velocity_time_graph
   velocity_tangential_to_circle: velocity_tangent_to_circle
+  velocity_time_graph_shm: shm_velocity_time_graph
   velocity_vs_speed: speed_vs_velocity
-  vertical_free_fall: free_fall
-  vertical_velocity_component: vertical_component_of_velocity
+  vertical_component_of_velocity: vertical_velocity_component
   vi_characteristics: iv_characteristic
+  viscous_drag_on_sphere: viscous_drag
   visible_light_wavelengths: visible_light_wavelength
-  visible_spectrum_wavelength: visible_spectrum
-  visible_spectrum_wavelengths: visible_spectrum
+  visible_spectrum_wavelength: visible_spectrum_wavelengths
   voltage_across_component: potential_difference_across_components
-  voltage_across_parallel_branches: voltage_across_parallel_branch
+  voltage_across_parallel_branch: potential_difference_across_parallel_branch
+  voltage_across_parallel_branches: potential_difference_across_parallel_branch
   voltage_divider: potential_divider
   voltage_divider_in_circuit: potential_divider_circuit
+  voltage_divider_series_resistors: potential_divider
   voltage_division: potential_divider
   voltage_division_in_resistors: potential_divider
+  voltmeter_ammeter_connection: ammeter_voltmeter_connection
   voltmeter_ammeter_placement: ammeter_voltmeter_placement
-  voltmeter_high_resistance: ideal_voltmeter
+  voltmeter_parallel_connection: voltmeter_connection
   volume_expansion_coefficient: coefficient_of_volume_expansion
   volume_expansivity: volume_expansion
   volume_of_cube: cube_volume
   volume_of_sphere: sphere_volume
+  volume_of_sphere_scaling: sphere_volume_scaling
   volume_sphere: sphere_volume
   volumetric_expansion: volume_expansion
   w_boson_exchange: w_boson
   w_boson_mediation: w_boson
   waste_heat_rejection: waste_heat
-  wave_diffraction: diffraction
-  wave_direction_of_travel: wave_travel_direction
+  wave_amplitude_period: wave_amplitude_and_period
+  wave_direction_of_travel: wave_direction
   wave_displacement: wave_displacement_graph
   wave_energy_amplitude: wave_amplitude_energy
   wave_frequency_and_period: wave_period_frequency
   wave_frequency_from_graph: wave_frequency
   wave_frequency_invariance: frequency_invariance
   wave_function_probability_density: probability_density
+  wave_graph_reading: wave_graphs
   wave_intensity_amplitude_relation: intensity_amplitude_relation
   wave_model_failure: wave_theory_failure
   wave_particle_motion: particle_motion_in_wave
-  wave_particle_velocity: transverse_wave_particle_velocity
+  wave_particle_velocity: particle_velocity_in_wave
   wave_period_and_amplitude: wave_amplitude_and_period
   wave_period_and_wavelength: wavelength_and_period
   wave_period_from_graph: wave_period
-  wave_period_phase: phase_and_period
-  wave_phase_and_period: phase_and_period
+  wave_period_phase: wave_phase_and_period
   wave_phase_difference: phase_difference
-  wave_polarization: polarization
   wave_power_proportional_amplitude_squared: wave_power_proportional_to_amplitude_squared
+  wave_power_proportionality: wave_power_scaling
   wave_properties_from_graph: wave_properties
-  wave_pulse_interference: pulse_interference
   wave_pulse_reflection: pulse_reflection
   wave_pulse_shape: pulse_shape
+  wave_reflection: reflection
   wave_reflection_at_boundary: reflection_at_boundary
-  wave_reflection_at_fixed_end: wave_reflection_fixed_end
+  wave_reflection_at_fixed_end: fixed_end_reflection
   wave_reflection_at_free_end: wave_reflection_free_end
+  wave_reflection_fixed_end: fixed_end_reflection
+  wave_refraction: refraction
   wave_refraction_at_boundary: refraction_at_boundary
   wave_speed_definition: wave_speed
   wave_speed_equation: wave_speed
-  wave_speed_f_lambda: wave_speed_v_f_lambda
   wave_speed_frequency_relation: wave_speed_frequency_wavelength
   wave_speed_from_frequency_and_wavelength: wave_speed_frequency_wavelength
   wave_speed_from_period_and_wavelength: wave_speed_wavelength_period
@@ -2289,126 +2298,125 @@ aliases:
   wave_speed_from_wavelength_and_period: wave_speed_wavelength_period
   wave_speed_graph: wave_speed
   wave_speed_in_media: wave_speed_in_medium
+  wave_speed_on_string: wave_speed_tension
+  wave_speed_period_relation: wave_speed_wavelength_period
   wave_speed_refraction: refraction_wave_speed
   wave_speed_relation: wave_speed
-  wave_speed_tension: wave_speed_on_string
-  wave_speed_tension_relation: wave_speed_on_string
+  wave_speed_tension_relation: wave_speed_tension
   wave_speed_v_equals_f_lambda: wave_speed
   wave_speed_wavelength: wave_speed_and_wavelength
   wave_speed_wavelength_frequency: wave_speed_frequency_wavelength
   wave_superposition: superposition
   wave_transmission_at_boundary: transmission_at_boundary
-  wave_velocity_vs_particle_velocity: particle_versus_wave_velocity
+  wave_travel_direction: wave_direction
   wavefront_and_ray: wavefront_ray_relation
-  wavefront_diagram: wavefront_diagrams
+  wavefront_construction: huygens_construction
+  wavefront_diagrams: wavefront_diagram
   wavefront_ray_relationship: wavefront_ray_relation
-  wavefront_refraction: refraction_of_wavefronts
+  wavefront_refraction: refraction
   wavefronts_and_rays: wavefront_ray_relation
   wavefronts_in_lens: wavefronts_through_lens
   wavefronts_rays: wavefront_ray_relation
-  wavefronts_refraction: refraction_of_wavefronts
+  wavefronts_refraction: refraction
   wavefunction_probability_density: probability_density
   wavelength_and_colour: wavelength_colour_relation
   wavelength_and_frequency: wavelength_frequency_relation
   wavelength_and_period_from_graphs: wavelength_and_period
   wavelength_and_wave_speed: wave_speed_and_wavelength
   wavelength_change_across_media: wavelength_change_across_boundary
-  wavelength_change_on_refraction: wavelength_change_in_medium
-  wavelength_change_refraction: wavelength_change_in_medium
+  wavelength_change_refraction: wavelength_change_on_refraction
   wavelength_colour: wavelength_colour_relation
   wavelength_dependent_diffraction: wavelength_dependence_of_diffraction
-  wavelength_energy_relation: photon_energy_wavelength_relation
+  wavelength_frequency: wavelength_frequency_relation
   wavelength_frequency_inverse: wavelength_inverse_frequency
   wavelength_frequency_speed: wave_speed_frequency_wavelength
   wavelength_from_displacement_graph: wavelength_from_displacement
-  wavelength_from_node_spacing: standing_wave_node_spacing
-  wavelength_from_resonance_spacing: wavelength_from_resonance
-  wavelength_from_speed: wave_speed_and_wavelength
+  wavelength_from_energy: wavelength_energy_relation
+  wavelength_from_speed: wave_speed
   wavelength_from_speed_and_frequency: wave_speed_frequency_wavelength
   wavelength_in_media: wavelength_in_medium
   wavelength_period: wavelength_and_period
+  wavelength_period_graph_reading: wavelength_and_period
   wavelength_period_graphs: wavelength_and_period
   wavelength_period_relation: wavelength_and_period
-  wavelength_range_visible_light: visible_light_wavelength
   wavelength_refractive_index_relation: refractive_index_wavelength
   wavelength_speed_frequency: wave_speed_frequency_wavelength
   wavelength_speed_frequency_relation: wave_speed_frequency_wavelength
-  wavelength_speed_relation: wave_speed_and_wavelength
-  wavelength_vs_obstacle_size: wavelength_and_obstacle_size
+  wavelength_speed_relation: wave_speed
   weak_force_bosons: weak_interaction_exchange_boson
   weak_interaction_boson: weak_interaction_exchange_boson
   weak_interaction_bosons: weak_interaction_exchange_boson
   weak_interaction_w_boson: w_boson
-  weight_as_field_force: weight_as_gravitational_force
-  weight_as_force: weight_as_gravitational_force
+  weight_as_gravitational_force: weight_as_force
   weight_component: weight_components
   weight_component_along_slope: component_of_weight_along_slope
-  weight_components_on_incline: weight_component_on_incline
+  weight_component_on_incline: weight_components_on_incline
+  weight_mass_proportionality: weight_proportional_to_mass
   white_dwarf_electron_degeneracy_pressure: electron_degeneracy_pressure
-  white_dwarf_properties: white_dwarf
   white_dwarfs: white_dwarf
   wiens_displacement_law: wien_displacement_law
   wiens_law: wien_law
+  wind_effect_on_sound_speed: wind_effect_on_sound
   wind_power_calculation: wind_power
-  wind_power_cubic_dependence: wind_power_proportional_to_v_cubed
-  wind_power_cubic_speed_dependence: wind_power_proportional_to_v_cubed
+  wind_power_cubic_dependence: power_proportional_to_speed_cubed
+  wind_power_cubic_speed_dependence: power_proportional_to_speed_cubed
+  wind_power_disadvantages: wind_energy_disadvantages
   wind_power_kinetic_energy_flow: wind_power_kinetic_energy_flux
-  wind_turbine_power: wind_power
-  wing_shape_aspect_ratio: aspect_ratio
+  wind_power_proportional_to_v_cubed: power_proportional_to_speed_cubed
+  wind_power_proportionality: wind_power_scaling
+  wind_power_scaling_with_speed: wind_power_scaling
   wire_cross_sectional_area: cross_sectional_area
-  wire_geometry_resistance: resistance_geometry
   work_against_drag: work_done_against_drag
   work_against_gravity: work_done_against_gravity
-  work_area_under_pv: work_done_pv_area
-  work_as_area_under_force_displacement: work_as_area_under_force_displacement_graph
+  work_as_area_under_force_displacement: work_as_area_under_force_distance_graph
+  work_as_area_under_force_displacement_graph: work_as_area_under_force_distance_graph
   work_as_area_under_force_distance: work_as_area_under_force_distance_graph
-  work_as_area_under_force_extension: work_as_area_under_force_extension_graph
+  work_as_area_under_force_extension: work_as_area_under_force_distance_graph
+  work_as_area_under_force_extension_graph: work_as_area_under_force_distance_graph
+  work_as_area_under_force_graph: work_as_area_under_force_distance_graph
   work_as_area_under_pv: work_as_area_under_pv_curve
   work_as_pv_area: work_as_area_under_pv_curve
   work_by_friction: friction_work
+  work_by_potential_difference: work_done_by_potential_difference
   work_done_area_under_graph: work_done_area
   work_done_by_gas_pv: work_done_by_gas
-  work_done_by_potential_difference: work_done_potential_difference
   work_done_in_electric_field: work_done_by_electric_field
   work_done_on_charge_in_electric_field: work_done_on_charge
   work_done_on_gas: work_done_by_gas
+  work_done_potential_difference: work_done_by_potential_difference
   work_energy_electric_field: work_energy_in_electric_field
+  work_energy_friction: friction_work_energy
   work_energy_relation: work_energy
-  work_from_pv_area: work_done_pv_area
+  work_from_area_under_graph: work_done_area
+  work_from_pv_area: work_area_under_pv
   work_function_and_threshold_frequency: work_function_threshold_frequency
-  work_in_electric_field: work_energy_in_electric_field
   work_in_pv_diagram: pv_diagram_work
   work_independent_of_path: path_independence_of_work
   work_on_gas_pv_diagram: pv_diagram_work
   work_path_independence: path_independence_of_work
+  work_per_cycle: net_work_cycle
   work_per_unit_charge: energy_per_unit_charge
-  work_pv: pressure_volume_work
-  work_pv_area: work_done_pv_area
+  work_pv: pv_work
+  work_pv_area: work_area_under_pv
   work_pv_diagram: pv_diagram_work
-  world_energy_resources: energy_resources
-  world_energy_sources: energy_sources
-  world_line: light_worldline
-  worldline: worldlines
+  worldlines: worldline
   x_prime_axis_construction: x_prime_axis
-  x_ray_contrast_media: contrast_medium
-  x_ray_contrast_medium: contrast_medium
+  x_ray_contrast_media: x_ray_contrast_medium
   x_ray_cutoff_wavelength: cutoff_wavelength
   x_ray_filtering: xray_filtering
   x_ray_interactions: x_ray_interaction
   x_ray_minimum_wavelength: minimum_wavelength
-  x_ray_penetration: penetration_of_radiation
-  x_ray_spectra: x_ray_spectrum
   xray_attenuation: x_ray_attenuation
   xray_contrast: x_ray_contrast
   xray_cutoff_wavelength: cutoff_wavelength
   xray_imaging: x_ray_imaging
   xray_minimum_wavelength: minimum_wavelength
-  xray_penetration: penetration_of_radiation
+  xray_penetration: x_ray_penetration
   y_intercept_uncertainty: intercept_uncertainty
   young_double_slit: double_slit_interference
   young_double_slit_interference: double_slit_interference
   youngs_double_slit: double_slit_interference
   youngs_double_slit_fringe_spacing: double_slit_fringe_spacing
   z_boson_exchange: z_boson
-  zero_field_inside_conductor: electric_field_inside_conductor
+  zero_field_inside_conductor: electric_field_in_conductor
   zero_offset_error: zero_error
