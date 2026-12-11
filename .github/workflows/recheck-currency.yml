@@ -1,0 +1,50 @@
+name: 11. Re-check which questions the current guide covers (one decision per concept, a couple of dollars)
+
+# Questions with no current-guide objective were judged one at a time and inconsistently. This asks Claude once per concept, with the
+# full 2025 objective list, and writes tagging/mapping/concept_links.json (hand-editable). derive_tags.py then uses it.
+# See scripts/recheck_currency.py.
+on:
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Only show the size and estimated cost"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: recheck-currency
+  cancel-in-progress: false
+
+jobs:
+  recheck:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    environment: claude
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt "anthropic>=2.15,<3"
+      - name: Re-check
+        env:
+          CLAUDE_API_KEY: ${{ secrets.CLAUDE_API_KEY }}
+          DRY: ${{ inputs.dry_run }}
+        shell: bash
+        run: |
+          extra=""; [ "$DRY" = true ] && extra="--dry-run"
+          python scripts/recheck_currency.py $extra 2>&1 | tee log.txt
+          { echo '```'; cat log.txt; echo '```'; [ -f tagging/recheck-report.md ] && cat tagging/recheck-report.md; } >> "$GITHUB_STEP_SUMMARY"
+      - name: Commit results
+        if: ${{ !inputs.dry_run }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add tagging/mapping/concept_links.json tagging/recheck-report.md
+          if git diff --staged --quiet; then echo "Nothing new"; exit 0; fi
+          git commit -m "Concept-level re-check of the current-guide coverage"
+          bash scripts/push_retry.sh

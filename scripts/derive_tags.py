@@ -40,11 +40,20 @@ CT_TO_TYPE = {   # command term -> the Paper 2 "types" ids in config.yaml (theor
     "suggest": "application", "predict": "application"}
 
 
+SKILL_CONCEPTS = set()          # filled by load_mapping
+
+
 def load_mapping(path=MAPPING):
     m = yaml.safe_load(Path(path).read_text(encoding="utf-8"))
     import concepts
     table = concepts.load_table()                    # tagging/mapping/concepts.yaml, built by scripts/concepts.py
     m.setdefault("aliases", {**table.get("aliases", {}), **table.get("force", {})})
+    cl = Path(path).parent / "concept_links.json"      # one decision per concept, from scripts/recheck_currency.py
+    links = json.loads(cl.read_text(encoding="utf-8")) if cl.exists() else {}
+    m["concept_links"] = {c: d for c, d in links.items() if d.get("coverage") in ("full", "partial") and d.get("codes")}
+    m["skill_concepts"] = {c for c, d in links.items() if d.get("coverage") == "skill"}
+    SKILL_CONCEPTS.clear()
+    SKILL_CONCEPTS.update(m["skill_concepts"])
     return m
 
 
@@ -105,6 +114,8 @@ def _score(links, concepts, retired, min_conf, skills=(), examined=()):
     tests one of `examined` (eras.yaml: skills_still_examined) therefore counts as covered."""
     if concepts and all(c in retired for c in concepts):
         return 0.0
+    if concepts and concepts[0] in SKILL_CONCEPTS:      # a tool / inquiry skill (concept_links.json: "skill")
+        return 1.0
     if set(skills) & set(examined):
         return 1.0
     best = _best(links, min_conf)
@@ -171,11 +182,31 @@ def load_bands():
     return out
 
 
+def with_concept_links(tags, mapping):
+    """A question with no usable current-guide link of its own gets the links decided for its first concept that has
+    a decision (tagging/mapping/concept_links.json, see scripts/recheck_currency.py). Its own links always win."""
+    table = mapping.get("concept_links")
+    if not table:
+        return tags
+    guide, mc = mapping["current_guide"], mapping.get("currency", {}).get("min_confidence", 0.5)
+    own = links_for(tags, mapping) + [l for p in tags.get("parts") or [] for l in links_for(p, mapping)]
+    if _best(own, mc):
+        return tags
+    for c in tags.get("concepts") or []:
+        d = table.get(c)
+        if d:
+            new = [{"code": code, "coverage": d["coverage"], "confidence": max(d.get("confidence", 0.7), mc),
+                    "note": "concept re-check"} for code in d["codes"]]
+            return dict(tags, links=dict(tags.get("links") or {}, **{guide: new}))
+    return tags
+
+
 def derive_one(q, raw, check, mapping, now="", bands=None):
     """One question's tags.json record from its raw record; None if the raw answer says it is unusable."""
     tags = canonical(raw["tags"], mapping.get("aliases"))
     if tags.get("unreadable"):
         return None
+    tags = with_concept_links(tags, mapping)
     year = question_year(q)
     era = era_of(year, mapping)
     parts = tags.get("parts") or []
