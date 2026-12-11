@@ -6552,10 +6552,7 @@
  },
  "p2-163": {
   "status": "done",
-  "subpoints": [
-   "5.3.8",
-   "5.3.9"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -11410,9 +11407,7 @@
  },
  "p2-305": {
   "status": "done",
-  "subpoints": [
-   "2.5.14"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 3,
@@ -11426,7 +11421,7 @@
   "marks": 8,
   "era": "guide2016",
   "currency": "legacy",
-  "currency_share": 0.12,
+  "currency_share": 0.0,
   "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
@@ -20999,9 +20994,7 @@
  },
  "p2-559": {
   "status": "done",
-  "subpoints": [
-   "3.2.1"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 3,
@@ -21015,7 +21008,7 @@
   "marks": 9,
   "era": "guide2009",
   "currency": "legacy",
-  "currency_share": 0.06,
+  "currency_share": 0.0,
   "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
@@ -28271,10 +28264,7 @@
  },
  "p2-731": {
   "status": "done",
-  "subpoints": [
-   "5.1.5",
-   "5.2.6"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -32489,10 +32479,7 @@
  },
  "p2-837": {
   "status": "done",
-  "subpoints": [
-   "3.5.3",
-   "3.5.4"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -32532,10 +32519,7 @@
  },
  "p2-838": {
   "status": "done",
-  "subpoints": [
-   "2.1.15",
-   "2.1.16"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -32715,9 +32699,7 @@
  },
  "p2-852": {
   "status": "done",
-  "subpoints": [
-   "2.1.16"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -32729,9 +32711,9 @@
   ],
   "marks": 5,
   "era": "guide2016",
-  "currency": "partly",
-  "currency_share": 0.5,
-  "currency_why": "only partly covered by the current guide",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
    "cepheid_variables",
@@ -32852,10 +32834,7 @@
  },
  "p2-856": {
   "status": "done",
-  "subpoints": [
-   "5.2.6",
-   "5.2.7"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 3,
@@ -32894,10 +32873,7 @@
  },
  "p2-857": {
   "status": "done",
-  "subpoints": [
-   "5.1.5",
-   "5.2.6"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 3,
@@ -32909,9 +32885,9 @@
   ],
   "marks": 4,
   "era": "guide2016",
-  "currency": "current",
-  "currency_share": 1.0,
-  "currency_why": "covered by the current guide",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
    "gravitational_redshift",
@@ -33329,10 +33305,7 @@
  },
  "p2-867": {
   "status": "done",
-  "subpoints": [
-   "5.5.2",
-   "5.5.4"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -33344,7 +33317,7 @@
   "marks": 6,
   "era": "guide2016",
   "currency": "legacy",
-  "currency_share": 0.33,
+  "currency_share": 0.0,
   "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
@@ -33888,9 +33861,7 @@
  },
  "p2-880": {
   "status": "done",
-  "subpoints": [
-   "3.3.5"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -33903,7 +33874,7 @@
   "marks": 7,
   "era": "guide2016",
   "currency": "legacy",
-  "currency_share": 0.21,
+  "currency_share": 0.0,
   "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
@@ -35094,9 +35065,7 @@
  },
  "p2-921": {
   "status": "done",
-  "subpoints": [
-   "5.5.4"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 3,
@@ -35109,7 +35078,7 @@
   "marks": 10,
   "era": "guide2016",
   "currency": "legacy",
-  "currency_share": 0.2,
+  "currency_share": 0.0,
   "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
@@ -35501,9 +35470,7 @@
  },
  "p2-935": {
   "status": "done",
-  "subpoints": [
-   "1.2.7"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -35516,7 +35483,7 @@
   "marks": 4,
   "era": "guide2016",
   "currency": "legacy",
-  "currency_share": 0.12,
+  "currency_share": 0.0,
   "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
@@ -35970,9 +35937,7 @@
  },
  "p2-946": {
   "status": "done",
-  "subpoints": [
-   "3.5.3"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 3,
@@ -35985,7 +35950,7 @@
   "marks": 6,
   "era": "guide2016",
   "currency": "legacy",
-  "currency_share": 0.17,
+  "currency_share": 0.0,
   "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
@@ -36703,10 +36668,7 @@
  },
  "p2-963": {
   "status": "done",
-  "subpoints": [
-   "3.5.3",
-   "3.5.4"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 3,
@@ -36867,9 +36829,7 @@
  },
  "p2-975": {
   "status": "done",
-  "subpoints": [
-   "3.5.3"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 3,
@@ -36882,7 +36842,7 @@
   "marks": 6,
   "era": "guide2016",
   "currency": "legacy",
-  "currency_share": 0.17,
+  "currency_share": 0.0,
   "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
@@ -37031,10 +36991,7 @@
  },
  "p2-985": {
   "status": "done",
-  "subpoints": [
-   "3.5.3",
-   "3.5.4"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 3,
@@ -37761,9 +37718,7 @@
  },
  "p2-1002": {
   "status": "done",
-  "subpoints": [
-   "3.5.4"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 3,
@@ -37776,7 +37731,7 @@
   "marks": 5,
   "era": "guide2016",
   "currency": "legacy",
-  "currency_share": 0.2,
+  "currency_share": 0.0,
   "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
@@ -37841,10 +37796,7 @@
  },
  "p2-1004": {
   "status": "done",
-  "subpoints": [
-   "3.5.3",
-   "3.5.4"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 3,
@@ -37928,10 +37880,7 @@
  },
  "p2-1010": {
   "status": "done",
-  "subpoints": [
-   "3.3.2",
-   "3.3.6"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -38100,9 +38049,7 @@
  },
  "p2-1015": {
   "status": "done",
-  "subpoints": [
-   "3.5.4"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -38115,7 +38062,7 @@
   "marks": 5,
   "era": "guide2016",
   "currency": "legacy",
-  "currency_share": 0.2,
+  "currency_share": 0.0,
   "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
@@ -38822,10 +38769,7 @@
  },
  "p2-1032": {
   "status": "done",
-  "subpoints": [
-   "2.1.15",
-   "2.1.16"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -39433,9 +39377,7 @@
  },
  "p2-1046": {
   "status": "done",
-  "subpoints": [
-   "3.3.6"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 3,
@@ -39449,7 +39391,7 @@
   "marks": 10,
   "era": "guide2016",
   "currency": "legacy",
-  "currency_share": 0.1,
+  "currency_share": 0.0,
   "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
@@ -39476,9 +39418,7 @@
  },
  "p2-1047": {
   "status": "done",
-  "subpoints": [
-   "3.2.2"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -39493,7 +39433,7 @@
   "marks": 10,
   "era": "guide2016",
   "currency": "legacy",
-  "currency_share": 0.1,
+  "currency_share": 0.0,
   "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
@@ -39656,10 +39596,7 @@
  },
  "p2-1051": {
   "status": "done",
-  "subpoints": [
-   "2.1.15",
-   "2.1.16"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -39703,9 +39640,7 @@
  },
  "p2-1052": {
   "status": "done",
-  "subpoints": [
-   "4.1.7"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 3,
@@ -39718,7 +39653,7 @@
   "marks": 5,
   "era": "guide2016",
   "currency": "legacy",
-  "currency_share": 0.2,
+  "currency_share": 0.0,
   "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
@@ -40279,9 +40214,7 @@
  },
  "p2-1081": {
   "status": "done",
-  "subpoints": [
-   "2.3.1"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 3,
@@ -40709,10 +40642,7 @@
  },
  "p2-1094": {
   "status": "done",
-  "subpoints": [
-   "3.3.2",
-   "3.3.6"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -41014,9 +40944,7 @@
  },
  "p2-1102": {
   "status": "done",
-  "subpoints": [
-   "5.3.4"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -41029,9 +40957,9 @@
   ],
   "marks": 5,
   "era": "guide2016",
-  "currency": "partly",
-  "currency_share": 0.5,
-  "currency_why": "only partly covered by the current guide",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
    "rest_mass",
@@ -41351,9 +41279,7 @@
  },
  "p2-1110": {
   "status": "done",
-  "subpoints": [
-   "3.3.4"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -41367,7 +41293,7 @@
   "marks": 9,
   "era": "guide2016",
   "currency": "legacy",
-  "currency_share": 0.11,
+  "currency_share": 0.0,
   "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
@@ -42738,10 +42664,7 @@
  },
  "p2-1151": {
   "status": "done",
-  "subpoints": [
-   "3.5.3",
-   "3.5.4"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -42754,7 +42677,7 @@
   "marks": 5,
   "era": "guide2016",
   "currency": "legacy",
-  "currency_share": 0.3,
+  "currency_share": 0.0,
   "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
@@ -42957,9 +42880,7 @@
  },
  "p2-1156": {
   "status": "done",
-  "subpoints": [
-   "1.2.7"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 3,
@@ -42973,7 +42894,7 @@
   "marks": 5,
   "era": "guide2016",
   "currency": "legacy",
-  "currency_share": 0.1,
+  "currency_share": 0.0,
   "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
@@ -43515,10 +43436,7 @@
  },
  "p2-1169": {
   "status": "done",
-  "subpoints": [
-   "5.5.2",
-   "5.5.4"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -44483,9 +44401,7 @@
  },
  "p2-1206": {
   "status": "done",
-  "subpoints": [
-   "3.2.2"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -44499,7 +44415,7 @@
   "marks": 10,
   "era": "guide2016",
   "currency": "legacy",
-  "currency_share": 0.1,
+  "currency_share": 0.0,
   "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
@@ -44874,10 +44790,7 @@
  },
  "p2-1233": {
   "status": "done",
-  "subpoints": [
-   "5.1.5",
-   "5.2.6"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 3,
@@ -45217,10 +45130,7 @@
  },
  "p2-1241": {
   "status": "done",
-  "subpoints": [
-   "3.3.5",
-   "3.3.6"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 3,
@@ -45233,7 +45143,7 @@
   "marks": 8,
   "era": "guide2016",
   "currency": "legacy",
-  "currency_share": 0.38,
+  "currency_share": 0.0,
   "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
@@ -45350,9 +45260,7 @@
  },
  "p2-1244": {
   "status": "done",
-  "subpoints": [
-   "3.5.3"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -45365,7 +45273,7 @@
   "marks": 8,
   "era": "guide2016",
   "currency": "legacy",
-  "currency_share": 0.19,
+  "currency_share": 0.0,
   "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
@@ -47426,10 +47334,7 @@
  },
  "p2-1303": {
   "status": "done",
-  "subpoints": [
-   "2.1.15",
-   "2.1.16"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -47515,9 +47420,7 @@
  },
  "p2-1305": {
   "status": "done",
-  "subpoints": [
-   "3.5.3"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -47531,7 +47434,7 @@
   "marks": 6,
   "era": "guide2016",
   "currency": "legacy",
-  "currency_share": 0.25,
+  "currency_share": 0.0,
   "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
@@ -47725,10 +47628,7 @@
  },
  "p2-1316": {
   "status": "done",
-  "subpoints": [
-   "2.1.15",
-   "2.1.16"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -47815,10 +47715,7 @@
  },
  "p2-1318": {
   "status": "done",
-  "subpoints": [
-   "3.5.3",
-   "3.5.4"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -47832,7 +47729,7 @@
   "marks": 6,
   "era": "guide2016",
   "currency": "legacy",
-  "currency_share": 0.25,
+  "currency_share": 0.0,
   "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
@@ -47905,9 +47802,7 @@
  },
  "p2-1320": {
   "status": "done",
-  "subpoints": [
-   "2.1.17"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -47921,7 +47816,7 @@
   "marks": 6,
   "era": "guide2009",
   "currency": "legacy",
-  "currency_share": 0.17,
+  "currency_share": 0.0,
   "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
@@ -48569,9 +48464,7 @@
  },
  "p2-1336": {
   "status": "done",
-  "subpoints": [
-   "2.3.1"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 3,
@@ -48655,10 +48548,7 @@
  },
  "p2-1338": {
   "status": "done",
-  "subpoints": [
-   "5.3.11",
-   "5.3.12"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -48672,7 +48562,7 @@
   "marks": 8,
   "era": "guide2009",
   "currency": "legacy",
-  "currency_share": 0.31,
+  "currency_share": 0.0,
   "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
@@ -48698,10 +48588,7 @@
  },
  "p2-1339": {
   "status": "done",
-  "subpoints": [
-   "5.3.8",
-   "5.3.9"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 3,
@@ -48716,7 +48603,7 @@
   "marks": 9,
   "era": "guide2009",
   "currency": "legacy",
-  "currency_share": 0.22,
+  "currency_share": 0.0,
   "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
@@ -48821,9 +48708,7 @@
  },
  "p2-1342": {
   "status": "done",
-  "subpoints": [
-   "2.1.5"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 3,
@@ -48837,7 +48722,7 @@
   "marks": 10,
   "era": "guide2009",
   "currency": "legacy",
-  "currency_share": 0.1,
+  "currency_share": 0.0,
   "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
@@ -49449,10 +49334,7 @@
  },
  "p2-1357": {
   "status": "done",
-  "subpoints": [
-   "1.5.13",
-   "1.5.8"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 3,
@@ -49794,9 +49676,7 @@
  },
  "p2-1365": {
   "status": "done",
-  "subpoints": [
-   "3.3.5"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -49810,7 +49690,7 @@
   "marks": 6,
   "era": "guide2009",
   "currency": "legacy",
-  "currency_share": 0.08,
+  "currency_share": 0.0,
   "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
@@ -50962,10 +50842,7 @@
  },
  "p2-1404": {
   "status": "done",
-  "subpoints": [
-   "3.5.4",
-   "5.5.4"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 3,
@@ -51162,10 +51039,7 @@
  },
  "p2-1409": {
   "status": "done",
-  "subpoints": [
-   "3.3.2",
-   "3.3.6"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -51180,7 +51054,7 @@
   "marks": 9,
   "era": "guide2009",
   "currency": "legacy",
-  "currency_share": 0.22,
+  "currency_share": 0.0,
   "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
@@ -51590,10 +51464,7 @@
  },
  "p2-1419": {
   "status": "done",
-  "subpoints": [
-   "5.3.8",
-   "5.3.9"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -51605,9 +51476,9 @@
   ],
   "marks": 10,
   "era": "guide2009",
-  "currency": "partly",
-  "currency_share": 0.45,
-  "currency_why": "parts (b)(ii) are not in the current guide",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
    "fermions_and_bosons",
@@ -52091,10 +51962,7 @@
  },
  "p2-1431": {
   "status": "done",
-  "subpoints": [
-   "5.3.8",
-   "5.3.9"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -52185,10 +52053,7 @@
  },
  "p2-1433": {
   "status": "done",
-  "subpoints": [
-   "3.5.4",
-   "5.5.4"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -52672,10 +52537,7 @@
  },
  "p2-1448": {
   "status": "done",
-  "subpoints": [
-   "3.3.2",
-   "3.3.6"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -52689,7 +52551,7 @@
   "marks": 7,
   "era": "guide2009",
   "currency": "legacy",
-  "currency_share": 0.36,
+  "currency_share": 0.0,
   "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
@@ -52799,10 +52661,7 @@
  },
  "p2-1451": {
   "status": "done",
-  "subpoints": [
-   "5.2.1",
-   "5.2.6"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -53420,10 +53279,7 @@
  },
  "p2-1466": {
   "status": "done",
-  "subpoints": [
-   "3.5.4",
-   "5.5.4"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -53435,7 +53291,7 @@
   "marks": 6,
   "era": "guide2009",
   "currency": "legacy",
-  "currency_share": 0.25,
+  "currency_share": 0.0,
   "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
@@ -53755,11 +53611,7 @@
  },
  "p2-1474": {
   "status": "done",
-  "subpoints": [
-   "3.3.10",
-   "3.3.8",
-   "3.3.9"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -53882,10 +53734,7 @@
  },
  "p2-1477": {
   "status": "done",
-  "subpoints": [
-   "5.2.1",
-   "5.2.6"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -53899,7 +53748,7 @@
   "marks": 10,
   "era": "guide2009",
   "currency": "legacy",
-  "currency_share": 0.35,
+  "currency_share": 0.0,
   "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
@@ -55686,10 +55535,7 @@
  },
  "p2-1523": {
   "status": "done",
-  "subpoints": [
-   "3.5.4",
-   "5.5.4"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -56159,11 +56005,7 @@
  },
  "p2-1539": {
   "status": "done",
-  "subpoints": [
-   "3.3.10",
-   "3.3.8",
-   "3.3.9"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 3,
@@ -56175,9 +56017,9 @@
   ],
   "marks": 5,
   "era": "guide2009",
-  "currency": "partly",
-  "currency_share": 0.8,
-  "currency_why": "parts (a) are not in the current guide",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
    "thin_film_interference",
@@ -56445,10 +56287,7 @@
  },
  "p2-1546": {
   "status": "done",
-  "subpoints": [
-   "3.4.5",
-   "3.4.6"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -56462,7 +56301,7 @@
   "marks": 8,
   "era": "guide2009",
   "currency": "legacy",
-  "currency_share": 0.25,
+  "currency_share": 0.0,
   "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
@@ -58209,10 +58048,7 @@
  },
  "p2-1591": {
   "status": "done",
-  "subpoints": [
-   "5.3.8",
-   "5.3.9"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 3,
@@ -58225,7 +58061,7 @@
   "marks": 4,
   "era": "guide2009",
   "currency": "legacy",
-  "currency_share": 0.25,
+  "currency_share": 0.0,
   "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
@@ -58793,10 +58629,7 @@
  },
  "p2-1605": {
   "status": "done",
-  "subpoints": [
-   "3.3.14",
-   "5.2.4"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 3,
@@ -58809,9 +58642,9 @@
   ],
   "marks": 10,
   "era": "guide2009",
-  "currency": "partly",
-  "currency_share": 0.45,
-  "currency_why": "parts (a) are not in the current guide",
+  "currency": "legacy",
+  "currency_share": 0.2,
+  "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
    "bragg_diffraction",
@@ -59313,9 +59146,7 @@
  },
  "p2-1618": {
   "status": "done",
-  "subpoints": [
-   "2.1.5"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -59327,7 +59158,7 @@
   "marks": 4,
   "era": "guide2009",
   "currency": "legacy",
-  "currency_share": 0.25,
+  "currency_share": 0.0,
   "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
@@ -59439,9 +59270,7 @@
  },
  "p2-1621": {
   "status": "done",
-  "subpoints": [
-   "3.3.12"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -59454,7 +59283,7 @@
   "marks": 5,
   "era": "guide2009",
   "currency": "legacy",
-  "currency_share": 0.3,
+  "currency_share": 0.0,
   "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
@@ -60645,10 +60474,7 @@
  },
  "p2-1665": {
   "status": "done",
-  "subpoints": [
-   "3.3.5",
-   "3.3.6"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 3,
@@ -60662,7 +60488,7 @@
   "marks": 8,
   "era": "guide2009",
   "currency": "legacy",
-  "currency_share": 0.31,
+  "currency_share": 0.0,
   "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
@@ -60864,9 +60690,9 @@
   ],
   "marks": 5,
   "era": "guide2009",
-  "currency": "partly",
-  "currency_share": 0.5,
-  "currency_why": "only partly covered by the current guide",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
    "thin_film_interference",
@@ -61819,10 +61645,7 @@
  },
  "p2-1699": {
   "status": "done",
-  "subpoints": [
-   "3.5.4",
-   "5.5.4"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -61835,9 +61658,9 @@
   ],
   "marks": 7,
   "era": "guide2009",
-  "currency": "partly",
-  "currency_share": 0.5,
-  "currency_why": "only partly covered by the current guide",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
    "olbers_paradox",
@@ -61909,9 +61732,7 @@
  },
  "p2-1701": {
   "status": "done",
-  "subpoints": [
-   "3.5.3"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -61924,7 +61745,7 @@
   "marks": 4,
   "era": "guide2009",
   "currency": "legacy",
-  "currency_share": 0.25,
+  "currency_share": 0.0,
   "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
@@ -62158,10 +61979,7 @@
  },
  "p2-1707": {
   "status": "done",
-  "subpoints": [
-   "5.2.1",
-   "5.2.6"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -62591,9 +62409,7 @@
  },
  "p2-1717": {
   "status": "done",
-  "subpoints": [
-   "2.1.5"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -62605,9 +62421,9 @@
   ],
   "marks": 4,
   "era": "guide2009",
-  "currency": "partly",
-  "currency_share": 0.5,
-  "currency_why": "parts (a) are not in the current guide",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
    "early_universe_temperature",
@@ -62755,10 +62571,7 @@
  },
  "p2-1721": {
   "status": "done",
-  "subpoints": [
-   "3.5.3",
-   "3.5.4"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -62771,7 +62584,7 @@
   "marks": 5,
   "era": "guide2009",
   "currency": "legacy",
-  "currency_share": 0.3,
+  "currency_share": 0.0,
   "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
@@ -63079,10 +62892,7 @@
  },
  "p2-1729": {
   "status": "done",
-  "subpoints": [
-   "3.3.14",
-   "5.2.4"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -63485,10 +63295,7 @@
  },
  "p2-1739": {
   "status": "done",
-  "subpoints": [
-   "5.3.11",
-   "5.3.12"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 3,
@@ -63502,7 +63309,7 @@
   "marks": 9,
   "era": "guide2009",
   "currency": "legacy",
-  "currency_share": 0.17,
+  "currency_share": 0.0,
   "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
@@ -63568,11 +63375,7 @@
  },
  "p2-1741": {
   "status": "done",
-  "subpoints": [
-   "1.2.7",
-   "4.2.3",
-   "5.3.8"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 3,
@@ -63587,7 +63390,7 @@
   "marks": 14,
   "era": "guide2009",
   "currency": "legacy",
-  "currency_share": 0.39,
+  "currency_share": 0.0,
   "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
@@ -64417,9 +64220,7 @@
  },
  "p2-1766": {
   "status": "done",
-  "subpoints": [
-   "3.3.10"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -64433,7 +64234,7 @@
   "marks": 10,
   "era": "guide2009",
   "currency": "legacy",
-  "currency_share": 0.35,
+  "currency_share": 0.0,
   "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
@@ -64762,10 +64563,7 @@
  },
  "p2-1780": {
   "status": "done",
-  "subpoints": [
-   "2.1.15",
-   "2.1.16"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -64779,7 +64577,7 @@
   "marks": 6,
   "era": "guide2009",
   "currency": "legacy",
-  "currency_share": 0.08,
+  "currency_share": 0.0,
   "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
@@ -64808,9 +64606,7 @@
  },
  "p2-1781": {
   "status": "done",
-  "subpoints": [
-   "3.5.4"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -64824,7 +64620,7 @@
   "marks": 6,
   "era": "guide2009",
   "currency": "legacy",
-  "currency_share": 0.17,
+  "currency_share": 0.0,
   "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
@@ -64907,7 +64703,7 @@
   "marks": 4,
   "era": "guide2009",
   "currency": "legacy",
-  "currency_share": 0.25,
+  "currency_share": 0.0,
   "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
@@ -65242,10 +65038,7 @@
  },
  "p2-1792": {
   "status": "done",
-  "subpoints": [
-   "5.2.1",
-   "5.2.6"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -65258,7 +65051,7 @@
   "marks": 10,
   "era": "guide2009",
   "currency": "legacy",
-  "currency_share": 0.2,
+  "currency_share": 0.0,
   "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
@@ -65535,10 +65328,7 @@
  },
  "p2-1799": {
   "status": "done",
-  "subpoints": [
-   "5.3.11",
-   "5.3.12"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 3,
@@ -65863,9 +65653,7 @@
  },
  "p2-1807": {
   "status": "done",
-  "subpoints": [
-   "3.3.12"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -65876,9 +65664,9 @@
   ],
   "marks": 4,
   "era": "guide2009",
-  "currency": "partly",
-  "currency_share": 0.5,
-  "currency_why": "only partly covered by the current guide",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
    "rayleigh_criterion",
@@ -67148,10 +66936,7 @@
  },
  "p2-1847": {
   "status": "done",
-  "subpoints": [
-   "3.4.5",
-   "3.4.6"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 3,
@@ -67164,7 +66949,7 @@
   "marks": 10,
   "era": "guide2009",
   "currency": "legacy",
-  "currency_share": 0.35,
+  "currency_share": 0.0,
   "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
@@ -68726,9 +68511,7 @@
  },
  "p2-1885": {
   "status": "done",
-  "subpoints": [
-   "2.5.13"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -68741,7 +68524,7 @@
   "marks": 8,
   "era": "guide2009",
   "currency": "legacy",
-  "currency_share": 0.12,
+  "currency_share": 0.0,
   "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
@@ -68803,11 +68586,7 @@
  },
  "p2-1887": {
   "status": "done",
-  "subpoints": [
-   "5.2.1",
-   "5.2.2",
-   "5.2.3"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 3,
@@ -68819,9 +68598,9 @@
   ],
   "marks": 10,
   "era": "guide2009",
-  "currency": "partly",
-  "currency_share": 0.7,
-  "currency_why": "parts (a) are not in the current guide",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
    "ccd_pixel",
@@ -69803,9 +69582,7 @@
  },
  "p2-1921": {
   "status": "done",
-  "subpoints": [
-   "3.5.3"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -69819,7 +69596,7 @@
   "marks": 5,
   "era": "guide2009",
   "currency": "legacy",
-  "currency_share": 0.2,
+  "currency_share": 0.0,
   "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
@@ -70308,11 +70085,7 @@
  },
  "p2-1933": {
   "status": "done",
-  "subpoints": [
-   "2.1.16",
-   "4.1.4",
-   "4.2.2"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 3,
@@ -70856,10 +70629,7 @@
  },
  "p2-1946": {
   "status": "done",
-  "subpoints": [
-   "3.3.10",
-   "3.3.9"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -70873,7 +70643,7 @@
   "marks": 10,
   "era": "guide2009",
   "currency": "legacy",
-  "currency_share": 0.2,
+  "currency_share": 0.0,
   "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
@@ -71120,10 +70890,7 @@
  },
  "p2-1952": {
   "status": "done",
-  "subpoints": [
-   "3.5.3",
-   "3.5.4"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -71136,7 +70903,7 @@
   "marks": 4,
   "era": "guide2009",
   "currency": "legacy",
-  "currency_share": 0.12,
+  "currency_share": 0.0,
   "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
@@ -72180,10 +71947,7 @@
  },
  "p2-1978": {
   "status": "done",
-  "subpoints": [
-   "3.4.5",
-   "3.4.6"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -72196,9 +71960,9 @@
   ],
   "marks": 11,
   "era": "guide2009",
-  "currency": "partly",
-  "currency_share": 0.41,
-  "currency_why": "parts (c)(i) are not in the current guide",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
    "absorbed_dose",
@@ -72717,9 +72481,7 @@
  },
  "p2-1991": {
   "status": "done",
-  "subpoints": [
-   "3.3.6"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 3,
@@ -72732,7 +72494,7 @@
   "marks": 6,
   "era": "guide2009",
   "currency": "legacy",
-  "currency_share": 0.33,
+  "currency_share": 0.17,
   "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
@@ -72961,9 +72723,7 @@
  },
  "p2-1997": {
   "status": "done",
-  "subpoints": [
-   "3.3.10"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 3,
@@ -72976,7 +72736,7 @@
   "marks": 5,
   "era": "guide2009",
   "currency": "legacy",
-  "currency_share": 0.3,
+  "currency_share": 0.0,
   "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
@@ -73131,11 +72891,7 @@
  },
  "p2-2001": {
   "status": "done",
-  "subpoints": [
-   "2.1.16",
-   "4.1.4",
-   "4.2.2"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -73148,7 +72904,7 @@
   "marks": 6,
   "era": "guide2009",
   "currency": "legacy",
-  "currency_share": 0.17,
+  "currency_share": 0.0,
   "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
@@ -73256,11 +73012,7 @@
  },
  "p2-2004": {
   "status": "done",
-  "subpoints": [
-   "5.3.11",
-   "5.3.12",
-   "5.3.19"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -73275,7 +73027,7 @@
   "marks": 8,
   "era": "guide2009",
   "currency": "legacy",
-  "currency_share": 0.19,
+  "currency_share": 0.12,
   "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
@@ -73460,9 +73212,7 @@
  },
  "p2-2009": {
   "status": "done",
-  "subpoints": [
-   "3.3.12"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 3,
@@ -73475,9 +73225,9 @@
   ],
   "marks": 8,
   "era": "guide2009",
-  "currency": "partly",
-  "currency_share": 0.5,
-  "currency_why": "parts (a)(i), (c)(i), (c)(ii) are not in the current guide",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
    "circular_aperture_diffraction",
@@ -74595,11 +74345,7 @@
  },
  "p2-2039": {
   "status": "done",
-  "subpoints": [
-   "1.2.7",
-   "4.2.3",
-   "5.3.8"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 3,
@@ -74811,9 +74557,7 @@
  },
  "p2-2045": {
   "status": "done",
-  "subpoints": [
-   "3.3.6"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -74826,7 +74570,7 @@
   "marks": 6,
   "era": "guide2009",
   "currency": "legacy",
-  "currency_share": 0.17,
+  "currency_share": 0.0,
   "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
@@ -75385,10 +75129,7 @@
  },
  "p2-2061": {
   "status": "done",
-  "subpoints": [
-   "5.2.1",
-   "5.2.6"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -75879,10 +75620,7 @@
  },
  "p2-2073": {
   "status": "done",
-  "subpoints": [
-   "5.2.5",
-   "5.2.6"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 3,
@@ -75894,9 +75632,9 @@
   ],
   "marks": 9,
   "era": "guide2009",
-  "currency": "partly",
-  "currency_share": 0.44,
-  "currency_why": "parts (a), (b)(i) are not in the current guide",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
    "deep_inelastic_scattering",
@@ -75924,10 +75662,7 @@
  },
  "p2-2074": {
   "status": "done",
-  "subpoints": [
-   "2.1.5",
-   "5.5.3"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -75940,7 +75675,7 @@
   "marks": 4,
   "era": "guide2009",
   "currency": "legacy",
-  "currency_share": 0.25,
+  "currency_share": 0.0,
   "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
@@ -76343,9 +76078,7 @@
  },
  "p2-2084": {
   "status": "done",
-  "subpoints": [
-   "2.5.13"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -76357,7 +76090,7 @@
   "marks": 5,
   "era": "guide2009",
   "currency": "legacy",
-  "currency_share": 0.2,
+  "currency_share": 0.0,
   "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
@@ -77171,10 +76904,7 @@
  },
  "p2-2108": {
   "status": "done",
-  "subpoints": [
-   "5.2.1",
-   "5.2.6"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -77535,10 +77265,7 @@
  },
  "p2-2117": {
   "status": "done",
-  "subpoints": [
-   "3.4.5",
-   "3.4.6"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -77552,7 +77279,7 @@
   "marks": 8,
   "era": "guide2009",
   "currency": "legacy",
-  "currency_share": 0.25,
+  "currency_share": 0.0,
   "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
@@ -77668,11 +77395,7 @@
  },
  "p2-2120": {
   "status": "done",
-  "subpoints": [
-   "1.2.7",
-   "1.3.1",
-   "5.3.4"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 3,
@@ -77872,10 +77595,7 @@
  },
  "p2-2125": {
   "status": "done",
-  "subpoints": [
-   "3.5.4",
-   "5.5.4"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -77887,9 +77607,9 @@
   ],
   "marks": 5,
   "era": "guide2009",
-  "currency": "partly",
-  "currency_share": 0.4,
-  "currency_why": "parts (a) are not in the current guide",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
    "expanding_universe",
@@ -77957,9 +77677,7 @@
  },
  "p2-2127": {
   "status": "done",
-  "subpoints": [
-   "3.5.3"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -77971,9 +77689,9 @@
   ],
   "marks": 3,
   "era": "guide2009",
-  "currency": "partly",
-  "currency_share": 0.5,
-  "currency_why": "only partly covered by the current guide",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
    "hubble_law",
@@ -78287,10 +78005,7 @@
  },
  "p2-2135": {
   "status": "done",
-  "subpoints": [
-   "5.2.1",
-   "5.2.6"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -78304,7 +78019,7 @@
   "marks": 10,
   "era": "guide2009",
   "currency": "legacy",
-  "currency_share": 0.25,
+  "currency_share": 0.0,
   "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
@@ -78651,10 +78366,7 @@
  },
  "p2-2144": {
   "status": "done",
-  "subpoints": [
-   "3.4.5",
-   "3.4.6"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -78666,9 +78378,9 @@
   ],
   "marks": 6,
   "era": "guide2009",
-  "currency": "partly",
-  "currency_share": 0.42,
-  "currency_why": "parts (b)(i) are not in the current guide",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
    "absorbed_dose",
@@ -80290,10 +80002,7 @@
  },
  "p2-2184": {
   "status": "done",
-  "subpoints": [
-   "3.5.4",
-   "5.5.4"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -80881,9 +80590,7 @@
  },
  "p2-2201": {
   "status": "done",
-  "subpoints": [
-   "3.3.6"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -80896,7 +80603,7 @@
   "marks": 4,
   "era": "guide2009",
   "currency": "legacy",
-  "currency_share": 0.12,
+  "currency_share": 0.0,
   "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
@@ -81376,10 +81083,7 @@
  },
  "p2-2213": {
   "status": "done",
-  "subpoints": [
-   "5.2.5",
-   "5.2.6"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -81390,9 +81094,9 @@
   ],
   "marks": 5,
   "era": "guide2009",
-  "currency": "partly",
-  "currency_share": 0.4,
-  "currency_why": "parts (a) are not in the current guide",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
    "deep_inelastic_scattering",
@@ -82670,9 +82374,7 @@
  },
  "p2-2245": {
   "status": "done",
-  "subpoints": [
-   "2.3.1"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -82685,7 +82387,7 @@
   "marks": 6,
   "era": "guide1999",
   "currency": "legacy",
-  "currency_share": 0.17,
+  "currency_share": 0.0,
   "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
@@ -82757,9 +82459,7 @@
  },
  "p2-2247": {
   "status": "done",
-  "subpoints": [
-   "4.1.1"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -82772,7 +82472,7 @@
   "marks": 12,
   "era": "guide1999",
   "currency": "legacy",
-  "currency_share": 0.08,
+  "currency_share": 0.0,
   "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
@@ -82838,10 +82538,7 @@
  },
  "p2-2249": {
   "status": "done",
-  "subpoints": [
-   "1.2.6",
-   "5.3.5"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -83017,10 +82714,7 @@
  },
  "p2-2253": {
   "status": "done",
-  "subpoints": [
-   "3.5.1",
-   "3.5.3"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 3,
@@ -83672,10 +83366,7 @@
  },
  "p2-2268": {
   "status": "done",
-  "subpoints": [
-   "5.1.5",
-   "5.2.6"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -83840,10 +83531,7 @@
  },
  "p2-2274": {
   "status": "done",
-  "subpoints": [
-   "4.1.1",
-   "4.1.2"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -83855,9 +83543,9 @@
   ],
   "marks": 12,
   "era": "guide1999",
-  "currency": "partly",
-  "currency_share": 0.42,
-  "currency_why": "parts (c) are not in the current guide",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
    "ptolemaic_model",
@@ -86439,10 +86127,7 @@
  },
  "p2-2348": {
   "status": "done",
-  "subpoints": [
-   "1.5.5",
-   "5.3.4"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 3,
@@ -86643,9 +86328,7 @@
  },
  "p2-2353": {
   "status": "done",
-  "subpoints": [
-   "3.3.12"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -86657,9 +86340,9 @@
   ],
   "marks": 8,
   "era": "guide1999",
-  "currency": "partly",
-  "currency_share": 0.5,
-  "currency_why": "only partly covered by the current guide",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
    "rayleigh_criterion",
@@ -88055,10 +87738,7 @@
  },
  "p2-2391": {
   "status": "done",
-  "subpoints": [
-   "1.3.1",
-   "2.1.9"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -89706,10 +89386,7 @@
  },
  "p2-2439": {
   "status": "done",
-  "subpoints": [
-   "4.1.1",
-   "4.1.2"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -89723,7 +89400,7 @@
   "marks": 11,
   "era": "guide1999",
   "currency": "legacy",
-  "currency_share": 0.32,
+  "currency_share": 0.0,
   "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
@@ -91228,10 +90905,7 @@
  },
  "p2-2476": {
   "status": "done",
-  "subpoints": [
-   "3.5.4",
-   "5.5.4"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -92191,9 +91865,7 @@
  },
  "p2-2502": {
   "status": "done",
-  "subpoints": [
-   "1.5.2"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -92207,7 +91879,7 @@
   "marks": 7,
   "era": "guide1999",
   "currency": "legacy",
-  "currency_share": 0.07,
+  "currency_share": 0.0,
   "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
@@ -92401,9 +92073,7 @@
  },
  "p2-2507": {
   "status": "done",
-  "subpoints": [
-   "3.3.12"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -92415,9 +92085,9 @@
   ],
   "marks": 5,
   "era": "guide1999",
-  "currency": "partly",
-  "currency_share": 0.5,
-  "currency_why": "only partly covered by the current guide",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
    "rayleigh_criterion",
@@ -93509,10 +93179,7 @@
  },
  "p2-2543": {
   "status": "done",
-  "subpoints": [
-   "3.4.5",
-   "3.4.6"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -95601,9 +95268,7 @@
  },
  "p2-2603": {
   "status": "done",
-  "subpoints": [
-   "1.5.6"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -95612,9 +95277,9 @@
   "types": [],
   "marks": 3,
   "era": "guide1999",
-  "currency": "partly",
-  "currency_share": 0.5,
-  "currency_why": "only partly covered by the current guide",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
    "relativistic_total_energy",
@@ -95761,9 +95426,7 @@
  },
  "p2-2607": {
   "status": "done",
-  "subpoints": [
-   "3.3.7"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 3,
@@ -95776,7 +95439,7 @@
   "marks": 6,
   "era": "guide1999",
   "currency": "legacy",
-  "currency_share": 0.08,
+  "currency_share": 0.0,
   "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
@@ -95802,9 +95465,7 @@
  },
  "p2-2608": {
   "status": "done",
-  "subpoints": [
-   "3.3.3"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -95817,7 +95478,7 @@
   "marks": 4,
   "era": "guide1999",
   "currency": "legacy",
-  "currency_share": 0.12,
+  "currency_share": 0.0,
   "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
@@ -97033,9 +96694,7 @@
  },
  "p2-2644": {
   "status": "done",
-  "subpoints": [
-   "2.1.10"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -97048,7 +96707,7 @@
   "marks": 6,
   "era": "guide1999",
   "currency": "legacy",
-  "currency_share": 0.33,
+  "currency_share": 0.0,
   "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
@@ -97333,10 +96992,7 @@
  },
  "p2-2651": {
   "status": "done",
-  "subpoints": [
-   "3.5.4",
-   "5.5.4"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -97667,9 +97323,7 @@
  },
  "p2-2659": {
   "status": "done",
-  "subpoints": [
-   "3.3.3"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -97683,7 +97337,7 @@
   "marks": 7,
   "era": "guide1999",
   "currency": "legacy",
-  "currency_share": 0.07,
+  "currency_share": 0.0,
   "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
@@ -98524,11 +98178,7 @@
  },
  "p2-2679": {
   "status": "done",
-  "subpoints": [
-   "2.1.15",
-   "2.1.16",
-   "5.5.5"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -99398,11 +99048,7 @@
  },
  "p2-2700": {
   "status": "done",
-  "subpoints": [
-   "5.3.7",
-   "5.3.8",
-   "5.3.9"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -100313,9 +99959,7 @@
  },
  "p2-2729": {
   "status": "done",
-  "subpoints": [
-   "5.4.4"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -100328,7 +99972,7 @@
   "marks": 4,
   "era": "guide1999",
   "currency": "legacy",
-  "currency_share": 0.25,
+  "currency_share": 0.0,
   "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
@@ -100393,11 +100037,7 @@
  },
  "p2-2739": {
   "status": "done",
-  "subpoints": [
-   "2.1.15",
-   "2.1.16",
-   "5.5.5"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -100410,7 +100050,7 @@
   "marks": 9,
   "era": "guide1999",
   "currency": "legacy",
-  "currency_share": 0.39,
+  "currency_share": 0.0,
   "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
@@ -100890,9 +100530,7 @@
  },
  "p2-2756": {
   "status": "done",
-  "subpoints": [
-   "4.3.3"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -100905,7 +100543,7 @@
   "marks": 10,
   "era": "guide1999",
   "currency": "legacy",
-  "currency_share": 0.15,
+  "currency_share": 0.0,
   "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
@@ -101798,10 +101436,7 @@
  },
  "p2-2777": {
   "status": "done",
-  "subpoints": [
-   "5.3.8",
-   "5.3.9"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -102766,10 +102401,7 @@
  },
  "p2-2805": {
   "status": "done",
-  "subpoints": [
-   "1.1.6",
-   "1.1.7"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -102781,7 +102413,7 @@
   "marks": 6,
   "era": "guide1999",
   "currency": "legacy",
-  "currency_share": 0.33,
+  "currency_share": 0.0,
   "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
@@ -102977,11 +102609,7 @@
  },
  "p2-2810": {
   "status": "done",
-  "subpoints": [
-   "2.1.14",
-   "2.1.16",
-   "2.1.17"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -102994,7 +102622,7 @@
   "marks": 4,
   "era": "guide1999",
   "currency": "legacy",
-  "currency_share": 0.25,
+  "currency_share": 0.0,
   "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
@@ -103061,9 +102689,7 @@
  },
  "p2-2812": {
   "status": "done",
-  "subpoints": [
-   "3.5.4"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -103076,7 +102702,7 @@
   "marks": 4,
   "era": "guide1999",
   "currency": "legacy",
-  "currency_share": 0.12,
+  "currency_share": 0.0,
   "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
@@ -103967,10 +103593,7 @@
  },
  "p2-2833": {
   "status": "done",
-  "subpoints": [
-   "5.1.5",
-   "5.2.6"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 3,
@@ -104089,10 +103712,7 @@
  },
  "p2-2836": {
   "status": "done",
-  "subpoints": [
-   "1.2.11",
-   "5.1.1"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -104105,7 +103725,7 @@
   "marks": 9,
   "era": "guide1999",
   "currency": "legacy",
-  "currency_share": 0.22,
+  "currency_share": 0.0,
   "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
@@ -104444,10 +104064,7 @@
  },
  "p2-2844": {
   "status": "done",
-  "subpoints": [
-   "3.5.1",
-   "3.5.3"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 3,
@@ -104459,7 +104076,7 @@
   "marks": 5,
   "era": "guide1999",
   "currency": "legacy",
-  "currency_share": 0.2,
+  "currency_share": 0.0,
   "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
@@ -105057,10 +104674,7 @@
  },
  "p2-2858": {
   "status": "done",
-  "subpoints": [
-   "5.2.1",
-   "5.2.6"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -105074,7 +104688,7 @@
   "marks": 8,
   "era": "guide1999",
   "currency": "legacy",
-  "currency_share": 0.38,
+  "currency_share": 0.0,
   "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
@@ -106103,11 +105717,7 @@
  },
  "p2-2897": {
   "status": "done",
-  "subpoints": [
-   "2.1.16",
-   "4.1.4",
-   "4.2.2"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -106833,9 +106443,7 @@
  },
  "p2-2918": {
   "status": "done",
-  "subpoints": [
-   "4.1.1"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -112663,11 +112271,7 @@
  },
  "p2-3096": {
   "status": "done",
-  "subpoints": [
-   "2.1.16",
-   "4.1.4",
-   "4.2.2"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -112679,9 +112283,9 @@
   ],
   "marks": 7,
   "era": "guide1999",
-  "currency": "partly",
-  "currency_share": 0.5,
-  "currency_why": "only partly covered by the current guide",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
    "sound_intensity_level",
@@ -112785,10 +112389,7 @@
  },
  "p2-3099": {
   "status": "done",
-  "subpoints": [
-   "3.4.5",
-   "3.4.6"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -112802,7 +112403,7 @@
   "marks": 5,
   "era": "guide1999",
   "currency": "legacy",
-  "currency_share": 0.3,
+  "currency_share": 0.0,
   "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
@@ -113153,9 +112754,7 @@
  },
  "p2-3108": {
   "status": "done",
-  "subpoints": [
-   "3.5.3"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -113168,7 +112767,7 @@
   "marks": 6,
   "era": "guide1999",
   "currency": "legacy",
-  "currency_share": 0.25,
+  "currency_share": 0.0,
   "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
@@ -115675,10 +115274,7 @@
  },
  "p2-3180": {
   "status": "done",
-  "subpoints": [
-   "5.1.4",
-   "5.1.5"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -115691,7 +115287,7 @@
   "marks": 7,
   "era": "guide1999",
   "currency": "legacy",
-  "currency_share": 0.29,
+  "currency_share": 0.0,
   "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
@@ -116077,10 +115673,7 @@
  },
  "p2-3189": {
   "status": "done",
-  "subpoints": [
-   "5.3.11",
-   "5.3.12"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -116094,7 +115687,7 @@
   "marks": 6,
   "era": "guide1999",
   "currency": "legacy",
-  "currency_share": 0.25,
+  "currency_share": 0.0,
   "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
@@ -117035,11 +116628,7 @@
  },
  "p2-3213": {
   "status": "done",
-  "subpoints": [
-   "1.2.3",
-   "1.3.1",
-   "1.4.2"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -117052,7 +116641,7 @@
   "marks": 7,
   "era": "guide1999",
   "currency": "legacy",
-  "currency_share": 0.36,
+  "currency_share": 0.0,
   "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
@@ -117829,10 +117418,7 @@
  },
  "p2-3243": {
   "status": "done",
-  "subpoints": [
-   "5.2.1",
-   "5.2.6"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -118510,11 +118096,7 @@
  },
  "p2-3272": {
   "status": "done",
-  "subpoints": [
-   "5.2.7",
-   "5.2.8",
-   "5.2.9"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -118527,7 +118109,7 @@
   "marks": 8,
   "era": "guide1999",
   "currency": "legacy",
-  "currency_share": 0.38,
+  "currency_share": 0.0,
   "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
@@ -118684,9 +118266,7 @@
  },
  "p2-3276": {
   "status": "done",
-  "subpoints": [
-   "4.3.6"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -118699,7 +118279,7 @@
   "marks": 4,
   "era": "guide1999",
   "currency": "legacy",
-  "currency_share": 0.38,
+  "currency_share": 0.0,
   "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
@@ -120916,10 +120496,7 @@
  },
  "p2-3343": {
   "status": "done",
-  "subpoints": [
-   "3.5.3",
-   "3.5.4"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -121406,9 +120983,7 @@
  },
  "p2-3355": {
   "status": "done",
-  "subpoints": [
-   "3.3.8"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 3,
@@ -121422,7 +120997,7 @@
   "marks": 7,
   "era": "guide1999",
   "currency": "legacy",
-  "currency_share": 0.07,
+  "currency_share": 0.0,
   "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
@@ -122024,10 +121599,7 @@
  },
  "p2-3369": {
   "status": "done",
-  "subpoints": [
-   "4.1.1",
-   "4.1.2"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -122040,7 +121612,7 @@
   "marks": 6,
   "era": "guide1999",
   "currency": "legacy",
-  "currency_share": 0.25,
+  "currency_share": 0.0,
   "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
@@ -123493,10 +123065,7 @@
  },
  "p2-3410": {
   "status": "done",
-  "subpoints": [
-   "3.5.4",
-   "5.5.4"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -124012,10 +123581,7 @@
  },
  "p2-3428": {
   "status": "done",
-  "subpoints": [
-   "5.2.1",
-   "5.2.6"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -124766,10 +124332,7 @@
  },
  "p2-3459": {
   "status": "done",
-  "subpoints": [
-   "5.3.11",
-   "5.3.12"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -124778,9 +124341,9 @@
   "types": [],
   "marks": 4,
   "era": "guide1999",
-  "currency": "partly",
-  "currency_share": 0.5,
-  "currency_why": "only partly covered by the current guide",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
    "effective_half_life",
@@ -124805,10 +124368,7 @@
  },
  "p2-3460": {
   "status": "done",
-  "subpoints": [
-   "4.1.1",
-   "4.1.2"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -126764,9 +126324,7 @@
  },
  "p2-3516": {
   "status": "done",
-  "subpoints": [
-   "1.3.9"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -126779,7 +126337,7 @@
   "marks": 9,
   "era": "guide1999",
   "currency": "legacy",
-  "currency_share": 0.17,
+  "currency_share": 0.0,
   "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
@@ -129383,9 +128941,7 @@
  },
  "p2-3588": {
   "status": "done",
-  "subpoints": [
-   "3.3.12"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -129398,7 +128954,7 @@
   "marks": 10,
   "era": "guide1999",
   "currency": "legacy",
-  "currency_share": 0.2,
+  "currency_share": 0.0,
   "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
@@ -129934,11 +129490,7 @@
  },
  "p2-3603": {
   "status": "done",
-  "subpoints": [
-   "1.2.7",
-   "4.2.3",
-   "5.3.8"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -129951,9 +129503,9 @@
   ],
   "marks": 8,
   "era": "guide1999",
-  "currency": "partly",
-  "currency_share": 0.44,
-  "currency_why": "parts (b)(i) are not in the current guide",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
    "quark_model",

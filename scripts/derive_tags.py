@@ -40,6 +40,7 @@ CT_TO_TYPE = {   # command term -> the Paper 2 "types" ids in config.yaml (theor
     "suggest": "application", "predict": "application"}
 
 
+STRONG_LINK = 0.6               # a full link at least this confident is never overridden by a concept decision
 SKILL_CONCEPTS = set()          # filled by load_mapping
 
 
@@ -52,6 +53,7 @@ def load_mapping(path=MAPPING):
     links = json.loads(cl.read_text(encoding="utf-8")) if cl.exists() else {}
     m["concept_links"] = {c: d for c, d in links.items() if d.get("coverage") in ("full", "partial") and d.get("codes")}
     m["skill_concepts"] = {c for c, d in links.items() if d.get("coverage") == "skill"}
+    m["uncovered_concepts"] = {c for c, d in links.items() if d.get("coverage") == "none"}
     SKILL_CONCEPTS.clear()
     SKILL_CONCEPTS.update(m["skill_concepts"])
     return m
@@ -182,15 +184,20 @@ def load_bands():
     return out
 
 
-def with_concept_links(tags, mapping):
+def with_concept_links(tags, mapping, current_era=False):
     """A question with no usable current-guide link of its own gets the links decided for its first concept that has
     a decision (tagging/mapping/concept_links.json, see scripts/recheck_currency.py). Its own links always win."""
     table = mapping.get("concept_links")
-    if not table:
-        return tags
     guide, mc = mapping["current_guide"], mapping.get("currency", {}).get("min_confidence", 0.5)
     own = links_for(tags, mapping) + [l for p in tags.get("parts") or [] for l in links_for(p, mapping)]
-    if _best(own, mc):
+    uncovered = mapping.get("uncovered_concepts") or ()
+    if own and not current_era and (tags.get("concepts") or [None])[0] in uncovered and not any(
+            l["coverage"] == "full" and l["confidence"] >= STRONG_LINK for l in own):
+        # The concept was judged outside the current guide and the question's own links are only partial or weak: a
+        # forced fit to the nearest objective. The concept decision wins, so the question counts as not covered.
+        strip = lambda o: dict(o, links={g: ([] if g == guide else ls) for g, ls in (o.get("links") or {}).items()})  # noqa: E731
+        return dict(strip(tags), parts=[strip(p) for p in tags.get("parts") or []])
+    if not table or _best(own, mc):
         return tags
     for c in tags.get("concepts") or []:
         d = table.get(c)
@@ -206,7 +213,7 @@ def derive_one(q, raw, check, mapping, now="", bands=None):
     tags = canonical(raw["tags"], mapping.get("aliases"))
     if tags.get("unreadable"):
         return None
-    tags = with_concept_links(tags, mapping)
+    tags = with_concept_links(tags, mapping, (question_year(q) or 0) >= 2025)   # a 2025+ paper is the current guide by definition
     year = question_year(q)
     era = era_of(year, mapping)
     parts = tags.get("parts") or []
