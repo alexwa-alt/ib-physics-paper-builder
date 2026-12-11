@@ -158,7 +158,7 @@ def main():
     for qp_id in papers:
         meta = parse_id(qp_id)
         ms_id = qp_id.replace("_qp_", "_ms_")
-        regions = split_questions(doc, *files[qp_id], warnings, qp_id)
+        regions = split_questions(doc, *files[qp_id], warnings, qp_id, loose=meta["year"] < 2016)
         check_cover(doc, *files[qp_id], meta, warnings, qp_id)
         key = answer_key(doc, *files[ms_id]) if ms_id in files else {}
         if ms_id not in files:

@@ -173,8 +173,9 @@ def is_blank(page):
     return "Please do not write on this page" in t or ("BLANK PAGE" in t and len(t) < 300)
 
 
-def question_starts(page):
-    """[(question number, y)] for each bold question number at the left margin, top to bottom."""
+def question_starts(page, loose=False):
+    """[(question number, y)] for each bold question number at the left margin, top to bottom.
+    loose (papers before 2016): the full stop may be missing ("20") or set in a separate span ("5" then ".")."""
     out = []
     for b in page.get_text("dict")["blocks"]:
         for line in b.get("lines", []):
@@ -182,6 +183,10 @@ def question_starts(page):
             if not spans:
                 continue
             t = spans[0]["text"].strip()
+            if loose and len(spans) > 1 and spans[1]["text"].strip() == ".":
+                t += "."
+            if loose and t.isdigit():
+                t += "."
             x0, y0 = line["bbox"][:2]
             if QNUM_RE.fullmatch(t) and x0 < 60 and HEADER_Y - 8 <= y0 <= FOOTER_Y and "Bold" in spans[0]["font"]:
                 out.append((int(t[:-1]), y0))
@@ -205,7 +210,7 @@ def headings(page):
     return sorted(out, key=lambda h: h[0])
 
 
-def split_questions(doc, first, last, warnings, label, options=None):
+def split_questions(doc, first, last, warnings, label, options=None, loose=False):
     """{question number: [(page number, y0, y1)]} in page order. y0..y1 is the part of the page that belongs to the
     question. A "Section"/"Option" heading ends the question above it and belongs to none (its instruction line
     goes with it). Raises nothing: problems are added to warnings and the questions found so far are kept.
@@ -216,7 +221,7 @@ def split_questions(doc, first, last, warnings, label, options=None):
         if is_blank(page):
             continue
         events = []                      # (y, question number, or None for a heading)
-        for n, y in question_starts(page):
+        for n, y in question_starts(page, loose):
             if n == expected:
                 events.append((y - 4, n, None))
                 expected += 1
