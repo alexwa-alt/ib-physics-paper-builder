@@ -162,9 +162,13 @@ BAND_TO_LEVEL = {1: 1, 2: 1, 3: 2, 4: 3, 5: 3}     # five bands to the older thr
 
 
 def load_bands():
-    """{question id: band 1-5} from tagging/difficulty.json (scripts/rank_difficulty.py), or {} if it has not been run."""
-    p = ROOT / "tagging" / "difficulty.json"
-    return json.loads(p.read_text()) if p.exists() else {}
+    """{question id: band 1-5} from tagging/difficulty.json (scripts/rank_difficulty.py), overridden by difficulty-images.json."""
+    out = {}
+    for name in ("difficulty.json", "difficulty-images.json"):      # the image-based ranking of diagram questions overrides
+        p = ROOT / "tagging" / name
+        if p.exists():
+            out.update(json.loads(p.read_text()))
+    return out
 
 
 def derive_one(q, raw, check, mapping, now="", bands=None):
