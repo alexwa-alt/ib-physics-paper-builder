@@ -51555,7 +51555,7 @@ Image: `site/None` | difficulty 1 | **legacy** (0.0): not covered by the current
   - part 20 [2] show: cosmological_redshift, scale_factor_of_universe -> C.5.4/partial
 - Notes: The cosmological redshift z = ΔΛ/λ = R/R0 - 1 appears in the 2016 guide's Option D (cosmology). The 2025 guide has no explicit cosmological redshift and scale factor objective.
 
-## physics-p2 (3554 questions)
+## physics-p2 (3614 questions)
 
 ### p2-5 - 2016 may hl
 Image: `site/images/p2/5_1.png` | difficulty 2 | **current** (1.0): covered by the current guide
@@ -92610,3 +92610,578 @@ Image: `site/images/p2/3588_1.png` | difficulty 2 | **legacy** (0.2): not covere
   - part (a)(ii) estimates [3] estimate: estimation -> C.3.12/partial
   - part (a)(ii) calculation [3] calculate: rayleigh_criterion -> C.3.12/partial
 - Notes: Old Option H (Optics); the Rayleigh criterion is in the 2016 topic 9 AHL.
+
+### p2-2365 - 2001 may sl
+Image: `site/images/p2/2365_1.png` | difficulty 1 | **legacy** (0.0): not covered by the current guide
+- Summary: Construct an energy-flow diagram showing solar energy transformed to wave energy and then electrical energy.
+- Concepts: energy_transformations, wave_energy, solar_energy, energy_flow_diagram
+- Context: sea wave power generation | maths: - | formulas: -
+- guide2025: A.3.3 (partial, 0.4), B.2.5 (partial, 0.3)
+- guide2016: 8.1 (full, 0.6), 8.4 (partial, 0.4)
+  - part (a) [None] other: energy_transformations, wave_energy, solar_energy, energy_flow_diagram -> no current link
+- Notes: Old option C (energy); solar heating, then winds, then waves, then turbine and generator.
+
+### p2-2366 - 2001 may sl
+Image: `site/images/p2/2366_1.png` | difficulty 1 | **legacy** (0.0): not covered by the current guide
+- Summary: Questions on photovoltaic devices: the material class, why a threshold frequency is needed, and how to use the energy at night.
+- Concepts: photovoltaic_cell, semiconductors, threshold_frequency, energy_storage
+- Context: solar photovoltaic cells | maths: - | formulas: E = hf
+- guide2025: B.5.2 (partial, 0.4), E.2.2 (partial, 0.3)
+- guide2016: 8.1 (partial, 0.4), 12.1 (partial, 0.3)
+  - part (a) [None] other: photovoltaic_cell, semiconductors, threshold_frequency, energy_storage -> no current link
+- Notes: Old option C (energy).
+
+### p2-2270 - 2000 may sl
+Image: `site/images/p2/2270_1.png` | difficulty 2 | **legacy** (0.0): not covered by the current guide
+- Summary: Explain how a photovoltaic device converts solar energy directly into electrical energy, covering the material, the processes, and how the potential difference and current arise.
+- Concepts: photovoltaic_cell, semiconductor_pn_junction, solar_energy_conversion, electron_hole_pairs
+- Context: solar cell | maths: - | formulas: -
+- guide2025: 
+- guide2016: 8.3 (partial, 0.4)
+  - part (a) [None] other: photovoltaic_cell, semiconductor_pn_junction, solar_energy_conversion, electron_hole_pairs -> no current link
+- Notes: p-n junction detail from the old option C (energy) is beyond the current syllabus.
+
+### p2-2349 - 2001 may hl
+Image: `site/images/p2/2349_1.png` | difficulty 2 | **legacy** (0.0): not covered by the current guide
+- Summary: Explain how a hammer and feather reaching the Moon's surface together shows gravitational mass equals inertial mass.
+- Concepts: equivalence_principle, gravitational_mass, inertial_mass, free_fall_acceleration
+- Context: Apollo astronaut dropping hammer and feather on the Moon | maths: algebra | formulas: F = mg; F = ma; F = GMm/r^2
+- guide2025: A.5.1 (partial, 0.3), D.1.4 (partial, 0.3)
+- guide2016: 2.4 (partial, 0.3), 6.2 (partial, 0.3)
+  - part (a) [None] other: equivalence_principle, gravitational_mass, inertial_mass, free_fall_acceleration -> no current link
+- Notes: Old option G (general relativity) equivalence principle; not explicit in the current guide.
+
+### p2-2741 - 2004 may sl
+Image: `site/images/p2/2741_1.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: Muons have a proper half-life of 3.1e-6 s and move at 2.8e8 m/s relative to an observer. Determine the distance the pulse travels, as measured by the observer, before half of the muons have decayed.
+- Concepts: time_dilation, proper_time, muon_decay, lorentz_factor
+- Context: muon decay | maths: arithmetic, algebra | formulas: gamma = 1/sqrt(1 - v^2/c^2); t = gamma t0; d = vt
+- guide2025: A.5.10 (full, 0.85), A.5.15 (partial, 0.5)
+- guide2016: A.2 (full, 0.8)
+  - part (a) [3] determine: time_dilation, muon_decay -> A.5.10/full
+
+### p2-2683 - 2004 may hl
+Image: `site/images/p2/2683_1.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: Muons with half-life 3.1×10^-6 s in their rest frame move at 2.8×10^8 m/s relative to an observer. Determine the distance travelled, as measured by the observer, when half have decayed.
+- Concepts: time_dilation, muon_decay, half_life, lorentz_factor, proper_time
+- Context: muon pulse | maths: arithmetic, algebra | formulas: Δt = γΔt0; γ = 1/√(1−v²/c²); d = vΔt
+- guide2025: A.5.10 (full, 0.85), A.5.15 (partial, 0.5)
+- guide2016: A.2 (full, 0.8)
+  - part (a) [None] other: time_dilation, muon_decay, half_life, lorentz_factor, proper_time -> no current link
+
+### p2-2515 - 2002 nov sl
+Image: `site/images/p2/2515_1.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: A mass on a vertical spring oscillates in SHM between A (lowest) and B (highest) about E. On a given acceleration-time graph, mark the points corresponding to A, B and E.
+- Concepts: simple_harmonic_motion, acceleration_displacement_relationship, equilibrium_position, acceleration_time_graph
+- Context: mass on a vertical spring | maths: graph_gradient_or_area | formulas: a = -ω²x
+- guide2025: C.1.2 (full, 0.8), C.1.3 (partial, 0.5)
+- guide2016: 4.1 (full, 0.8)
+  - part (a) [None] other: simple_harmonic_motion, acceleration_displacement_relationship, equilibrium_position, acceleration_time_graph -> no current link
+- Notes: Old Option A here is oscillations (pre-2016 style), not relativity.
+
+### p2-2603 - 2003 nov hl
+Image: `site/images/p2/2603_1.png` | difficulty 2 | **partly** (0.5): only partly covered by the current guide
+- Summary: Calculate the speed of a particle whose total energy is three times its rest mass energy.
+- Concepts: relativistic_total_energy, lorentz_factor, rest_mass_energy
+- Context: - | maths: algebra | formulas: E = γmc²; γ = 1/√(1−v²/c²)
+- guide2025: A.5.6 (partial, 0.5), A.5.10 (partial, 0.3)
+- guide2016: A.4 (full, 0.6)
+  - part (a) [None] other: relativistic_total_energy, lorentz_factor, rest_mass_energy -> no current link
+- Notes: Relativistic energy is not explicitly in the 2025 guide; nearest is the Lorentz factor. In 2016 it falls under Option A.
+
+### p2-3188 - 2007 may hl
+Image: `site/images/p2/3188_1.png` | difficulty 2 | **legacy** (0.0): not covered by the current guide
+- Summary: Discuss why a person's energy requirement to climb a mountain exceeds the gravitational potential energy supplied by a slice of bread. The answer involves metabolic efficiency and other energy uses.
+- Concepts: metabolic_rate, muscle_efficiency, energy_dissipation, basal_metabolic_rate
+- Context: person climbing a mountain | maths: - | formulas: efficiency = useful work / energy input
+- guide2025: 
+- guide2016: 
+  - part (a) [4] discuss: metabolic_rate, muscle_efficiency, energy_dissipation -> no current link
+- Notes: Biomedical Physics option from the pre-2016 guide; it is not in the 2016 guide.
+
+### p2-3120 - 2006 nov sl
+Image: `site/images/p2/3120_1.png` | difficulty 1 | **current** (1.0): covered by the current guide
+- Summary: Discuss whether two copper spheres of different radii that undergo the same temperature change have the same change in internal energy.
+- Concepts: internal_energy, specific_heat_capacity, mass_dependence_of_thermal_energy
+- Context: copper spheres | maths: - | formulas: Q = mcΔT
+  - part (a) [3] discuss: internal_energy, specific_heat_capacity -> B.1.9/full, B.1.6/partial
+
+### p2-2927 - 2005 nov hl
+Image: `site/images/p2/2927_1.png` | difficulty 2 | **legacy** (0.0): not covered by the current guide
+- Summary: A proton is accelerated from rest through 2.0e9 V. Calculate its final momentum in MeV/c.
+- Concepts: relativistic_momentum, relativistic_energy, accelerating_potential, total_energy_momentum_relation
+- Context: particle accelerator | maths: arithmetic, algebra | formulas: E = E0 + qV; E^2 = (pc)^2 + (m0c^2)^2
+- guide2025: A.5.6 (none, 0.3), D.2.16 (partial, 0.4)
+- guide2016: A.4 (full, 0.75)
+  - part (a) [3] calculate: relativistic_momentum, relativistic_energy -> D.2.16/partial
+
+### p2-3192 - 2007 may hl
+Image: `site/images/p2/3192_1.png` | difficulty 2 | **legacy** (0.0): not covered by the current guide
+- Summary: Outline how Thomson measured the speed of electrons passing through an electric field. The method balances electric and magnetic forces in crossed fields.
+- Concepts: thomson_experiment, crossed_fields, velocity_selector, charge_to_mass_ratio
+- Context: Thomson's e/m experiment | maths: algebra | formulas: qE = qvB, v = E/B
+- guide2025: 
+- guide2016: 
+  - part (a) [4] outline: crossed_fields, velocity_selector -> no current link
+- Notes: History of physics option from the pre-2016 guide; it is not in the 2016 guide.
+
+### p2-3160 - 2007 may hl
+Image: `site/images/p2/3160_1.png` | difficulty 2 | **legacy** (0.0): not covered by the current guide
+- Summary: Compare the approaches of Priestley and Franklin with that of Coulomb in establishing the inverse-square law for electrostatic force.
+- Concepts: coulombs_law_history, inverse_square_law, electrostatic_force_experiments
+- Context: history of physics | maths: - | formulas: F = kq1q2/r^2
+  - part (a) [3] compare: coulombs_law_history, inverse_square_law -> D.2.2/none
+- Notes: Old Option E (history). The history of electrostatics is not in the current guide.
+
+### p2-3009 - 2006 may hl
+Image: `site/images/p2/3009_1.png` | difficulty 2 | **legacy** (0.0): not covered by the current guide
+- Summary: Use Aristotle's theory of motion to explain the shape of a thrown ball's path: an oblique rise, a curved transition, then a vertical fall. [Diagram of the path.]
+- Concepts: aristotelian_motion, natural_motion, violent_motion, history_of_mechanics
+- Context: history of physics, projectile | maths: - | formulas: -
+  - part (a) [4] explain: aristotelian_motion, violent_motion, natural_motion -> A.1.8/none
+
+### p2-3066 - 2006 may sl
+Image: `site/images/p2/3066_1.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: Calculate the wavelength of a photon emitted when an electron drops from 3.20e-15 J to 0.32e-15 J.
+- Concepts: atomic_energy_levels, photon_emission, photon_energy, wavelength_from_energy
+- Context: - | maths: arithmetic, algebra | formulas: E = hf; c = fλ; ΔE = hc/λ
+- guide2025: E.1.5 (full, 0.9)
+- guide2016: 7.1 (full, 0.8)
+  - part (a) [3] determine: atomic_energy_levels, photon_energy -> E.1.5/full
+
+### p2-3026 - 2006 may hl
+Image: `site/images/p2/3026_1.png` | difficulty 2 | **legacy** (0.0): not covered by the current guide
+- Summary: Explain how one bright fringe arises in the circular interference pattern formed by a lens on a flat glass sheet (air wedge) in monochromatic light.
+- Concepts: thin_film_interference, wedge_film, newtons_rings, path_difference, phase_change_on_reflection
+- Context: lens shape testing | maths: - | formulas: 2t = (m+1/2)λ
+  - part (a) [4] explain: thin_film_interference, phase_change_on_reflection, path_difference -> C.3.9/partial
+
+### p2-3185 - 2007 may hl
+Image: `site/images/p2/3185_1.png` | difficulty 2 | **legacy** (0.0): not covered by the current guide
+- Summary: Find the ratio of the rate of energy loss per unit mass for two dogs of mass 20 kg and 35 kg. This uses the scaling of surface area with mass.
+- Concepts: surface_area_to_volume_scaling, rate_of_energy_loss, scaling_with_mass
+- Context: animal heat loss | maths: algebra, arithmetic | formulas: area ∝ L²; mass ∝ L³; rate ∝ area
+- guide2025: B.1.10 (partial, 0.3)
+- guide2016: 3.2 (partial, 0.3)
+  - part (a) [4] determine: surface_area_to_volume_scaling, rate_of_energy_loss -> B.1.10/partial
+- Notes: Old option D (Biomedical physics) scaling. Not in the 2025 guide.
+
+### p2-3104 - 2006 nov hl
+Image: `site/images/p2/3104_1.png` | difficulty 2 | **partly** (0.5): only partly covered by the current guide
+- Summary: Describe how the de Broglie hypothesis relates to the Heisenberg uncertainty principle for a particle with a precisely defined wavelength. A precise wavelength means a precise momentum, so the position is completely uncertain.
+- Concepts: de_broglie_wavelength, heisenberg_uncertainty_principle, wave_particle_duality, momentum_position_uncertainty
+- Context: - | maths: - | formulas: λ = h/p; Δx Δp ≥ h/4π
+  - part (a) [3] describe: de_broglie_wavelength, heisenberg_uncertainty_principle -> E.2.6/partial, E.2.5/partial
+- Notes: Old Option E (history and development of physics). The uncertainty principle is not in the current guide.
+
+### p2-3168 - 2007 may hl
+Image: `site/images/p2/3168_1.png` | difficulty 2 | **partly** (0.5): only partly covered by the current guide
+- Summary: Use the redshift of the calcium K-line (393.3 nm to 401.8 nm) to find the galaxy's recession speed. Then use Hubble's law with H = 70 km/s/Mpc to find its distance.
+- Concepts: doppler_redshift, hubble_law, galaxy_recession_speed
+- Context: galaxy recession | maths: arithmetic, algebra | formulas: Δλ/λ = v/c; v = Hd
+- guide2025: C.5.4 (partial, 0.5), C.5.3 (partial, 0.5)
+- guide2016: D.4 (partial, 0.4)
+  - part (a) [4] deduce: doppler_redshift, hubble_law -> C.5.3/partial
+- Notes: Old option F (Astrophysics). Hubble's law is not in the 2025 guide objectives listed; the Doppler shift part is covered.
+
+### p2-3381 - 2008 may hl
+Image: `site/images/p2/3381_1.png` | difficulty 2 | **legacy** (0.0): not covered by the current guide
+- Summary: Determine the relativistic momentum of a proton accelerated from rest through 500 MV.
+- Concepts: relativistic_momentum, relativistic_energy, work_done_by_potential_difference, total_energy_momentum_relation
+- Context: proton accelerator | maths: algebra, arithmetic | formulas: E = E0 + qV; E^2 = p^2c^2 + E0^2; p = γmv
+- guide2025: A.5.6 (partial, 0.3)
+- guide2016: A.4 (full, 0.6)
+  - part (a) [None] other: relativistic_momentum, relativistic_energy, work_done_by_potential_difference, total_energy_momentum_relation -> no current link
+- Notes: Relativistic momentum and energy are in the 2016 Option A (relativity). In the current guide this is not explicit; the nearest is A.5.
+
+### p2-2960 - 2005 nov sl
+Image: `site/images/p2/2960_1.png` | difficulty 1 | **current** (1.0): covered by the current guide
+- Summary: Two electrons approach each other, each at 0.80c relative to an observer. Calculate their relative speed of approach in one electron's frame.
+- Concepts: relativistic_velocity_addition, reference_frames
+- Context: - | maths: arithmetic, algebra | formulas: u' = (u - v)/(1 - uv/c^2)
+- guide2025: A.5.7 (full, 0.9)
+- guide2016: A.2 (full, 0.8)
+  - part (a) [3] calculate: relativistic_velocity_addition -> A.5.7/full
+
+### p2-3082 - 2006 may sl
+Image: `site/images/p2/3082_1.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: Clare sees light pulses hit the ends of a moving carriage simultaneously. State and explain whether Nino on the ground sees them simultaneously.
+- Concepts: relativity_of_simultaneity, constancy_of_light_speed, reference_frames
+- Context: railway carriage and observers | maths: - | formulas: -
+- guide2025: A.5.12 (full, 0.9)
+- guide2016: A.2 (full, 0.8)
+  - part (a) [3] explain: relativity_of_simultaneity, constancy_of_light_speed -> A.5.12/full
+
+### p2-3459 - 2008 nov hl
+Image: `site/images/p2/3459_1.png` | difficulty 2 | **legacy** (0.0): not covered by the current guide
+- Summary: Calculate the fraction of a radioisotope remaining in a patient after 30 days, given a physical half-life of 10 days and a biological half-life of 15 days.
+- Concepts: effective_half_life, biological_half_life, radioactive_decay, exponential_decay
+- Context: medical radioisotope tracer | maths: algebra, logs_exponentials, arithmetic | formulas: 1/Teff = 1/Tp + 1/Tb; N = N0(1/2)^(t/T)
+- guide2025: E.3.12 (partial, 0.4)
+- guide2016: 7.1 (partial, 0.4)
+  - part (a) [None] other: effective_half_life, biological_half_life, radioactive_decay, exponential_decay -> no current link
+- Notes: The effective half-life is from the old Option D (Biomedical Physics) and is not in either current guide. The answer is 1/16 (Teff = 6 days, 5 half-lives)... 30/6 = 5 half-lives, so the fraction is 1/32.
+
+### p2-3019 - 2006 may hl
+Image: `site/images/p2/3019_1.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: A flashbulb at the centre of a moving carriage flashes. Clare sees the pulses reach both ends simultaneously; state and explain whether Nino, on the ground, sees them simultaneously.
+- Concepts: relativity_of_simultaneity, constancy_speed_of_light, reference_frames
+- Context: train carriage thought experiment | maths: - | formulas: -
+  - part (a) [3] explain: relativity_of_simultaneity, constancy_speed_of_light -> A.5.12/full, A.5.5/partial
+
+### p2-3075 - 2006 may sl
+Image: `site/images/p2/3075_1.png` | difficulty 2 | **legacy** (0.0): not covered by the current guide
+- Summary: Use the Aristotelian view of motion to explain the shape of the path of a thrown ball (straight up, curved top, vertical fall).
+- Concepts: aristotelian_motion, natural_motion, violent_motion, impetus
+- Context: ball thrown in air | maths: - | formulas: -
+- guide2025: A.1.8 (none, 0.3)
+- guide2016: 
+  - part (a) [4] explain: aristotelian_motion, natural_motion, violent_motion -> no current link
+- Notes: Old option E (History and Development of Physics) is not in either guide.
+
+### p2-3225 - 2007 may sl
+Image: `site/images/p2/3225_1.png` | difficulty 2 | **legacy** (0.0): not covered by the current guide
+- Summary: Compare the approaches of Priestley and Franklin with Coulomb in establishing an inverse-square law for electrostatic force. Priestley and Franklin inferred it indirectly; Coulomb measured it directly.
+- Concepts: inverse_square_law, coulomb_torsion_balance, priestley_franklin_experiment, electrostatic_force
+- Context: history of electrostatics | maths: - | formulas: F = kq1q2/r^2
+- guide2025: 
+- guide2016: 
+  - part (a) [3] compare: inverse_square_law, coulomb_torsion_balance -> no current link
+- Notes: History of physics option from the pre-2016 guide; it is not in the 2016 guide.
+
+### p2-3387 - 2008 may hl
+Image: `site/images/p2/3387_1.png` | difficulty 2 | **legacy** (0.0): not covered by the current guide
+- Summary: Outline why coloured fringes are seen when white light reflects from an oil film.
+- Concepts: thin_film_interference, path_difference, phase_change_on_reflection, coherent_reflections
+- Context: oil film | maths: - | formulas: 2nt = (m+1/2)λ
+- guide2025: C.3.7 (partial, 0.4)
+- guide2016: 9.3 (partial, 0.5)
+  - part (a) [None] other: thin_film_interference, path_difference, phase_change_on_reflection, coherent_reflections -> no current link
+- Notes: Thin film interference was in the old Option H (Optics). The 2016 guide covers it only partly in 9.3 (interference), and it is not in the current guide.
+
+### p2-1400 - 2009 may sl
+Image: `site/images/p2/1400_1.png` | difficulty 1 | **legacy** (0.0): not covered by the current guide
+- Summary: Explain why the daytime sky of the Earth is blue but the Moon's daytime sky is black. This requires Rayleigh scattering by the atmosphere.
+- Concepts: rayleigh_scattering, atmosphere_scattering, wavelength_dependent_scattering
+- Context: sky colour on Earth and Moon | maths: - | formulas: -
+- guide2025: C.2.4 (partial, 0.3)
+- guide2016: 4.4 (none, 0.3)
+  - part (a) [None] other: rayleigh_scattering, atmosphere_scattering, wavelength_dependent_scattering -> no current link
+- Notes: Old option G (EM waves), now removed. Scattering of light is not explicitly in either current guide.
+
+### p2-1791 - 2012 nov sl/hl
+Image: `site/images/p2/1791_1.png` | difficulty 1 | **legacy** (0.0): not covered by the current guide
+- Summary: Explain, using light scattering, why the sky looks red at sunset.
+- Concepts: rayleigh_scattering, atmospheric_scattering, wavelength_dependence
+- Context: sunset sky | maths: - | formulas: -
+- guide2025: 
+- guide2016: 
+  - part (a) [3] explain: rayleigh_scattering -> no current link
+- Notes: Old option G Electromagnetic waves; scattering is not in the 2016 or 2025 guides.
+
+### p2-1498 - 2010 may sl
+Image: `site/images/p2/1498_1.png` | difficulty 1 | **legacy** (0.0): not covered by the current guide
+- Summary: Describe the roles of base stations and the cellular exchange when a mobile phone is switched on and before a call is made.
+- Concepts: mobile_phone_network, base_station, cellular_exchange, cell_handover
+- Context: mobile phone network | maths: - | formulas: -
+- guide2025: C.2.4 (none, 0.3)
+- guide2016: C.4 (none, 0.3)
+  - part (a) [None] other: mobile_phone_network, base_station, cellular_exchange, cell_handover -> no current link
+- Notes: Old 2010 Option C Digital technology; not in the 2016 or 2025 guides.
+
+### p2-1446 - 2010 may hl
+Image: `site/images/p2/1446_1.png` | difficulty 2 | **legacy** (0.0): not covered by the current guide
+- Summary: State and explain the roles of the base stations and the cellular exchange as a car with a mobile phone moves from one cell to another.
+- Concepts: cellular_network, base_station, handover, cellular_exchange
+- Context: mobile phone network | maths: - | formulas: -
+- guide2025: C.2.4 (none, 0.2)
+- guide2016: C.1 (none, 0.2)
+  - part (a) [None] other: cellular_network, base_station, handover, cellular_exchange -> no current link
+- Notes: Old option F (Communications) from the pre-2016 guide. Not in either current guide.
+
+### p2-1829 - 2013 may sl/hl
+Image: `site/images/p2/1829_1.png` | difficulty 2 | **legacy** (0.0): not covered by the current guide
+- Summary: For each of Newton's claims that the universe is infinite, uniform and static, outline one piece of current astronomical evidence that contradicts it.
+- Concepts: newtonian_universe, hubble_expansion, cosmic_microwave_background, olbers_paradox, large_scale_structure
+- Context: cosmology | maths: - | formulas: -
+- guide2025: 
+- guide2016: 
+  - part (a) [3] outline: hubble_expansion, olbers_paradox, large_scale_structure -> no current link
+- Notes: Cosmology is not in the 2025 guide.
+
+### p2-1908 - 2013 may sl
+Image: `site/images/p2/1908_1.png` | difficulty 2 | **legacy** (0.0): not covered by the current guide
+- Summary: Explain the roles of base stations and the cellular exchange during a mobile phone call.
+- Concepts: cellular_network, base_station, cellular_exchange
+- Context: mobile phone network | maths: - | formulas: -
+- guide2025: C.2.4 (none, 0.2)
+- guide2016: C.4 (none, 0.2)
+  - part (a) [3] explain: cellular_network, base_station -> no current link
+- Notes: Older Option C (Digital technology) content on mobile phones; not in either listed guide.
+
+### p2-1842 - 2013 may hl
+Image: `site/images/p2/1842_1.png` | difficulty 2 | **legacy** (0.0): not covered by the current guide
+- Summary: Explain the gravitational attraction between the Earth and the Sun in terms of the warping of spacetime.
+- Concepts: spacetime_curvature, general_relativity, geodesic, equivalence_principle, gravity_as_curvature
+- Context: Earth orbiting the Sun | maths: - | formulas: -
+- guide2025: 
+- guide2016: 
+  - part (a) [3] explain: spacetime_curvature, geodesic, gravity_as_curvature -> no current link
+- Notes: General relativity (option H, 2012 syllabus) corresponds to 2016 option A.5; absent from the 2025 guide.
+
+### p2-1843 - 2013 may hl
+Image: `site/images/p2/1843_1.png` | difficulty 1 | **partly** (0.5): only partly covered by the current guide
+- Summary: Outline what the Michelson-Morley experiment showed about how light propagates.
+- Concepts: michelson_morley_experiment, luminiferous_ether, constancy_of_speed_of_light, null_result_interference_fringes
+- Context: - | maths: - | formulas: -
+- guide2025: A.5.5 (partial, 0.5)
+- guide2016: A.1 (none, 0.3)
+  - part (a) [3] outline: michelson_morley_experiment, luminiferous_ether -> A.5.5/partial
+- Notes: 2013 option H (Relativity) in the older syllabus. Michelson-Morley is not named explicitly in the 2016 guide's Option A.
+
+### p2-1458 - 2010 may hl
+Image: `site/images/p2/1458_1.png` | difficulty 2 | **legacy** (0.0): not covered by the current guide
+- Summary: Outline the basic principles of nuclear magnetic resonance (NMR) imaging.
+- Concepts: nuclear_magnetic_resonance, proton_spin_precession, larmor_frequency, magnetic_field_gradient, radio_frequency_pulse, mri_imaging
+- Context: medical imaging | maths: - | formulas: -
+- guide2025: D.3.2 (none, 0.2)
+- guide2016: C.5 (none, 0.2)
+  - part (a) [None] other: nuclear_magnetic_resonance, proton_spin_precession, larmor_frequency, magnetic_field_gradient, radio_frequency_pulse, mri_imaging -> no current link
+- Notes: Old option I (Medical physics) from the pre-2016 guide. Not in either current guide.
+
+### p2-1598 - 2011 may hl
+Image: `site/images/p2/1598_1.png` | difficulty 1 | **legacy** (0.0): not covered by the current guide
+- Summary: Describe the role of the cellular exchange when a call is made from a mobile phone.
+- Concepts: cellular_exchange, mobile_phone_network, base_station, call_routing
+- Context: mobile phone network | maths: - | formulas: -
+- guide2025: 
+- guide2016: 
+  - part (a) [4] describe: cellular_exchange, mobile_phone_network -> no current link
+- Notes: Option F Communications (2011 syllabus); mobile phone networks are not in the 2016 or 2025 guides.
+
+### p2-1851 - 2013 may hl
+Image: `site/images/p2/1851_1.png` | difficulty 2 | **legacy** (0.0): not covered by the current guide
+- Summary: Determine the threshold temperature of the early universe below which electron-positron pair production becomes unlikely.
+- Concepts: pair_production, early_universe_temperature, mass_energy_equivalence, thermal_energy_kt
+- Context: early universe cosmology | maths: algebra, arithmetic | formulas: E = mc^2; 2 m_e c^2 = (3/2) k T
+- guide2025: B.1.5 (partial, 0.3), E.3.4 (partial, 0.3)
+- guide2016: D.4 (partial, 0.4), 3.2 (partial, 0.3)
+  - part (a) [3] determine: pair_production, early_universe_temperature -> E.3.4/partial
+- Notes: Option J (Particle physics and cosmology) of the 2013 syllabus. The early universe and pair production are not in the 2025 guide.
+
+### p2-1844 - 2013 may hl
+Image: `site/images/p2/1844_1.png` | difficulty 2 | **legacy** (0.0): not covered by the current guide
+- Summary: Calculate the minimum density needed for Sirius B (mass 2.0e30 kg) to become a black hole, using the Schwarzschild radius.
+- Concepts: schwarzschild_radius, black_hole_density, escape_speed
+- Context: white dwarf collapsing to a black hole | maths: algebra, arithmetic | formulas: R_s = 2GM/c^2; rho = M/(4/3 pi R^3)
+- guide2025: D.1.13 (partial, 0.4)
+- guide2016: D.2 (none, 0.3), A.3 (partial, 0.4)
+  - part (a) [2] calculate: schwarzschild_radius, black_hole_density -> D.1.13/partial
+- Notes: Schwarzschild radius appears in the 2016 Option A general relativity topic, not in the 2025 guide as such.
+
+### p2-2022 - 2014 may sl
+Image: `site/images/p2/2022_1.png` | difficulty 2 | **legacy** (0.0): not covered by the current guide
+- Summary: Using the diagram of thin spherical shells around Earth, explain quantitatively how Olbers' paradox arises from Newton's model of the universe.
+- Concepts: olbers_paradox, newtonian_universe_model, inverse_square_law_brightness, spherical_shells
+- Context: cosmology | maths: algebra | formulas: b = L/(4πd²)
+- guide2025: 
+- guide2016: 
+  - part (a) [4] explain: olbers_paradox, inverse_square_law_brightness -> B.1.16/partial
+- Notes: Olbers' paradox was in the 2016 guide option D, not in the 2025 guide.
+
+### p2-1622 - 2011 may sl
+Image: `site/images/p2/1622_1.png` | difficulty 1 | **current** (1.0): covered by the current guide
+- Summary: Explain, using Einstein's photoelectric theory, why the photocurrent falls to zero when the light frequency is reduced to a certain value.
+- Concepts: photoelectric_effect, threshold_frequency, work_function, photon_energy
+- Context: photoelectric cell | maths: - | formulas: E = hf; Emax = hf - Φ
+- guide2025: 
+- guide2016: 
+  - part (a) [4] explain: threshold_frequency, work_function, photon_energy -> E.2.2/full, E.2.3/full
+
+### p2-2011 - 2014 may sl
+Image: `site/images/p2/2011_1.png` | difficulty 1 | **legacy** (0.0): not covered by the current guide
+- Summary: Distinguish between photopic and scotopic vision.
+- Concepts: photopic_vision, scotopic_vision, rods_and_cones
+- Context: human eye | maths: - | formulas: -
+- guide2025: 
+- guide2016: 
+  - part (a) [3] distinguish: photopic_vision, scotopic_vision -> no current link
+- Notes: Old SL option A (Sight and wave phenomena); not in either current guide.
+
+### p2-2113 - 2015 may hl
+Image: `site/images/p2/2113_1.png` | difficulty 2 | **partly** (0.5): only partly covered by the current guide
+- Summary: Discuss the effects on a clock flown around the world (Hafele-Keating) compared with a clock on Earth, using special and general relativity.
+- Concepts: hafele_keating_experiment, time_dilation, gravitational_time_dilation, general_relativity
+- Context: atomic clocks on aircraft | maths: - | formulas: Δt = γΔt0
+- guide2025: 
+- guide2016: A.5 (partial, 0.4)
+  - part (a) [4] discuss: time_dilation, gravitational_time_dilation -> A.5.10/partial
+- Notes: General relativity is not in the 2025 guide. Special relativity time dilation is in A.5.10.
+
+### p2-1494 - 2010 may sl
+Image: `site/images/p2/1494_1.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: A 5.0 MeV alpha particle is fired at a gold nucleus (Z=79). Determine the distance of closest approach.
+- Concepts: distance_of_closest_approach, rutherford_scattering, electric_potential_energy, energy_conservation
+- Context: Geiger-Marsden-Rutherford scattering | maths: arithmetic, algebra | formulas: Ek = k(2e)(79e)/r; 1 eV = 1.6e-19 J
+- guide2025: E.1.9 (full, 0.9), E.1.1 (partial, 0.5)
+- guide2016: 7.1 (partial, 0.5), 5.1 (partial, 0.4)
+  - part (a) [None] other: distance_of_closest_approach, rutherford_scattering, electric_potential_energy, energy_conservation -> no current link
+- Notes: Set under the 2010 syllabus; closest approach is now HL in 2025 guide.
+
+### p2-2097 - 2015 may hl
+Image: `site/images/p2/2097_1.png` | difficulty 1 | **current** (1.0): covered by the current guide
+- Summary: List Jupiter, Neptune, Saturn and Uranus in order of increasing mass.
+- Concepts: planet_masses, outer_planets
+- Context: solar system | maths: - | formulas: -
+- guide2025: 
+- guide2016: D.1 (partial, 0.4)
+  - part (a) [1] list: planet_masses -> no current link
+- Notes: Recall of planetary masses (Uranus < Neptune < Saturn < Jupiter). Not in the 2025 guide.
+
+### p2-1993 - 2014 may hl
+Image: `site/images/p2/1993_1.png` | difficulty 1 | **legacy** (0.0): not covered by the current guide
+- Summary: Outline the roles of base stations, the cellular exchange and the PSTN in a mobile call from a train in France to a friend in Canada.
+- Concepts: mobile_phone_system, base_station, cellular_exchange, pstn, handover
+- Context: mobile phone call | maths: - | formulas: -
+- guide2025: 
+- guide2016: 
+  - part (a) [4] outline: base_station, cellular_exchange, pstn -> C.2.4/none
+- Notes: 2014-era Option F Communications; not in either current guide's listed content.
+
+### p2-1612 - 2011 may hl
+Image: `site/images/p2/1612_1.png` | difficulty 1 | **legacy** (0.0): not covered by the current guide
+- Summary: Outline the principles of producing an image using computed tomography (CT).
+- Concepts: computed_tomography, x_ray_imaging, medical_imaging, image_reconstruction
+- Context: medical imaging | maths: - | formulas: -
+- guide2025: 
+- guide2016: 
+  - part (a) [5] outline: computed_tomography, x_ray_imaging -> no current link
+- Notes: Option I Medical physics from the 2011 syllabus; not in the 2016 or 2025 guides.
+
+### p2-1545 - 2010 nov hl
+Image: `site/images/p2/1545_1.png` | difficulty 1 | **legacy** (0.0): not covered by the current guide
+- Summary: Outline how lasers are used in pulse oximetry to measure the percentage of oxygen in blood.
+- Concepts: pulse_oximetry, laser_medicine, absorption_of_light, oxygenated_haemoglobin
+- Context: medical oxygen measurement | maths: - | formulas: -
+- guide2025: E.1.3 (none, 0.2)
+- guide2016: C.5 (none, 0.2)
+  - part (a) [None] other: pulse_oximetry, laser_medicine, absorption_of_light, oxygenated_haemoglobin -> no current link
+- Notes: Old 2010 HL Option I (medical physics); not in the later guides.
+
+### p2-1737 - 2012 may hl
+Image: `site/images/p2/1737_1.png` | difficulty 2 | **legacy** (0.0): not covered by the current guide
+- Summary: Explain the roles of the large uniform magnetic field and the weaker gradient field in NMR imaging.
+- Concepts: nmr_imaging, larmor_frequency, gradient_field, resonance
+- Context: medical imaging | maths: - | formulas: -
+- guide2025: 
+- guide2016: 
+  - part (a) [4] explain: nmr_imaging, gradient_field -> no current link
+- Notes: Old option I (Medical physics); NMR is not in the 2016 or 2025 guides.
+
+### p2-1489 - 2010 may hl
+Image: `site/images/p2/1489_1.png` | difficulty 2 | **legacy** (0.0): not covered by the current guide
+- Summary: Suggest why photons could not pass through hydrogen gas until about 3×10^5 years after the Big Bang.
+- Concepts: recombination, early_universe, photon_matter_interaction, cmb_origin
+- Context: early universe | maths: - | formulas: -
+- guide2025: 
+- guide2016: D.5 (partial, 0.4)
+  - part (a) [3] suggest: recombination, photon_matter_interaction -> no current link
+- Notes: Old option J (Particle physics and cosmology); not in the current guide.
+
+### p2-1471 - 2010 may hl
+Image: `site/images/p2/1471_1.png` | difficulty 1 | **legacy** (0.0): not covered by the current guide
+- Summary: Describe the functions of base stations and the cellular exchange in a mobile phone system.
+- Concepts: cellular_phone_system, base_station, cellular_exchange
+- Context: mobile phone network | maths: - | formulas: -
+- guide2025: 
+- guide2016: 
+  - part (a) [4] describe: cellular_phone_system, base_station, cellular_exchange -> no current link
+- Notes: Old option F Communications (2010 syllabus, mobile phones); not in 2016 or 2025 guides.
+
+### p2-1925 - 2013 nov hl
+Image: `site/images/p2/1925_1.png` | difficulty 2 | **legacy** (0.0): not covered by the current guide
+- Summary: Outline how a phone moving between cells keeps an unbroken call, referring to the cellular exchange and base stations.
+- Concepts: cellular_network, handover, base_station, cellular_exchange
+- Context: mobile phone on a train | maths: - | formulas: -
+- guide2025: C.2.4 (none, 0.2)
+- guide2016: C.4 (none, 0.2)
+  - part (a) [3] outline: cellular_network, handover -> no current link
+- Notes: Older Option F (Communications) content; not in either listed guide.
+
+### p2-2225 - 2015 nov sl
+Image: `site/images/p2/2225_1.png` | difficulty 1 | **legacy** (0.0): not covered by the current guide
+- Summary: Discuss environmental issues associated with the rapid growth in the number of mobile phones.
+- Concepts: mobile_phone_environmental_impact, electronic_waste, energy_consumption
+- Context: mobile phones | maths: - | formulas: -
+- guide2025: 
+- guide2016: 
+  - part (a) [None] other: mobile_phone_environmental_impact, electronic_waste, energy_consumption -> no current link
+- Notes: Pre-2016 option C (Digital technology) is not in either current guide.
+
+### p2-1480 - 2010 may hl
+Image: `site/images/p2/1480_1.png` | difficulty 2 | **legacy** (0.0): not covered by the current guide
+- Summary: A stationary upsilon decays into a tau and antitau; given tau momentum and rest mass, find the upsilon rest mass.
+- Concepts: relativistic_energy, momentum_energy_relation, conservation_of_energy, particle_decay
+- Context: particle decay | maths: arithmetic, algebra | formulas: E^2 = p^2c^2 + m0^2c^4; E conserved
+- guide2025: A.5.8 (partial, 0.3), A.2.12 (partial, 0.3)
+- guide2016: A.3 (partial, 0.4)
+  - part (a) [3] determine: relativistic_energy, conservation_of_energy -> A.5.8/partial
+- Notes: Old option H (HL relativistic mechanics); the relativistic energy-momentum relation is in the 2016 option A.
+
+### p2-2037 - 2014 may sl
+Image: `site/images/p2/2037_1.png` | difficulty 1 | **legacy** (0.0): not covered by the current guide
+- Summary: Outline the roles of base stations, the cellular exchange and the PSTN in a mobile call from a train in France to a friend in Canada.
+- Concepts: mobile_phone_system, base_station, cellular_exchange, pstn
+- Context: mobile phone call | maths: - | formulas: -
+- guide2025: 
+- guide2016: C.4 (full, 0.5)
+  - part (a) [4] outline: base_station, cellular_exchange, pstn -> no current link
+- Notes: The 2014 Option C Digital technology content is not in the 2025 guide.
+
+### p2-2218 - 2015 nov sl
+Image: `site/images/p2/2218_1.png` | difficulty 1 | **legacy** (0.0): not covered by the current guide
+- Summary: Outline an experiment to show that an LCD calculator display emits plane polarized light.
+- Concepts: plane_polarization, polarizer_analyser, malus_law, lcd_display
+- Context: calculator liquid-crystal display | maths: - | formulas: -
+- guide2025: 
+- guide2016: A.5 (partial, 0.4), 4.4 (partial, 0.4)
+  - part (a) [None] other: plane_polarization, polarizer_analyser, malus_law, lcd_display -> no current link
+- Notes: Polarization is not in the 2025 guide as a distinct objective; only transverse waves are mentioned. Option A (2016 guide) is Relativity, but this 2015 question comes from the older option A 'Sight and wave phenomena' (a pre-2016 option).
+
+### p2-1648 - 2011 may sl
+Image: `site/images/p2/1648_1.png` | difficulty 1 | **legacy** (0.0): not covered by the current guide
+- Summary: Describe the role of the cellular exchange when a call is made from a mobile phone.
+- Concepts: cellular_exchange, mobile_phone_network, base_station_handover
+- Context: mobile phone network | maths: - | formulas: -
+- guide2025: 
+- guide2016: 
+  - part (a) [4] describe: cellular_exchange, mobile_phone_network -> no current link
+- Notes: Old option C Digital technology (2009-2015 guide); not in the 2016 or 2025 guides.
+
+### p2-1807 - 2012 nov sl
+Image: `site/images/p2/1807_1.png` | difficulty 2 | **partly** (0.5): only partly covered by the current guide
+- Summary: Explain, using a labelled sketch graph of intensity, why the two headlamps of a distant car appear as one point source. The answer relies on diffraction at the observer's pupil and the Rayleigh criterion.
+- Concepts: rayleigh_criterion, resolution, single_slit_diffraction, diffraction_pattern_overlap, angular_separation
+- Context: car headlamps seen at night | maths: - | formulas: θ = 1.22λ/b
+- guide2025: 
+- guide2016: 
+  - part (a) [4] explain: rayleigh_criterion, diffraction_pattern_overlap -> C.3.12/partial
+- Notes: Old option A (Sight and wave phenomena) from 2012 syllabus; resolution is in the 2016 guide as 9.4/HL and in the 2025 guide only via single-slit diffraction.
+
+### p2-3515 - 1999 may sl
+Image: `site/images/p2/3515_1.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: Explain how two photoelectric effect observations (instantaneous emission at low intensity, and a threshold frequency) conflict with the wave theory and support the particle model.
+- Concepts: photoelectric_effect, threshold_frequency, photon_model, wave_particle_duality
+- Context: - | maths: - | formulas: E = hf; E_max = hf - Φ
+  - part (a) [5] explain: photoelectric_effect, threshold_frequency, photon_model -> E.2.1/full, E.2.2/full
+- Notes: The photoelectric effect is HL only in the current guide, and in 2016-2024 it sits in topic 12 (AHL).
+
+### p2-3543 - 1999 nov sl
+Image: `site/images/p2/3543_1.png` | difficulty 2 | **legacy** (0.0): not covered by the current guide
+- Summary: Estimate the solar panel area needed to supply 12 kWh per day when panels give 70 W/m^2 in bright sunlight, stating assumptions such as hours of sunlight and storage losses.
+- Concepts: solar_panel_area_estimate, power_energy_conversion, efficiency
+- Context: domestic solar power | maths: estimation, arithmetic | formulas: E = Pt; P = intensity x area
+- guide2025: A.3.9 (partial, 0.4), A.3.10 (partial, 0.3)
+- guide2016: 8.1 (partial, 0.5), 8.2 (partial, 0.4)
+  - part (a) [5] estimate: solar_panel_area_estimate, power_energy_conversion -> A.3.9/partial
+- Notes: Old energy extension option.
