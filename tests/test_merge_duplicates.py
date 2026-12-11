@@ -103,3 +103,34 @@ def test_ids_with_a_prefix_sort_in_the_order_they_were_made():
     assert md._id_number({"id": "p1-12"}) == 12 and md._id_number({"id": "q7"}) == 7
     qs = [{"id": "p1-10"}, {"id": "p1-9"}]
     assert [q["id"] for q in sorted(qs, key=md._id_number)] == ["p1-9", "p1-10"]
+
+
+# ---------------------------------------------------------------- structured banks (1B, 2)
+def _sq(i, total=5, pages=2, option=None, ms=True):
+    return {"id": f"p2-{i}", "total": total, "option": option, "levels": ["sl"], "ms_status": "ok" if ms else "missing",
+            "pages": [{"image": f"p{i}_{k}.png"} for k in range(pages)], "ms": [{"image": f"m{i}.png"}] if ms else [],
+            "refs": [{"sn": i, "q": i, "paper": f"paper{i}", "year": 2018}]}
+
+
+def test_structured_groups_need_same_marks_pages_option_and_every_page_identical():
+    import numpy as np
+    import merge_duplicates as md
+    qs = [_sq(1), _sq(2), _sq(3, total=6), _sq(4, pages=3), _sq(5, option={"letter": "A"}), _sq(6)]
+    ink = {q["id"]: [np.zeros((40, 40), bool) for _ in q["pages"]] for q in qs}
+    for q in qs:
+        for a in ink[q["id"]]:
+            a[5:10, 5:30] = True
+    differs = {"p2-6": 1}                                   # question 6 differs from question 1 on its second page
+    ident = lambda a, b, i: not (differs.get(a["id"]) == i or differs.get(b["id"]) == i)
+    groups = md.find_groups_structured(qs, lambda q: ink[q["id"]], ident)
+    assert groups == [["p2-1", "p2-2"]]
+
+
+def test_structured_merge_hands_over_a_missing_mark_scheme():
+    import merge_duplicates as md
+    a, b = _sq(1, ms=False), _sq(2)
+    b["levels"] = ["hl"]
+    kept, removed = md.merge([a, b], {"p2-1": {}, "p2-2": {}}, {}, [["p2-1", "p2-2"]])
+    assert removed == {"p2-2"} and kept[0]["ms"] == [{"image": "m2.png"}] and kept[0]["ms_status"] == "ok"
+    assert b["ms"] == []                                    # not left on the repeat, so its file is not deleted
+    assert kept[0]["levels"] == ["sl", "hl"] and len(kept[0]["refs"]) == 2
