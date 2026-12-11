@@ -247,6 +247,11 @@ def derive_one(q, raw, check, mapping, now="", bands=None):
         out["skills"] = list(dict.fromkeys(sk))
     if parts or q.get("total"):
         out["marks"] = q.get("total") or sum(p["marks"] or 0 for p in parts) or None
+    # No mark scheme (structured: none found in the paper's markscheme file; multiple choice: no answer letter). The site hides
+    # these by default (a checkbox at the bottom of the filters shows them).
+    no_ms = (not q.get("answer")) if check["kind"] == "mcq" else q.get("ms_status") == "missing"
+    if no_ms:
+        out["no_ms"] = True
     label, share, why = currency(tags, mapping)
     out.update({"era": era, "currency": label, "currency_share": share, "currency_why": why,
                 "level_now": None, "concepts": tags["concepts"], "keywords": tags["keywords"],

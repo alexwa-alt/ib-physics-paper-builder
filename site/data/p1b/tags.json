@@ -934,6 +934,7 @@
    "conclusions"
   ],
   "marks": 10,
+  "no_ms": true,
   "era": "guide2016",
   "currency": "partly",
   "currency_share": 0.7,
@@ -1022,6 +1023,7 @@
    "calculations"
   ],
   "marks": 8,
+  "no_ms": true,
   "era": "guide2016",
   "currency": "partly",
   "currency_share": 0.62,
@@ -1070,6 +1072,7 @@
    "conclusions"
   ],
   "marks": 7,
+  "no_ms": true,
   "era": "guide2016",
   "currency": "current",
   "currency_share": 1.0,
@@ -1112,6 +1115,7 @@
    "calculations"
   ],
   "marks": 8,
+  "no_ms": true,
   "era": "guide2016",
   "currency": "legacy",
   "currency_share": 0.38,
@@ -1160,6 +1164,7 @@
    "conclusions"
   ],
   "marks": 7,
+  "no_ms": true,
   "era": "guide2016",
   "currency": "current",
   "currency_share": 1.0,

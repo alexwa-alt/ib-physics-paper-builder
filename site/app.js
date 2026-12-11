@@ -85,7 +85,7 @@
   function emptyFilters() {
     return { text: "", sections: new Set(), levels: new Set(), sessions: new Set(),
              types: new Set(), diffs: new Set(), yearFrom: 0, yearTo: 9999,
-             subpoint: "", hidePaper: false, status: "current", option: new Set(), pool: "students", decision: "undecided", shareK: 1, shareN: 1 };
+             subpoint: "", hidePaper: false, showNoMs: false, status: "current", option: new Set(), pool: "students", decision: "undecided", shareK: 1, shareN: 1 };
   }
 
   // ------------------------------------------------------------ storage
@@ -366,6 +366,7 @@
     state.f = emptyFilters();
     $("#f-text").value = "";
     $("#f-hide-paper").checked = false;
+    $("#f-noms").checked = false;
 
     if (inMixed()) {
       state.paper = (mixed.sections[bank.key] || []).filter((id) => state.byId.has(id));
@@ -484,6 +485,7 @@
     f.yearFrom = Math.min(yf, yt);
     f.yearTo = Math.max(yf, yt);
     f.hidePaper = $("#f-hide-paper").checked;
+    f.showNoMs = $("#f-noms").checked;
     f.status = document.querySelector("[name=f-status]:checked")?.value || "current";
     f.option = new Set([...document.querySelectorAll('[data-group="option"]:checked')].map((b) => b.value));
     f.subpoint = $("#f-subpoint").value;
@@ -505,6 +507,7 @@
     if (has("#f-year-from", f.yearFrom)) $("#f-year-from").value = f.yearFrom;
     if (has("#f-year-to", f.yearTo)) $("#f-year-to").value = f.yearTo;
     $("#f-hide-paper").checked = f.hidePaper;
+    $("#f-noms").checked = !!f.showNoMs;
     document.querySelectorAll('[data-group="option"]').forEach((b) => { b.checked = f.option.has(b.value); });
     for (const [name, v] of [["f-status", f.status], ["f-pool", f.pool], ["f-decision", f.decision]]) {
       const box = document.querySelector(`[name=${name}][value=${v}]`);
@@ -596,6 +599,7 @@
     if (!q.years.some((y) => y >= f.yearFrom && y <= f.yearTo)) return false;
     if (f.types.size && !q.kinds.some((k) => f.types.has(k))) return false;
     if (!statusOK(q, f.status)) return false;
+    if (q.tag?.no_ms && !f.showNoMs) return false;      // no mark scheme / answer found: hidden unless the box is ticked
     if (f.option.size && !f.option.has(q.tag?.option || "")) return false;
     if (f.diffs.size && !(q.tag && f.diffs.has(diffKey(q)))) return false;
     if (f.subpoint && !(q.tag && q.tag.subpoints.includes(f.subpoint))) return false;
@@ -681,6 +685,7 @@
     if (q.tag?.currency && q.tag.currency !== "current") {
       head.splice(1, 0, `<span class="status-badge ${q.tag.currency}" title="${esc(q.tag.currency_why || "")}">${STATUS_LABEL[q.tag.currency]}</span>`);
     }
+    if (q.tag?.no_ms) head.push(`<span class="status-badge legacy" title="No mark scheme or answer was found for this question">No mark scheme</span>`);
     if (q.tag?.option) head.push(`<span class="slip-refs">Option ${esc(q.tag.option)}</span>`);
     if (q.generated) head.splice(1, 0, `<span class="ai-badge" title="Written by AI and checked by a teacher">AI-written</span>`);
     if (q.reserved) head.splice(1, 0, `<span class="reserved-badge" title="${esc("Reserved for staff: students can't see this question" + (q.releaseOn ? `. Planned for use on ${q.useDate}; it will be released to students on ${q.releaseOn}.` : q.useDate ? `. Planned for use on ${q.useDate}; it stays reserved until you release it.` : ""))}">Staff only</span>`);
@@ -733,6 +738,9 @@
 
   function render() {
     const list = state.filtered;
+    { const nms = state.questions.filter((q) => q.tag?.no_ms).length;
+      const el = $("#f-noms-count"); if (el) el.textContent = nms ? `(${nms.toLocaleString()})` : "";
+      const w = $("#f-noms-wrap"); if (w) w.hidden = !nms; }
     const n = list.length;
     if (state.review) {
       const total = state.questions.length;
