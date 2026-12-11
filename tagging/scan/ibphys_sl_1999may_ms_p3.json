@@ -1,0 +1,831 @@
+{
+"1": {
+"kind": "cover",
+"paper_code": "M99/430/S(3)M",
+"page_no": null,
+"items": []
+},
+"2": {
+"kind": "markscheme",
+"paper_code": "M99/430/S(3)M",
+"page_no": 7,
+"items": [
+{
+"label": "A1",
+"text": "(a)(i)\n[Figure F1]\n[1 mark] for each correct force and label. [max 3 marks]\n\n(ii) $\\mu = \\tan\\theta$ [1]\n$= 0.6$ [1]\nor from first principals\nIf candidates show that $\\mu = \\tan\\theta$ then award 2 marks even if they get the value of $\\mu$ incorrect. [max 2 marks]\n\n(b) net force on block $= mg\\sin60 - \\mu R$ [2]\ni.e. [1 mark] for weight down the plane, [1 mark] for the friction\ncalculation of net force $= 1.4\\ \\mathrm{N}$ [1]\nacceleration $1.4 / .4 = 5.8\\ \\mathrm{m\\,s^{-2}}$ [1]\n[max 4 marks]",
+"marks": [
+[
+"(a)(i)",
+3
+],
+[
+"(a)(ii)",
+2
+],
+[
+"(b)",
+4
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "force-diagram",
+"top": 0.14,
+"bottom": 0.34,
+"left": 0.28,
+"right": 0.72,
+"description": "Block A on a slope rising to the right. Arrows: Normal reaction perpendicular to the slope pointing up and left; Friction up the slope (arrow along the incline); Weight vertically downward from the block."
+}
+],
+"top": 0.11,
+"bottom": 0.54
+},
+{
+"label": "A2",
+"text": "(a) $-23.5\\times10^{6}\\ \\mathrm{J}$ [1] [max 1 mark]\n\n(b) From graph V at $3.8\\times10^{6}\\ \\mathrm{m} = -17.0\\times10^{6}\\ \\mathrm{J}$ [1]\ndifference in V = energy $= 6.5\\times10^{6}\\ \\mathrm{J}$ [1] [max 2 marks]\n\n(c) potential [1] [max 1 mark]\n\n(d) $23.5\\times10^{6}\\ \\mathrm{J}$ [1] [max 1 mark]\n\n(e) escape velocity $= \\sqrt{2V_{surface}}$ [1]\n$= 6.9\\times10^{3}\\ \\mathrm{m\\,s^{-1}}$ [1] [max 2 marks]",
+"marks": [
+[
+"(a)",
+1
+],
+[
+"(b)",
+2
+],
+[
+"(c)",
+1
+],
+[
+"(d)",
+1
+],
+[
+"(e)",
+2
+]
+],
+"figures": [],
+"top": 0.54,
+"bottom": 0.81
+},
+{
+"label": "A3",
+"text": "(a) acceleration $= v^{2}/r$ [1]\n$= 4.0\\ \\mathrm{m\\,s^{-2}}$ [1] [max 2 marks]\n\n(b) towards the centre of the circle [1] [max 1 mark]\n\n(c) friction between the tyres and the road [1] [max 1 mark]",
+"marks": [
+[
+"(a)",
+2
+],
+[
+"(b)",
+1
+],
+[
+"(c)",
+1
+]
+],
+"figures": [],
+"top": 0.81,
+"bottom": 0.95
+}
+]
+},
+"3": {
+"kind": "markscheme",
+"paper_code": "M99/430/S(3)M",
+"page_no": 8,
+"items": [
+{
+"label": "B1",
+"top": 0.115,
+"bottom": 0.405,
+"text": "**OPTION B — ATOMIC AND NUCLEAR PHYSICS**\n\n(a) To explain the existence of isotopes or to explain why atomic masses do not have integer (whole) numbers [1] [max 1 mark]\n\n(b)(i) the radiation was very penetrating [1] and was not affected by either E or B fields [1] [max 2 marks]\n\n(ii) conservation of momentum [1] conservation of energy [1] [max 2 marks]\n\n(c) $^{1}_{0}\\mathrm{n} \\rightarrow \\mathrm{p^+} + \\mathrm{e^-} + \\tilde{\\nu}$ [1] proton, electron and anti-neutrino [1] (accept only fully correct answers but allow [1 mark] if neutrino instead of anti-neutrino) [max 2 marks]",
+"marks": [
+[
+"(a)",
+1
+],
+[
+"(b)(i)",
+2
+],
+[
+"(b)(ii)",
+2
+],
+[
+"(c)",
+2
+]
+],
+"figures": []
+},
+{
+"label": "B2",
+"top": 0.415,
+"bottom": 0.7,
+"text": "(a) $0.0035 \\times 930\\ \\mathrm{MeV}$ [1] $= 5.21\\times10^{-13}\\ \\mathrm{J}$ [1] [max 2 marks]\n\n(b) increased KE of the nucleus [1] [max 1 mark]\n\n(c) no. of atoms of H in 1 kg $= 2\\times(1/18)\\times6\\times10^{26}$ [1]\nEnergy available $= (1/18)\\times6\\times10^{26}\\times10^{-4}\\times5.21\\times10^{-13}$ [1] $=1.7\\times10^{9}\\ \\mathrm{J}$ [1]\ntime $= 1.7\\times10^{9}\\ \\mathrm{J}/4\\times10^{3}\\ \\mathrm{s}$ [1] $\\approx 120$ hours [1]\nThe calculation breaks down as follows for ECF marks:\ncalculating number of molecules in 1 kg [1 mark]\ncalculation of energy this yields [2 marks] (deduct [1 mark] if either or both % and division by 2 is omitted.)\ncalculation of time [1 mark] [max 5 marks]",
+"marks": [
+[
+"(a)",
+2
+],
+[
+"(b)",
+1
+],
+[
+"(c)",
+5
+]
+],
+"figures": []
+},
+{
+"label": "B3",
+"top": 0.715,
+"bottom": 0.95,
+"text": "Wave\nenergy is needed to eject electrons from the metal\nin wave theory intensity measures energy [1]\nlight of low intensity has little energy so electrons would be expected to take some time to absorb enough energy to escape [1]\nlight of low frequency but large intensity will carry a large energy\nsuch light should therefore cause photo-emission [1]\n\nParticle\nparticles will cause instantaneous emission [1]\nIf energy proportional to frequency then no dependence on intensity and a threshold frequency will also exist [1]\n(look for valid points about both wave and particle models) [max 5 marks]",
+"marks": [
+[
+"",
+5
+]
+],
+"figures": []
+}
+]
+},
+"4": {
+"kind": "markscheme",
+"paper_code": "M99/430/S(3)M",
+"page_no": 9,
+"items": [
+{
+"label": "C1",
+"top": 0.115,
+"bottom": 0.405,
+"text": "(a) any two valid examples [1] -[1]\nwith correct classification [1] -[1]\n\n(b) Energy in joules $= 35000\\times3600\\times10^{6}$ [1]\npower $= 35000\\times3600\\times10^{6}/3600\\times365\\times24$ [1]\n$4000\\ \\mathrm{kW}$, $= 400\\ \\mathrm{kW}$ for one turbine [1]\n\n(c) Take up too much space\nstorage of electrical energy required\nproblems with variable wind speed\nenvironmentally unsightly\n*Any two, [1 mark] each*",
+"marks": [
+[
+"(a)",
+4
+],
+[
+"(b)",
+3
+],
+[
+"(c)",
+2
+]
+],
+"figures": []
+},
+{
+"label": "C2",
+"top": 0.415,
+"bottom": 0.96,
+"text": "(a) For continuous work engine must work in a cycle [1]\nthis means that engine must be brought back to its original state [1]\nto achieve this some energy must be ejected to a reservoir at a lower temperature [1]\n(or could be answered by a suitable statement of the Second Law)\n\n(b) Efficiency $= 1 - T_{cold}/T_{hot}$ [1]\n$= 50\\%$ [1]\n*Deduct [1 mark] if not converted to K*\n\n(c) $0.2 = 1 - Q_{cold}/140$ [1]\n$Q_{cold} = 112\\ \\mathrm{kW}$ [1]\nEnergy ejected $= 112\\ \\mathrm{kWhr}$ [1]\n(or $4\\times10^{8}\\ \\mathrm{J}$)\n\n(d) *These are the main points to look for:*\n\nFor the continuous conversion of heat into work the expansion of gas cannot continue indefinitely [1]\nto repeat the process the gas will have to be brought back to its initial condition [1]\nthis means that energy must be ejected from the gas. [1]\n(*i.e.* look for good answer of why a cycle is needed for the continuous conversion of heat into work)\n\n*or the answer could be given in the terms of entropy but only award max of 2 out of 3*\nThe gas absorbs energy from the surroundings when it expands thus reducing the entropy of the surroundings [1]\nto keep its temperature constant it must eject energy to the surroundings [1]\ntherefore the total entropy change is zero",
+"marks": [
+[
+"(a)",
+3
+],
+[
+"(b)",
+2
+],
+[
+"(c)",
+3
+],
+[
+"(d)",
+3
+]
+],
+"figures": []
+}
+]
+},
+"5": {
+"kind": "markscheme",
+"paper_code": "M99/430/S(3)M",
+"page_no": 10,
+"items": [
+{
+"label": "D1",
+"top": 0.145,
+"bottom": 0.47,
+"text": "(a) Blood pressure depends on both hydrostatic pressure and viscous flow\nhydrostatic pressure depends on height (depth)\nso when horizontal height has little effect on pressure\n[max 3 marks]\n\n(b)(i) $Q_A / Q_B = (.60)^4 / (.30)^4 = 16$\nFFR $\\propto 1/Q$\nto give the ratio $= \\frac{1}{16}$\n[max 2 marks]\n\n(ii) Fluid flow rate $16^x$ in A (Poiseuille)\nRadius double therefore velocity flow $4^x$\n[max 2 marks]\n\n(iii) they will dilate\nto increase the blood flow rate to the muscles\n[max 2 marks]",
+"marks": [
+[
+"(a)",
+1
+],
+[
+"(a)",
+1
+],
+[
+"(a)",
+1
+],
+[
+"(b)(i)",
+1
+],
+[
+"(b)(i)",
+1
+],
+[
+"(b)(ii)",
+1
+],
+[
+"(b)(ii)",
+1
+],
+[
+"(b)(iii)",
+1
+],
+[
+"(b)(iii)",
+1
+]
+],
+"figures": []
+},
+{
+"label": "D2",
+"top": 0.485,
+"bottom": 0.65,
+"text": "(a) body surface of adult is about $4\\times$ that of a baby\nso rate of heat loss is greater\nbut adult mass is about $8\\times$ greater (accept 6 - 30)\nso ratio of heat loss relative to body mass for an adult is about half that of a baby (or other value consistent with estimate)\n[max 4 marks]\n\n(b) same clothing (or other valid assumption e.g. same shape, same skin colour)\n[max 1 mark]",
+"marks": [
+[
+"(a)",
+1
+],
+[
+"(a)",
+1
+],
+[
+"(a)",
+1
+],
+[
+"(a)",
+1
+],
+[
+"(b)",
+1
+]
+],
+"figures": []
+},
+{
+"label": "D3",
+"top": 0.67,
+"bottom": 0.87,
+"text": "(a) sound vibrations do not reach the inner ear\n[max 1 mark]\n\n(b) hearing aids are only effective over a range of about 200-5000 Hz\nthis is range of a normal conversation\nsound from a Hi-Fi system covers a much greater range\n[max 3 marks]\n\n(c) rel intensity $= 10\\log(I/10^{-12}) = 40$\nto give $I = 10^{-8}\\ \\mathrm{W\\,m^{-2}}$\n[max 2 marks]",
+"marks": [
+[
+"(a)",
+1
+],
+[
+"(b)",
+1
+],
+[
+"(b)",
+1
+],
+[
+"(b)",
+1
+],
+[
+"(c)",
+1
+],
+[
+"(c)",
+1
+]
+],
+"figures": []
+}
+]
+},
+"6": {
+"kind": "markscheme",
+"paper_code": "M99/430/S(3)M",
+"page_no": 11,
+"items": [
+{
+"label": "E1",
+"top": 0.115,
+"bottom": 0.72,
+"text": "(a) Although the stars appear to rotate about the Earth in a circular path [1]\nagainst this backdrop the planets are at times seen to exhibit retrograde motion (or their motion wanders relative to the fixed stars) [1]\n[max 2 marks]\n\n(b) Ptolemy's model regarded the Earth as being at the centre of the solar system [1]\nCopernicus proposed a heliocentric system [1]\nthe moon alone rotated about the Earth [1]\n(Accept Ptolemy used a system of epicycles *i.e.* look for pertinent points)\n[max 3 marks]\n\n(c) Diagram: [2]\n\n[Figure F1]\n\nExplanation:\nThe direction which Mars is seen from Earth varies as the Earth and Mars move round the Sun [1]\nthis variation in angle will produce the observed retrograde motion [1]\n[max 4 marks]\n\nThe marks for this section need not be split [2] and [2] for the diagram and explanation. The diagram, which might be the candidate's own diagram, is meant to aid the explanation. Essentially look for something that shows clearly that as the Earth and Mars move around the Sun the angular direction of Mars as viewed from the Earth will change and so produce the observed retrograde motion.",
+"marks": [
+[
+"(a)",
+2
+],
+[
+"(b)",
+3
+],
+[
+"(c)",
+4
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "other",
+"top": 0.35,
+"bottom": 0.54,
+"left": 0.32,
+"right": 0.64,
+"description": "Diagram of the Sun (large black dot at centre) with the Earth's smaller circular orbit and Mars' larger circular orbit around it. Several dots mark successive positions of Earth on its orbit and of Mars on its orbit (one labelled 'Mars' at top right of the outer orbit, 'Earth' labelled at bottom left). Dotted lines are drawn from each Earth position through the corresponding Mars position and extend to the right, showing the changing direction in which Mars is seen from Earth."
+}
+]
+},
+{
+"label": "E2",
+"top": 0.75,
+"bottom": 0.95,
+"text": "(a) Latin was the universal language of scholars of the time [1]\n[max 1 mark]\n\n(b) mass [1]\n[max 1 mark]\n\n(c) Answers to this will be open-ended so look for a good understanding of conservation of linear momentum in conjunction with Newton's Third Law. [max 3 marks]\n(Answers should not just rely on conservation of momentum, reference to forces should be made.\nIf only conservation of momentum or Newton [1 mark] then maximum 2 out of 3)",
+"marks": [
+[
+"(a)",
+1
+],
+[
+"(b)",
+1
+],
+[
+"(c)",
+3
+]
+],
+"figures": []
+}
+]
+},
+"7": {
+"kind": "markscheme",
+"paper_code": "M99/430/S(3)M",
+"page_no": 12,
+"items": [
+{
+"label": "E3",
+"top": 0.115,
+"bottom": 0.31,
+"text": "(a)\nEnergy of photon $= mc^2 = hc/\\lambda$\ntherefore $p = mc = h/\\lambda$\nde Broglie hypothesised that all particles would have an associated wavelength given by $p = \\frac{h}{\\lambda}$\n*[max 3 marks]*\n\n(b)\nappropriate method of calculation to give $\\lambda = 3.9\\times10^{-11}\\ \\mathrm{m}$ (essentially, calculation of momentum *[1 mark]*, calculation of $\\lambda$ from $p = \\frac{h}{\\lambda}$ *[1 mark]*)\nwhich is if the order of crystal lattice spacing\n*[max 3 marks]*",
+"marks": [
+[
+"(a)",
+1
+],
+[
+"(a)",
+1
+],
+[
+"(a)",
+1
+],
+[
+"(b)",
+2
+],
+[
+"(b)",
+1
+]
+],
+"figures": []
+}
+]
+},
+"8": {
+"kind": "markscheme",
+"paper_code": "M99/430/S(3)M",
+"page_no": 13,
+"items": [
+{
+"label": "F1",
+"top": 0.115,
+"bottom": 0.875,
+"text": "OPTION F — ASTROPHYSICS\n\n(a)\nelements present in the corona\ntemperature\nits velocity relative to earth\n*[1 mark]* for each correct\n\n(b)(i)\nthis is a binary system\nconsisting of two stars of the same spectral class\nthat are orbiting in a visual plane with the earth\n\n(b)(ii)\n[Figure F1]\n\nThe diagram should show the correct orientations of the binary system with respect to the earth for each of the three spectra.\ndiagram of system showing movement of individual stars\nposition consistent with each spectrum\n\nDay 1 - Star C is blocked (or moving sideways relative to the Earth) from view by star A so only A's spectrum is observed\nDay 53 - Star C moving towards the earth so spectrum is blue shifted\nStar A moving away so its spectrum is red shifted\nDay 105 - Star A is blocked by C (or moving sideways relative to the Earth) so only C's spectrum is seen (or both sections overlap)\nThe diagram should be taken in conjunction with the explanation and discretion used to award up to *[6 marks]*. If a candidate does not give a diagram but gives a completely accurate explanation then award the full *[6 marks]*.\nEssentially award *[2 marks]* for each correct explanation of the three spectra.",
+"marks": [
+[
+"(a)",
+3
+],
+[
+"(b)(i)",
+3
+],
+[
+"(b)(ii)",
+6
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "other",
+"top": 0.34,
+"bottom": 0.57,
+"left": 0.27,
+"right": 0.85,
+"description": "Three diagrams of binary system with Earth below each. Day zero: Star C top with arrow right, Star A below with arrow left, Earth below. Day 53: two stars side by side, left one with arrow up, right one (Star C) with arrow down, Earth below. Day 105: Star A top with arrow right, Star C below with arrow left, Earth below. Labelled day zero, day 53, day 105."
+}
+]
+}
+]
+},
+"9": {
+"kind": "markscheme",
+"paper_code": "M99/430/S(3)M",
+"page_no": 14,
+"items": [
+{
+"label": "F2",
+"text": "(a) Consider shells of equal thickness D at radius R from the Earth\nthe volume of a shell is $4\\pi R^2 D$\ntherefore the number of stars is proportional to $R^2$\n*or some other plausible argument to show that number of stars is proportional to $R^2$.*\n*If candidates just quote this then award 2/5.*\nbut intensity varies as $1/R^2$\ntherefore everywhere in the universe is equally bright\n*[max 5 marks]*\n\n(b) Any 3 of:\nthe universe is expanding\nis finite\nthe stars are not uniformly distributed\nthe universe is eternal\n(accept light absorbed on the way)\n*[max 3 marks]*",
+"marks": [
+[
+"(a)",
+1
+],
+[
+"(a)",
+1
+],
+[
+"(a)",
+1
+],
+[
+"(a)",
+1
+],
+[
+"(a)",
+1
+],
+[
+"(a) max",
+5
+],
+[
+"(b)",
+1
+],
+[
+"(b)",
+1
+],
+[
+"(b)",
+1
+],
+[
+"(b)",
+1
+],
+[
+"(b) max",
+3
+]
+],
+"figures": []
+}
+]
+},
+"10": {
+"kind": "markscheme",
+"paper_code": "M99/430/S(3)M",
+"page_no": 15,
+"items": [
+{
+"label": "G1",
+"top": 0.115,
+"bottom": 0.54,
+"text": "(a)(i) $t_{ac} = (100/1.5)$\n$= 67\\ \\mathrm{s}$\n\n(ii) $230 : 67 = 3.4$\n\n(b)(i) the current is analogous to the motion of the earth through the ether\n\n(ii) the swimmer is analogous to light beams\n\n(c) the ether is assumed to be at absolute rest\n\n(d) 2 (or accept unity if candidates take the time to be from A to B and not the time there and back)\nthe motion of the earth does not affect the speed of light as measured by different observers\nso there is no absolute reference frame",
+"marks": [
+[
+"(a)(i)",
+1
+],
+[
+"(a)(i)",
+1
+],
+[
+"(a)(ii)",
+1
+],
+[
+"(b)(i)",
+1
+],
+[
+"(b)(ii)",
+1
+],
+[
+"(c)",
+1
+],
+[
+"(d)",
+1
+],
+[
+"(d)",
+1
+],
+[
+"(d)",
+1
+]
+],
+"figures": []
+},
+{
+"label": "G2",
+"top": 0.555,
+"bottom": 0.945,
+"text": "(a) $\\Delta t = \\gamma\\Delta t$\n$\\gamma = 1.01$\nto give $v = 0.14c$\n\n[Figure F1]\n\nThese are the key things to look for in the explanation and diagram.\n\nlight from events 1 and 2 takes the same time to reach X\nbut because of the relative motion of Y if he is moving towards event 2\nand because the speed of light is the same for X and Y\nthen light from 2 will reach him before light from 1\ntherefore Y will see event 2 before event 1",
+"marks": [
+[
+"(a)",
+1
+],
+[
+"(a)",
+1
+],
+[
+"(a)",
+1
+],
+[
+"",
+1
+],
+[
+"",
+1
+],
+[
+"",
+1
+],
+[
+"",
+1
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "ray-diagram",
+"top": 0.63,
+"bottom": 0.8,
+"left": 0.17,
+"right": 0.72,
+"description": "Event 1 (black dot, left) and event 2 (black dot, right) with arrows labelled 'light' pointing from each toward X at the centre on a vertical dashed line. Y is a dot just below X with an arrow labelled 'light' pointing right, Y moving toward event 2."
+}
+]
+}
+]
+},
+"11": {
+"kind": "markscheme",
+"paper_code": "M99/430/S(3)M",
+"page_no": 16,
+"items": [
+{
+"label": "G3",
+"text": "(a) Space time is curved by the presence of mass\n\n*[max 2 marks]*\n\n(b) the frequency of light is affected by a gravitational field\n*e.g.* if light leaving the surface of the earth is compared with light emitted from an identical source at a height above the earth's surface then it will be observed to have a lower frequency\n\n*[max 2 marks]*",
+"marks": [
+[
+"(a)",
+2
+],
+[
+"(b)",
+1
+],
+[
+"(b)",
+1
+]
+],
+"figures": [],
+"top": 0.105,
+"bottom": 0.245
+}
+]
+},
+"12": {
+"kind": "markscheme",
+"paper_code": "M99/430/S(3)M",
+"page_no": 17,
+"items": [
+{
+"label": "H1",
+"text": "(a) diagram to show the formation of image in a plane mirror\nthe image is not 'there' because of the diverging rays\ndiagram of eye to show that the eye converges the rays to see the image as if it were a real object at virtual image position\n(Note, that to get the full marks candidates must mention or show that the eye forms the image)\n[max 3 marks]\n\n(b)(i) they have a wide field of view\n[max 1 mark]\n\n(b)(ii) images are smaller in convex mirrors\n[max 1 mark]\n\n(b)(iii) focal length $= 0.5\\ \\mathrm{m}$\nuse $1/d_o + 1/d_i = -1/f$\nto give $d_i = -0.42\\ \\mathrm{m}$\n(either minus sign or stated behind the mirror)\nsize $= (1.8\\times 0.42)/2.5 = 0.30\\ \\mathrm{m}$\n[max 4 marks]\n\nOr by scale drawing\n\n[Figure F1]\n\nScale\nF and R\nRays\nSize and position\n[max 4 marks]\n\n(b)(iv) virtual\n[max 1 mark]",
+"marks": [
+[
+"(a)",
+1
+],
+[
+"(a)",
+1
+],
+[
+"(a)",
+1
+],
+[
+"(b)(i)",
+1
+],
+[
+"(b)(ii)",
+1
+],
+[
+"(b)(iii)",
+1
+],
+[
+"(b)(iii)",
+1
+],
+[
+"(b)(iii)",
+1
+],
+[
+"(b)(iii)",
+1
+],
+[
+"scale drawing",
+1
+],
+[
+"scale drawing",
+1
+],
+[
+"scale drawing",
+1
+],
+[
+"scale drawing",
+1
+],
+[
+"(b)(iv)",
+1
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "ray-diagram",
+"top": 0.49,
+"bottom": 0.68,
+"left": 0.19,
+"right": 0.82,
+"description": "Scale drawing, scale 2 cm = 1 m. Horizontal principal axis. A convex mirror drawn as a vertical line on the right with a short normal-like tick at the top. Object arrow stands upright on axis to the left of the mirror. A ray from the object top runs horizontally to the mirror, reflects upward-left (dotted extension back behind the mirror toward F). A second ray from the object top aimed toward R (centre of curvature) passes through the mirror and continues to R on the axis. Points F and R marked on the axis behind the mirror, F nearer the mirror. A small upright virtual image arrow is located between the mirror and F, behind the mirror, where the dotted ray and the line to R meet."
+}
+]
+}
+]
+},
+"13": {
+"kind": "markscheme",
+"paper_code": "M99/430/S(3)M",
+"page_no": 18,
+"items": [
+{
+"label": "H2",
+"top": 0.105,
+"bottom": 0.96,
+"text": "(a) fringes of near equal intensity\nand equal separation\n[Figure F1]\n\n(b) secondary maxima\ndiffraction envelope\n[Figure F2]\n\n(c) In the first diagram diffraction maxima is very wide\nin the second diagram diffraction effects at the slits modifies the intensity pattern",
+"marks": [
+[
+"(a)",
+1
+],
+[
+"(a)",
+1
+],
+[
+"(a) max",
+2
+],
+[
+"(b)",
+1
+],
+[
+"(b)",
+1
+],
+[
+"(b) max",
+2
+],
+[
+"(c)",
+1
+],
+[
+"(c)",
+1
+],
+[
+"(c) max",
+2
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "graph",
+"top": 0.175,
+"bottom": 0.375,
+"left": 0.22,
+"right": 0.84,
+"description": "Intensity vs distance along the screen: ten equally spaced peaks of nearly equal height, with a vertical intensity axis arrow at the central position between the 5th and 6th peaks. Horizontal axis labelled 'distance along the screen'."
+},
+{
+"id": "F2",
+"kind": "graph",
+"top": 0.455,
+"bottom": 0.65,
+"left": 0.18,
+"right": 0.89,
+"description": "Intensity vs distance along the screen: shaded central fringe peaks with tallest at centre, falling in height either side following a dashed diffraction envelope (broad central maximum); five main shaded peaks, small secondary maxima far out on both sides. Horizontal axis labelled 'distance along the screen', vertical axis labelled 'intensity'."
+}
+]
+},
+{
+"label": "H3",
+"top": 0.765,
+"bottom": 0.915,
+"text": "(a) light reflected from the water surface is **partially** polarised\npolaroid will cut out this light\ntherefore only light transmitted from the bottom of the pond will reach the eye\n(or therefore cutting out the glare from the surface)\n\n(b) $n=\\tan\\theta$ (Brewster angle) $\\theta = 52^\\circ$",
+"marks": [
+[
+"(a)",
+1
+],
+[
+"(a)",
+1
+],
+[
+"(a)",
+1
+],
+[
+"(a) max",
+3
+],
+[
+"(b)",
+1
+],
+[
+"(b) max",
+1
+]
+],
+"figures": []
+}
+]
+}
+}

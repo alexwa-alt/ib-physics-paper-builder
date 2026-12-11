@@ -1,0 +1,1053 @@
+{
+"1": {
+"kind": "cover",
+"paper_code": "N99/430/S(3)M",
+"page_no": null,
+"items": []
+},
+"2": {
+"kind": "markscheme",
+"paper_code": "N99/430/S(3)M",
+"page_no": 7,
+"items": [
+{
+"label": "A1",
+"top": 0.1,
+"bottom": 0.87,
+"text": "OPTION A — MECHANICS EXTENSION\n\n(a)\n\n| | gravitational potential energy | kinetic energy | elastic potential energy |\n|---|---|---|---|\n| From platform to A | decreasing | **increasing** | constant (or zero) |\n| From A to B | decreasing | increasing | increasing |\n| From B to C | decreasing | decreasing | increasing |\n\nGravitational Potential Energy – complete column correct\nKinetic Energy – A → B, increasing (hard)\n– B → C, decreasing\nElastic Potential Energy – → A, constant\n– A → B **and** B → C, increasing\n[max 5 marks]\n\n(b)\n$\\Delta K + \\Delta U = 0$ or $\\frac{1}{2}mv^2 = mgh$\n[no marks for KE = $\\frac{1}{2}mv^2$ on its own]\n$\\Rightarrow v = \\sqrt{2gh} = \\sqrt{2\\times9.8\\times26} = 23\\ \\mathrm{m/s}$\n**OR** $= \\sqrt{2\\times9.8\\times27} = 23\\ \\mathrm{m/s}$\n[use of $h = 25$ m ⇒ $v = 22$ m/s only gets [2 marks] max]\n[use of $h = 45$ m but otherwise correct gets [2 marks]]\n[max 3 marks]\n\n(c)\n$F_{resultant} = F_{cord} - F_{grav}$\n[$F = kx$ and $x = 20$ m gets [1 mark]; $x = 45$ m gets no marks]\n$= k\\Delta x - mg$\n$= 75\\times20 - 54\\times9.8 = 1500 - 529 = 971\\ (=970)\\ \\mathrm{N}$\nResultant force is UP - implied in the above calculation.\nIf the calculation is in error but the direction is clearly recognised pay (at least) + [1 mark]\n[$F = mg$ alone gets no marks]\n[use of $x = 45$ m with appropriate calculation ($F_{res} = 2850$ N) gets [2 marks]]\n[max 3 marks]\n\n(d)\nIn her final (equilibrium) position, $F_{cord} = k\\,\\Delta x = mg$\n$\\Rightarrow \\Delta x = mg/k = 54\\times9.8/75 = 7.06\\ (=7.1)\\ \\mathrm{m}$\n[max 2 marks]",
+"marks": [
+[
+"(a)",
+5
+],
+[
+"(b)",
+3
+],
+[
+"(c)",
+3
+],
+[
+"(d)",
+2
+]
+],
+"figures": []
+}
+]
+},
+"3": {
+"kind": "markscheme",
+"paper_code": "N99/430/S(3)M",
+"page_no": 8,
+"items": [
+{
+"label": "A2",
+"top": 0.098,
+"bottom": 0.41,
+"text": "(a) $g_m = GM/R^2$ [1]\n$= G\\times 7.35\\times10^{22}/(1.74\\times10^{6})^2$\n$= 1.62\\ \\mathrm{ms^{-2}}$ [1]\n[max 2 marks]\n\n(b) Time to fall 5.0 km: $s = \\frac{1}{2} g_m t^2$ [1]\n('ECF' from (a))\n$\\Rightarrow t = \\sqrt{2s/g_m} = \\sqrt{2\\times5000/1.62} = 78.6\\ \\mathrm{s}$. [1]\nHorizontal speed required $= 10000/78.6$\n$= 127\\ (=130)\\ \\mathrm{ms^{-1}}$ [1]\n[max 3 marks]\n\n(c) $(m)v^2/R = (m)\\,g_m$ [1]\n('ECF' from (a))\n$\\Rightarrow v = \\sqrt{R\\,g_m} = 1680\\ \\mathrm{m/s}$ [1]\n[max 2 marks]",
+"marks": [
+[
+"(a)",
+2
+],
+[
+"(b)",
+3
+],
+[
+"(c)",
+2
+]
+],
+"figures": []
+}
+]
+},
+"4": {
+"kind": "markscheme",
+"paper_code": "N99/430/S(3)M",
+"page_no": 9,
+"items": [
+{
+"label": "B1",
+"top": 0.1,
+"bottom": 0.8,
+"text": "(a) The presence of neutrons increases the average separation between protons hence reducing the electrostatic repulsion\nNeutrons are attracted to protons and other neutrons by the strong nuclear force\nor neutrons increase the binding energy\n[max 2 marks]\n\n(b)(i) Nuclear binding energy is normally defined as a positive quantity:\n– the energy required to separate/ disassociate a nuclear structure into its component protons and neutrons.\n– the energy released when individual neutrons and protons are combined to form a particular nucleus.\n– the energy corresponding to the mass deficit between the sum of the masses of the individual neutrons and protons and the mass of the resulting nucleus.\n\nor similar?!\n[max 1 mark]\n\n(b)(ii) Indication of scale (one point on each axis is sufficient)\nGeneral shape\nMaximum > 8 MeV and in the region of A = 50 to 75.\n[Accept a negative curve for full marks]\n\n[Figure F1]\n\n[max 4 marks]",
+"marks": [
+[
+"(a)",
+1
+],
+[
+"(a)",
+1
+],
+[
+"(a)",
+1
+],
+[
+"(a)",
+2
+],
+[
+"(b)(i)",
+1
+],
+[
+"(b)(ii)",
+1
+],
+[
+"(b)(ii)",
+1
+],
+[
+"(b)(ii)",
+1
+],
+[
+"(b)(ii)",
+1
+],
+[
+"(b)(ii)",
+4
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "graph",
+"top": 0.54,
+"bottom": 0.77,
+"left": 0.19,
+"right": 0.83,
+"description": "Graph of binding energy per nucleon (MeV) against mass number. y-axis labelled 'binding energy nucleon' with 8 MeV marked by a dotted horizontal line; x-axis labelled 'mass number' with 50, 100, 250 marked by dotted vertical lines. Curve rises steeply from low A, reaches a maximum just above 8 MeV around A=50 to 75, then declines slowly to about A=250 ending below 8 MeV."
+}
+]
+}
+]
+},
+"5": {
+"kind": "markscheme",
+"paper_code": "N99/430/S(3)M",
+"page_no": 10,
+"items": [
+{
+"label": "",
+"top": 0.06,
+"bottom": 0.31,
+"text": "(b)(iii) In a natural (nuclear) process energy must be released.\nWhen two light nuclei combine to form one with $A \\approx 50$,\nthe single nuclear mass is less than the sum of the two constituents and the mass difference is released as energy\nand\nwhen a heavy nucleus splits to form two with $A \\approx 115$ each (average, but unlikely split), the combined masses of the products is less than that of the original nucleus and the mass difference is released as energy.\n\n[1 mark] only for brief answers/ comments such as: Both lead to a release of energy or are energetically possible or produce products that are more stable, etc.\n\n[max 3 marks]",
+"marks": [
+[
+"(b)(iii)",
+1
+],
+[
+"(b)(iii)",
+1
+],
+[
+"(b)(iii)",
+1
+],
+[
+"(b)(iii) max",
+3
+]
+],
+"figures": []
+},
+{
+"label": "B2",
+"top": 0.36,
+"bottom": 0.93,
+"text": "(a) The main aim of this question was to broadly test knowledge of the acceleration and passage of charged particles in magnetic fields. Only some, NOT detailed, mathematics is required. Answer must contain an acceleration phase [1 mark], the separation phase [2 marks] and a diagram [3 marks], with the possibility of some variation in marks per section.\n[An answer which shows a reasonable grasp should gain full marks]\n\nacceleration phase: implicit or explicit realisation\n[ some details (note that the masses of the ions are the same):\nacceleration is modest, several kV; kinetic energies of He$^+$ and He$^{++}$ are different;\n$KE^+ = eV$; $KE^{++} = 2eV \\Rightarrow v^{++} = \\sqrt{2}\\,v^+$ ].\n\nseparation phase: reasonable (consistent) diagram - see below. [max 3]\nThis should: show an acceleration region\naccurately show the separation process and final He$^{++}$ path\nshows correct orientation of **B** and/or **E** fields\n\nThe most common answer (?) will probably send the ions into Magnetic Separation:\nPrinciple: ions are passed though a magnetic field perpendicular to their velocity & their separation is based on different accelerations produced by the magnetic force:\n\nmag. force $= qvB = mv^2/r$ $[\\Rightarrow r = mv/qB]$\n[They probably will not realise that the velocities are not equal; do NOT deduct marks]\n\n[Note: An extra mark can be gained by realising that $r(\\mathrm{He}^{++}) < r(\\mathrm{He}^+)$, since $q^{++} = 2e$ (& $v^{++} = \\sqrt{2}v^+$)].\n\n[Note: Some may precede this with a velocity selector (assuming both ions go through with the same speed) - just ignore - magnetic separation gets 'full marks' whether or not a velocity selector is included; some may realise that a velocity selector is in itself a separation process.]",
+"marks": [
+[
+"(a) acceleration",
+1
+],
+[
+"(a) diagram",
+1
+],
+[
+"(a) diagram",
+1
+],
+[
+"(a) diagram",
+1
+],
+[
+"(a) principle",
+1
+],
+[
+"(a) force",
+1
+]
+],
+"figures": []
+}
+],
+"figures": []
+},
+"6": {
+"kind": "markscheme",
+"paper_code": "N99/430/S(3)M",
+"page_no": 11,
+"items": [
+{
+"label": "",
+"top": 0.095,
+"bottom": 0.755,
+"text": "velocity selector/ filter where ions of the same speed pass through. [1]\n\nPrinciple: crossed magnetic and electrostatic fields (shown on diagram), arranged to give equal (and opposite) forces on the He: $qv^{++}B = qE$ [$\\Rightarrow v^{++} = E/B$]. [1]\n\n[If He$^{++}$ goes straight through, He$^{+}$ will be diverted in the direction of $E$ (this is 'hard'): If $F_E^{++} = 2eE = F_M^{++} = 2e\\,v^{++}B$, then $F_E^{+} = eE = e\\,v^{++}B = e\\sqrt{2}\\,v^{+}B = \\sqrt{2}\\,F_M^{+}$].\n\nElectrostatic: It is not possible to separate ions with different charges but accelerated through the same potential difference. This is hard stuff and it is unlikely that any candidate will take this path. However, if they assume (implicitly) that both ions have the same speed then up to full marks should be awarded for consistency, etc.\n\nPrinciple: ions injected between parallel plates (as in a CRO) and suffer a 'perpendicular deflection': force on He$^{++}$ = 2 × force on He$^{+}$ [1]\n$\\Rightarrow$ acceleration He$^{++}$ = 2 × acceleration He$^{+}$ [1]\n$\\Rightarrow$ tighter curve (parabola) for He$^{++}$ (ASSUMING equal initial speeds).\n\nOR\n\nions forced to moved in a circle between annular 'parallel plates' with the necessary centripetal force provided electrostatically: force on He$^{++}$ = 2 × force on He$^{+}$. [1]\nand $mv^2/r = qE$ [1]\n$\\Rightarrow r(\\mathrm{He}^{++}) < r(\\mathrm{He}^{+})$ (ASSUMING equal speeds).\n\n[An equal accelerating voltage, $V_{accel}$, $\\Rightarrow r = mv^2/qE = 2qV_{accel}/qE = 2V_{accel}/E$, for BOTH!].\n\n[max 6 marks]",
+"marks": [
+[
+"",
+6
+]
+],
+"figures": []
+},
+{
+"label": "",
+"top": 0.57,
+"bottom": 0.76,
+"text": "[Figure F1]",
+"marks": [],
+"figures": [
+{
+"id": "F1",
+"kind": "apparatus",
+"top": 0.57,
+"bottom": 0.76,
+"left": 0.17,
+"right": 0.88,
+"description": "Apparatus: He+ & He++ produced above an acceleration region (A, +ve) with plate B; beam passes into a velocity selector (crossed fields, magnetic field into page marked ⊗, electric field arrows downward) where He++ goes straight and He+ is deflected downward; then a magnetic separation region (⊗ fields) where He++ curves tightly upward and He+ curves less, exiting right. Labelled 'either (or both) of these'."
+}
+]
+},
+{
+"label": "(b)",
+"top": 0.765,
+"bottom": 0.845,
+"text": "(b) Came from radioactive $\\alpha$-decay [1]\nPlus [1 mark] for any one of: He$^{++}$ is an alpha particle / decay of 'heavy' elements e.g. radium / $\\alpha$-particles have a well defined energy [1]\n[max 2 marks]",
+"marks": [
+[
+"(b)",
+2
+]
+],
+"figures": []
+},
+{
+"label": "(c)",
+"top": 0.86,
+"bottom": 0.94,
+"text": "(c) The Bohr model only works for single electron atoms or ions. [1]\nHence it works for He$^{+}\\rightarrow$ He$^{++}$, but not for He (2 electrons) to He$^{+}$. [1]\n[max 2 marks]",
+"marks": [
+[
+"(c)",
+2
+]
+],
+"figures": []
+}
+]
+},
+"7": {
+"kind": "markscheme",
+"paper_code": "N99/430/S(3)M",
+"page_no": 12,
+"items": [
+{
+"label": "C1",
+"top": 0.1,
+"bottom": 0.95,
+"text": "OPTION C — ENERGY EXTENSION\n\n(a)\n[Figure F1]\n$Q_C$ = heat extracted from the cooler reservoir\n$Q_H$ = heat delivered to the hotter reservoir\n$T_C$ = temperature of the cooler reservoir\n$T_H$ = temperature of the hotter reservoir\n$W$ = work done on the heat pump\n\nCorrect $T_H$ and $T_C$\nCorrect $W$\n\n[Incorrect $T_H$ & $T_C$ will give illogical/ inconsistent/ meaningless heat energy transfer].\n[max 2 marks]\n\n(b)\n$Q_H = Q_C + W$\n[max 1 mark]\n\n(c)\nWork $W\\ (\\neq 0)$ must be done (on the heat pump) to facilitate the energy transfer.\n[max 2 marks]\n\n(d)(i)\n$COP = (273+45)/(45-(-5)) = 6.36$\n(Watch for bogus calculations!?)\nincorrect conversion $45^\\circ\\mathrm{C}\\to\\mathrm{K}$ [-1]\nincorrect temperature difference [-1]\n[max 2 marks]\n\n(d)(ii)\nThe heat pump must provide 1.5 kJ per second,\nhence\n$COP = 1500\\ \\mathrm{J\\,s^{-1}}/W$\n$\\Rightarrow W = 1500/6.4 = 230\\ \\mathrm{W\\ (J\\,s^{-1})}$\n[If a COP of 3.36 is used then $W = 236\\mathrm{W}$]\n[max 3 marks]\n\n(d)(iii)\nEither one of (or both):\n$W$ would be greater or\nthe heat energy transferred would be less\n[max 1 mark]",
+"marks": [
+[
+"(a)",
+2
+],
+[
+"(b)",
+1
+],
+[
+"(c)",
+2
+],
+[
+"(d)(i)",
+2
+],
+[
+"(d)(ii)",
+3
+],
+[
+"(d)(iii)",
+1
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "other",
+"top": 0.13,
+"bottom": 0.34,
+"left": 0.14,
+"right": 0.37,
+"description": "Heat pump diagram: top box labelled 'temperature = T_H', bottom box 'temperature = T_C'. Heat pump in the middle between them. Arrow Q_H points up from heat pump to the top box; arrow Q_C points up from the bottom box into the heat pump; arrow W points left into the heat pump from the right."
+}
+]
+}
+]
+},
+"8": {
+"kind": "markscheme",
+"paper_code": "N99/430/S(3)M",
+"page_no": 13,
+"items": [
+{
+"label": "C2",
+"top": 0.098,
+"bottom": 0.4,
+"text": "The solar panels are required to provide\n$12\\ \\mathrm{kW\\,h} = 12\\times10^{3}\\times3600\\ \\mathrm{J}$ (= 43.2 MJ per day).\n\n**Assumption: [2 marks] max.**\nThe panels can provide $70\\ \\mathrm{W\\,m^{-2}}$ in direct sunlight, so we need to assume something about the average number of hours of effective 'direct sunlight'.\n\n[Note: some candidates may get bogged down at this point with angular considerations (of the sun's rays), etc. Be sympathetic. The [1 mark] above is for this sort of dilemma. But ultimately they must come up with a number.]\n\nThis could vary widely, say between 2 and 6 h.\n\nThen, energy available per day per square metre of panel area\n$= 70\\times(2\\rightarrow6)\\times3600\\ (= (5\\rightarrow15)\\times10^{5}\\ \\mathrm{J})$.\n\n$\\Rightarrow$ Area required $= 12\\times10^{3}\\times3600 / (70\\times(2\\rightarrow6)\\times3600) = 86\\rightarrow28\\ \\mathrm{m^{2}}$\n\n[max 5 marks]",
+"marks": [
+[
+"",
+1
+],
+[
+"",
+1
+],
+[
+"",
+1
+],
+[
+"",
+1
+],
+[
+"",
+1
+],
+[
+"max",
+5
+]
+],
+"figures": []
+},
+{
+"label": "C3",
+"top": 0.442,
+"bottom": 0.82,
+"text": "[1 mark] for each correctly filled 'box'.\n\n| Convert FROM ⇓ / TO ⇒ | electrical | mechanical | thermal |\n|---|---|---|---|\n| electrical | transformer | electric motor | resistance heating; 'electrical heater', stove, kettle, etc. |\n| mechanical | generator; MHD generator (magnetohydro-dynamic) | levers, pulleys; bicycle; windmill | heating by friction |\n| thermal | thermoelectricity | geo-thermal; steam engine; any heat engine; turbine | ________ |\n\n[max 4 marks]",
+"marks": [
+[
+"max",
+4
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "table",
+"top": 0.478,
+"bottom": 0.79,
+"left": 0.103,
+"right": 0.857,
+"description": "3x3 conversion table of energy forms, rows FROM electrical, mechanical, thermal, columns TO electrical, mechanical, thermal, with example devices; thermal-to-thermal cell is a blank line."
+}
+]
+}
+]
+},
+"9": {
+"kind": "markscheme",
+"paper_code": "N99/430/S(3)M",
+"page_no": 14,
+"items": [
+{
+"label": "D1",
+"text": "(a) Heat loss $= H_{loss} \\sim$ (surface) area $\\sim L^2$\nSo, $H_{loss}$ (Youlie) $\\sim 0.7^2\\, H_{loss}$ (father) $= 0.5\\, H_{loss}$ (father)\n[Assumes all else is 'equal']\n\n(b) Survival depends on rate of heat generation, $H_{gen}$, compared to rate of heat loss.\n$H_{gen} \\sim$ volume $\\sim L^3$\nHence, $H_{gen}$ (Youlie) $\\sim 0.7^3\\, H_{gen}$ (father) $= 0.34\\, H_{gen}$ (father)\nSo Youlie losses heat relatively faster than she generates it $\\Rightarrow$ QED\nOR\nRatio ($H_{gen}/H_{loss}$) (Youlie) $\\sim 0.7(H_{gen}/H_{loss})$ (father).\n\n('ECF' from (a))\n[Accept a non-quantitative answer as long as physical principles are discussed]",
+"marks": [
+[
+"(a)",
+1
+],
+[
+"(a)",
+1
+],
+[
+"(a) max",
+2
+],
+[
+"(b)",
+1
+],
+[
+"(b)",
+1
+],
+[
+"(b)",
+1
+],
+[
+"(b)",
+1
+],
+[
+"(b)",
+1
+],
+[
+"(b) max",
+4
+]
+],
+"figures": []
+},
+{
+"label": "D2",
+"text": "(a) Any two of the following:\nthe blood flow must be laminar/ streamlined/ not turbulent;\nblood is incompressible;\nviscosity is constant;\npulsing of the heart leads to expanding and contracting of arteries;\n$\\Rightarrow$ variable R/ cross-sectional area.\n\n(b) Blood flow rates (seriously) decreased by thickening;\nBlood pressure goes up with thickening, to try and maintain blood flow (heart must work harder);\nreference to $Q \\sim R^4 \\Delta P$\nControl of blood flow rates\nreduced by hardening and thickening\nmuscle bands around arteries must work harder to make changes to R",
+"marks": [
+[
+"(a) max",
+2
+],
+[
+"(b)",
+1
+],
+[
+"(b)",
+1
+],
+[
+"(b)",
+1
+],
+[
+"(b)",
+1
+],
+[
+"(b)",
+1
+],
+[
+"(b) max",
+5
+]
+],
+"figures": []
+}
+]
+},
+"10": {
+"kind": "markscheme",
+"paper_code": "N99/430/S(3)M",
+"page_no": 15,
+"items": [
+{
+"label": "D3",
+"top": 0.095,
+"bottom": 0.32,
+"text": "(a)\nSubject listens to discrete test frequencies (one ear at a time)\nSound intensity is raised until subject reports (barely) discerning it\nSound intensity compared to 'normal' hearing: $0\\ \\mathrm{dB}$\n*Other stuff is also acceptable (what?)*\n\n(b)(i)\nPresbycusis (hearing loss due to old age) – B\n– general, increasing decline at high frequencies\n\n(b)(ii)\nOtosclerosis (a form of conductive hearing loss) – C\n– broadband / uniform loss with frequency",
+"marks": [
+[
+"(a)",
+1
+],
+[
+"(a)",
+1
+],
+[
+"(a)",
+1
+],
+[
+"(a) max",
+3
+],
+[
+"(b)(i)",
+1
+],
+[
+"(b)(i)",
+1
+],
+[
+"(b)(ii)",
+1
+],
+[
+"(b)(ii)",
+1
+],
+[
+"(b) max",
+4
+]
+],
+"figures": []
+}
+]
+},
+"11": {
+"kind": "markscheme",
+"paper_code": "N99/430/S(3)M",
+"page_no": 16,
+"items": [
+{
+"label": "E1",
+"text": "OPTION E — HISTORICAL PHYSICS\n\n(a) (Euclidean) geometry [max 1 mark]\n\n(b) ALL matter attracts ALL matter. [1]\nThe gravitational force extends beyond the 'Earth's sphere'/ thoughout the universe. [1]\n[max 2 marks]\n\n(c) Central force: acts along the 'line of centres' of interacting bodies [1]\nInverse square law: is proportional to $1/R^2$, with R the distance between centres [1]\n\nOR a diagram (of course):\n\n[Figure F1]\n\nand $F \\propto 1/R^2$\n[max 2 marks]\n\n(d) Acceleration due to gravity at the Moon's orbit $= 9.81\\times(6.37\\times10^{6}/3.84\\times10^{8})^2$ [2]\n\n$= 9.81\\times(1/60)^2 = 0.0027\\ \\mathrm{m\\,s^{-2}}$ [1]\n[max 3 marks]",
+"marks": [
+[
+"(a)",
+1
+],
+[
+"(b)",
+2
+],
+[
+"(c)",
+2
+],
+[
+"(d)",
+3
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "force-diagram",
+"top": 0.31,
+"bottom": 0.41,
+"left": 0.29,
+"right": 0.76,
+"description": "Two bodies drawn as small ellipses/circles with dotted centres, left and right. An arrow labelled F points from the left body towards the right, and an arrow labelled F points from the right body towards the left, joined by a dotted line along the line of centres. Below, a double-headed arrow labelled R spans the distance between the centres."
+}
+],
+"top": 0.09,
+"bottom": 0.55
+},
+{
+"label": "E2",
+"text": "(a) Note that this question is NOT about 'what is the mechanical equivalent of heat'!\n\nMayer's result would be inaccurate by the amount that 4186 J differs from $mgh = 1\\times9.8\\times365 = 3580\\ \\mathrm{J}$ [1]\n$\\Rightarrow$ % error $= (4186-3580)\\times100/4186 = 14.5\\ \\%$ [1]\n[max 2 marks]\n\n(b)(i) Conservation of Energy [max 1 mark]\n\n(b)(ii) Joule conducted a number of different experiments (including electrical) and any one of these would suffice, but his most famous (and presumably will be the most common answer) was the 'paddle wheels in water' experiment. He made all sorts, including 'single and double sided' arrangements.\nReasonable diagram conveying main idea [1]\n2 - 3 labels for important features [1]\n(thermal insulation/ calorimeter, masses/ weights, water (?!), thermometer)\nMore labels/ details [1]\n[Award only [1 mark] for hammer with lead sheet]\n[max 3 marks]",
+"marks": [
+[
+"(a)",
+2
+],
+[
+"(b)(i)",
+1
+],
+[
+"(b)(ii)",
+3
+]
+],
+"figures": [],
+"top": 0.58,
+"bottom": 0.92
+}
+]
+},
+"12": {
+"kind": "markscheme",
+"paper_code": "N99/430/S(3)M",
+"page_no": 17,
+"items": [
+{
+"label": "E3",
+"top": 0.095,
+"bottom": 0.62,
+"text": "(a) Light was modelled / treated as a stream of particles of energy, $E = hf$.\n\nThe interaction between light and electrons was envisaged as a 'billiard ball' type collision. (*i.e.* something along these lines *e.g.* each photon knocks out one electron)\n\nControversial because the wave model/ theory was strongly supported by other experiments that the photon theory could not explain (wave superposition - interference, diffraction).\n\n[max 3 marks]\n\n(b) *There are the four 'classic' points from which to choose one:*\nDescription of aspect\nPhoton explanation\n\n[Figure F1]\n\n[max 3 marks]",
+"marks": [
+[
+"(a)",
+1
+],
+[
+"(a)",
+1
+],
+[
+"(a)",
+1
+],
+[
+"(a) max",
+3
+],
+[
+"(b)",
+1
+],
+[
+"(b)",
+2
+],
+[
+"(b) max",
+3
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "table",
+"top": 0.34,
+"bottom": 0.605,
+"left": 0.145,
+"right": 0.9,
+"description": "Two-column table with headers 'aspect' and 'photon explanation'. Rows: (1) existence of a cut-off | E = hf plus minimum energy for electron emission (= work function, φ) [plus 'one-to-one' interaction]; (2) Kmax independent of light intensity | intensity determined by number of photons NOT their energy, which remains the same (E = hf); [plus 'one-to-one' interaction]; (3) Kmax increases with frequency (as opposed to intensity) | Kmax = hf − φ, and 'as above'; (4) no time delay for electron emission | 'one-to-one' interaction."
+}
+]
+}
+]
+},
+"13": {
+"kind": "markscheme",
+"paper_code": "N99/430/S(3)M",
+"page_no": 18,
+"items": [
+{
+"label": "F1",
+"top": 0.115,
+"bottom": 0.29,
+"text": "Red giant [3]  Galaxy [5]\nJupiter [2]  Neutron star [1]\nSolar system [4]\n\nOne correct = [0]\nTwo correct = [1]\nThree correct = [2]\nFour (and therefore five) correct = [3]\n[max 3 marks]",
+"marks": [
+[
+"One correct",
+0
+],
+[
+"Two correct",
+1
+],
+[
+"Three correct",
+2
+],
+[
+"Four correct",
+3
+],
+[
+"max",
+3
+]
+],
+"figures": []
+},
+{
+"label": "F2",
+"top": 0.335,
+"bottom": 0.93,
+"text": "(a) Composition [1] of stars [1]\nAlso, intensities give details of star class\n[Accept velocity, elements or compounds]\n[max 2 marks]\n\n(b) Why? Due to relative velocity of star and Earth/ the Doppler Effect. [1]\nWhat? Can determine the relative velocity of star to Earth [radial component]. [1]\n[max 2 marks]\n\n(c) For [2 marks], no great detail was required. [2 marks] for either of:\nVariable Doppler shift in the spectrum [2]\n**OR**\nPeriodically varying brightness/ light curve [1]\ndue to eclipsing [1]\n**OR**\na diagram! [2 marks]\n[Figure F1]\n[max 2 marks]\n\n(d) Luminosity will increase [1]\nColour will change towards red [1]\n(more energy will be radiated in the red end of the spectrum)\n[max 2 marks]",
+"marks": [
+[
+"(a)",
+2
+],
+[
+"(b)",
+2
+],
+[
+"(c)",
+2
+],
+[
+"(d)",
+2
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "graph",
+"top": 0.655,
+"bottom": 0.8,
+"left": 0.22,
+"right": 0.87,
+"description": "Graph of Brightness (vertical axis) against Time (horizontal axis). Flat high level of brightness with three dips: a deep narrow dip, then a shallow dip, then another deep narrow dip, returning to the high level between dips and afterwards."
+}
+]
+}
+]
+},
+"14": {
+"kind": "markscheme",
+"paper_code": "N99/430/S(3)M",
+"page_no": 19,
+"items": [
+{
+"label": "F3",
+"top": 0.095,
+"bottom": 0.67,
+"text": "(a)(i) $\\lambda_p = 2.90\\times10^{-3}/T$\n$= 2.90\\times10^{-3}/3 = 1\\times1^{-3}\\ \\mathrm{m}$.\n\n(ii) Spectral region: microwave\nTelescope: radio telescope\n\n(b) Confirmed the 'big-bang' hypothesis for the origin of the universe AND the subsequent expansion.\n\n(c) Need relative intensity measurements at, at least, two wavelengths in order to obtain a temperature.\n(Preferably on either side of the peak in the spectral intensity curve, $I_\\lambda$).\n\n[Figure F1]\n\nThis is hard for Standard Level candidates and some may answer that all wavelengths near the peak need to be measured in order to establish its position. This is acceptable for full marks.\n\n(d) The spectral intensity peak will continue to move to greater wavelengths/ lower temperatures/ lower energies.",
+"marks": [
+[
+"(a)(i)",
+2
+],
+[
+"(a)(ii)",
+2
+],
+[
+"(b)",
+2
+],
+[
+"(c)",
+2
+],
+[
+"(d)",
+1
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "graph",
+"top": 0.41,
+"bottom": 0.52,
+"left": 0.35,
+"right": 0.65,
+"description": "Graph of spectral intensity I_λ (vertical axis) against wavelength λ (horizontal axis). Curve rises from the origin to a peak then falls with a long tail toward large λ. Two vertical dashed lines, one on the rising side of the peak and one on the falling side, mark the two wavelengths at which measurements are taken."
+}
+]
+}
+]
+},
+"15": {
+"kind": "markscheme",
+"paper_code": "N99/430/S(3)M",
+"page_no": 20,
+"items": [
+{
+"label": "G1",
+"top": 0.095,
+"bottom": 0.82,
+"text": "OPTION G — SPECIAL AND GENERAL RELATIVITY\n\n(a)\nSpace-time is curved near the sun (*i.e.* near massive objects) and light, in taking the shortest space-time route, follows a curved path thus changing direction.\nOR\nA good diagram – the 'usual' 'contour' diagram (see below) plus some explanation as above.\n[Figure F1]\n[max 3 marks]\n\n(b)\nHe compared photographs showing the positions of some 'fixed stars' viewed normally (at night) and when their light passed close to the sun. (taken 6 months apart - see Figure 1).\nIn order to photograph them for the latter case, the sun had to be obscured by a total eclipse.\nDue to bending of their light paths, their apparent positions had move 'out'; *i.e.* there was an apparent greater angular separation between them - see Figure 2.\n[Figure F2]\n[Figure F3]\nGive credit for any meaningful diagram:\nFigure 1 – up to [1 mark]\nFigure 2 – up to [2 marks]\n[max 3 marks]",
+"marks": [
+[
+"(a)",
+1
+],
+[
+"(a)",
+1
+],
+[
+"(a)",
+1
+],
+[
+"(a)",
+2
+],
+[
+"(a)",
+1
+],
+[
+"(a) max",
+3
+],
+[
+"(b)",
+1
+],
+[
+"(b)",
+1
+],
+[
+"(b)",
+1
+],
+[
+"(b) max",
+3
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "field-diagram",
+"top": 0.25,
+"bottom": 0.44,
+"left": 0.33,
+"right": 0.73,
+"description": "Perspective grid (rubber-sheet) distorted around a central massive sphere labelled M. A curved arrow path starts from a small mass m at the lower left and curves around M toward the upper right."
+},
+{
+"id": "F2",
+"kind": "ray-diagram",
+"top": 0.59,
+"bottom": 0.74,
+"left": 0.14,
+"right": 0.5,
+"description": "Fig. 1 (not to scale!): large circle with sun at centre. Two arrows labelled 'To same stars': one 'with sun' from a point on the left of the circle, one 'without sun' from a point on the right of the circle, nearly parallel and pointing right."
+},
+{
+"id": "F3",
+"kind": "ray-diagram",
+"top": 0.59,
+"bottom": 0.73,
+"left": 0.58,
+"right": 0.9,
+"description": "Fig. 2: Sun in the middle, two light rays passing above and below it arriving leftward 'to Earth'; dotted lines extend to apparent star positions (asterisks) moved 'out' further from the sun than the actual positions. Legend: * apparent position (moved \"out\")."
+}
+]
+}
+]
+},
+"16": {
+"kind": "markscheme",
+"paper_code": "N99/430/S(3)M",
+"page_no": 21,
+"items": [
+{
+"label": "G2",
+"top": 0.095,
+"bottom": 0.95,
+"text": "(a) [1 mark] per correct diagram (general shape/ direction) plus [1 mark] for correct 1 m AND 3 m horizontal displacement.\n\n[Figure F1]\n\n(b) $\\Delta t_B = \\gamma \\Delta t_A$ [1]\nwith $\\gamma = 1/\\sqrt{1-(0.4c/c)^2} = 1/\\sqrt{1-0.16} = 1.09$ [1]\n$\\Delta t_B = 1.09\\times 0.5 = 0.545\\ \\mathrm{s}$ [1]\n('ECF' from $\\gamma$)\n[If reference systems are confused ($t_B = t_A/8$) award [1 mark]]\n\n(c) This question calls for a sketch, however B should have a gradient $\\approx$ 0.4 'c' [1]\nand\nC should have a gradient > 0.8 and < 'c'. [1]\nBoth should have 'positive speeds' [1] + [1]\n[If the world lines of B and C are on the other side of 'c' but otherwise correct award [3 marks]]\n\n[Figure F2]\n\n(d) (i) 2.3 kg [1]\n\n(ii) $m_B = \\gamma m_A$ [1]\n('ECF' from $\\gamma$ in (b))\n$= 1.09\\times 2.3 = 2.5\\ \\mathrm{kg}$ [1]",
+"marks": [
+[
+"(a)",
+4
+],
+[
+"(b)",
+3
+],
+[
+"(c)",
+4
+],
+[
+"(d)(i)",
+1
+],
+[
+"(d)(ii)",
+2
+],
+[
+"(d)",
+3
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "other",
+"top": 0.145,
+"bottom": 0.445,
+"left": 0.28,
+"right": 0.77,
+"description": "Three boxes showing the falling object's path with a floor line. With respect to observer A: dot at top centre falls straight down vertically to the floor. With respect to observer B: curved path from the dot, curving down and to the left, landing 1 m horizontally from the vertical dotted line. With respect to observer C: a flatter, longer curved path landing 3 m horizontally to the left of the vertical dotted line."
+},
+{
+"id": "F2",
+"kind": "graph",
+"top": 0.665,
+"bottom": 0.835,
+"left": 0.37,
+"right": 0.64,
+"description": "Spacetime diagram with t vertical and x horizontal. World line B is an arrow from origin with gradient corresponding to x=0.4 at the dotted height. World line C is steeper-to-the-right, reaching x about 0.9. Dotted line labelled 'c' lies at x=1.0, just to the right of C. Horizontal dotted line marks a common time; x-axis marks 0.4, ~0.9, 1.0."
+}
+]
+}
+]
+},
+"17": {
+"kind": "markscheme",
+"paper_code": "N99/430/S(3)M",
+"page_no": 22,
+"items": [
+{
+"label": "H1",
+"top": 0.095,
+"bottom": 0.9,
+"text": "OPTION H — OPTICS\n\n(a)(i) Position of Principal Focus\nAt least two rays must be shown defining the position of the image.\nTwo alternative rays are\nthrough the centre of curvature (at $2\\times$ the P. Focus distance) - reflects back on itself and\nat the 'centre' of the mirror which reflects symmetrically (hard to use).\n[max 3 marks]\n\n(ii) The extended ray MUST pass through the corresponding point on the image (below half way up).\n[max 1 mark]\n\n[Figure F1]\n\n(iii) $1/f = 1/u + 1/v$\n$\\Rightarrow 1/v = 1/10\\ \\mathrm{cm} - 1/30\\ \\mathrm{cm} = 2/30$\n$\\Rightarrow v = 15\\ \\mathrm{cm}$.\nOR\nBy measurement off the figure - watch 'ECF'.\nThere should be some evidence that some form of scaling from the figure has been used.\n[Pity the answer is 'exactly' half way between 'O' and the mirror!].\nCorrect position ($\\pm$ 0.5 cm)\n[max 3 marks]\n\n(iv) Only 'real' pays.\n[Inverted and diminished are already clear from above].\n[max 1 mark]\n\n(v) Candle flame would be placed at the P. Focus.\n[max 1 mark]\n\n(vi) Parabolic.\n[max 1 mark]",
+"marks": [
+[
+"(a)(i)",
+1
+],
+[
+"(a)(i)",
+1
+],
+[
+"(a)(i)",
+1
+],
+[
+"(a)(ii)",
+1
+],
+[
+"(a)(iii)",
+1
+],
+[
+"(a)(iii)",
+1
+],
+[
+"(a)(iii)",
+1
+],
+[
+"(a)(iii)",
+1
+],
+[
+"(a)(iii)",
+2
+],
+[
+"(a)(iv)",
+1
+],
+[
+"(a)(v)",
+1
+],
+[
+"(a)(vi)",
+1
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "ray-diagram",
+"top": 0.35,
+"bottom": 0.55,
+"left": 0.16,
+"right": 0.85,
+"description": "Concave mirror M on the right with principal axis PA (dashed horizontal). Object O is an upright arrow on the axis at left. Ray diagram with dash-dot rays: one parallel to the axis reflecting through the focus, one from the object top to the mirror and reflected, and a solid line from object top towards the mirror, with dotted extensions. A small inverted image arrow below the axis between the object and mirror, about halfway. Rays converge at the image tip."
+}
+]
+}
+]
+},
+"18": {
+"kind": "markscheme",
+"paper_code": "N99/430/S(3)M",
+"page_no": 23,
+"items": [
+{
+"label": "H2",
+"top": 0.095,
+"bottom": 0.86,
+"text": "(a)(i) The aim here is to test whether the alignment is correct - parallel to the edge where the two glass plates touch. *[The fringes should start with a dark fringe at this edge but for [1 mark], this is not essential].*\n\n[Figure F1]\n\n(ii) 'Caused by interference/ superposition' only gets *[1 mark]*.\nCorrect rays on diagram\n*Plus any one of the following (or other detail)*\n- Rays partially reflected from the top and bottom of the air film boundaries.\n- As the air wedge increases in thickness, the path difference/ phase difference increases.\n- From one fringe (dark or light) to the next, the air wedge thickness has increased by $\\lambda/2$.\n- Black edge occurs due to $\\pi$ phase shift on reflection (off lower interface) and the air film is very thin ($\\ll\\lambda$), so path difference $\\ll\\lambda$.\n\n[Figure F2]\n\n(b) Count the number of fringes along the length, $N$ *[these should be the dark fringes - not essential]*\nThickness $= N\\times\\lambda/2$",
+"marks": [
+[
+"(a)(i)",
+1
+],
+[
+"(a)(ii)",
+3
+],
+[
+"(b)",
+2
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "apparatus",
+"top": 0.19,
+"bottom": 0.4,
+"left": 0.25,
+"right": 0.8,
+"description": "Observer above, monochromatic light arrows pointing down onto two glass plates forming an air wedge, thickness t at the open end. Dark and bright fringes shown as stripes on the top plate running parallel to the touching edge. Labels: observer, monochromatic light, glass plates, air wedge, t."
+},
+{
+"id": "F2",
+"kind": "ray-diagram",
+"top": 0.63,
+"bottom": 0.76,
+"left": 0.28,
+"right": 0.82,
+"description": "Side view of two glass plates with a thin air wedge, top plate tilted, touching at left and separated by thickness t at right (black spacer). An incident ray goes down onto the wedge and two reflected rays go back up, labelled 'these two reflected rays interfere'. Labels: glass plates, air wedge, t."
+}
+]
+}
+]
+},
+"19": {
+"kind": "markscheme",
+"paper_code": "N99/430/S(3)M",
+"page_no": 24,
+"items": [
+{
+"label": "",
+"text": "(c)\nThere would be bright ('white') fringes tinged with colour.\nThis is because it is not possible to eliminate all wavelengths at the same position.\n\nWhenever one end of the spectrum suffers destructive interference another is close to constructive interference, so the fringes are tinged reddish and bluish.\nOR **any one**, other detail, *e.g.*\nThe 'touching edge' is still dark since all wavelengths suffer destructive interference when the air film is very thin ($\\ll\\lambda$).\n*[If they say that the bright fringes are multicoloured because of the different wavelengths present in white light award [2 marks]. Fringes are coloured gets only [1 mark]]*\n\n*[max 3 marks]*",
+"marks": [
+[
+"(c)",
+1
+],
+[
+"(c)",
+1
+],
+[
+"(c)",
+1
+]
+],
+"figures": [],
+"top": 0.095,
+"bottom": 0.28
+},
+{
+"label": "",
+"text": "(d)\nThe 'wave' model.\n\n*[max 1 mark]*",
+"marks": [
+[
+"(d)",
+1
+]
+],
+"figures": [],
+"top": 0.3,
+"bottom": 0.33
+}
+]
+}
+}

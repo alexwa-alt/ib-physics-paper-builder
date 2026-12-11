@@ -1,0 +1,844 @@
+{
+"1": {
+"kind": "cover",
+"paper_code": "N99/430/S(3)",
+"page_no": null,
+"items": []
+},
+"2": {
+"kind": "question",
+"paper_code": "N99/430/S(3)",
+"page_no": 2,
+"items": [
+{
+"label": "A1",
+"top": 0.155,
+"bottom": 0.87,
+"text": "In the sport of Bungee Jumping people stand on a high platform and allow themselves to fall while tied to the platform by an elastic cord attached to their ankles.\n\nJohanna does a bungee jump. The unstretched length of the bungee cord is $25.0\\ \\mathrm{m}$.\n\nThe figure shows three important positions during her motion. In her **initial drop**, the lowest point she reaches is with her feet $45.0\\ \\mathrm{m}$ below the platform (see figure).\n\n[Figure F1]\n\n(a) As Johanna drops, describe the energy changes taking place. Do this by completing the table below by writing *increasing*, *decreasing* or *constant* under the headings gravitational potential energy, kinetic energy and elastic potential energy.\n\nThe top row refers to energy changes between her initial position on the platform and position **A** - the point where the bungee cord just starts to stretch; the middle row as she falls from **A** to position **B**, the final equilibrium position; and the bottom row as she falls from **B** to position **C**, the lowest point of her initial drop.\n\nThe top box for kinetic energy is filled in as an example.\n\n[Figure F2]",
+"marks": [
+[
+"(a)",
+5
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "other",
+"top": 0.16,
+"bottom": 0.52,
+"left": 0.54,
+"right": 0.9,
+"description": "Bungee jump diagram: a vertical cord from the platform at top, with Johanna hanging at the bottom above water. Horizontal dotted lines mark three positions: A 'cord begins to stretch' with arrow measuring 25 m from the platform; B 'final equilibrium position'; C 'lowest point of descent' with arrow measuring 45 m from the platform."
+},
+{
+"id": "F2",
+"kind": "table",
+"top": 0.705,
+"bottom": 0.87,
+"left": 0.13,
+"right": 0.93,
+"description": "Table with columns: (blank), gravitational potential energy, kinetic energy, elastic potential energy. Rows: 'From platform to A' (kinetic energy cell filled with 'increasing', others empty), 'From A to B' (empty), 'From B to C' (empty)."
+}
+]
+}
+]
+},
+"3": {
+"kind": "question",
+"paper_code": "N99/430/S(3)",
+"page_no": 3,
+"items": [
+{
+"label": "",
+"top": 0.085,
+"bottom": 0.72,
+"text": "(Question A1 continued)\n\nTake Johanna's centre of mass to be about $1\\ \\mathrm{m}$ above her feet when she is standing and her mass to be $54.0\\ \\mathrm{kg}$. Assume the bungee cord has an elastic constant of $75.0\\ \\mathrm{N\\,m^{-1}}$.\n\n(b) Estimate Johanna's vertical speed at point **A**, the point where the bungee cord just starts to stretch.\n\n(c) Calculate the **resultant** force acting on Johanna when she is at **C**, the lowest point of her drop.\n\n(d) After reaching the lowest point, the stretched bungee cord accelerates Johanna upwards. In this way she 'bounces' up and down a few times before stopping, hanging by her ankles at the end of the cord.\n\nBy how much has the cord stretched when she is in this final position?",
+"marks": [
+[
+"(b)",
+3
+],
+[
+"(c)",
+3
+],
+[
+"(d)",
+2
+]
+],
+"figures": []
+}
+]
+},
+"4": {
+"kind": "question",
+"paper_code": "N99/430/S(3)",
+"page_no": 4,
+"items": [
+{
+"label": "A2",
+"top": 0.085,
+"bottom": 0.9,
+"text": "Imagine launching projectiles horizontally with increasing initial speeds, from a tall mountain on the Moon.\n\nThe radius of the Moon is $1.74\\times10^{6}\\ \\mathrm{m}$, and the mass of the moon is $7.35\\times10^{22}\\ \\mathrm{kg}$.\n\n[Figure F1]\n\n(a) Show that '$g_m$', the acceleration due to gravity near the surface of the moon is $1.62\\ \\mathrm{m\\,s^{-2}}$.\n\n(b) Take the mountain to be 5.0 km high and in the shape of a cone with a base **diameter** of 20 km. With what minimum horizontal speed would a projectile have to be launched in order to miss hitting the side of the mountain? Note that $g_m$ at the top of the mountain is very nearly equal to that at the surface.\n\n(c) Calculate the horizontal speed required for the projectile to go into a circular orbit.",
+"marks": [
+[
+"(a)",
+2
+],
+[
+"(b)",
+3
+],
+[
+"(c)",
+2
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "other",
+"top": 0.18,
+"bottom": 0.32,
+"left": 0.32,
+"right": 0.66,
+"description": "Diagram of the Moon as a shaded circle labelled 'Moon' with a tall mountain at the top, labelled 'tall mountain' with an arrow pointing to it. Several curved trajectories are launched horizontally from the mountain top, curving around the Moon; the outermost goes around as a circle enclosing the Moon."
+}
+]
+}
+]
+},
+"5": {
+"kind": "question",
+"paper_code": "N99/430/S(3)",
+"page_no": 5,
+"items": [
+{
+"label": "B1",
+"top": 0.085,
+"bottom": 0.915,
+"text": "OPTION B—ATOMIC AND NUCLEAR PHYSICS EXTENSION\n\nAnswer ALL questions in this option.\n\nIn the current model of the atom the nucleus is held together by the strong nuclear force while the electrons exist outside this region.\n\n(a) Describe **two** ways in which the neutrons in a nucleus enhance nuclear stability.\n\n(b)(i) Define *nuclear binding energy*.\n\n(b)(ii) On the axes below sketch the variation of nuclear binding energy per nucleon as a function of mass number, for the stable isotopes. Indicate on your sketch approximate scales for each axis.\n\n[Figure F1]\n\n(b)(iii) In terms of the binding energy per nucleon curve sketched in (ii) above, explain why both fusion and fission are permissible natural processes.",
+"marks": [
+[
+"(a)",
+2
+],
+[
+"(b)(i)",
+1
+],
+[
+"(b)(ii)",
+4
+],
+[
+"(b)(iii)",
+3
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "graph",
+"top": 0.49,
+"bottom": 0.71,
+"left": 0.24,
+"right": 0.87,
+"description": "Blank axes: vertical axis labelled 'binding energy / nucleon' with arrow up, horizontal axis labelled 'mass number' with arrow right. No scales or curve drawn."
+}
+]
+}
+]
+},
+"6": {
+"kind": "question",
+"paper_code": "N99/430/S(3)",
+"page_no": 6,
+"items": [
+{
+"label": "B2",
+"top": 0.09,
+"bottom": 0.8,
+"text": "Doubly ionised Helium atoms, $\\mathrm{He^{++}}$, are required to form the particle beam in a linear particle accelerator. When neutral Helium is ionised a mixture of both $\\mathrm{He^{+}}$ and $\\mathrm{He^{++}}$ is produced.\n\n(a) Describe a method of separating the $\\mathrm{He^{+}}$ from the $\\mathrm{He^{++}}$ ions before the latter are injected into the accelerator. Include\n\n- the physical principles on which your method is based.\n- an explanation of how the separation takes place.\n- any equations or conditions relevant to your method.\n\nAs an aid in your description complete the following diagram to show finally a single beam of $\\mathrm{He^{++}}$ ions.\n\n[Figure F1]",
+"marks": [
+[
+"(a)",
+6
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "apparatus",
+"top": 0.39,
+"bottom": 0.47,
+"left": 0.15,
+"right": 0.29,
+"description": "Small rectangular box (ion source) with label above 'He+ & He++ produced' and a downward arrow entering the top of the box; an arrow exits the right side of the box pointing right (dashed short line then arrowhead). The rest of the diagram is to be completed by the student."
+}
+]
+}
+]
+},
+"7": {
+"kind": "question",
+"paper_code": "N99/430/S(3)",
+"page_no": 7,
+"items": [
+{
+"label": "",
+"top": 0.125,
+"bottom": 0.585,
+"text": "(Question B2 continued)\n\n(b) The $\\mathrm{He^{++}}$ particle beam is used to study the nuclear reaction\n\n$^{4}_{2}\\mathrm{He} + {}^{9}_{4}\\mathrm{Be} \\rightarrow {}^{12}_{6}\\mathrm{C} + \\mathrm{n}$\n\nThis is a very well known reaction that has been studied since 1930, well before the invention of particle accelerators. How might a beam of high speed $\\mathrm{He^{++}}$ have been obtained in the early 1930s?",
+"marks": [
+[
+"(b)",
+2
+]
+],
+"figures": []
+},
+{
+"label": "",
+"top": 0.398,
+"bottom": 0.585,
+"text": "(c) In the ionisation of Helium atoms, the Bohr model of the atom accurately predicts the energy required to ionise $\\mathrm{He^{+}}$ to $\\mathrm{He^{++}}$. However, it fails to give the correct result for the ionisation of He to $\\mathrm{He^{+}}$. Explain why the model works in the former but not in the latter case.",
+"marks": [
+[
+"(c)",
+2
+]
+],
+"figures": []
+}
+]
+},
+"8": {
+"kind": "question",
+"paper_code": "N99/430/S(3)",
+"page_no": 8,
+"items": [
+{
+"label": "C1",
+"top": 0.095,
+"bottom": 0.875,
+"text": "This question is about the use of a heat pump for domestic heating in a cold environment.\n\n(a) The figure below depicts the operation of a heat pump. Adjacent to the figure are a number of symbols and their definitions. Use these symbols to label the respective aspects of the figure. Arrows on the figure show the direction of energy flow.\n\n[Figure F1]\n\n$Q_C$ = heat extracted from the cooler reservoir\n$Q_H$ = heat delivered to the hotter reservoir\n$T_C$ = temperature of the cooler reservoir\n$T_H$ = temperature of the hotter reservoir\n$W$ = work done on the heat pump\n\n(b) $Q_C$, $Q_H$ and $W$ are related through the First Law of Thermodynamics. What is this relationship?\n\n(c) One statement of the Second Law of Thermodynamics is that\n\n\"It is impossible to construct a cyclic engine which would transfer thermal energy from one body to another body at a higher temperature with **no other change** taking place\".\n\nWhat *other change* takes place in the case of the heat pump depicted above?",
+"marks": [
+[
+"(a)",
+2
+],
+[
+"(b)",
+1
+],
+[
+"(c)",
+2
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "other",
+"top": 0.268,
+"bottom": 0.475,
+"left": 0.15,
+"right": 0.37,
+"description": "Heat pump diagram: top rounded box labelled 'temperature =' (blank), bottom rounded box labelled 'temperature =' (blank). Central shaded oval labelled 'heat pump'. An upward arrow from the heat pump to the top box, and an upward arrow from the bottom box into the heat pump. A horizontal arrow pointing left into the heat pump from the right (work input). Labels are to be filled in by the student."
+}
+]
+}
+]
+},
+"9": {
+"kind": "question",
+"paper_code": "N99/430/S(3)",
+"page_no": 9,
+"items": [
+{
+"label": "",
+"top": 0.09,
+"bottom": 0.78,
+"text": "(Question C1 continued)\n\n(d) The *coefficient of performance* (COP), is used as a measure of the effectiveness of a heat pump. For an **ideal** heat pump this is defined as\n\n$\\mathrm{COP} = T_H/(T_H - T_C)$.\n\n(d)(i) Suppose an **ideal** heat pump is used to maintain the interior of a house at $24\\ ^\\circ\\mathrm{C}$ while the temperature outside was at $-5\\ ^\\circ\\mathrm{C}$. In order to achieve this the temperature of the hot reservoir of the heat pump must be about $45\\ ^\\circ\\mathrm{C}$ (this is the heat source within the house). Show that the COP for such a heat pump must be 6.4.\n\n(d)(ii) If heat energy escaped from the house at a rate of $1.5\\ \\mathrm{kW}$ what would be the work input required for this ideal heat pump?\n\n(d)(iii) How would you expect this to change in the case of a **real** heat pump?",
+"marks": [
+[
+"(d)(i)",
+2
+],
+[
+"(d)(ii)",
+3
+],
+[
+"(d)(iii)",
+1
+]
+],
+"figures": []
+}
+]
+},
+"10": {
+"kind": "question",
+"paper_code": "N99/430/S(3)",
+"page_no": 10,
+"items": [
+{
+"label": "C2",
+"top": 0.095,
+"bottom": 0.53,
+"text": "Solar panels are to be used to provide energy for a house whose requirements are a modest $12\\ \\mathrm{kWh}$ per day. The panels charge batteries which can be used to provide energy during the day and night. A solar panel in direct, bright sunlight produces $70\\ \\mathrm{W}$ of electrical power per square metre of solar panel area. Estimate the total area of solar panels required. State clearly any assumptions or estimates that you need to make.",
+"marks": [
+[
+"",
+5
+]
+],
+"figures": []
+},
+{
+"label": "C3",
+"top": 0.568,
+"bottom": 0.875,
+"text": "The table below is an 'energy conversion matrix'. Each 'box' at the intersection of a particular row and column should contain an **energy conversion process** or **device**. A number of examples are given to show how the matrix works. e.g. **electrical** energy is converted to **mechanical** by an **electric motor**. Complete the table.\n\n[Figure F1]",
+"marks": [
+[
+"",
+4
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "table",
+"top": 0.675,
+"bottom": 0.875,
+"left": 0.145,
+"right": 0.88,
+"description": "Energy conversion matrix. Header: 'Convert FROM ⇓', 'TO ⇒', columns: electrical, mechanical, thermal. Row electrical: electrical→electrical 'transformer'; electrical→mechanical 'electric motor'; electrical→thermal empty. Row mechanical: mechanical→electrical empty; mechanical→mechanical empty; mechanical→thermal 'heating by friction'. Row thermal: thermal→electrical 'thermoelectricity'; thermal→mechanical empty; thermal→thermal a blank dash line."
+}
+]
+}
+]
+},
+"11": {
+"kind": "question",
+"paper_code": "N99/430/S(3)",
+"page_no": 11,
+"items": [
+{
+"label": "D1",
+"top": 0.087,
+"bottom": 0.76,
+"text": "A physics teacher and his child, Youlie are out walking when the weather turns cold. Youlie is only $70\\ \\%$ as tall as her father. By considering how various quantities scale, explain the following.\n\n(i) Why does Youlie lose body heat at about half the rate of her father?\n\n(ii) Despite this Youlie can not survive exposure to the cold weather for as long as her father.",
+"marks": [
+[
+"(i)",
+2
+],
+[
+"(ii)",
+4
+]
+],
+"figures": []
+}
+]
+},
+"12": {
+"kind": "question",
+"paper_code": "N99/430/S(3)",
+"page_no": 12,
+"items": [
+{
+"label": "D2",
+"top": 0.087,
+"bottom": 0.84,
+"text": "Poiseuille's equation is often used in calculations related to blood flow in the human circulatory system.\n\n(a) State **two** assumptions that need to be made about the properties of blood and its flow in blood vessels, in order that Poiseuille's equation can be applied?\n\n(b) Arteriosclerosis involves both thickening and hardening of the arteries. With reference to the Poiseuille equation explain what consequences these **two** aspects of arteriosclerosis have for\n\n- blood flow rates\n- blood pressure\n- the control of blood flow rates (*e.g.* during exercise).",
+"marks": [
+[
+"(a)",
+2
+],
+[
+"(b)",
+5
+]
+],
+"figures": []
+}
+]
+},
+"13": {
+"kind": "question",
+"paper_code": "N99/430/S(3)",
+"page_no": 13,
+"items": [
+{
+"label": "D3",
+"top": 0.093,
+"bottom": 0.857,
+"text": "Three air conduction audiograms, for three different patients are shown below. Each patient shows some form of hearing loss.\n\n[Figure F1]\n\n(a) Describe the procedure for obtaining the data displayed.\n\n(b) State and **give reasons to explain** which of the above patients could be suffering from\n\n(b)(i) presbycusis (hearing loss due to old age).\n\n(b)(ii) otosclerosis (a form of conductive hearing loss).",
+"marks": [
+[
+"(a)",
+3
+],
+[
+"(b)",
+4
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "graph",
+"top": 0.14,
+"bottom": 0.41,
+"left": 0.19,
+"right": 0.82,
+"description": "Audiogram graph. x-axis: frequency /Hz with values 250, 500, 1000, 2000, 4000, 8000 (at top). y-axis: hearing loss /dB from 0 at top down to -80, gridlines every 10. Legend: A (solid line with diamond markers, dashed), B (dotted line with square markers), C (dash-dot line with circle markers). Curve A: -10 at 250, -5 at 500, -10 at 1000, -7 at 2000, -40 at 4000, -10 at 8000 (sharp dip at 4000). Curve B: -20 at 250, -20 at 500, -38 at 1000, -44 at 2000, -58 at 4000, -65 at 8000 (steadily increasing loss at high frequency). Curve C: -30 at 250, -32 at 500, -30 at 1000, -25 at 2000, -25 at 4000, -25 at 8000 (roughly flat, around -25 to -32)."
+}
+]
+}
+]
+},
+"14": {
+"kind": "question",
+"paper_code": "N99/430/S(3)",
+"page_no": 14,
+"items": [
+{
+"label": "E1",
+"top": 0.155,
+"bottom": 0.795,
+"text": "This question is about Newton's contribution to the understanding of Gravitation.\n\n(a) In order to solve many problems in mechanics, Newton invented the branch of mathematics we now call *Calculus*. However, in the *Principia* he did not use this new mathematics. What was the predominant form of mathematics that he used?\n\n(b) One of Newton's important contributions in the field of mechanics was to realise that the force of gravity was *universal*.\n\nWhat is meant by the phrase 'the force of gravity is universal'?\n\n(c) Newton concluded that the same force was responsible for the acceleration of a falling object on the Earth's surface and for the acceleration **of the Moon in its orbit**. This he showed would be true as long as that force was a 'central force' and followed an 'inverse square law'.\n\nIn this context, explain what is meant by a 'central force' and by 'an inverse square law'.",
+"marks": [
+[
+"(a)",
+1
+],
+[
+"(b)",
+2
+],
+[
+"(c)",
+2
+]
+],
+"figures": []
+}
+]
+},
+"15": {
+"kind": "question",
+"paper_code": "N99/430/S(3)",
+"page_no": 15,
+"items": [
+{
+"label": "",
+"top": 0.085,
+"bottom": 0.425,
+"text": "(Question E1 continued)\n\n(d)\nThe following data was well known in Newton's time (although not so precisely):\n\nacceleration due to gravity at the Earth's surface $= 9.81\\ \\mathrm{m\\,s^{-2}}$\nEarth's radius $= 6.37\\times10^{6}\\ \\mathrm{m}$\nEarth—Moon distance $= 3.84\\times10^{8}\\ \\mathrm{m}$\n\nWe can repeat a part of Newton's work using the above data, and **only this data**.\n\nAssuming the force of gravity is universal and obeys an inverse square law, calculate the acceleration expected at the Moon's orbit, due to this force.",
+"marks": [
+[
+"(d)",
+3
+]
+],
+"figures": []
+}
+]
+},
+"16": {
+"kind": "question",
+"paper_code": "N99/430/S(3)",
+"page_no": 16,
+"items": [
+{
+"label": "E2",
+"top": 0.075,
+"bottom": 0.475,
+"text": "The first quantitative determination of what we now call the *mechanical equivalent of heat* was made by Julius Mayer. He deduced that the potential energy released when a mass of $1.00\\ \\mathrm{kg}$ falls through a height of $365\\ \\mathrm{m}$ was equivalent to the heat energy required to raise the temperature of $1.00\\ \\mathrm{kg}$ of water by $1.00\\ ^\\circ\\mathrm{C}$.\n\n(a) Given that the modern value for the specific heat of water is $4186\\ \\mathrm{J\\,kg^{-1}\\,K^{-1}}$, by what percentage was Mayer's result for the mechanical equivalent of heat in error?\n\n(b) Soon after Mayer's estimate, James Joule published the results of many experiments on the mechanical equivalent of heat.\n\n(i) What physical principle did Joule help establish through this work?\n\n(ii) Sketch and label a piece of apparatus that would be appropriate for investigating the mechanical equivalent of heat.",
+"marks": [
+[
+"(a)",
+2
+],
+[
+"(b)(i)",
+1
+],
+[
+"(b)(ii)",
+3
+]
+],
+"figures": []
+}
+]
+},
+"17": {
+"kind": "question",
+"paper_code": "N99/430/S(3)",
+"page_no": 17,
+"items": [
+{
+"label": "E3",
+"top": 0.083,
+"bottom": 0.595,
+"text": "The photoelectric effect.\n\n(a)\nIt has been said that Einstein's explanation of the photoelectric effect seemed to violate everything that was known at that time about light.\n\nWhat was Einstein's explanation for the photoelectric effect and why was it so controversial?\n\n(b)\nDescribe **one** aspect of the photoelectric effect that the model of light prevailing at the time failed to explain. Give an explanation for this aspect in terms of Einstein's model.",
+"marks": [
+[
+"(a)",
+3
+],
+[
+"(b)",
+3
+]
+],
+"figures": []
+}
+]
+},
+"18": {
+"kind": "question",
+"paper_code": "N99/430/S(3)",
+"page_no": 18,
+"items": [
+{
+"label": "F1",
+"top": 0.145,
+"bottom": 0.235,
+"text": "Number the following objects in order of increasing size, 1 (smallest) to 5 (largest).\n\nred giant [ ]\nJupiter [ ]\nsolar system [ ]\ngalaxy [ ]\nneutron star [ ]",
+"marks": [
+[
+"",
+3
+]
+],
+"figures": []
+},
+{
+"label": "F2",
+"top": 0.285,
+"bottom": 0.69,
+"text": "This question is about the analysis of light emitted by stars.\n\nWhen light from a star is analysed using a diffraction grating, a continuous spectrum is observed with a number of dark lines across it.\n\n(a) What can we learn about the stars from these?\n\n(b) If the spectrum from a star is compared to laboratory measurements of spectra, it is often found that similar patterns of dark lines are not at the wavelengths they would normally be. Explain why this occurs and what can we learn about the stars from a measurement of this apparent shift in wavelength?",
+"marks": [
+[
+"(a)",
+2
+],
+[
+"(b)",
+2
+]
+],
+"figures": []
+}
+]
+},
+"19": {
+"kind": "question",
+"paper_code": "N99/430/S(3)",
+"page_no": 19,
+"items": [
+{
+"label": "",
+"top": 0.115,
+"bottom": 0.72,
+"text": "(Question F2 continued)\n\n(c) The light from many stars can have features other than the dark lines. What features might you expect to observe in the light from a binary system that was not visual?\n\n(d) Our sun is expected to evolve through the 'red giant' stage in its future development. In what way(s) will the light it emits then differ from what it is now?",
+"marks": [
+[
+"(c)",
+2
+],
+[
+"(d)",
+2
+]
+],
+"figures": []
+}
+]
+},
+"20": {
+"kind": "question",
+"paper_code": "N99/430/S(3)",
+"page_no": 20,
+"items": [
+{
+"label": "F3",
+"top": 0.085,
+"bottom": 0.845,
+"text": "This question concerns the 3 K 'background' radiation.\n\n(a)(i) Using Wien's displacement law, calculate the dominant wavelength for the 3 K 'background' radiation.\n\n(a)(ii) Name the spectral region in which this radiation occurs and state what type of telescope is used for its observation?\n\nSpectral region\n\nTelescope\n\n(b) Why has the discovery of this radiation been important for astrophysics? (Indeed, so much so that a Nobel Prize was awarded to its discoverers).\n\n(c) Why was it important to make measurements of the relative intensity of the 3 K radiation at more than one wavelength?\n\n(d) What changes to this background radiation might be expected to take place with time if the universe is 'open'?",
+"marks": [
+[
+"(a)(i)",
+2
+],
+[
+"(a)(ii)",
+2
+],
+[
+"(b)",
+2
+],
+[
+"(c)",
+2
+],
+[
+"(d)",
+1
+]
+],
+"figures": []
+}
+]
+},
+"21": {
+"kind": "question",
+"paper_code": "N99/430/S(3)",
+"page_no": 21,
+"items": [
+{
+"label": "G1",
+"top": 0.088,
+"bottom": 0.74,
+"text": "One of the effects of gravity on light predicted by General Relativity is the deflection of light as it passes close to a massive object such as the sun.\n\n(a) How is this explained on the basis of the General Theory of Relativity?\n\n(b) Arthur Eddington made the first measurements of this effect in 1919. Describe the experiment and how it was conducted.",
+"marks": [
+[
+"(a)",
+3
+],
+[
+"(b)",
+3
+]
+],
+"figures": []
+}
+]
+},
+"22": {
+"kind": "question",
+"paper_code": "N99/430/S(3)",
+"page_no": 22,
+"items": [
+{
+"label": "G2",
+"top": 0.088,
+"bottom": 0.905,
+"text": "Three observers, A, B and C, visit a market and buy a melon of mass $2.3\\ \\mathrm{kg}$. Observer A then takes the melon on a journey in an open rail car as shown in the figure below. The rail carriage moves smoothly at a constant velocity $-v$ relative to observer B. Observer C drives by in a car moving in the opposite direction to A at a constant velocity of $2v$ relative to B.\n\nAt some instant of time all three observers are aligned as shown in the figure below and at that time observer A, in the railway carriage, drops the melon.\n\nObserver A measures the time taken for the melon to fall to the floor to be $0.50\\ \\mathrm{s}$.\n\n[Figure F1]\n\n(a) Suppose $v$ and $2v$ to be 'everyday' low speeds, say $2$ and $4\\ \\mathrm{m\\,s^{-1}}$ respectively. Complete the figures below by sketching the trajectory of the melon till the time it hits the carriage floor, as measured with respect to all **three** observers. Neglect air drag.\n\nIndicate a scale for **horizontal** displacements.\n\n[Figure F2]",
+"marks": [
+[
+"(a)",
+4
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "apparatus",
+"top": 0.235,
+"bottom": 0.4,
+"left": 0.3,
+"right": 0.72,
+"description": "Open rail car with observer A standing on it, moving left with velocity v (arrow pointing left). Below it observer B stands on the ground. Below B, observer C in a car moving right with velocity 2v (arrow pointing right). All three aligned vertically."
+},
+{
+"id": "F2",
+"kind": "other",
+"top": 0.53,
+"bottom": 0.875,
+"left": 0.15,
+"right": 0.82,
+"description": "Three empty rectangular boxes, labelled 'with respect to observer A', 'with respect to observer B', 'with respect to observer C'. Each has a dot (the melon) at top centre and a horizontal line labelled FLOOR near the bottom, for sketching the trajectory."
+}
+]
+}
+]
+},
+"23": {
+"kind": "question",
+"paper_code": "N99/430/S(3)",
+"page_no": 23,
+"items": [
+{
+"label": "",
+"top": 0.075,
+"bottom": 0.87,
+"text": "(Question G2 continued)\n\n(b) Suppose that the speeds $v$ and $2v$ were relativistic, say $0.40c$ and $0.80c$ respectively. What time interval would observer B measure for the melon to fall to the floor?\n\n(c) For the velocities given in (b) above, on the axes below, sketch the spacetime paths of observers B and C from the **point of view of observer A**. The dashed lines marked '$c$' represent the speed of light.\n\n[Figure F1]\n\n(d) Consider the mass of the melon.\n\n(i) What does observer A measure the mass of the melon to be?\n\n(ii) What does observer B measure the mass of the melon to be?",
+"marks": [
+[
+"(b)",
+3
+],
+[
+"(c)",
+4
+],
+[
+"(d)",
+3
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "graph",
+"top": 0.405,
+"bottom": 0.575,
+"left": 0.26,
+"right": 0.77,
+"description": "Spacetime axes with vertical axis t (arrow up) and horizontal axis x (arrow right), origin at center. Two dashed diagonal lines through the origin, one in each upper quadrant, at 45 degrees; the right one is labelled 'c'. No other paths drawn."
+}
+]
+}
+]
+},
+"24": {
+"kind": "question",
+"paper_code": "N99/430/S(3)",
+"page_no": 24,
+"items": [
+{
+"label": "H1",
+"top": 0.085,
+"bottom": 0.86,
+"text": "OPTION H—OPTICS\n\nAnswer ALL questions in this option.\n\n(a) The figure below is drawn to scale and shows an object positioned on the principal axis, $30.0\\ \\mathrm{cm}$ away from a concave mirror of focal length $10.0\\ \\mathrm{cm}$. The object is oriented at right angles to the principal axis. Also shown is a ray of light leaving an arbitrary point on the object.\n\nPA - the principal axis.    O - the object.    M - the mirror.\n\n[Figure F1]\n\n(i) By drawing in appropriate rays leaving the top of the object and reflecting off the mirror, locate the image of the object.\n\n(ii) Extend the given ray of light and show its path after reflection off the mirror.\n\n(iii) How far from the mirror will the image be located?\n\n(iv) What type of image of this object does the mirror produce?",
+"marks": [
+[
+"(a)(i)",
+3
+],
+[
+"(a)(ii)",
+1
+],
+[
+"(a)(iii)",
+3
+],
+[
+"(a)(iv)",
+1
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "ray-diagram",
+"top": 0.28,
+"bottom": 0.48,
+"left": 0.2,
+"right": 0.9,
+"description": "Concave mirror M on the right, drawn as a curved surface with its centre on the dashed principal axis PA. An upright object O (small vertical arrow) stands on the principal axis at left. A ray leaves the base/point of the object, going down and to the right, crossing the principal axis shortly after and ending with an arrowhead below the axis, heading toward the mirror. Drawn to scale: object 30.0 cm from the mirror, focal length 10.0 cm."
+}
+]
+}
+]
+},
+"25": {
+"kind": "question",
+"paper_code": "N99/430/S(3)",
+"page_no": 25,
+"items": [
+{
+"label": "",
+"top": 0.085,
+"bottom": 0.33,
+"text": "(Question H1 continued)\n\n(b)\nIf you wanted to produce a 'beam' of light using a candle and the mirror above, where would be the best position for the candle flame relative to the mirror?\n\n(c)\nIn good quality torches (flashlights) the reflector used is not spherical. What shape is the reflector?",
+"marks": [
+[
+"(b)",
+1
+],
+[
+"(c)",
+1
+]
+],
+"figures": []
+}
+]
+},
+"26": {
+"kind": "question",
+"paper_code": "N99/430/S(3)",
+"page_no": 26,
+"items": [
+{
+"label": "H2",
+"top": 0.075,
+"bottom": 0.9,
+"text": "(a) When monochromatic light illuminates a thin wedge of air formed between two very flat glass plates a series of bright and dark bands are observed.\n\n(i) Use **Diagram A** below to show some bright and dark bands as they would appear to the observer.\n\n**Diagram A**\n\n[Figure F1]\n\n(ii) **Diagram B** below shows a cross-sectional view of the air wedge. Use this to explain how the bands are formed.\n\n**Diagram B**\n\n[Figure F2]\n\n(b) This arrangement can be used to measure small distances, much less than the thickness of a sheet of paper. A sample whose thickness, $t$, is to be measured is shown in the figures above. Explain how $t$ can be determined.",
+"marks": [
+[
+"(a)(i)",
+1
+],
+[
+"(a)(ii)",
+3
+],
+[
+"(b)",
+2
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "apparatus",
+"top": 0.205,
+"bottom": 0.415,
+"left": 0.3,
+"right": 0.72,
+"description": "Diagram A: two flat glass plates, one on top of the other, inclined to form an air wedge, with a spacer of thickness t at the right-hand end. Monochromatic light shown as three downward arrows from above; an observer symbol is above the plates. Labels: observer, monochromatic light, glass plates, air wedge, t."
+},
+{
+"id": "F2",
+"kind": "apparatus",
+"top": 0.495,
+"bottom": 0.592,
+"left": 0.29,
+"right": 0.8,
+"description": "Diagram B: cross-sectional side view. A lower horizontal glass plate with a thinner upper glass plate resting on it at the left end and raised at the right on a black spacer of thickness t, forming an air wedge between them. Labels: glass plates (two arrows to the plates), air wedge, t."
+}
+]
+}
+]
+},
+"27": {
+"kind": "question",
+"paper_code": "N99/430/S(3)",
+"page_no": 27,
+"items": [
+{
+"label": "",
+"top": 0.105,
+"bottom": 0.45,
+"text": "(Question H2 continued)\n\n(c) How would the appearance of the bright and dark fringes change if a white light source was used? Explain why this change occurs.\n\n(d) Which model of light is most appropriate to understanding the phenomenon described in (a)?",
+"marks": [
+[
+"(c)",
+3
+],
+[
+"(d)",
+1
+]
+],
+"figures": []
+}
+]
+}
+}

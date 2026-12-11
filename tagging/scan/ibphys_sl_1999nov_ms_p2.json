@@ -1,0 +1,598 @@
+{
+"1": {
+"kind": "cover",
+"paper_code": "N99/430/S(2)M",
+"page_no": null,
+"items": []
+},
+"2": {
+"kind": "markscheme",
+"paper_code": "N99/430/S(2)M",
+"page_no": 7,
+"items": [
+{
+"label": "A1",
+"top": 0.125,
+"bottom": 0.525,
+"text": "(a)(i) Correct answer = $0.5\\times$ acceleration down slope\n*(Any mention of 'acceleration' or 'g' or 'g/2' gains [1 mark])*\n\n(ii) Good straight line as expected BUT not through origin.\nTherefore same actual error on each reading - line shifted *etc.*\n\n(iii) No - since line is not through the origin.\n**OR**\nYes - if systematic error assumed\n*(Accept yes - since straight line for [1 mark])*\n*(Bald yes or no - zero marks)*\n\n(iv) Gradient calculation $\\approx 7/0.4 \\approx 18.0\\ \\mathrm{cm\\,s^{-2}} = 0.18\\ \\mathrm{m\\,s^{-2}}$\nTherefore acceleration $= 2\\times0.18 = 0.36\\ \\mathrm{m\\,s^{-2}}$\n*(look for correct calculation from student's best fit line)*\n*(Watch for ecf)*\n*(OK to calculate from equation if systematic error is taken into account)*\n\n(b) Steepest line\nShallowest line\n*(Accept not going to absolute 'corner' of error range for [1 mark])*\n\n[Figure F1]",
+"marks": [
+[
+"(a)(i)",
+2
+],
+[
+"(a)(ii)",
+1
+],
+[
+"(a)(ii)",
+1
+],
+[
+"(a)(iii)",
+2
+],
+[
+"(a)(iv)",
+1
+],
+[
+"(a)(iv)",
+1
+],
+[
+"(b)",
+1
+],
+[
+"(b)",
+1
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "graph",
+"top": 0.55,
+"bottom": 0.92,
+"left": 0.13,
+"right": 0.88,
+"description": "Graph of Distance travelled / (cm) (0 to 9) against (time taken)^2 / s^2 (0.0 to 0.5). Six data points with error bars rising linearly, roughly (0.01,1.3), (0.07,2.5), (0.13,3.7), (0.19,4.5), (0.25,5.7), (0.31,7.0), (0.39,8.2). Two dashed lines drawn through the error bars: steepest and shallowest, both with positive intercept near 2 cm (steepest) and about 0.8 cm (shallowest) on the distance axis, rising to about 8-9 cm at 0.39 s^2."
+}
+]
+}
+]
+},
+"3": {
+"kind": "markscheme",
+"paper_code": "N99/430/S(2)M",
+"page_no": 8,
+"items": [
+{
+"label": "A2",
+"top": 0.095,
+"bottom": 0.435,
+"text": "(a) (gravitational) PE $\\rightarrow$ KE $\\rightarrow$ Heat (accept internal energy of water)\n(Allow the mark if only PE $\\rightarrow$ KE is mentioned)\n(Reject $\\rightarrow$ temperature)\n(also KE $\\rightarrow$ Sound, but ignore!)\n(Look for changes rather than just the energies involved)\n\n(b) In one second, mass = $6000\\ \\mathrm{kg}$\nSo PE = $6000\\times10\\times75 = 4.5\\times10^{6}\\ \\mathrm{J}$\nAvailable power = $4.5\\times10^{6}\\ \\mathrm{w}$\n(Allow 4.4 MW if $g = 9.8$ has been used)\nValid assumption\ne.g. turbine 100% efficient;\nAll water 'captured'\nAll PE goes into electrical\nInitial KE (water) = final KE etc.\n\n(c) 70% of $4.5\\times10^{6}\\ \\mathrm{J} = 3.15\\times10^{6}\\ \\mathrm{J}$\nUse of $E = mc\\Delta\\theta$\nSo temp rise $= 3.15\\times10^{6}/(6000\\times4200)$\n$= 0.125\\ \\mathrm{^\\circ K}$",
+"marks": [
+[
+"(a)",
+1
+],
+[
+"(b)",
+1
+],
+[
+"(b)",
+1
+],
+[
+"(b)",
+1
+],
+[
+"(b)",
+1
+],
+[
+"(c)",
+1
+],
+[
+"(c)",
+1
+],
+[
+"(c)",
+1
+],
+[
+"(c)",
+1
+]
+],
+"figures": []
+},
+{
+"label": "A3",
+"top": 0.475,
+"bottom": 0.92,
+"text": "(a)(i) The alpha particles ionise the air molecules\nThe potential difference across the chamber will cause the ions to migrate\nThereby creating a current\n\n(a)(ii) The activity of the Radon decreases with time\nOR\nThe number of alpha particle emitted decreases with time etc.\n\n(b) Starts at 80 pA PLUS general decreasing exponential shape\nDrops to 40 pA at 60 s PLUS 20 pA at 120 s\n\n[Figure F1]",
+"marks": [
+[
+"(a)(i)",
+1
+],
+[
+"(a)(i)",
+1
+],
+[
+"(a)(i)",
+1
+],
+[
+"(a)(ii)",
+1
+],
+[
+"(b)",
+1
+],
+[
+"(b)",
+1
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "graph",
+"top": 0.665,
+"bottom": 0.92,
+"left": 0.09,
+"right": 0.93,
+"description": "Graph of Current / pA (axis 0 to 100, ticks every 20) against time / s (0 to 120, ticks at 30, 60, 90, 120) on fine grid. A decreasing exponential curve starts at 80 pA at t=0, passes 40 pA at 60 s and reaches 20 pA at 120 s."
+}
+]
+}
+]
+},
+"4": {
+"kind": "markscheme",
+"paper_code": "N99/430/S(2)M",
+"page_no": 9,
+"items": [
+{
+"label": "B1",
+"top": 0.11,
+"bottom": 0.7,
+"text": "(a) Appropriate diagrams here *[1 mark]* each.\n\n[Figure F1]\n\n(b)(i) Realisation that $l$, length of string = half wavelength\nTherefore wavelength = $0.800\\ \\mathrm{m}$\n\n(b)(ii) As appropriate: 2 or 3 $\\times$ fundamental\n\n(c)(i) Fundamental shown on shorter string\n(it is not necessary to show finger)\n\n[Figure F2]\n\n(c)(ii) Speed constant explicit or implied from ratio calculation\nNew wavelength = $0.8\\times 440/524 = 0.672\\ \\mathrm{m}$\nNew string length = half of this figure, i.e. $0.336\\ \\mathrm{m}$. therefore finger placed $6.4\\ \\mathrm{cm}$ from end.\n*Bald 0.336 m gets [3 marks].*",
+"marks": [
+[
+"(a)",
+2
+],
+[
+"(b)(i)",
+1
+],
+[
+"(b)(i)",
+1
+],
+[
+"(b)(ii)",
+1
+],
+[
+"(c)(i)",
+1
+],
+[
+"(c)(ii)",
+1
+],
+[
+"(c)(ii)",
+1
+],
+[
+"(c)(ii)",
+1
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "wave-diagram",
+"top": 0.18,
+"bottom": 0.32,
+"left": 0.1,
+"right": 0.9,
+"description": "Two standing wave diagrams on a string with fixed ends (small circles). Left: fundamental, single loop with solid curve above and dashed curve below a dashed straight line, labelled 'Fundamental'. Right: harmonic with a node in the middle, two loops (solid up on left, down on right; dashed opposite), labelled 'Harmonic'. Note: 'The candidate does not need to show this dotted line for a mark' with arrows pointing to the dashed lower curves."
+},
+{
+"id": "F2",
+"kind": "wave-diagram",
+"top": 0.48,
+"bottom": 0.57,
+"left": 0.23,
+"right": 0.67,
+"description": "Fundamental single loop on shorter part of the string from the left end to a finger position near the right; the remaining straight string continues to the right end circle. Arrow labelled 'finger' points at the node where the loop ends."
+}
+]
+}
+]
+},
+"5": {
+"kind": "markscheme",
+"paper_code": "N99/430/S(2)M",
+"page_no": 10,
+"items": [
+{
+"label": "",
+"text": "(d) Sound whose amplitude rises and falls periodically\nProduced by superposition of two waves of similar frequency\nAt some moment the two waves interfere constructively, producing constructive interference / loud sound\nLater the two waves interfere destructively producing destructive interference / cancellation of sound\nAny additional detail / quality gets one mark each up to a max of [2 marks]\n*e.g. correct diagram for the superposition of the waves; identifying constructive interference section of diagram; knowing that beat frequency = frequency difference etc.*\n\n[Figure F1]",
+"marks": [
+[
+"(d)",
+1
+],
+[
+"(d)",
+1
+],
+[
+"(d)",
+1
+],
+[
+"(d)",
+1
+]
+],
+"top": 0.1,
+"bottom": 0.28,
+"figures": []
+},
+{
+"label": "(e)",
+"text": "(e)(i) Suitable source *(e.g. single narrow slit or distant straight filament)* [1]\nDouble slit [1]\nScreen or suitable eyepiece *(e.g. travelling microscope or micrometer eyepiece)* [1]\nSensible layout with reasonable distances seen / implied [1]\n*N.B. Use of a laser on a double slit is not correct - award a maximum of [2 marks].*\n\n(ii) Appropriate pattern consisting of fringes [1]\nApproximately equally spaced [1]\nAny further quality / detail [1]\n*e.g. correct attempt to sketch intensity distribution etc.*\n\n(iii) The two sources are coherent. [1]\nIdea that light arrives at the screen with a phase difference that depends on the path length difference. [1]\nBright fringes appear where distances of screen to $S_1$ and $S_2$ differ by an integral number of wavelengths (or explanation of dark fringes) [1]",
+"marks": [
+[
+"(e)(i)",
+1
+],
+[
+"(e)(i)",
+1
+],
+[
+"(e)(i)",
+1
+],
+[
+"(e)(i)",
+1
+],
+[
+"(e)(ii)",
+1
+],
+[
+"(e)(ii)",
+1
+],
+[
+"(e)(ii)",
+1
+],
+[
+"(e)(iii)",
+1
+],
+[
+"(e)(iii)",
+1
+],
+[
+"(e)(iii)",
+1
+]
+],
+"top": 0.44,
+"bottom": 0.77,
+"figures": []
+}
+],
+"figures": [
+{
+"id": "F1",
+"kind": "wave-diagram",
+"top": 0.3,
+"bottom": 0.41,
+"left": 0.14,
+"right": 0.87,
+"description": "Graph on grid paper of a beating waveform: oscillation whose amplitude rises to large maxima and falls to small minima periodically, showing superposition of two waves of similar frequency, with two large-amplitude regions and small-amplitude regions between them."
+}
+]
+},
+"6": {
+"kind": "markscheme",
+"paper_code": "N99/430/S(2)M",
+"page_no": 11,
+"items": [
+{
+"label": "B2",
+"text": "(a)(i) Two **vertical** forces on diagram so as to produce a couple with the correct orientation (up on LHS, down on RHS)\n*(Ignore any correct extra forces on other sides but incorrect extra forces loses mark)*\n\n(a)(ii) Poles such that the field left to right\n*Essentially two or nothing, but [1 mark] possible if only one pole is marked!*\n\n(a)(iii) To reverse the current direction\nEvery $180^\\circ$ / when coil is vertical\nSo that rotation is maintained (or words to that effect)\n\n(b)(i) Voltmeter parallel\nAmmeter series\n\n(b)(ii) Use of Power = voltage $\\times$ current\n$P = 6\\,\\mathrm{V}\\times 0.50\\,\\mathrm{A}$\n$= 3.0\\ \\mathrm{W}$\n\n(b)(iii) Work done $= 6.0\\times 10\\times 0.8 = 48\\ \\mathrm{J}$\nTherefore power $= \\frac{48}{24}$\n$= 2.0\\ \\mathrm{W}$\n\n(b)(iv) Efficiency $= \\frac{\\text{Power OUT}}{\\text{Power IN}}$\n\n$= \\frac{2.0}{3.0} = 67\\%$\n\n(c)(i) Idea that transformer is made up of two coils around an iron core explicit or implied\nStep-down transformer **OR** fewer turns on secondary\na.c. therefore changing field due to primary\nInduces changing e.m.f in secondary\n\n(c)(ii) Use of turns ratio = p.d. ratio\nSecondary turns $= \\left(\\frac{2}{230}\\right)\\times 690 = 18$\n\n(c)(iii) $1\\ \\mathrm{kWh} = 3.6\\times10^{6}\\ \\mathrm{J}$\nEnergy in $=$ energy out $/\\ 0.8$\n$= 4.5\\times10^{6}\\ \\mathrm{J}$",
+"marks": [
+[
+"(a)(i)",
+1
+],
+[
+"(a)(ii)",
+2
+],
+[
+"(a)(iii)",
+1
+],
+[
+"(a)(iii)",
+1
+],
+[
+"(a)(iii)",
+1
+],
+[
+"(b)(i)",
+1
+],
+[
+"(b)(i)",
+1
+],
+[
+"(b)(ii)",
+1
+],
+[
+"(b)(ii)",
+1
+],
+[
+"(b)(ii)",
+1
+],
+[
+"(b)(iii)",
+1
+],
+[
+"(b)(iii)",
+1
+],
+[
+"(b)(iii)",
+1
+],
+[
+"(b)(iv)",
+1
+],
+[
+"(b)(iv)",
+1
+],
+[
+"(c)(i)",
+1
+],
+[
+"(c)(i)",
+1
+],
+[
+"(c)(i)",
+1
+],
+[
+"(c)(i)",
+1
+],
+[
+"(c)(ii)",
+1
+],
+[
+"(c)(ii)",
+1
+],
+[
+"(c)(iii)",
+1
+],
+[
+"(c)(iii)",
+1
+],
+[
+"(c)(iii)",
+1
+]
+],
+"top": 0.09,
+"bottom": 0.8,
+"figures": []
+}
+]
+},
+"7": {
+"kind": "markscheme",
+"paper_code": "N99/430/S(2)M",
+"page_no": 12,
+"items": [
+{
+"label": "B3",
+"top": 0.098,
+"bottom": 0.67,
+"text": "(a)\nuse of $s = ut + \\frac{1}{2} a t^{2}$ **or** similar plus correct substitution\nProper rearrangement to get $t = 2$ s\n*(N.B. watch for $t$ = distance / $g$!! award [0 marks])*\n\n(b)\nCorrect maximum value of displacement\nCorrect time period\nShape\n\n*Answer is*\n\n[Figure F1]\n\n*Accept answer flipped in x-axis — i.e. positive displacements*\n*Graph translated up by +20 m scores [3 marks] out of [4 marks]*\n\n(c)\nUse of $v = u + at$ **or** similar\nProper rearrangement\n*Again - care with student versions!*",
+"marks": [
+[
+"(a)",
+1
+],
+[
+"(a)",
+1
+],
+[
+"(b)",
+1
+],
+[
+"(b)",
+1
+],
+[
+"(b)",
+2
+],
+[
+"(c)",
+1
+],
+[
+"(c)",
+1
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "graph",
+"top": 0.275,
+"bottom": 0.55,
+"left": 0.168,
+"right": 0.795,
+"description": "Displacement (m) against time (s) graph on grid. Vertical axis labelled 20, 10, 0, -10, -20; horizontal axis time / s with marks 2, 4, 6, 8. Curve starts at 0 at t=0, goes down smoothly to -20 at t=2 (cusp), rises curving to 0 at t=4, then falls again to -20 at t=6 (cusp) and rises to 0 at t=8. Shape is repeated parabolic arcs, each of period 4 s, all displacements negative."
+}
+]
+}
+]
+},
+"8": {
+"kind": "markscheme",
+"paper_code": "N99/430/S(2)M",
+"page_no": 13,
+"items": [
+{
+"label": "",
+"top": 0.09,
+"bottom": 0.5,
+"text": "(d) Correct maximum value of velocity\nCorrect time period\nReversal of velocity\nShape\n\n*Answer is*\n\n[Figure F1]\n\n*Accept answer flipped in x-axis - i.e. positive velocities initially*",
+"marks": [
+[
+"(d)",
+1
+],
+[
+"(d)",
+1
+],
+[
+"(d)",
+1
+],
+[
+"(d)",
+1
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "graph",
+"top": 0.2,
+"bottom": 0.48,
+"left": 0.11,
+"right": 0.9,
+"description": "Graph of velocity /m s^-1 (vertical axis, marks at 20, 10, -10, -20) against time /s (horizontal axis, marks 2 to 9). Sawtooth of straight lines with constant negative gradient of -10 m s^-2: from 0 at t=0 down to -20 at t=2, vertical jump to +20 at t=2, then down through 10 at t=3, 0 at t=4, to -20 at t=6; jump to +20 at t=6, then down through 10 at t=7, 0 at t=8, -10 at t=9 and continuing to about -20 at t=10."
+}
+]
+},
+{
+"label": "(e)",
+"top": 0.5,
+"bottom": 0.82,
+"text": "(e)(i) Force (accept reaction) from ground\nBall's weight\n(reject friction)\n\n(ii) Ball pushing on ground DOWN\n(Need both direction AND the object receiving the force)\nBall attracting the earth\nUP\n\n*Maximum mark without any directions is [1 mark]*\n\n(iii) Use of acceleration = rate of change of velocity\ndo not accept $f = ma$ - it gains the mark in part (iv) below!\nChange of velocity $= 40\\ \\mathrm{m/s}$\nSo acceleration $= 40/0.1 = 400\\ \\mathrm{m\\,s^{-2}}$\n\n(iv) Use of: $f = ma$\nso resultant $f = 0.5\\times400$\n$= 200\\ \\mathrm{N}$",
+"marks": [
+[
+"(e)(i)",
+1
+],
+[
+"(e)(i)",
+1
+],
+[
+"(e)(ii)",
+1
+],
+[
+"(e)(ii)",
+1
+],
+[
+"(e)(ii)",
+1
+],
+[
+"(e)(iii)",
+1
+],
+[
+"(e)(iii)",
+1
+],
+[
+"(e)(iii)",
+1
+],
+[
+"(e)(iv)",
+1
+],
+[
+"(e)(iv)",
+1
+],
+[
+"(e)(iv)",
+1
+]
+],
+"figures": []
+},
+{
+"label": "(f)",
+"top": 0.84,
+"bottom": 0.92,
+"text": "(f) No\nSince SHM is ... OR SHM is like...\n*e.g.* in SHM, acceleration is proportional to displacement;\nin SHM, V/E graph is sinusoidal.",
+"marks": [
+[
+"(f)",
+1
+],
+[
+"(f)",
+1
+]
+],
+"figures": []
+}
+]
+}
+}

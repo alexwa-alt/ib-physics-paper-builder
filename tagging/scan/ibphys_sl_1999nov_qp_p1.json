@@ -1,0 +1,706 @@
+{
+"1": {
+"kind": "cover",
+"paper_code": "N99/430/S(1)",
+"page_no": null,
+"items": []
+},
+"2": {
+"kind": "question",
+"paper_code": "N99/430/S(1)",
+"page_no": 2,
+"items": [
+{
+"label": "1",
+"top": 0.092,
+"bottom": 0.272,
+"text": "*Equivalent units.* Gravitational field strength may be specified in $\\mathrm{N\\,kg^{-1}}$. Units of $\\mathrm{N\\,kg^{-1}}$ are equivalent to\n\nA. $\\mathrm{m\\,s^{-1}}$\nB. $\\mathrm{m\\,s^{-2}}$\nC. $\\mathrm{kg\\,m\\,s^{-1}}$\nD. $\\mathrm{kg\\,m\\,s^{-2}}$",
+"marks": [],
+"figures": []
+},
+{
+"label": "2",
+"top": 0.289,
+"bottom": 0.668,
+"text": "*Velocity and acceleration of a ball in the air.* A ball is thrown vertically upwards and then comes back down.\n\n[Figure F1]\n\nDuring the ball's flight, its **velocity** and **acceleration** vectors are\n\nA. always in opposite directions.\nB. always in the same direction.\nC. first in opposite directions and then in the same direction.\nD. first in the same direction and then in opposite directions.",
+"marks": [],
+"figures": [
+{
+"id": "F1",
+"kind": "other",
+"top": 0.348,
+"bottom": 0.49,
+"left": 0.46,
+"right": 0.57,
+"description": "A vertical line path drawn as a narrow inverted U: ball (black dot) shown on the left side of the path, with a downward-pointing arrow on the right side, above a horizontal ground line. Depicts the ball thrown up and coming back down."
+}
+]
+}
+]
+},
+"3": {
+"kind": "question",
+"paper_code": "N99/430/S(1)",
+"page_no": 3,
+"items": [
+{
+"label": "3",
+"top": 0.088,
+"bottom": 0.585,
+"text": "*Graph of motion on track sections.* A trolley runs from rest down a sloping track section onto a level section as shown. Friction is negligible.\n\n[Figure F1]\n\nWhich velocity-time graph best represents the motion on both sections?\n\nA. [Figure F2]\nB. [Figure F3]\nC. [Figure F4]\nD. [Figure F5]",
+"marks": [],
+"figures": [
+{
+"id": "F1",
+"kind": "apparatus",
+"top": 0.14,
+"bottom": 0.23,
+"left": 0.35,
+"right": 0.67,
+"description": "A trolley with two wheels on a sloping track going down to the right, with an arrow along the slope pointing down the slope, joining a horizontal level track section."
+},
+{
+"id": "F2",
+"kind": "graph",
+"top": 0.3,
+"bottom": 0.42,
+"left": 0.25,
+"right": 0.5,
+"description": "v against t graph. Line rises linearly from origin to a point, then stays constant (horizontal)."
+},
+{
+"id": "F3",
+"kind": "graph",
+"top": 0.3,
+"bottom": 0.42,
+"left": 0.57,
+"right": 0.82,
+"description": "v against t graph. Line starts at a high v at t=0, decreases linearly to a low value, then stays constant at a small positive value."
+},
+{
+"id": "F4",
+"kind": "graph",
+"top": 0.45,
+"bottom": 0.55,
+"left": 0.25,
+"right": 0.5,
+"description": "v against t graph. Line rises linearly from origin, then drops vertically to zero, then stays at zero (horizontal)."
+},
+{
+"id": "F5",
+"kind": "graph",
+"top": 0.45,
+"bottom": 0.55,
+"left": 0.57,
+"right": 0.82,
+"description": "v against t graph. Line starts at a high constant v, stays constant, then decreases linearly to zero at the end."
+}
+]
+},
+{
+"label": "4",
+"top": 0.612,
+"bottom": 0.785,
+"text": "*Force at the top.* A ball is thrown vertically upwards. At the **top** of its path, what forces, if any, act on the ball?\n\nA. No forces\nB. Only a downward force\nC. Only an upward force\nD. Both an upward and a downward force",
+"marks": [],
+"figures": []
+}
+]
+},
+"4": {
+"kind": "question",
+"paper_code": "N99/430/S(1)",
+"page_no": 4,
+"items": [
+{
+"label": "5",
+"top": 0.092,
+"bottom": 0.43,
+"text": "*Acceleration on a marked track.* A racing car accelerates uniformly from rest along a straight track. The track has markers spaced at equal distances along it from the start, as shown below. The car reaches a speed of $140\\ \\mathrm{km\\,h^{-1}}$ as it passes Marker 2.\n\n[Figure F1]\n\nAt what part of the track would the car have been travelling at an instantaneous speed of $70\\ \\mathrm{km\\,h^{-1}}$?\n\nA. Before Marker 1\nB. At Marker 1\nC. Between Marker 1 and Marker 2\nD. After Marker 2",
+"marks": [],
+"figures": [
+{
+"id": "F1",
+"kind": "other",
+"top": 0.16,
+"bottom": 0.25,
+"left": 0.15,
+"right": 0.9,
+"description": "Straight track with a car at the Start (Speed = 0), Marker 1 at equal spacing, and Marker 2 further along where Speed = 140 km h^-1. Markers are equally spaced from the start."
+}
+]
+},
+{
+"label": "6",
+"top": 0.455,
+"bottom": 0.845,
+"text": "*Motions of two vehicles.* The velocity-time graphs below represent the motions of a car and a truck which are initially alongside each other at time $t = 0$.\n\n[Figure F2]\n\nAt time T, which one of the following is true of the distances travelled by the two vehicles since time $t = 0$?\n\nA. They will have travelled the same distance.\nB. The truck will not have moved.\nC. The car will have travelled further than the truck.\nD. The truck will have travelled further than the car.",
+"marks": [],
+"figures": [
+{
+"id": "F2",
+"kind": "graph",
+"top": 0.505,
+"bottom": 0.675,
+"left": 0.29,
+"right": 0.75,
+"description": "Velocity-time graph, v on vertical axis, t on horizontal axis. Truck: horizontal line at constant positive velocity. Car: straight line starting from origin with constant positive slope, crossing the truck line at time T (marked by a vertical line down to the t axis). Car line continues above truck line after T."
+}
+]
+}
+]
+},
+"5": {
+"kind": "question",
+"paper_code": "N99/430/S(1)",
+"page_no": 5,
+"items": [
+{
+"label": "7",
+"top": 0.088,
+"bottom": 0.445,
+"text": "*Acceleration while towing a van.* A small tow-truck is capable of a maximum acceleration 'a' on its own along a level road. It then tows a van of twice its own mass, as shown\n\n[Figure F1]\n\nIgnoring frictional effects, the maximum acceleration while towing the van will be\n\nA. $\\frac{a}{4}$\nB. $\\frac{a}{3}$\nC. $\\frac{a}{2}$\nD. $a$",
+"marks": [],
+"figures": [
+{
+"id": "F1",
+"kind": "other",
+"top": 0.145,
+"bottom": 0.21,
+"left": 0.21,
+"right": 0.79,
+"description": "A small tow-truck on the right, connected by a tow bar to a van (shaded box-shaped body, larger) on the left, both on a level road line."
+}
+]
+},
+{
+"label": "8",
+"top": 0.472,
+"bottom": 0.918,
+"text": "*Heavy and light balls falling.* A heavy iron ball P and a lighter wooden ball Q are dropped simultaneously from the same height above the floor. Air resistance is negligible.\n\n[Figure F2]\n\nWhich of the following gives the correct observation **and** the correct explanation?\n\n| | OBSERVATION | | EXPLANATION |\n|---|---|---|---|\n| A. | P reaches the floor first | **because** | the gravitational force on P is greater |\n| B. | Q reaches the floor first | **because** | Q will have a greater acceleration, since it has a smaller mass. |\n| C. | They reach the floor at the same time | **because** | the gravitational forces on P and Q are equal. |\n| D. | They reach the floor at the same time | **because** | the ratio of gravitational force to mass is the same for P and Q. |",
+"marks": [],
+"figures": [
+{
+"id": "F2",
+"kind": "other",
+"top": 0.525,
+"bottom": 0.69,
+"left": 0.37,
+"right": 0.69,
+"description": "Two balls at the same height above a floor line: P (black filled circle, labelled 'Iron') on the left and Q (shaded circle, labelled 'Wood') on the right, each with a dotted vertical line down to the floor."
+}
+]
+}
+]
+},
+"6": {
+"kind": "question",
+"paper_code": "N99/430/S(1)",
+"page_no": 6,
+"items": [
+{
+"label": "9",
+"top": 0.088,
+"bottom": 0.56,
+"text": "*Force on an oscillating mass.* A mass oscillates up and down at the end of a spring. The extent of the motion of its centre of mass is indicated by the arrows.\n\n[Figure F1]\n\nAt what point(s) of the motion is there a **zero** resultant force on the mass?\n\nA. Only at the top (point X)\nB. At the midpoint of the motion (point Y)\nC. Only at the bottom (point Z)\nD. At both the top (point X) and the bottom (point Z)",
+"marks": [],
+"figures": [
+{
+"id": "F1",
+"kind": "apparatus",
+"top": 0.135,
+"bottom": 0.39,
+"left": 0.28,
+"right": 0.73,
+"description": "A spring hangs from a fixed horizontal support at the top, labelled 'Spring'. A shaded mass hangs from the bottom of the spring. To the right, a vertical double-headed arrow shows the extent of motion of the mass's centre. Dotted lines mark three levels: 'top of motion' labelled X (upper end of arrow, arrowhead pointing up), 'midpoint of motion' labelled Y (middle), and 'bottom of motion' labelled Z (lower end, arrowhead pointing down)."
+}
+]
+}
+]
+},
+"7": {
+"kind": "question",
+"paper_code": "N99/430/S(1)",
+"page_no": 7,
+"items": [
+{
+"label": "10",
+"top": 0.088,
+"bottom": 0.525,
+"text": "*String snaps during circular motion.* A puck (flat disc) is undergoing frictionless circular motion on a **horizontal** air table at the end of a string. The string snaps when the puck is in the position shown.\n\n[Figure F1]\n\nWhich labelled path best represents the motion of the puck after the string snaps?\n\nA. Path 1\nB. Path 2\nC. Path 3\nD. Path 4",
+"marks": [],
+"figures": [
+{
+"id": "F1",
+"kind": "other",
+"top": 0.14,
+"bottom": 0.37,
+"left": 0.24,
+"right": 0.77,
+"description": "Top view of circular motion in the horizontal plane. A puck (shaded disc) on the circle at upper left is attached by a string to the centre (small circle) at lower right; the string is shown snapped near the puck with small break lines. The circular path is traced with arrows indicating clockwise motion. From the puck four labelled paths start: path 1 is a straight arrow pointing up-left, directly away from the centre along the string line; path 2 is a curved arrow pointing up, curving slightly; path 3 is a curved arrow pointing up and to the right; path 4 is a nearly straight arrow pointing right (tangential to the circle at the puck). Caption: 'Top view of motion, which is in the horizontal plane'."
+}
+]
+},
+{
+"label": "11",
+"top": 0.545,
+"bottom": 0.935,
+"text": "*Spacecraft separation.* A spacecraft is made up of a rear section of mass 2 m and a front section of mass m. as shown. It is travelling at velocity V relative to the earth. A device then fires to separate the two sections, after which the rear section has zero speed relative to the earth.\n\n[Figure F2]\n\nThe velocity of the front section after separation will be\n\nA. V\nB. 2 V\nC. 3 V\nD. 4 V",
+"marks": [],
+"figures": [
+{
+"id": "F2",
+"kind": "other",
+"top": 0.61,
+"bottom": 0.78,
+"left": 0.14,
+"right": 0.86,
+"description": "Two drawings of a rocket-shaped spacecraft. BEFORE SEPARATION: rear section labelled 2m joined to front section labelled m with pointed nose, an arrow to the right labelled 'velocity V'. AFTER SEPARATION: rear section 2m labelled 'velocity zero' separated by a gap with explosion lines from front section m, which has an arrow to the right labelled '?'."
+}
+]
+}
+]
+},
+"8": {
+"kind": "question",
+"paper_code": "N99/430/S(1)",
+"page_no": 8,
+"items": [
+{
+"label": "12",
+"top": 0.092,
+"bottom": 0.415,
+"text": "*Speed after two alternative routes.* A trolley starts from rest at point P and can reach point Q on a lower level by either of two paths 1 or 2. Assume friction and air resistance are negligible.\n\n[Figure F1]\n\nHow will the trolley's speed at point Q compare for the two paths?\n\nA. Its speed at Q will be greater if it takes path 1.\nB. Its speed at Q will be greater if it takes path 2.\nC. Its speed at Q will be the same for both paths.\nD. The comparative speeds depend on the extent of the dip.",
+"marks": [],
+"figures": [
+{
+"id": "F1",
+"kind": "other",
+"top": 0.135,
+"bottom": 0.265,
+"left": 0.25,
+"right": 0.77,
+"description": "A trolley on a level surface at point P at the top left. Two paths lead down to point Q on a lower level at the right. Path 1 descends gently and straight to the lower level, then runs level to Q. Path 2 dips steeply to a deeper low point below the level of Q, then rises back up to join the lower level before Q. Labels: P, 1, 2, Q."
+}
+]
+},
+{
+"label": "13",
+"top": 0.435,
+"bottom": 0.578,
+"text": "*Molecular motion and phases of matter.* Molecules in matter are in motion\n\nA. only in the gas phase.\nB. only in the gas and liquid phases.\nC. in the gas, liquid and solid phases.\nD. in neither the gas, liquid or solid phases.",
+"marks": [],
+"figures": []
+},
+{
+"label": "14",
+"top": 0.603,
+"bottom": 0.925,
+"text": "*Temperature changes of blocks in contact.* A small hot copper block is placed in thermal contact with a larger cool copper block.\n\n[Figure F2]\n\nHow will the temperature **changes** of the two blocks compare in coming to thermal equilibrium? Assume negligible heat is lost to the surroundings.\n\nA. The temperature changes of the blocks will be equal.\nB. The temperature of the small block will change the most.\nC. The temperature of the large block will change the most.\nD. The temperature changes cannot be compared without more data about the blocks.",
+"marks": [],
+"figures": [
+{
+"id": "F2",
+"kind": "other",
+"top": 0.648,
+"bottom": 0.762,
+"left": 0.43,
+"right": 0.6,
+"description": "Two copper blocks side by side in contact: a smaller block on the left labelled 'hot' and a taller, larger block on the right labelled 'cool'."
+}
+]
+}
+]
+},
+"9": {
+"kind": "question",
+"paper_code": "N99/430/S(1)",
+"page_no": 9,
+"items": [
+{
+"label": "15",
+"top": 0.095,
+"bottom": 0.545,
+"text": "The following information relates to questions 15 and 16 below.\n\nA substance is heated at a constant rate of energy transfer. A graph of its temperature against time is shown below.\n\n[Figure F1]\n\n*Mixture of two phases.* Which regions of the graph correspond to the substance existing in a mixture of two phases?\n\nA. KL, MN and OP\nB. LM and NO\nC. All regions\nD. No regions",
+"marks": [],
+"figures": [
+{
+"id": "F1",
+"kind": "graph",
+"top": 0.17,
+"bottom": 0.37,
+"left": 0.19,
+"right": 0.84,
+"description": "Graph of temperature (vertical axis) against time (horizontal axis) for a substance heated at constant rate. Starts at K on the time axis near the origin, rises linearly to L, then horizontal from L to M, then rises steeply from M to N, then horizontal from N to O, then rises with a smaller slope from O to P (end at the top right). Points labelled K, L, M, N, O, P."
+}
+]
+},
+{
+"label": "16",
+"top": 0.558,
+"bottom": 0.72,
+"text": "*Greatest specific heat capacity.* In which region of the graph is the specific heat capacity of the substance greatest?\n\nA. KL\nB. LM\nC. MN\nD. OP",
+"marks": [],
+"figures": []
+},
+{
+"label": "17",
+"top": 0.738,
+"bottom": 0.92,
+"text": "*Explanation of gas pressure increase.* When the volume of a gas is isothermally compressed to a smaller volume, the pressure exerted by the gas on the container walls increases. The best microscopic explanation for this pressure increase is that at the smaller volume\n\nA. the individual gas molecules are compressed.\nB. the gas molecules repel each other more strongly.\nC. the average velocity of gas molecules hitting the walls is greater.\nD. the frequency of collisions of gas molecules with the walls is greater.",
+"marks": [],
+"figures": []
+}
+]
+},
+"10": {
+"kind": "question",
+"paper_code": "N99/430/S(1)",
+"page_no": 10,
+"items": [
+{
+"label": "18",
+"top": 0.083,
+"bottom": 0.49,
+"text": "*Transverse wave: motion of a rope segment.* The diagram represents a transverse wave travelling from left to right along a rope, at a particular instant of time.\n\n[Figure F1]\n\nA segment of rope is marked P. Which diagram below best represents how P oscillates as the wave travels?\n\nA. [Figure F2]\nB. [Figure F3]\nC. [Figure F4]\nD. [Figure F5]",
+"marks": [],
+"figures": [
+{
+"id": "F1",
+"kind": "wave-diagram",
+"top": 0.15,
+"bottom": 0.32,
+"left": 0.2,
+"right": 0.85,
+"description": "A sinusoidal transverse wave on a rope, showing one full crest on the left, a trough in the middle and a crest on the right. Label 'Direction of wave motion' with an arrow pointing right above the wave. Point P is marked with a filled dot on the downward-sloping part of the rope between the left crest and the trough, just past the left crest."
+},
+{
+"id": "F2",
+"kind": "other",
+"top": 0.375,
+"bottom": 0.48,
+"left": 0.09,
+"right": 0.26,
+"description": "Option A: a short section of the rope sloping downward to the right, with a circle at P and a double-headed arrow vertical (up and down)."
+},
+{
+"id": "F3",
+"kind": "other",
+"top": 0.375,
+"bottom": 0.48,
+"left": 0.32,
+"right": 0.5,
+"description": "Option B: the same rope section with a double-headed arrow horizontal (left and right) through P."
+},
+{
+"id": "F4",
+"kind": "other",
+"top": 0.375,
+"bottom": 0.48,
+"left": 0.55,
+"right": 0.73,
+"description": "Option C: the same rope section with a double-headed arrow along the rope's slope (tangent to the rope) through P."
+},
+{
+"id": "F5",
+"kind": "other",
+"top": 0.375,
+"bottom": 0.48,
+"left": 0.78,
+"right": 0.95,
+"description": "Option D: the same rope section with a double-headed arrow perpendicular to the rope (pointing up-right and down-left) through P."
+}
+]
+}
+]
+},
+"11": {
+"kind": "question",
+"paper_code": "N99/430/S(1)",
+"page_no": 11,
+"items": [
+{
+"label": "19",
+"top": 0.09,
+"bottom": 0.57,
+"text": "*Path difference for double slit interference.* Coherent light of wavelength $\\lambda$ from two slits X and Y forms an interference pattern of light and dark fringes on a screen as shown.\n\n[Figure F1]\n\nFor light coming from X and Y, what is the difference in path length to point P on the screen?\n\nA. $\\frac{\\lambda}{2}$\nB. $\\lambda$\nC. $\\frac{3\\lambda}{2}$\nD. $2\\lambda$",
+"marks": [],
+"figures": [
+{
+"id": "F1",
+"kind": "ray-diagram",
+"top": 0.14,
+"bottom": 0.37,
+"left": 0.2,
+"right": 0.8,
+"description": "Double slit setup: on the left a barrier with two slits labelled X (upper) and Y (lower). A dotted horizontal line runs from the barrier, midway between the slits, to a screen on the right. The screen shows fringes labelled from top to bottom: dark, bright, dark, bright, dark, bright. The dotted line meets the screen at the lowest bright fringe (the central one). Point P is marked on the screen at the first bright fringe from the top, with the label P to its left."
+}
+]
+}
+]
+},
+"12": {
+"kind": "question",
+"paper_code": "N99/430/S(1)",
+"page_no": 12,
+"items": [
+{
+"label": "20",
+"top": 0.085,
+"bottom": 0.69,
+"text": "*Electrostatic induction process for two spheres*\n\nTwo uncharged metal spheres R and S on insulating stands are touching as shown.\n\nA negatively charged rod is brought close to R.\n\nThe spheres are then separated.\n\nThe charged rod is removed.\n\n[Figure F1]\n\nWhich one of the following will be true after this process?\n\nA. Neither R nor S will be charged.\n\nB. R will be charged positively and S negatively.\n\nC. R will be charged negatively and S positively.\n\nD. Both R and S will be positively charged.",
+"marks": [],
+"figures": [
+{
+"id": "F1",
+"kind": "apparatus",
+"top": 0.125,
+"bottom": 0.5,
+"left": 0.51,
+"right": 0.83,
+"description": "Four stacked diagrams of two metal spheres R and S on insulating stands. 1: R and S touching, no rod. 2: R and S touching, a negatively charged rod (drawn with minus signs) held close to R on the left. 3: negatively charged rod near R, spheres R and S separated with a gap. 4: rod removed, R and S separated with a gap."
+}
+]
+}
+]
+},
+"13": {
+"kind": "question",
+"paper_code": "N99/430/S(1)",
+"page_no": 13,
+"items": [
+{
+"label": "21",
+"top": 0.093,
+"bottom": 0.4,
+"text": "*Force on an alpha particle approaching a nucleus.* An alpha particle approaches a gold nucleus along a straight line as shown in the sketch below.\n\n[Figure F1]\n\nWhich of the following graphs best represents the variation in **electrostatic force** $F$ experienced by the alpha particle as a function of its distance $s$ from the centre of the nucleus?\n\n[Figure F2]\n\nA. [Figure F2]\nB. [Figure F2]\nC. [Figure F2]\nD. [Figure F2]",
+"marks": [],
+"figures": [
+{
+"id": "F1",
+"kind": "other",
+"top": 0.135,
+"bottom": 0.19,
+"left": 0.37,
+"right": 0.7,
+"description": "A circle labelled Au (gold nucleus) on the left, a dotted line to the right leading to a small circle labelled α with an arrow pointing left toward the Au nucleus."
+},
+{
+"id": "F2",
+"kind": "graph",
+"top": 0.27,
+"bottom": 0.4,
+"left": 0.18,
+"right": 0.89,
+"description": "Four graphs of F (vertical axis) against s (horizontal axis), labelled A to D. A: curve starting low at small s and rising increasingly steeply as s increases (concave up, increasing). B: straight line decreasing from top left to bottom right. C: curve decreasing steeply at small s then flattening, approaching the s axis (decreasing, concave up). D: curve starting high at small s, nearly flat, then falling increasingly steeply as s increases (concave down, decreasing)."
+}
+]
+},
+{
+"label": "22",
+"top": 0.415,
+"bottom": 0.81,
+"text": "*Electrostatic forces on two charged balls.* The diagram shows magnitude and direction of the electrostatic forces on two identically charged cork balls.\n\n[Figure F3]\n\nSuppose the charge on the **left** ball is now doubled. Which of the diagrams below best represents the forces that now act on the two balls?\n\nA. [Figure F4]\nB. [Figure F5]\nC. [Figure F6]\nD. [Figure F7]",
+"marks": [],
+"figures": [
+{
+"id": "F3",
+"kind": "force-diagram",
+"top": 0.47,
+"bottom": 0.5,
+"left": 0.32,
+"right": 0.75,
+"description": "Two balls each with charge +. Left ball has an arrow pointing left; right ball has an arrow pointing right, of equal length."
+},
+{
+"id": "F4",
+"kind": "force-diagram",
+"top": 0.555,
+"bottom": 0.59,
+"left": 0.1,
+"right": 0.75,
+"description": "Option A: left ball (++) with a long arrow pointing left; right ball (+) with a shorter arrow pointing right (same as original length)."
+},
+{
+"id": "F5",
+"kind": "force-diagram",
+"top": 0.625,
+"bottom": 0.665,
+"left": 0.1,
+"right": 0.89,
+"description": "Option B: left ball (++) with a short arrow pointing left (original length); right ball (+) with a long arrow pointing right."
+},
+{
+"id": "F6",
+"kind": "force-diagram",
+"top": 0.7,
+"bottom": 0.74,
+"left": 0.1,
+"right": 0.89,
+"description": "Option C: left ball (++) with a long arrow pointing left; right ball (+) with a long arrow pointing right, equal lengths."
+},
+{
+"id": "F7",
+"kind": "force-diagram",
+"top": 0.77,
+"bottom": 0.81,
+"left": 0.1,
+"right": 0.75,
+"description": "Option D: left ball (++) with a short arrow pointing left; right ball (+) with a short arrow pointing right, both original length."
+}
+]
+}
+]
+},
+"14": {
+"kind": "question",
+"paper_code": "N99/430/S(1)",
+"page_no": 14,
+"items": [
+{
+"label": "23",
+"top": 0.088,
+"bottom": 0.565,
+"text": "*Energy of an electron moving between charged plates.* X and Y are two oppositely charged parallel plates in a vacuum. An electron starts from rest near plate X and moves toward plate Y.\n\n[Figure F1]\n\nWhich of the following graphs best represents the relationship between the kinetic energy $E_k$ of the electron and the distance s moved from plate X?\n\nA. [Figure F2]\nB. [Figure F3]\nC. [Figure F4]\nD. [Figure F5]",
+"marks": [],
+"figures": [
+{
+"id": "F1",
+"kind": "field-diagram",
+"top": 0.13,
+"bottom": 0.245,
+"left": 0.4,
+"right": 0.64,
+"description": "Two vertical parallel plates in a vacuum. Plate X on the left is negatively charged (minus signs), plate Y on the right is positively charged (plus signs). An electron (dot) near plate X with an arrow pointing right toward plate Y. Plates labelled X and Y below."
+},
+{
+"id": "F2",
+"kind": "graph",
+"top": 0.31,
+"bottom": 0.42,
+"left": 0.17,
+"right": 0.43,
+"description": "Option A: axes Ek (vertical) vs s (horizontal). Curve starts at origin rising steeply and flattening out (concave down, levelling off)."
+},
+{
+"id": "F3",
+"kind": "graph",
+"top": 0.31,
+"bottom": 0.42,
+"left": 0.57,
+"right": 0.85,
+"description": "Option B: axes Ek vs s. Straight line from the origin rising linearly with positive slope."
+},
+{
+"id": "F4",
+"kind": "graph",
+"top": 0.44,
+"bottom": 0.555,
+"left": 0.17,
+"right": 0.43,
+"description": "Option C: axes Ek vs s. Curve starting near origin with small slope and rising increasingly steeply (concave up)."
+},
+{
+"id": "F5",
+"kind": "graph",
+"top": 0.44,
+"bottom": 0.555,
+"left": 0.57,
+"right": 0.85,
+"description": "Option D: axes Ek vs s. Straight line starting high on the Ek axis and decreasing linearly to zero at the s axis."
+}
+]
+},
+{
+"label": "24",
+"top": 0.585,
+"bottom": 0.915,
+"text": "*Resistance wire configurations.* A length of resistance wire (**Figure I**) has resistance R.\n\n[Figure F6]\n\nIf the wire is cut in half and the two pieces connected in a circuit as shown in **Figure II**, what will be the effective resistance?\n\nA. $\\frac{R}{4}$\nB. $\\frac{R}{2}$\nC. $2R$\nD. $4R$",
+"marks": [],
+"figures": [
+{
+"id": "F6",
+"kind": "circuit",
+"top": 0.612,
+"bottom": 0.71,
+"left": 0.24,
+"right": 0.72,
+"description": "Figure I: a single resistance wire (zigzag) labelled R. Figure II: two zigzag wire pieces placed side by side (in parallel) connected between common ends, with lead wires at each end."
+}
+]
+}
+]
+},
+"15": {
+"kind": "question",
+"paper_code": "N99/430/S(1)",
+"page_no": 15,
+"items": [
+{
+"label": "25",
+"top": 0.088,
+"bottom": 0.265,
+"text": "*Battery current for lamps in series.* A battery is connected across a lamp. If a second identical lamp is then connected in **series** with the first, what will happen to the current through the battery?\n\nA. It will decrease\nB. It will remain the same\nC. It will increase\nD. It will become zero",
+"marks": [],
+"figures": []
+},
+{
+"label": "26",
+"top": 0.298,
+"bottom": 0.468,
+"text": "*Electromagnetic induction.* Which one of the following is the best description of electromagnetic induction?\n\nA. The production of a magnetic field by an electric current.\nB. The production of an emf by a varying magnetic flux.\nC. The force arising on an electric charge moving in a magnetic field.\nD. The force arising on a current-carrying conductor in a magnetic field.",
+"marks": [],
+"figures": []
+},
+{
+"label": "27",
+"top": 0.499,
+"bottom": 0.67,
+"text": "*Evidence for atomic energy levels.* Which one of the following phenomena suggests the existence of electron energy levels in atoms?\n\nA. Alpha particle scattering\nB. The existence of isotopes\nC. Spectral lines\nD. Radioactive decay",
+"marks": [],
+"figures": []
+}
+]
+},
+"16": {
+"kind": "question",
+"paper_code": "N99/430/S(1)",
+"page_no": 16,
+"items": [
+{
+"label": "28",
+"top": 0.088,
+"bottom": 0.45,
+"text": "*Millikan experiment.* In a Millikan-type experiment, a tiny plastic sphere carrying charge Q remains stationary between parallel plates when there is a potential difference of $500\\ \\mathrm{V}$ between them. The sphere is replaced by another sphere of twice the mass and to keep it stationary the potential difference has to be adjusted to $2000\\ \\mathrm{V}$.\n\n[Figure F1]\n\nWhat is the charge on the second sphere?\n\nA. $\\frac{Q}{2}$\nB. $Q$\nC. $2Q$\nD. $4Q$",
+"marks": [],
+"figures": [
+{
+"id": "F1",
+"kind": "apparatus",
+"top": 0.175,
+"bottom": 0.24,
+"left": 0.23,
+"right": 0.79,
+"description": "Two diagrams of parallel horizontal plates. Left: sphere labelled 'm • Q' between the plates, with a double-headed vertical arrow labelled '500 V'. Right: a larger filled sphere labelled '2m' between the plates, with a double-headed vertical arrow labelled '2000 V'."
+}
+]
+},
+{
+"label": "29",
+"top": 0.468,
+"bottom": 0.64,
+"text": "*Radioactive decay product.* A radioactive nuclide of atomic number Z emits an electron followed by a gamma ray. What is the atomic number of the new nuclide?\n\nA. $Z-4$\nB. $Z-2$\nC. $Z-1$\nD. $Z+1$",
+"marks": [],
+"figures": []
+},
+{
+"label": "30",
+"top": 0.66,
+"bottom": 0.86,
+"text": "*Activity after three half-lives.* After three half-lives have elapsed, the activity of a radioactive species will have diminished by a factor of\n\nA. $\\frac{3}{2}$\nB. $3$\nC. $6$\nD. $8$",
+"marks": [],
+"figures": []
+}
+]
+}
+}

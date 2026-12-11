@@ -1,0 +1,533 @@
+{
+"1": {
+"kind": "cover",
+"paper_code": "M99/430/S(1)",
+"page_no": null,
+"items": []
+},
+"2": {
+"kind": "question",
+"paper_code": "M99/430/S(1)",
+"page_no": 2,
+"items": [
+{
+"label": "1",
+"top": 0.105,
+"bottom": 0.245,
+"text": "Which one of the following is a fundamental unit in the International System of units, (S.I.)?\n\nA. newton\nB. ampere\nC. joule\nD. pascal",
+"marks": [],
+"figures": []
+},
+{
+"label": "2",
+"top": 0.282,
+"bottom": 0.71,
+"text": "To pull a tree stump out of the ground, two tractors pull on ropes as shown in the diagram below. The view is from the top.\n\n[Figure F1]\n\nWhich of the following is the best estimate for the magnitude of the **resultant** of these two forces?\n\nA. $0\\ \\mathrm{N}$\nB. $1000\\ \\mathrm{N}$\nC. $1500\\ \\mathrm{N}$\nD. $2000\\ \\mathrm{N}$",
+"marks": [],
+"figures": [
+{
+"id": "F1",
+"kind": "force-diagram",
+"top": 0.32,
+"bottom": 0.555,
+"left": 0.38,
+"right": 0.68,
+"description": "View from the top. A tree stump (concentric circles) is labelled 'tree stump'. Two force arrows start at the stump: one of 1000 N points up and to the right (about 30° above horizontal) labelled '1000 N'; the other points straight down, labelled '1000 N'. The angle between the two forces is about 120°."
+}
+]
+}
+]
+},
+"3": {
+"kind": "question",
+"paper_code": "M99/430/S(1)",
+"page_no": 3,
+"items": [
+{
+"label": "3",
+"top": 0.105,
+"bottom": 0.285,
+"text": "An object, initially at rest, is subjected to a constant resultant force. Readings are taken of its velocity $v$ at different distances $s$ from its starting position.\n\nWhich one of the following graphs should be plotted to yield a straight-line graph?\n\nA. $s$ versus $v$\nB. $s$ versus $v^2$\nC. $s^2$ versus $v$\nD. $s^2$ versus $v^2$",
+"marks": [],
+"figures": []
+},
+{
+"label": "4",
+"top": 0.317,
+"bottom": 0.82,
+"text": "Which one of the following graphs best represents the velocity-time graph of an object subjected to a constant resultant force?\n\nA. [Figure F1]\nB. [Figure F2]\nC. [Figure F3]\nD. [Figure F4]",
+"marks": [],
+"figures": [
+{
+"id": "F1",
+"kind": "graph",
+"top": 0.365,
+"bottom": 0.575,
+"left": 0.1,
+"right": 0.48,
+"description": "Option A: velocity (vertical) vs time (horizontal) axes. A straight line from the origin rising linearly upward to the right."
+},
+{
+"id": "F2",
+"kind": "graph",
+"top": 0.365,
+"bottom": 0.575,
+"left": 0.53,
+"right": 0.9,
+"description": "Option B: velocity vs time. A curve starting at the origin with a small gradient, getting steeper and steeper (increasing gradient, concave upward), nearly vertical at the right end."
+},
+{
+"id": "F3",
+"kind": "graph",
+"top": 0.59,
+"bottom": 0.815,
+"left": 0.1,
+"right": 0.48,
+"description": "Option C: velocity vs time. Curve starting at a high velocity on the vertical axis, decreasing with decreasing steepness (exponential-like decay) towards zero velocity, flattening along the time axis."
+},
+{
+"id": "F4",
+"kind": "graph",
+"top": 0.59,
+"bottom": 0.815,
+"left": 0.53,
+"right": 0.9,
+"description": "Option D: velocity vs time. A horizontal straight line at a constant nonzero velocity."
+}
+]
+}
+]
+},
+"4": {
+"kind": "question",
+"paper_code": "M99/430/S(1)",
+"page_no": 4,
+"items": [
+{
+"label": "5",
+"top": 0.108,
+"bottom": 0.248,
+"text": "A car is travelling forward at constant velocity. The total weight of the car and passengers is 1000 N. The **resultant** force on the car must be\n\nA. greater than 1000 N.\nB. 1000 N.\nC. between 1000 N and zero.\nD. zero.",
+"marks": [],
+"figures": []
+},
+{
+"label": "6",
+"top": 0.285,
+"bottom": 0.63,
+"text": "The diagram shows a train car that is loaded with fine sand.\n\n[Figure F1]\n\nIt is coasting at a constant speed along a long horizontal rail where frictional effects are negligible. A hole develops in the bottom of the car and sand starts spilling out onto the ground below at a constant rate. While the sand is spilling out the speed of the train car will\n\nA. increase uniformly.\nB. decrease uniformly.\nC. increase non-uniformly.\nD. remain constant.",
+"marks": [],
+"figures": [
+{
+"id": "F1",
+"kind": "apparatus",
+"top": 0.31,
+"bottom": 0.45,
+"left": 0.32,
+"right": 0.77,
+"description": "Train car on two wheels on a horizontal rail, loaded with fine sand (dotted fill). A arrow above labelled 'Direction of motion' points to the left. A hole at the bottom right end of the car lets sand spill out onto the ground below, forming a small pile on the ground at the right."
+}
+]
+}
+]
+},
+"5": {
+"kind": "question",
+"paper_code": "M99/430/S(1)",
+"page_no": 5,
+"items": [
+{
+"label": "7",
+"top": 0.098,
+"bottom": 0.368,
+"text": "Two $10\\ \\mathrm{kg}$ blocks on a smooth horizontal surface are tied together. They are accelerated by a horizontal force of $30\\ \\mathrm{N}$ which acts as shown below:\n\n[Figure F1]\n\nIf frictional effects are negligible, what is the tension in the connecting rope?\n\nA. $30\\ \\mathrm{N}$\nB. $15\\ \\mathrm{N}$\nC. $10\\ \\mathrm{N}$\nD. $0\\ \\mathrm{N}$",
+"marks": [],
+"figures": [
+{
+"id": "F1",
+"kind": "force-diagram",
+"top": 0.148,
+"bottom": 0.222,
+"left": 0.185,
+"right": 0.86,
+"description": "Two rectangular blocks, each labelled 10 kg, resting on a horizontal surface (a long thin rectangle beneath). The left block and right block are joined by a horizontal line labelled 'Connecting rope'. A horizontal arrow pointing right from the right block is labelled 30 N."
+}
+]
+},
+{
+"label": "8",
+"top": 0.402,
+"bottom": 0.538,
+"text": "A woman is standing on a flat section of ground. Her weight is $500\\ \\mathrm{N}$. Newton's third law states that there must be an equal and opposite force to her weight, which is\n\nA. the Earth exerting an upward force of $500\\ \\mathrm{N}$ on the woman.\nB. the woman exerting an upward force of $500\\ \\mathrm{N}$ on the Earth.\nC. the woman exerting a downward force of $500\\ \\mathrm{N}$ on the Earth.\nD. the Earth exerting a downward force of $500\\ \\mathrm{N}$ on the woman.",
+"marks": [],
+"figures": []
+}
+]
+},
+"6": {
+"kind": "question",
+"paper_code": "M99/430/S(1)",
+"page_no": 6,
+"items": [
+{
+"label": "9",
+"top": 0.105,
+"bottom": 0.478,
+"text": "A cannonball is fired horizontally from a cannon at the edge of a cliff that overlooks the sea, as shown in the diagram below. At the same instant an identical cannonball is dropped vertically from the cliff edge.\n\n[Figure F1]\n\nAssuming that air resistance is negligible and the cannonballs start from the same height, which statement is correct?\n\nA. The cannonball that was fired horizontally hits the sea first.\nB. The cannonball which dropped vertically hits the sea first.\nC. Both cannonballs would hit the sea at the same time.\nD. It is impossible to say which cannonball hits the sea first without knowing the speed with which the cannonball was fired and the height of the cliff.",
+"marks": [],
+"figures": [
+{
+"id": "F1",
+"kind": "apparatus",
+"top": 0.158,
+"bottom": 0.307,
+"left": 0.26,
+"right": 0.79,
+"description": "A cannon labelled 'cannon' sits at the edge of a cliff top (horizontal line at left, vertical cliff face descending). The cannon points horizontally to the right. Below, at the base of the cliff, is the sea drawn as wavy lines extending to the right."
+}
+]
+},
+{
+"label": "10",
+"top": 0.515,
+"bottom": 0.88,
+"text": "A particle is moving clockwise around a horizontal circle at constant speed. Which one of the following diagrams correctly shows the force $F$ acting on the particle when it is at point $P$?\n\nA. [Figure F2]\nB. [Figure F3]\nC. [Figure F4]\nD. [Figure F5]",
+"marks": [],
+"figures": [
+{
+"id": "F2",
+"kind": "force-diagram",
+"top": 0.56,
+"bottom": 0.7,
+"left": 0.3,
+"right": 0.49,
+"description": "Option A: circle with point P at the top; arrow F points horizontally to the right from P (tangent to the circle)."
+},
+{
+"id": "F3",
+"kind": "force-diagram",
+"top": 0.56,
+"bottom": 0.7,
+"left": 0.57,
+"right": 0.76,
+"description": "Option B: circle with point P at the top; arrow F points vertically downward from P toward the centre."
+},
+{
+"id": "F4",
+"kind": "force-diagram",
+"top": 0.72,
+"bottom": 0.88,
+"left": 0.3,
+"right": 0.49,
+"description": "Option C: circle with point P at the top; arrow F points diagonally down and to the right from P, into the circle."
+},
+{
+"id": "F5",
+"kind": "force-diagram",
+"top": 0.7,
+"bottom": 0.88,
+"left": 0.57,
+"right": 0.76,
+"description": "Option D: circle with point P at the top; arrow F points vertically upward from P, away from the circle."
+}
+]
+}
+]
+},
+"7": {
+"kind": "question",
+"paper_code": "M99/430/S(1)",
+"page_no": 7,
+"items": [
+{
+"label": "11",
+"top": 0.098,
+"bottom": 0.285,
+"text": "Two freely moving objects collide and stick together. If they are still moving after the collision, which one of the following is correct?\n\n| | Total Kinetic Energy | Total Momentum |\n|---|---|---|\n| A. | Remains unchanged | Remains unchanged |\n| B. | Remains unchanged | decreases |\n| C. | decreases | decreases |\n| D. | decreases | Remains unchanged |",
+"marks": [],
+"figures": []
+},
+{
+"label": "12",
+"top": 0.318,
+"bottom": 0.497,
+"text": "A small block of metal is taken out of boiling water, where it had come to equilibrium at $100\\ ^\\circ\\mathrm{C}$, and placed into a calorimeter containing water at $0\\ ^\\circ\\mathrm{C}$. The mass of the block is equal to the mass of cold water. The specific heat capacity of the metal is less than that of the water. Ignoring any transfer of thermal energy to the container, the equilibrium temperature of the block plus water will be\n\nA. less than $50\\ ^\\circ\\mathrm{C}$.\nB. $50\\ ^\\circ\\mathrm{C}$.\nC. more than $50\\ ^\\circ\\mathrm{C}$.\nD. $100\\ ^\\circ\\mathrm{C}$.",
+"marks": [],
+"figures": []
+},
+{
+"label": "13",
+"top": 0.538,
+"bottom": 0.674,
+"text": "Why do metallic objects generally feel cooler to the touch than wooden objects when both are at a temperature of $20\\ ^\\circ\\mathrm{C}$?\n\nA. Wood has a higher specific heat capacity than metal.\nB. Wood has a lower specific heat capacity than metal.\nC. Thermal energy tends to flow from metal to wood.\nD. Metal conducts thermal energy better than wood.",
+"marks": [],
+"figures": []
+}
+]
+},
+"8": {
+"kind": "question",
+"paper_code": "M99/430/S(1)",
+"page_no": 8,
+"items": [
+{
+"label": "14",
+"top": 0.108,
+"bottom": 0.405,
+"text": "Three products are being considered as possible thermal insulators. The thicknesses and conductivities of the three products are as follows:\n\n| | Conductivity /arbitrary units | Thickness /arbitrary units |\n|---|---|---|\n| Product I | 12 | 4 |\n| Product II | 6 | 6 |\n| Product III | 4 | 2 |\n\nFor a given cross-sectional area, which product would make the best thermal insulator?\n\nA. Product I\nB. Product II\nC. Product III\nD. They would all give the same insulation.",
+"marks": [],
+"figures": []
+},
+{
+"label": "15",
+"top": 0.44,
+"bottom": 0.58,
+"text": "In order to double the average speed of the molecules in a given sample of gas, the absolute temperature of the gas must\n\nA. halve.\nB. increase by a factor of $\\sqrt{2}$.\nC. double.\nD. quadruple.",
+"marks": [],
+"figures": []
+},
+{
+"label": "16",
+"top": 0.612,
+"bottom": 0.88,
+"text": "A transverse wave is travelling from left to right as shown below.\n\n[Figure F1]\n\nGiven only the above information, one can deduce that the direction of the oscillations **must** be\n\nA. up and down the paper.\nB. left and right on the paper.\nC. in and out of the paper.\nD. at right angles to the direction of wave travel.",
+"marks": [],
+"figures": [
+{
+"id": "F1",
+"kind": "other",
+"top": 0.668,
+"bottom": 0.71,
+"left": 0.225,
+"right": 0.66,
+"description": "A horizontal arrow pointing to the right, labelled below it 'Direction of wave travel'."
+}
+]
+}
+]
+},
+"9": {
+"kind": "question",
+"paper_code": "M99/430/S(1)",
+"page_no": 9,
+"items": [
+{
+"label": "17",
+"top": 0.108,
+"bottom": 0.305,
+"text": "Sound travels faster in water than in air. If sound waves are generated under water, a small fraction can travel into air above the water. Which one of the following combinations is true for the sound waves as they move from water into air?\n\n| | Frequency | Wavelength |\n|---|---|---|\n| A. | decreases | unchanged |\n| B. | decreases | decreases |\n| C. | unchanged | decreases |\n| D. | unchanged | unchanged |",
+"marks": [],
+"figures": []
+},
+{
+"label": "18",
+"top": 0.337,
+"bottom": 0.475,
+"text": "A 1 m long organ pipe is open at one end and closed at the other. Ignoring end effects, the wavelength of its fundamental note is\n\nA. $0.25\\ \\mathrm{m}$.\nB. $0.5\\ \\mathrm{m}$.\nC. $2\\ \\mathrm{m}$.\nD. $4\\ \\mathrm{m}$.",
+"marks": [],
+"figures": []
+},
+{
+"label": "19",
+"top": 0.512,
+"bottom": 0.653,
+"text": "If the oscillations of the electric field in a beam of light are all along one direction, the light is said to be\n\nA. resonant.\nB. polarised.\nC. coherent.\nD. refracted.",
+"marks": [],
+"figures": []
+}
+]
+},
+"10": {
+"kind": "question",
+"paper_code": "M99/430/S(1)",
+"page_no": 10,
+"items": [
+{
+"label": "20",
+"top": 0.098,
+"bottom": 0.465,
+"text": "The diagram shows two charges of magnitude $+Q$ and $-Q$. Which of the labelled arrows best shows the direction of the electric field at the point $X$?\n\n[Figure F1]\n\nA. I\nB. II\nC. III\nD. IV",
+"marks": [],
+"figures": [
+{
+"id": "F1",
+"kind": "field-diagram",
+"top": 0.15,
+"bottom": 0.33,
+"left": 0.35,
+"right": 0.72,
+"description": "Charge +Q at bottom left and charge -Q at bottom right, joined by a horizontal dotted line. Point X is directly above -Q, joined to -Q by a vertical dotted line and to +Q by a dotted diagonal line. Four arrows start at X: I points down and slightly left, II points down and to the right, III points up and to the right, IV points left and slightly up."
+}
+]
+},
+{
+"label": "21",
+"top": 0.488,
+"bottom": 0.64,
+"text": "Two small electrically charged objects attract each other with a force $F$. The charges on these objects are doubled **and** the separation is doubled. The attractive force is now\n\nA. $4F$.\nB. $16F$.\nC. $F$.\nD. $\\frac{F}{4}$.",
+"marks": [],
+"figures": []
+}
+]
+},
+"11": {
+"kind": "question",
+"paper_code": "M99/430/S(1)",
+"page_no": 11,
+"items": [
+{
+"label": "22",
+"top": 0.108,
+"bottom": 0.468,
+"text": "In an experiment, identical new batteries were connected to each of the following combinations of identical bulbs. In which situation would the battery lose all its stored energy in the **shortest** amount of time?\n\n[Figure F1]",
+"marks": [],
+"figures": [
+{
+"id": "F1",
+"kind": "circuit",
+"top": 0.165,
+"bottom": 0.465,
+"left": 0.27,
+"right": 0.72,
+"description": "Four circuits, each with one battery at the top connected to bulbs. A: battery with a single bulb in series. B: battery with two bulbs in series. C: battery with two bulbs in parallel (one above the other in a parallel loop). D: battery in series with one bulb, which is in series with a parallel pair of two bulbs."
+}
+]
+},
+{
+"label": "23",
+"top": 0.5,
+"bottom": 0.857,
+"text": "Two resistors, X and Y, of values $R$ and $2R$ respectively, are connected in series to a $6\\ \\mathrm{V}$ battery of negligible internal resistance as shown below.\n\n[Figure F2]\n\nThe potential difference across resistor Y will be\n\nA. $2\\ \\mathrm{V}$.\n\nB. $3\\ \\mathrm{V}$.\n\nC. $4\\ \\mathrm{V}$.\n\nD. $6\\ \\mathrm{V}$.",
+"marks": [],
+"figures": [
+{
+"id": "F2",
+"kind": "circuit",
+"top": 0.548,
+"bottom": 0.715,
+"left": 0.27,
+"right": 0.65,
+"description": "Series circuit: a 6 V battery on the left side, resistor X labelled R and resistor Y labelled 2R in series on the right side, connected in a single loop."
+}
+]
+}
+]
+},
+"12": {
+"kind": "question",
+"paper_code": "M99/430/S(1)",
+"page_no": 12,
+"items": [
+{
+"label": "24",
+"top": 0.098,
+"bottom": 0.41,
+"text": "A circuit consists of a battery and three resistors as shown below. The currents at different parts of the circuit are labelled. Which of the following gives a correct relationship between currents?\n\n[Figure F1]\n\nA. $I_2 = I_3$\nB. $I_1 = I_2$\nC. $4I_3 = I_2$\nD. $4I_2 = I_3$",
+"marks": [],
+"figures": [
+{
+"id": "F1",
+"kind": "circuit",
+"top": 0.16,
+"bottom": 0.3,
+"left": 0.31,
+"right": 0.75,
+"description": "Circuit with a battery in the top branch, with current I1 labelled above it and its arrow pointing left. A 20 Ω resistor is in the left vertical branch. Two resistors in parallel lie in the lower middle: a 20 Ω resistor on the upper branch with current I2 pointing right, and a 5 Ω resistor on the lower branch with current I3 pointing right. The parallel combination is connected in series with the left 20 Ω resistor and the battery. On the right vertical branch, current I4 points upward."
+}
+]
+},
+{
+"label": "25",
+"top": 0.442,
+"bottom": 0.9,
+"text": "Currents flow in two wires $P$ and $Q$ as shown in the diagram.\n\n[Figure F2]\n\nWhich combination gives the correct field direction at $Q$ and the force on $Q$, due to the current in $P$?\n\n| | Direction of field at $Q$ due to current in $P$ | Direction of force on $Q$ due to current in $P$ |\n|---|---|---|\n| A. | into plane of paper | towards $P$ |\n| B. | out of plane of paper | towards $P$ |\n| C. | into plane of paper | away from $P$ |\n| D. | out of plane of paper | away from $P$ |",
+"marks": [],
+"figures": [
+{
+"id": "F2",
+"kind": "force-diagram",
+"top": 0.47,
+"bottom": 0.7,
+"left": 0.43,
+"right": 0.62,
+"description": "Two long parallel vertical wires labelled P (left) and Q (right). The current in P is upward (arrow pointing up). The current in Q is downward (arrow pointing down)."
+}
+]
+}
+]
+},
+"13": {
+"kind": "question",
+"paper_code": "M99/430/S(1)",
+"page_no": 13,
+"items": [
+{
+"label": "26",
+"top": 0.115,
+"bottom": 0.368,
+"text": "In the arrangement shown below, if the current in the straight wire is **increasing** with time, the current induced in the loop will be\n\n[Figure F1]\n\nA. zero.\nB. clockwise.\nC. anticlockwise.\nD. alternating.",
+"marks": [],
+"figures": [
+{
+"id": "F1",
+"kind": "field-diagram",
+"top": 0.165,
+"bottom": 0.262,
+"left": 0.36,
+"right": 0.67,
+"description": "A horizontal straight wire labelled 'straight wire' with an arrow labelled I pointing to the right. Below the wire is a circular loop of wire, labelled 'Loop of wire', lying in the plane of the page."
+}
+]
+},
+{
+"label": "27",
+"top": 0.402,
+"bottom": 0.765,
+"text": "The diagram below represents a transformer with input and output terminals\n\n[Figure F2]\n\nIf a 20 V **battery** is connected to the input terminals then at steady state the voltage output would be\n\nA. zero.\nB. 2 V.\nC. 20 V.\nD. 200 V.",
+"marks": [],
+"figures": [
+{
+"id": "F2",
+"kind": "circuit",
+"top": 0.432,
+"bottom": 0.6,
+"left": 0.27,
+"right": 0.76,
+"description": "Transformer diagram. Left (primary) coil of 10 turns connected to input terminals labelled V_in; right (secondary) coil of 100 turns connected to output terminals labelled V_out. The coils are separated by a vertical line representing the core."
+}
+]
+}
+]
+},
+"14": {
+"kind": "question",
+"paper_code": "M99/430/S(1)",
+"page_no": 14,
+"items": [
+{
+"label": "28",
+"top": 0.105,
+"bottom": 0.255,
+"text": "A charged oil drop of mass $m$ carries a charge $q$ and is between two parallel, horizontal plates a distance $d$ apart. If the charge is stationary between the plates then the potential difference between the plates must be equal to:\n\nA. $mgd/q$\nB. $q/mgd$\nC. $mgq/d$\nD. $d/mgq$",
+"marks": [],
+"figures": []
+},
+{
+"label": "29",
+"top": 0.295,
+"bottom": 0.49,
+"text": "Oxygen-15 decays to nitrogen-15 with a half-life of approximately 2 minutes. A pure sample of oxygen-15, with a mass of $100\\ \\mathrm{g}$, is placed in an airtight container. After 4 minutes, the masses of oxygen and nitrogen in the container will be\n\n| | Mass of oxygen | Mass of nitrogen |\n|---|---|---|\n| A. | $0\\ \\mathrm{g}$ | $100\\ \\mathrm{g}$ |\n| B. | $25\\ \\mathrm{g}$ | $25\\ \\mathrm{g}$ |\n| C. | $50\\ \\mathrm{g}$ | $50\\ \\mathrm{g}$ |\n| D. | $25\\ \\mathrm{g}$ | $75\\ \\mathrm{g}$ |",
+"marks": [],
+"figures": []
+},
+{
+"label": "30",
+"top": 0.527,
+"bottom": 0.665,
+"text": "A radioactive nuclide ${}^{\\ \\ }_{z}X$ undergoes a sequence of radioactive decays to form a new nuclide ${}_{z+2}Y$. The sequence of emitted radiations could be\n\nA. $\\beta, \\beta$.\nB. $\\alpha, \\beta, \\beta$.\nC. $\\alpha, \\alpha$.\nD. $\\alpha, \\beta, \\gamma$.",
+"marks": [],
+"figures": []
+}
+]
+}
+}

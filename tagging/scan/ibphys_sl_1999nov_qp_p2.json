@@ -1,0 +1,564 @@
+{
+"1": {
+"kind": "cover",
+"paper_code": "N99/430/S(2)",
+"page_no": null,
+"items": []
+},
+"2": {
+"kind": "question",
+"paper_code": "N99/430/S(2)",
+"page_no": 2,
+"items": [
+{
+"label": "A1",
+"top": 0.155,
+"bottom": 0.93,
+"text": "An object is rolled from rest down an inclined plane. The distance travelled by the object was measured at seven different times. A graph was then constructed of the distance travelled against the (time taken)$^2$ as shown below.\n\n[Figure F1]\n\n(a)(i) What quantity is given by the gradient of such a graph?\n\n(a)(ii) Explain why the graph suggests that the collected data is valid but includes a **systematic error**.",
+"marks": [
+[
+"(a)(i)",
+2
+],
+[
+"(a)(ii)",
+2
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "graph",
+"top": 0.24,
+"bottom": 0.6,
+"left": 0.13,
+"right": 0.87,
+"description": "Scatter graph on a fine grid. Vertical axis: Distance travelled / (cm), from 0 to 9, major gridlines every 1. Horizontal axis: (time taken)^2 / s^2, from 0.0 to 0.5, major marks every 0.1. Seven data points marked with crosses, approximately (0.01, 1.0), (0.07, 2.5), (0.13, 3.6), (0.19, 4.5), (0.25, 5.7), (0.31, 6.9), (0.39, 8.2). The points lie roughly on a straight line that does not pass through the origin (positive intercept on the distance axis of about 1 cm at time 0)."
+}
+]
+}
+]
+},
+"3": {
+"kind": "question",
+"paper_code": "N99/430/S(2)",
+"page_no": 3,
+"items": [
+{
+"label": "",
+"top": 0.095,
+"bottom": 0.455,
+"text": "(Question A1 continued)\n\n(iii) Do these results suggest that distance is proportional to (time taken)$^2$? Explain your answer.\n\n(iv) Making allowance for the systematic error, calculate the acceleration of the object.",
+"marks": [
+[
+"(iii)",
+2
+],
+[
+"(iv)",
+2
+]
+],
+"figures": []
+},
+{
+"label": "(b)",
+"top": 0.465,
+"bottom": 0.915,
+"text": "(b) The following graph shows that same data after the uncertainty ranges have been calculated and drawn as error bars.\n\n[Figure F1]\n\nAdd two lines to show the range of the possible acceptable values for the gradient of the graph.",
+"marks": [
+[
+"(b)",
+2
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "graph",
+"top": 0.5,
+"bottom": 0.87,
+"left": 0.13,
+"right": 0.88,
+"description": "Graph on millimetre grid. Vertical axis: 'Distance travelled / (cm)', 0 to 9. Horizontal axis: '(time taken)^2 / s^2', 0.0 to 0.5 (labelled 0.0, 0.1, 0.2, 0.3, 0.4, 0.5). Seven data points with error bars (both horizontal and vertical) roughly at (0.01,1.5), (0.07,2.5), (0.13,3.6), (0.19,4.5), (0.25,5.7), (0.32,6.8), (0.39,8.3), lying approximately along a straight line with positive intercept on the distance axis. No lines drawn yet."
+}
+]
+}
+]
+},
+"4": {
+"kind": "question",
+"paper_code": "N99/430/S(2)",
+"page_no": 4,
+"items": [
+{
+"label": "A2",
+"top": 0.105,
+"bottom": 0.895,
+"text": "Water flows over a waterfall of height $75\\ \\mathrm{m}$ at a volume flow rate of $6.0\\ \\mathrm{m^{3}\\,s^{-1}}$ and then lands in a pool below.\n\n(a) Outline the energy changes that take place.\n\n(b) It is suggested that installing a turbine at the bottom of the waterfall could provide a source of electrical energy. Estimate the power that might be available, stating **one** assumption that you make.\n\n(The density of water $= 1000\\ \\mathrm{kg\\,m^{-3}}$)\n\n(c) In fact, not much useful electrical energy would be available from such a system because most of the energy simply raises the temperature of the water. Given the following information, calculate the temperature rise for the water.\n\n- $70\\%$ of the potential energy is converted into internal energy.\n- Specific heat capacity of water $= 4200\\ \\mathrm{J\\,kg^{-1}\\,K^{-1}}$",
+"marks": [
+[
+"(a)",
+1
+],
+[
+"(b)",
+4
+],
+[
+"(c)",
+4
+]
+],
+"figures": []
+}
+]
+},
+"5": {
+"kind": "question",
+"paper_code": "N99/430/S(2)",
+"page_no": 5,
+"items": [
+{
+"label": "A3",
+"top": 0.105,
+"bottom": 0.88,
+"text": "*This question is about an instrument used to detect radiation.*\n\nThe diagram below shows the basic components of an 'ionisation chamber' for detecting radiation. It consists of a metal chamber containing air. The walls of the chamber are maintained at a potential of $400\\ \\mathrm{V}$ above earth. A metal probe inside the chamber is insulated from the walls of the chamber and is kept at earth potential. The meter labelled 'pA' is a sensitive ammeter (picoammeter).\n\nWhen a small amount of radioactive radon gas (an alpha-emitter) is introduced into the chamber, the pA meter registers a small current.\n\n[Figure F1]\n\n(a)(i) Describe the processes that give rise to the small current.\n\n(a)(ii) In practice, the current diminishes with time. Explain why.",
+"marks": [
+[
+"(a)(i)",
+3
+],
+[
+"(a)(ii)",
+1
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "apparatus",
+"top": 0.29,
+"bottom": 0.56,
+"left": 0.2,
+"right": 0.82,
+"description": "Ionisation chamber: a metal chamber (square box) labelled 'metal chamber' containing 'air and radon'. A metal probe labelled 'metal probe' enters through the bottom via an insulating plug (labelled) and extends up inside the chamber. The chamber wall is connected to the + terminal of a 400 V supply. The - terminal of the supply connects through a picoammeter (pA) to the probe, which is connected to Earth (earth symbol labelled 'Earth')."
+}
+]
+}
+]
+},
+"6": {
+"kind": "question",
+"paper_code": "N99/430/S(2)",
+"page_no": 6,
+"items": [
+{
+"label": "",
+"top": 0.09,
+"bottom": 0.45,
+"text": "*(Question A3 continued)*\n\n(b) The initial value of the current is 80 pA and the half-life of radon is 60 s. On the axes below plot a graph to show how the current changes with time.\n\n[Figure F1]",
+"marks": [
+[
+"(b)",
+2
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "graph",
+"top": 0.2,
+"bottom": 0.45,
+"left": 0.08,
+"right": 0.94,
+"description": "Blank graph grid with fine gridlines. Vertical axis: Current / pA, labelled 0, 20, 40, 60, 80, 100 (arrow at top). Horizontal axis: time / s, labelled 0, 30, 60, 90, 120 (arrow at right). No curve is drawn; the student is to plot the current against time."
+}
+]
+}
+]
+},
+"7": {
+"kind": "question",
+"paper_code": "N99/430/S(2)",
+"page_no": 7,
+"items": [
+{
+"label": "B1",
+"top": 0.185,
+"bottom": 0.74,
+"text": "This question is about different types of waves.\n\nA violin string is fixed at both ends. It can oscillate in different ways.\n\n(a) On the diagrams of the string below, sketch the pattern of vibration for the fundamental, and one of the harmonic modes.\n\n[Figure F1]\n\n(b)(i) If the string is 0.400 m long, calculate the wavelength of the fundamental on the string.\n\n(b)(ii) If the fundamental frequency for the string is 440 Hz, calculate the frequency of the harmonic that you have drawn.",
+"marks": [
+[
+"(a)",
+2
+],
+[
+"(b)(i)",
+2
+],
+[
+"(b)(ii)",
+1
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "wave-diagram",
+"top": 0.385,
+"bottom": 0.52,
+"left": 0.1,
+"right": 0.88,
+"description": "Two blank diagrams of a string, each a dashed horizontal line with a small open circle at each end (fixed ends). Left diagram labelled 'Fundamental', right diagram labelled 'Harmonic'. Nothing is sketched yet; space is left above and below for drawing the vibration patterns."
+}
+]
+}
+]
+},
+"8": {
+"kind": "question",
+"paper_code": "N99/430/S(2)",
+"page_no": 8,
+"items": [
+{
+"label": "",
+"top": 0.095,
+"bottom": 0.675,
+"text": "(Question B1 continued)\n\n(c) The violinist wishes to play a note of fundamental frequency 524 Hz. This is done by using a finger to shorten the effective vibrating length of the string.\n\n(c)(i) Use the diagram below to sketch the pattern of vibration for the new fundamental.\n\n[Figure F1]\n\n(c)(ii) Determine where on the string the violinist should place his finger in order to produce the new note.",
+"marks": [
+[
+"(c)(i)",
+1
+],
+[
+"(c)(ii)",
+3
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "wave-diagram",
+"top": 0.335,
+"bottom": 0.365,
+"left": 0.305,
+"right": 0.63,
+"description": "A horizontal dashed line representing the string at rest, with a small open circle at each end (left and right) marking the fixed ends. Empty space above and below for sketching the vibration pattern."
+}
+]
+}
+]
+},
+"9": {
+"kind": "question",
+"paper_code": "N99/430/S(2)",
+"page_no": 9,
+"items": [
+{
+"label": "",
+"top": 0.105,
+"bottom": 0.905,
+"text": "(Question B1 continued)\n\n(d) When playing in an orchestra, players must ensure that their instruments are in tune with each other. If they do not, then **beats** may be heard when they try to play the same note. Describe what **beats** sound like, **and** explain how they are formed. (You can refer to the sketches below, and you may add to them if you wish.)\n\n[Figure F1]",
+"marks": [
+[
+"(d)",
+6
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "wave-diagram",
+"top": 0.21,
+"bottom": 0.725,
+"left": 0.14,
+"right": 0.865,
+"description": "Graph-paper grid containing two sinusoidal waveforms drawn one above the other, with no printed axis labels or values. The top wave has about 11 cycles across the grid width (shorter period). The middle wave has about 10 cycles across the same width (slightly longer period, similar amplitude). The lower part of the grid is blank, space for sketching the superposition (resultant) wave."
+}
+]
+}
+]
+},
+"10": {
+"kind": "question",
+"paper_code": "N99/430/S(2)",
+"page_no": 10,
+"items": [
+{
+"label": "",
+"top": 0.095,
+"bottom": 0.595,
+"text": "(Question B1 continued)\n\n(e) Young's double slit experiment demonstrated that light has wave properties.\n\n(i) Sketch the apparatus and describe Young's experiment.\n\n(ii) Sketch and label the pattern produced by red (monochromatic) light.",
+"marks": [
+[
+"(e)(i)",
+4
+],
+[
+"(e)(ii)",
+3
+]
+],
+"figures": []
+}
+]
+},
+"11": {
+"kind": "question",
+"paper_code": "N99/430/S(2)",
+"page_no": 11,
+"items": [
+{
+"label": "",
+"top": 0.095,
+"bottom": 0.32,
+"text": "(Question B1 continued)\n\n(iii) Explain why this pattern appears.",
+"marks": [
+[
+"(iii)",
+3
+]
+],
+"figures": []
+}
+]
+},
+"12": {
+"kind": "question",
+"paper_code": "N99/430/S(2)",
+"page_no": 12,
+"items": [
+{
+"label": "B2",
+"top": 0.095,
+"bottom": 0.775,
+"text": "This question is about the structure and operation of a motor.\n\nBelow is a schematic diagram of a d.c. motor.\n\n[Figure F1]\n\n(a) With a battery connected as shown, the motor coil is observed to rotate **clockwise**.\n\n(a)(i) Indicate on the diagram the direction of the electromagnetic forces on the coil.\n\n(a)(ii) Determine which are the N and S poles of the magnet and label them on the diagram.\n\n(a)(iii) What is the purpose of the commutator? Explain how it achieves its purpose.",
+"marks": [
+[
+"(a)(i)",
+1
+],
+[
+"(a)(ii)",
+2
+],
+[
+"(a)(iii)",
+3
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "apparatus",
+"top": 0.185,
+"bottom": 0.435,
+"left": 0.19,
+"right": 0.7,
+"description": "Schematic of a d.c. motor. A horseshoe magnet with two pole faces (left and right) surrounds a rectangular coil tilted between them. Labels: 'magnet' (arrow to the magnet), 'coil' (arrow to the coil), 'Commutator (split ring)' (arrow to the split ring below the coil), 'carbon brushes' (pointing to two brushes touching the split ring). A circuit wire runs from the brushes to a battery at the bottom, with arrows showing current direction along the wires. Poles of the magnet are not labelled."
+}
+]
+}
+]
+},
+"13": {
+"kind": "question",
+"paper_code": "N99/430/S(2)",
+"page_no": 13,
+"items": [
+{
+"label": "",
+"top": 0.095,
+"bottom": 0.93,
+"text": "(Question B2 continued)\n\n(b)\nA student wishes to study the electrical properties of a small d.c. motor while it is doing work. To do so, she arranges that the motor will raise a mass while she measures the circuit current and potential difference (p.d.) across the motor.\n\n(b)(i)\nOn the diagram below, show how to connect the voltmeter and the ammeter in the circuit in order to measure the p.d. across the motor and the circuit current.\n\n[Figure F1]\n\nA $6.00\\ \\mathrm{kg}$ mass is fastened by a string to the shaft of the motor. The mass is raised slowly at a constant speed to a height of $0.80\\ \\mathrm{m}$ in $24\\ \\mathrm{s}$. During this time, the readings of the voltmeter and ammeter are $6.0\\ \\mathrm{V}$ and $0.50\\ \\mathrm{A}$ respectively.\n\n(b)(ii)\nCalculate the electrical power delivered to the motor.\n\n(b)(iii)\nCalculate the power delivered to the mass.\n\n(b)(iv)\nCalculate the efficiency of the motor.",
+"marks": [
+[
+"(b)(i)",
+2
+],
+[
+"(b)(ii)",
+3
+],
+[
+"(b)(iii)",
+3
+],
+[
+"(b)(iv)",
+2
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "circuit",
+"top": 0.25,
+"bottom": 0.4,
+"left": 0.37,
+"right": 0.7,
+"description": "Rectangular circuit loop with a cell/battery symbol at the top centre and a motor (circle labelled M) at the bottom centre. No voltmeter or ammeter drawn; the student must add them."
+}
+]
+}
+]
+},
+"14": {
+"kind": "question",
+"paper_code": "N99/430/S(2)",
+"page_no": 14,
+"items": [
+{
+"label": "",
+"top": 0.105,
+"bottom": 0.895,
+"text": "(Question B2 continued)\n\n(c) The student now wishes to run this motor using the $230\\ \\mathrm{V}$ a.c. mains supply rather than a battery. She needs to transform the $230\\ \\mathrm{V}$ a.c. mains supply into a $6\\ \\mathrm{V}$ a.c. supply and then she needs to convert from a.c. to d.c.\n\n(c)(i) Explain the principles of how a transformer is able to produce a low voltage a.c. from a higher voltage a.c. supply.\n\n(c)(ii) If there are $690$ turns on the primary of the transformer, calculate the number of turns on the secondary.",
+"marks": [
+[
+"(c)(i)",
+4
+],
+[
+"(c)(ii)",
+2
+]
+],
+"figures": []
+}
+]
+},
+"15": {
+"kind": "question",
+"paper_code": "N99/430/S(2)",
+"page_no": 15,
+"items": [
+{
+"label": "",
+"top": 0.095,
+"bottom": 0.335,
+"text": "(Question B2 continued)\n\n(iii) If the transformer was $80\\ \\%$ efficient and its output supplied one kilowatt-hour of electrical energy, calculate the electrical energy input in joules.",
+"marks": [
+[
+"(iii)",
+3
+]
+],
+"figures": []
+}
+]
+},
+"16": {
+"kind": "question",
+"paper_code": "N99/430/S(2)",
+"page_no": 16,
+"items": [
+{
+"label": "B3",
+"top": 0.105,
+"bottom": 0.835,
+"text": "*This question is about the oscillations of a bouncing ball.*\n\nA ball is dropped from rest from a height of 20 m on to a hard surface where it makes an elastic collision. If frictional losses are very small, it returns to its original height and continues to bounce up and down.\n\n(a) Show that the time taken for the ball to reach the ground from its starting position is 2 s.\n\n(b) Use the axes below to sketch a graph of how the **displacement** of the ball varies from its original position during several bounces\n\n[Figure F1]\n\n(c) Show that the speed of the ball just before it hits the ground is $20\\ \\mathrm{m\\,s^{-1}}$.",
+"marks": [
+[
+"(a)",
+2
+],
+[
+"(b)",
+4
+],
+[
+"(c)",
+2
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "graph",
+"top": 0.412,
+"bottom": 0.69,
+"left": 0.195,
+"right": 0.825,
+"description": "Blank grid for a graph. Vertical axis labelled 'displacement / m' with marks 20, 10, 0, -10, -20. Horizontal axis labelled 'time / s' with an arrow, marked 2, 3, 4, 5, 6, 7, 8 along the 0 line. Fine millimetre-style grid with no curve drawn."
+}
+]
+}
+]
+},
+"17": {
+"kind": "question",
+"paper_code": "N99/430/S(2)",
+"page_no": 17,
+"items": [
+{
+"label": "",
+"top": 0.095,
+"bottom": 0.8,
+"text": "(Question B3 continued)\n\n(d) Use the axes below to sketch a graph of how the **velocity** of the ball varies during the same bounces as part (b).\n\n[Figure F1]\n\n(e)(i) Identify the **two** forces that act on the ball during its collision with the ground.\n\n(ii) Each of the forces that you named in (e) (i) will form a Newton's third law pair with another force. Identify these **two** other forces and state the direction in which they act.",
+"marks": [
+[
+"(d)",
+4
+],
+[
+"(e)(i)",
+2
+],
+[
+"(e)(ii)",
+3
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "graph",
+"top": 0.195,
+"bottom": 0.47,
+"left": 0.195,
+"right": 0.82,
+"description": "Blank graph grid for sketching. Vertical axis labelled 'velocity / m s^-1' with marked values 20, 10, 0, -10, -20 (arrow at top). Horizontal axis labelled 'time / s' with arrow, marked 1 to 8 along the zero line. No curve drawn."
+}
+]
+}
+]
+},
+"18": {
+"kind": "question",
+"paper_code": "N99/430/S(2)",
+"page_no": 18,
+"items": [
+{
+"label": "",
+"top": 0.095,
+"bottom": 0.73,
+"text": "(Question B3 continued)\n\n(iii) Calculate the average value of the acceleration of the ball during the collision, if the time taken for the collision was $0.1\\ \\mathrm{s}$.\n\n(iv) If the mass of the ball is $500\\ \\mathrm{g}$, calculate the average value of the resultant force acting on the ball during its collision with the ground.",
+"marks": [
+[
+"(iii)",
+3
+],
+[
+"(iv)",
+3
+]
+],
+"figures": []
+},
+{
+"label": "",
+"top": 0.585,
+"bottom": 0.72,
+"text": "(f) Is this bouncing motion an example of **simple harmonic motion**? Justify your answer.",
+"marks": [
+[
+"(f)",
+2
+]
+],
+"figures": []
+}
+]
+}
+}

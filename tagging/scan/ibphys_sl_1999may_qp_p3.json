@@ -1,0 +1,780 @@
+{
+"1": {
+"kind": "cover",
+"paper_code": "M99/430/S(3)",
+"page_no": null,
+"items": []
+},
+"2": {
+"kind": "question",
+"paper_code": "M99/430/S(3)",
+"page_no": 2,
+"items": [
+{
+"label": "A1",
+"top": 0.185,
+"bottom": 0.88,
+"text": "This question is about coefficient of static friction and Newton's Second Law.\n\n(a) A wooden block of weight 4.0 N rests on a inclined plane as shown in the diagram below. The plane is tilted and when the angle $\\theta = 30^\\circ$ is reached the block is just about to slip.\n\n[Figure F1]\n\n(a)(i) Draw and label the forces acting on the block.\n\n(a)(ii) Show that the coefficient of friction between the block and the plane is 0.60.\n\n(b) The block is now held on the plane whilst the angle $\\theta$ is increased to $60^\\circ$. It is then released. Calculate the initial acceleration of the block down the plane. (Take $g = 10\\ \\mathrm{m\\,s^{-2}}$)",
+"marks": [
+[
+"(a)(i)",
+3
+],
+[
+"(a)(ii)",
+2
+],
+[
+"(b)",
+4
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "force-diagram",
+"top": 0.29,
+"bottom": 0.41,
+"left": 0.2,
+"right": 0.62,
+"description": "Right-angled triangle forming an inclined plane, with the angle $\\theta = 30^\\circ$ marked at the lower left corner and a vertical side on the right. A rectangular block labelled A rests on the sloping surface. No forces are drawn."
+}
+]
+}
+]
+},
+"3": {
+"kind": "question",
+"paper_code": "M99/430/S(3)",
+"page_no": 3,
+"items": [
+{
+"label": "A2",
+"top": 0.108,
+"bottom": 0.942,
+"text": "This question is about gravitational potentials.\n\n[Figure F1]\n\nThis graph shows how the gravitational potential $V$ varies with distance $r$ from the centre of a planet.\n\nThe mean radius of the planet is $2.8\\times10^{6}\\ \\mathrm{m}$ and $r$ is the distance measured from the centre of the planet.\n\n(a)\nWhat is the gravitational potential at the surface of the planet?\n\n(b)\nDetermine the energy required to move a mass of 1 kg from the surface of the planet to a distance of $3.8\\times10^{6}\\ \\mathrm{m}$ from the centre of the planet.\n\n(c)\nWhat kind of energy will the mass have when it has been moved to this point?\n\n(d)\nHow much energy is required to move a mass of 1 kg from the surface of the planet to an infinite distance away?\n\n(e)\nCalculate the escape velocity from the surface of the planet.",
+"marks": [
+[
+"(a)",
+1
+],
+[
+"(b)",
+2
+],
+[
+"(c)",
+1
+],
+[
+"(d)",
+1
+],
+[
+"(e)",
+2
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "graph",
+"top": 0.135,
+"bottom": 0.385,
+"left": 0.09,
+"right": 0.83,
+"description": "Graph of gravitational potential V (in 10^6 J kg^-1, vertical axis from 0 at top down to -25, gridlines labelled -5, -10, -15, -20, -25) against r (in 10^6 m, horizontal axis 0 to 10.0 labelled every 1.0). A single curve starts at about r = 2.9 (V about -23.5) and rises steeply, concave down, passing about (4.0, -16), (5.0, -13), (6.0, -10.7), (7.0, -9.2), (8.0, -8.2), ending at about r = 9.5, V about -7."
+}
+]
+}
+]
+},
+"4": {
+"kind": "question",
+"paper_code": "M99/430/S(3)",
+"page_no": 4,
+"items": [
+{
+"label": "A3",
+"top": 0.122,
+"bottom": 0.54,
+"text": "This question is about circular motion.\n\nA car travels round a bend in the road at a constant speed of $20\\ \\mathrm{m\\,s^{-1}}$.\n\nThe bend is an arc of a circle of radius $100\\ \\mathrm{m}$.\n\n(a) Calculate the acceleration of the car.\n\n(b) In what direction is the car accelerating?\n\n(c) What is the origin of the force which causes the car to accelerate?",
+"marks": [
+[
+"(a)",
+2
+],
+[
+"(b)",
+1
+],
+[
+"(c)",
+1
+]
+],
+"figures": []
+}
+]
+},
+"5": {
+"kind": "question",
+"paper_code": "M99/430/S(3)",
+"page_no": 5,
+"items": [
+{
+"label": "B1",
+"top": 0.178,
+"bottom": 0.79,
+"text": "This question is about neutrons.\n\n(a)\nWhy was the existence of the neutron postulated?\n\n(b)(i)\nWhen Chadwick bombarded polonium with alpha particles he discovered that another radiation is produced. What **two** facts about this radiation led Chadwick to believe that the radiation did not carry an electric charge and might therefore consist of neutrons?\n\n(b)(ii)\nOn what **two** principles of physics was the measurement of the neutron's mass based?\n\n(c)\nA free neutron will decay with a half life of ten minutes. Write the equation for its decay and name the particles into which it decays.",
+"marks": [
+[
+"(a)",
+1
+],
+[
+"(b)(i)",
+2
+],
+[
+"(b)(ii)",
+2
+],
+[
+"(c)",
+2
+]
+],
+"figures": []
+}
+]
+},
+"6": {
+"kind": "question",
+"paper_code": "M99/430/S(3)",
+"page_no": 6,
+"items": [
+{
+"label": "B2",
+"top": 0.118,
+"bottom": 0.835,
+"text": "This question is about nuclear reactions.\n\nConsider the following nuclear reaction.\n\n$^{2}\\mathrm{H} + {}^{2}\\mathrm{H} = {}^{3}\\mathrm{He} + {}^{1}_{0}\\mathrm{n}$\n\n(a) In this reaction there is a mass change of 0.0035 u.\n\nCalculate the energy in joules released in the reaction.\n\n(b) In what form does this energy appear?\n\n(c) In any sample of pure water about $10^{-2}\\%$ of the hydrogen nuclei will be the isotope deuterium ($^{2}\\mathrm{H}$). If all these nuclei could be used to produce energy show that 1 kg of water could fuel a household with an average power consumption of 4 kW for nearly 60 hours. (The molecular weight of water is 18).",
+"marks": [
+[
+"(a)",
+2
+],
+[
+"(b)",
+1
+],
+[
+"(c)",
+5
+]
+],
+"figures": []
+}
+]
+},
+"7": {
+"kind": "question",
+"paper_code": "M99/430/S(3)",
+"page_no": 7,
+"items": [
+{
+"label": "B3",
+"top": 0.108,
+"bottom": 0.66,
+"text": "This question is about evidence for the wave-particle nature of radiation.\n\nIn the photoelectric effect it is observed that:\n\n- no matter how low the intensity of the incident light the ejection of the first electrons from the metal surface is always instantaneous.\n- there exists a frequency of the incident light below which no electrons are ejected no matter how intense the incident light nor for how long the surface is exposed to the light.\n\nExplain how these observations are inconsistent with the wave theory of light and provide support for the particle model.",
+"marks": [
+[
+"",
+5
+]
+],
+"figures": []
+}
+]
+},
+"8": {
+"kind": "question",
+"paper_code": "M99/430/S(3)",
+"page_no": 8,
+"items": [
+{
+"label": "C1",
+"top": 0.185,
+"bottom": 0.775,
+"text": "This question is about energy sources.\n\n(a) Give **one** example of a renewable energy source and **one** example of a non-renewable energy source and explain why they are classified as such.\n\n(b) A wind farm produces $35\\,000\\ \\mathrm{MWh}$ of energy in a year. If there are ten wind turbines on the farm show that the average power output of **one** turbine is about $400\\ \\mathrm{kW}$.\n\n(c) State **two** disadvantages of using wind power to generate electrical power.",
+"marks": [
+[
+"(a)",
+4
+],
+[
+"(b)",
+3
+],
+[
+"(c)",
+2
+]
+],
+"figures": []
+}
+]
+},
+"9": {
+"kind": "question",
+"paper_code": "M99/430/S(3)",
+"page_no": 9,
+"items": [
+{
+"label": "C2",
+"top": 0.118,
+"bottom": 0.955,
+"text": "This question is about heat engines and the Laws of Thermodynamics.\n\n[Figure F1]\n\nThe diagram above shows a heat engine operating between two reservoirs one at a temperature of $1327\\ ^\\circ\\mathrm{C}$ and the other at a temperature of $527\\ ^\\circ\\mathrm{C}$.\n\n(a) Explain why, even if all the friction in the moving parts of the heat engines could be eliminated, the engine can never be 100% efficient.\n\n(b) Calculate the maximum theoretical efficiency of the engine shown in the diagram.\n\n(c) The actual efficiency of the engine is 20%. If its power absorption from the hot reservoir is $140\\ \\mathrm{kW}$, how much energy will it transfer to the cold reservoir in one hour?\n\n(d) In an isothermal expansion of a gas the energy absorbed by the gas is completely converted to work. Explain how this process can still be consistent with the Kelvin Statement of the Second Law of Thermodynamics.",
+"marks": [
+[
+"(a)",
+3
+],
+[
+"(b)",
+2
+],
+[
+"(c)",
+3
+],
+[
+"(d)",
+3
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "other",
+"top": 0.15,
+"bottom": 0.248,
+"left": 0.17,
+"right": 0.64,
+"description": "Block diagram: a box labelled 'Hot Reservoir 1327 °C' with an arrow to a circle labelled 'Heat Engine', then an arrow from the engine to a box labelled 'Cold Reservoir 527 °C'."
+}
+]
+}
+]
+},
+"10": {
+"kind": "question",
+"paper_code": "M99/430/S(3)",
+"page_no": 10,
+"items": [
+{
+"label": "D1",
+"top": 0.183,
+"bottom": 0.96,
+"text": "This question is about blood flow.\n\n(a) Explain why the blood pressure at various points in the human body will depend on whether a person is standing vertically or lying down horizontally.\n\n(b) Two parallel arteries in the body, A and B, are of the same length and have the same pressure difference between their ends.\n\nArtery A has a diameter of $0.60\\ \\mathrm{mm}$ and artery B has a diameter of $0.30\\ \\mathrm{mm}$.\n\nCalculate the ratios in A and B of the\n\n(b)(i) mean velocity of blood flow.\n\n(b)(ii) fluid flow resistance.\n\n(b)(iii) A and B supply blood to the muscles in the body. Explain any changes that might take place to the arteries during a period of intense exercise and why.",
+"marks": [
+[
+"(a)",
+3
+],
+[
+"(b)(i)",
+1
+],
+[
+"(b)(ii)",
+3
+],
+[
+"(b)(iii)",
+2
+]
+],
+"figures": []
+}
+]
+},
+"11": {
+"kind": "question",
+"paper_code": "M99/430/S(3)",
+"page_no": 11,
+"items": [
+{
+"label": "D2",
+"top": 0.118,
+"bottom": 0.452,
+"text": "This question is about scaling in mammals.\n\n(a) Explain, by making suitable estimates, why, under the same external conditions, a baby is at a much greater risk of dying from exposure to cold than an adult.\n\n(b) State **one** assumption that you have made in the above explanation.",
+"marks": [
+[
+"(a)",
+4
+],
+[
+"(b)",
+1
+]
+],
+"figures": []
+},
+{
+"label": "D3",
+"top": 0.488,
+"bottom": 0.955,
+"text": "This question is about human hearing.\n\n(a) Explain what is meant by *conductive* hearing loss.\n\n(b) A person with conductive hearing loss who uses an effective hearing aid will suffer little loss of hearing when taking part in a conversation.\n\nHowever, explain why such a person should be advised **not** to spend a lot of money on a 'Hi Fi' music system.\n\n(c) A person has hearing loss of $40\\ \\mathrm{dB}$ at a frequency of $1000\\ \\mathrm{Hz}$. Estimate the least intensity of sound that the person can detect at this frequency.",
+"marks": [
+[
+"(a)",
+1
+],
+[
+"(b)",
+3
+],
+[
+"(c)",
+2
+]
+],
+"figures": []
+}
+]
+},
+"12": {
+"kind": "question",
+"paper_code": "M99/430/S(3)",
+"page_no": 12,
+"items": [
+{
+"label": "E1",
+"top": 0.115,
+"bottom": 0.545,
+"text": "This question is about models of the solar system.\n\n(a) The word for 'planet' comes from the Greek word for 'wanderer'. Explain briefly why the planets should be known as the 'wanderers'.\n\n(b) In what ways did Copernicus' model of the solar system differ from that of Ptolemy's model?",
+"marks": [
+[
+"(a)",
+2
+],
+[
+"(b)",
+3
+]
+],
+"figures": []
+}
+]
+},
+"13": {
+"kind": "question",
+"paper_code": "M99/430/S(3)",
+"page_no": 13,
+"items": [
+{
+"label": "",
+"top": 0.115,
+"bottom": 0.96,
+"text": "(Question E1 continued)\n\n(c)\nThe diagram below shows a section of the orbits of Earth and Mars about the Sun. Explain, with the aid of this diagram, or with the aid of your own diagram, how the Copernican model accounts for Mars being know as a 'wanderer'.\n\n[Figure F1]\n\nExplanation:\n\nSpace for your own diagram\n\nExplanation:",
+"marks": [
+[
+"(c)",
+4
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "other",
+"top": 0.2,
+"bottom": 0.43,
+"left": 0.13,
+"right": 0.53,
+"description": "Two concentric-looking circular orbits around the Sun. The Sun is a large black dot at the left inside the smaller circle. The Earth is a small black dot on the smaller circle, to the right of the Sun, labelled 'Earth'. The larger circle is Mars's orbit, with Mars a black dot on its right side, labelled 'Mars'. Sun, Earth and Mars are in a line. The Sun is labelled 'Sun' below its dot."
+}
+]
+}
+]
+},
+"14": {
+"kind": "question",
+"paper_code": "M99/430/S(3)",
+"page_no": 14,
+"items": [
+{
+"label": "E2",
+"top": 0.113,
+"bottom": 0.528,
+"text": "This question is about Newton and Newtonian Mechanics.\n\n(a) Suggest why, although Newton was English, his *Principia Mathematica* was written in Latin.\n\n(b) In his *Principia* Newton refers to '*the quantity of matter*' of a body. What is the modern term for this?\n\n(c) In the 1930s an editorial appeared in the New York Times which stated that interplanetary rocket travel was impossible since in space a rocket would have no air against which to push and so therefore would not be able to move. Explain, with reference to Newton's laws of motion, why this reasoning is incorrect.",
+"marks": [
+[
+"(a)",
+1
+],
+[
+"(b)",
+1
+],
+[
+"(c)",
+3
+]
+],
+"figures": []
+},
+{
+"label": "E3",
+"top": 0.543,
+"bottom": 0.935,
+"text": "This question is about the wave nature of matter.\n\n(a) Derive an expression for the momentum of a photon in terms of its associated wavelength and state how this expression is related to the de Broglie hypothesis.\n\n(b) In 1926 Davisson and Germer carried out an experiment in which they measured the de Broglie wavelength of electrons scattered from a nickel crystal.\n\nBy considering the momentum of electrons which have been accelerated through a potential difference of $1000\\ \\mathrm{V}$ show why Davisson and Germer elected to use a crystal to measure the wavelength of electrons.",
+"marks": [
+[
+"(a)",
+3
+],
+[
+"(b)",
+3
+]
+],
+"figures": []
+}
+]
+},
+"15": {
+"kind": "question",
+"paper_code": "M99/430/S(3)",
+"page_no": 15,
+"items": [
+{
+"label": "F1",
+"top": 0.105,
+"bottom": 0.775,
+"text": "This question is about stars and their spectra.\n\n(a) State **three** pieces of information about a star that may be obtained from its spectrum.\n\n(b) The system, β-Aurigae (Capella) is observed to have a spectrum which changes over time.\n\nThe diagram below shows the spectrum at three different times.\n\n[Figure F1]\n\nFor every line in spectrum A there are two lines in spectrum B, one at a slightly higher frequency and one at slightly lower frequency than in A. Spectrum C is the same as Spectrum A.",
+"marks": [
+[
+"(a)",
+3
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "other",
+"top": 0.455,
+"bottom": 0.675,
+"left": 0.14,
+"right": 0.75,
+"description": "Three rectangular spectrum strips labelled A (Day 1), B (Day 53) and C (Day 105). Spectrum A has vertical lines at 6 positions (about x=190, 220, 328, 387, 562, 617 of the strip). Spectrum B has about twice as many lines: each A line is split into two lines, one slightly higher and one slightly lower in frequency (lines at about 185, 203, 238, 300, 322, 340, 366, 402, 543, 575, 597, 628). Spectrum C is identical to spectrum A."
+}
+]
+}
+]
+},
+"16": {
+"kind": "question",
+"paper_code": "M99/430/S(3)",
+"page_no": 16,
+"items": [
+{
+"label": "",
+"top": 0.12,
+"bottom": 0.88,
+"text": "(Question F1 continued)\n\n(i) Describe what type of system would give rise to this observed spectral sequence.\n\n(ii) Explain with the aid of diagram(s) how the system accounts for the observed spectral sequence.\n\nDiagram:\n\nExplanation:",
+"marks": [
+[
+"(i)",
+3
+],
+[
+"(ii)",
+6
+]
+],
+"figures": []
+}
+]
+},
+"17": {
+"kind": "question",
+"paper_code": "M99/430/S(3)",
+"page_no": 17,
+"items": [
+{
+"label": "F2",
+"top": 0.113,
+"bottom": 0.79,
+"text": "This question is about models of the universe.\n\n(a)\nOne model of the universe **postulates** that it is *infinite* and *static* and that the *stars are uniformly distributed* throughout the universe.\n\nIt is a known **fact** that the apparent brightness of a star decreases with the inverse square of distance from the star.\n\nShow that the **postulates** and the **fact** lead to the prediction that the 'sky', as seen from Earth, would always be uniformly bright.\n\n(b)\nIt is a **fact** the night sky is dark. What alternative **postulates** can be made regarding a model of the universe to explain this **fact**?",
+"marks": [
+[
+"(a)",
+5
+],
+[
+"(b)",
+3
+]
+],
+"figures": []
+}
+]
+},
+"18": {
+"kind": "question",
+"paper_code": "M99/430/S(3)",
+"page_no": 18,
+"items": [
+{
+"label": "G1",
+"top": 0.115,
+"bottom": 0.86,
+"text": "This question is about an analogy of the Michelson-Morley experiment.\n\nThe diagram below shows a river in which three buoys A, B and C are moored. The distances AB and AC are 100 m. The current in the river flows with a speed of $0.5\\ \\mathrm{ms^{-1}}$ relative to the bank in the direction shown.\n\n[Figure F1]\n\n(a)(i) Calculate the time $t_{AC}$ it takes a swimmer to go from A to C if he swims at a steady speed of $1.0\\ \\mathrm{ms^{-1}}$ relative to the water.\n\n(a)(ii) It takes a time $t_{AB} = 230\\ \\mathrm{s}$, for the swimmer to go from A to B and back swimming at a steady speed of $1.0\\ \\mathrm{ms^{-1}}$ relative to the water. Calculate the ratio $t_{AB}: t_{AC}$.",
+"marks": [
+[
+"(a)(i)",
+2
+],
+[
+"(a)(ii)",
+1
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "other",
+"top": 0.315,
+"bottom": 0.535,
+"left": 0.24,
+"right": 0.6,
+"description": "River diagram with three buoys as black circles: B at top left, A at bottom left, C at bottom right. A vertical double-headed arrow between A and B labelled 100 m. A horizontal double-headed arrow between A and C labelled 100 m. Three horizontal arrows pointing right in the middle labelled 'current = 0.5 ms^-1'."
+}
+]
+}
+]
+},
+"19": {
+"kind": "question",
+"paper_code": "M99/430/S(3)",
+"page_no": 19,
+"items": [
+{
+"label": "",
+"top": 0.14,
+"bottom": 0.74,
+"text": "(Question G1 continued)\n\n(b)\nIf this situation is thought of as analogous to the Michelson-Morley experiment then to what in the Michelson-Morley experiment is:\n\n(b)(i)\nthe current analogous?\n\n(b)(ii)\nthe swimmer analogous?\n\n(c)\nIn the Michelson-Morley experiment what assumption was made about the concept analogous to the current?\n\n(d)\nWhat value did Michelson and Morley obtain for the ratio $t_{AB}$: $t_{AC}$ and what was the significance of this result?",
+"marks": [
+[
+"(b)(i)",
+1
+],
+[
+"(b)(ii)",
+1
+],
+[
+"(c)",
+1
+],
+[
+"(d)",
+3
+]
+],
+"figures": []
+}
+]
+},
+"20": {
+"kind": "question",
+"paper_code": "M99/430/S(3)",
+"page_no": 20,
+"items": [
+{
+"label": "G2",
+"top": 0.125,
+"bottom": 0.945,
+"text": "This question is about time and the concept of simultaneity in Special Relativity.\n\n(a) A person X observes two events which take place at the same position in her frame of reference. She measures one event taking place $1.00\\times10^{-7}\\ \\mathrm{s}$ after the other.\n\nAnother person Y observes the same two events but he measures them as taking place $1.01\\times10^{-7}\\ \\mathrm{s}$ after each other.\n\nCalculate the relative velocity of X and Y.\n\n(b) X now observes two events which take place at different locations. She observes the two events to take place simultaneously.\n\nExplain, why observer Y will not observe these two events to be simultaneous. You may illustrate your answer by means of a suitable diagram.\n\nDiagram:\n\nExplanation:",
+"marks": [
+[
+"(a)",
+3
+],
+[
+"(b)",
+3
+]
+],
+"figures": []
+}
+]
+},
+"21": {
+"kind": "question",
+"paper_code": "M99/430/S(3)",
+"page_no": 21,
+"items": [
+{
+"label": "G3",
+"top": 0.115,
+"bottom": 0.57,
+"text": "This question is about gravity and gravitational redshift in General Relativity.\n\n(a) Newton postulated that a force of attraction, the so-called gravitational force, exists between all objects. How did Einstein account for the gravitational attraction between bodies?\n\n(b) Explain what is meant by 'gravitational redshift'.",
+"marks": [
+[
+"(a)",
+3
+],
+[
+"(b)",
+2
+]
+],
+"figures": []
+}
+]
+},
+"22": {
+"kind": "question",
+"paper_code": "M99/430/S(3)",
+"page_no": 22,
+"items": [
+{
+"label": "H1",
+"top": 0.115,
+"bottom": 0.29,
+"text": "This question is about the formation of images in mirrors.\n\n(a) A student asks, \"How can an image formed by a plane mirror be virtual if I can see it?\"\n\nUsing suitable diagrams to illustrate your answer, explain to the student how he is able to see a virtual image.",
+"marks": [
+[
+"(a)",
+3
+]
+],
+"figures": []
+}
+]
+},
+"23": {
+"kind": "question",
+"paper_code": "M99/430/S(3)",
+"page_no": 23,
+"items": [
+{
+"label": "",
+"top": 0.125,
+"bottom": 0.93,
+"text": "(Question H1 continued)\n\n(b)(i) Explain why convex mirrors, rather than plane mirrors, are placed in shops in order to detect shoplifting.\n\n(b)(ii) State a disadvantage of convex mirrors as opposed to plane mirrors used in this way.\n\n(b)(iii) A customer of height $1.8\\ \\mathrm{m}$ stands $2.5\\ \\mathrm{m}$ away from the convex mirror of radius of curvature $1.0\\ \\mathrm{m}$. Find, either by scale drawing or calculation, the position and size of the image of the customer.\n\nCalculation:\n\n(b)(iv) State whether the image is real or virtual.",
+"marks": [
+[
+"(b)(i)",
+1
+],
+[
+"(b)(ii)",
+1
+],
+[
+"(b)(iii)",
+4
+],
+[
+"(b)(iv)",
+1
+]
+],
+"figures": []
+}
+]
+},
+"24": {
+"kind": "question",
+"paper_code": "M99/430/S(3)",
+"page_no": 24,
+"items": [
+{
+"label": "H2",
+"top": 0.115,
+"bottom": 0.92,
+"text": "This question is about the interference of light.\n\nAn experiment is set up in which light from a coherent source passes through two narrow slits to produce an interference pattern on a screen.\n\nSketch a diagram on the axes below to show the intensity distribution of the interference pattern on the screen when\n\n(a) the slits are narrow compared to their separation.\n\n[Figure F1]\n\n(b) the slit width is comparable to their separation.\n\n[Figure F2]",
+"marks": [
+[
+"(a)",
+2
+],
+[
+"(b)",
+2
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "graph",
+"top": 0.305,
+"bottom": 0.55,
+"left": 0.15,
+"right": 0.8,
+"description": "Empty axes for sketching: vertical axis labelled 'intensity' with arrow up, horizontal axis with arrows on both ends labelled 'Distance along the screen'. The vertical axis is at the centre of the horizontal axis. No curve drawn."
+},
+{
+"id": "F2",
+"kind": "graph",
+"top": 0.645,
+"bottom": 0.89,
+"left": 0.15,
+"right": 0.8,
+"description": "Empty axes for sketching: vertical axis labelled 'intensity' with arrow up, horizontal axis with arrows on both ends labelled 'Distance along the screen'. The vertical axis is at the centre of the horizontal axis. No curve drawn."
+}
+]
+}
+]
+},
+"25": {
+"kind": "question",
+"paper_code": "M99/430/S(3)",
+"page_no": 25,
+"items": [
+{
+"label": "",
+"top": 0.12,
+"bottom": 0.31,
+"text": "(Question H2 continued)\n\n(c) Explain briefly why the two intensity distributions that you have drawn are different.",
+"marks": [
+[
+"(c)",
+2
+]
+],
+"figures": []
+},
+{
+"label": "H3",
+"top": 0.333,
+"bottom": 0.945,
+"text": "This question is about the polarisation of light.\n\nA person looks into a pond on a bright sunny day as shown in the diagram below.\n\n[Figure F1]\n\n(a) Explain why the person will get a clearer view of the bottom of the pond if he wears Polaroid sunglasses than if he were to wear ordinary sunglasses.\n\n(b) At what angle to the normal should the person look in order to see the bottom of the pond most clearly? (Refractive index of water = $1.3$)",
+"marks": [
+[
+"(a)",
+3
+],
+[
+"(b)",
+1
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "other",
+"top": 0.405,
+"bottom": 0.622,
+"left": 0.18,
+"right": 0.72,
+"description": "Boxed sketch of a scene: a person standing on the left bank of a pond, looking toward the water; a sun with rays at upper right; a tree on the right bank; the pond in the middle containing a fish and a water plant, labelled 'pond'. Labels: 'person', 'sun', 'pond'."
+}
+]
+}
+]
+}
+}
