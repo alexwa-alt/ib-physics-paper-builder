@@ -211,20 +211,20 @@ def find_groups_structured(questions, page_inks, identical_page):
         buckets.setdefault(key, []).append(q)
     groups = []
     for members in buckets.values():
-        clusters = []                                    # [signature of page 1, shape of page 1, [questions]]
+        clusters = []                                    # [signature of page 1, shapes of every page, [questions]]
         for q in members:
             inks = page_inks(q)
-            sig = signature(inks[0])
+            sig, shapes = signature(inks[0]), [a.shape for a in inks]      # only these stay in memory, not the pictures
+            del inks
             for c in clusters:
-                head = page_inks(c[2][0])
-                if (all(abs(a.shape[0] - b.shape[0]) <= SIZE_SLACK and abs(a.shape[1] - b.shape[1]) <= SIZE_SLACK
-                        for a, b in zip(head, inks))
+                if (len(c[1]) == len(shapes)
+                        and all(abs(a[0] - b[0]) <= SIZE_SLACK and abs(a[1] - b[1]) <= SIZE_SLACK for a, b in zip(c[1], shapes))
                         and bin(c[0] ^ sig).count("1") <= SIGNATURE_BITS
-                        and all(identical_page(c[2][0], q, i) for i in range(len(inks)))):
+                        and all(identical_page(c[2][0], q, i) for i in range(len(shapes)))):
                     c[2].append(q)
                     break
             else:
-                clusters.append([sig, inks[0].shape, [q]])
+                clusters.append([sig, shapes, [q]])
         groups += [[m["id"] for m in c[2]] for c in clusters if len(c[2]) > 1]
     return groups
 
@@ -301,6 +301,8 @@ def main():
 
         def page_inks(q):
             if q["id"] not in cache:
+                if len(cache) > 200:                       # the whole bank's pictures would not fit in memory
+                    cache.clear()
                 cache[q["id"]] = [_ink(site / pg["image"]) for pg in q["pages"]]
             return cache[q["id"]]
 

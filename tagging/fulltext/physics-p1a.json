@@ -6821,38 +6821,14 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-2208": {
-"text": "8.\nA communications satellite is moving at a constant speed in a circular orbit around Earth.  At any\ngiven instant in time, the resultant force on the satellite is\nA.\nzero.\nB.\nequal to the gravitational force on the satellite.\nC.\nequal to the vector sum of the gravitational force on the satellite and the centripetal force.\nD.\nequal to the force exerted by the satellite’s rockets.",
-"ms_text": "B",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-2209": {
 "text": "9.\nA temperature of 23 K is equivalent to a temperature of\nA.\n– 300 °C.\nB.\n– 250 °C.\nC.\n+ 250 °C.\nD.\n+ 300 °C.",
 "ms_text": "B",
 "figures": [],
 "source": "text-layer"
 },
-"p1a-2210": {
-"text": "10.\nThe ratio\nthermal capacity of a sample of copper\nspecific heat capacity of copper\nA.\ndoes not have any unit.\nB.\nhas unit J kg −1 K −1 .\nC.\nhas unit J kg −1 .\nD.\nhas unit kg.",
-"ms_text": "D",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-2211": {
-"text": "11.\nIn the kinetic model of an ideal gas, it is assumed that\nA.\nthe forces between the molecules of the gas and the container are always zero.\nB.\nthe intermolecular potential energy of the molecules of the gas is constant.\nC.\nthe kinetic energy of a given molecule of the gas is constant.\nD.\nthe momentum of a given molecule of the gas is constant.",
-"ms_text": "B",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-2212": {
 "text": "12.\nWhich graph correctly shows how the acceleration, a of a particle undergoing SHM varies with\nits displacement, x from its equilibrium position?\nA.\nB.\nC.\nD.\na\nx\na\na\nx\nx\nx\na",
-"ms_text": "A",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-2213": {
-"text": "13.\nA mass on the end of a horizontal spring is displaced from its equilibrium position by a distance A\nand released.  Its subsequent oscillations have total energy E and time period T.\nMass\nSpring\nA\nFriction free\nsurface\nAn identical mass is attached to an identical spring.  The maximum displacement is 2A.  Assuming\nthis spring obeys Hooke’s law, which of the following gives the correct time period and\ntotal energy?\nNew time period\nNew energy\nA.\nT\n4E\nB.\nT\n2E\nC.\n2T\n4E\nD.\n2T\n2E",
 "ms_text": "A",
 "figures": [],
 "source": "text-layer"
@@ -6911,51 +6887,15 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-2223": {
-"text": "23.\nA sample contains an amount of radioactive material with a half-life of 3.5 days.  After 2 weeks the\nfraction of the radioactive material remaining is\nA.\n94 %.\nB.\n25 %.\nC.\n6 %.\nD.\n0 %.",
-"ms_text": "C",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-2224": {
-"text": "24.\nThe rest mass of a proton is 938 MeV c −2 .  The energy of a proton at rest is\nA.\n9.38 J\nB.\n9 38 10\n3 10\n.\n(\n)\n×\n×\n×\nJ\nC.\n9 38 108\n.\n×\neV.\nD.\n9 38 10\n3 10\n.\n(\n)\n×\n×\n×\neV",
-"ms_text": "C",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-2225": {
-"text": "25.\nThe efficiency of a modern natural gas power station is approximately\nA.\n10 %.\nB.\n50 %.\nC.\n75 %.\nD.\n90 %.",
-"ms_text": "B",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-2226": {
 "text": "26.\nThe energy source that currently provides the greatest proportion of the world’s total energy\ndemand is\nA.\ncoal.\nB.\noil.\nC.\nnatural gas.\nD.\nuranium.",
 "ms_text": "B",
 "figures": [],
 "source": "text-layer"
 },
-"p1a-2227": {
-"text": "27.\nIn a nuclear power station, uranium is used as the energy source and plutonium-239 is produced.\nWhich of the following is true?\nA.\nPlutonium-239 is produced by nuclear fusion.\nB.\nA moderator is used to absorb plutonium-239.\nC.\nControl rods are used to slow down plutonium-239.\nD.\nPlutonium-239 can be used as a fuel in another type of nuclear reactor.",
-"ms_text": "D",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-2228": {
 "text": "28.\nOne disadvantage of using photovoltaic cells to power a domestic water heater is that\nA.\nsolar energy is a renewable source of energy.\nB.\nthe power radiated by the Sun varies significantly depending on the weather.\nC.\na large area of photovoltaic cells would be needed.\nD.\nphotovoltaic cells contain CFCs, which contribute to the greenhouse effect.",
 "ms_text": "C",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-2229": {
-"text": "29.\nGreenhouse gases\nA.\nreflect infrared radiation but absorb ultraviolet radiation.\nB.\nreflect ultraviolet radiation but absorb infrared radiation.\nC.\ntransmit infrared radiation but absorb ultraviolet radiation.\nD.\ntransmit ultraviolet radiation but absorb infrared radiation.",
-"ms_text": "D",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-2230": {
-"text": "30.\nThe rate of global warming might be reduced by\nA.\nreplacing the use of coal and oil with natural gas.\nB.\na reduction in the Earth’s albedo.\nC.\na reduction in carbon fixation.\nD.\nan increase in deforestation.",
-"ms_text": "A",
 "figures": [],
 "source": "text-layer"
 },
@@ -7004,18 +6944,6 @@
 "p1a-2239": {
 "text": "9.\nTwo objects near each other are at the same temperature.  Which of the following statements\nhas to be true?\nA.\nThe objects have the same internal energy.\nB.\nThe objects have the same thermal capacity.\nC.\nNo thermal energy is exchanged between the objects.\nD.\nThe net thermal energy exchanged between the objects is zero.",
 "ms_text": "D",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-2240": {
-"text": "10.\nThe temperature of an ideal gas is a measure of the molecules’ average\nA.\nvelocity.\nB.\nmomentum.\nC.\nkinetic energy.\nD.\nfrequency of collisions.",
-"ms_text": "C",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-2241": {
-"text": "11.\nFor a system executing simple harmonic motion, the restoring force acting on the system is proportional\nto the\nA.\ndisplacement of the system from equilibrium.\nB.\namplitude of oscillation.\nC.\nelastic potential energy.\nD.\nfrequency of oscillation.",
-"ms_text": "A",
 "figures": [],
 "source": "text-layer"
 },
@@ -7105,18 +7033,6 @@
 },
 "p1a-2257": {
 "text": "27.\nWhen sunlight is incident on a solar cell an electric current is produced.  This is due to\nA.\na temperature gradient within the cell.\nB.\nvery long wavelength infrared radiation.\nC.\nvery short ultraviolet radiation.\nD.\nthe photoelectric effect.",
-"ms_text": "D",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-2258": {
-"text": "28.\nThe power per unit length P of an oscillating water column (OWC) is due to the action of a surface wave\nof amplitude A.  Which of the following correctly relates P and A, and correctly identifies the nature\nof the energy of the water column?\nRelation between P and A\nNature of energy\nA.\nP∝A\nkinetic\nB.\nP∝A\nkinetic and potential\nC.\nP∝A2\nkinetic\nD.\nP∝A2\nkinetic and potential",
-"ms_text": "D",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-2259": {
-"text": "29.\nThe average temperature of the surface of the Sun is about 20 times more than the average surface\ntemperature of the Earth.  The average power per unit area radiated by the Earth is P.  The average\npower per unit area radiated by the Sun is\nA.\n20 P.\nB.\n400 P.\nC.\n8000 P.\nD.\n160 000 P.",
 "ms_text": "D",
 "figures": [],
 "source": "text-layer"
@@ -7409,12 +7325,6 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-2307": {
-"text": "7.\nA vehicle is driven up a hill at constant speed.  Which of the following best describes the energy\nchanges involved?\nA.\nChemical energy is converted into gravitational potential energy.\nB.\nChemical energy is converted into gravitational potential energy, sound and thermal energy.\nC.\nGravitational potential energy is converted into chemical energy.\nD.\nGravitational potential energy is converted into chemical energy, sound and thermal energy.",
-"ms_text": "B",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-2308": {
 "text": "8.\nA rubber ball, travelling in a horizontal direction, strikes a vertical wall.  It rebounds at right angles\nto the wall.  The graph below illustrates the variation of the ball’s momentum p with time t when the\nball is in contact with the wall.\np\nt\nWhich of the following statements is true?\nA.\nThe shaded area is equal to the force exerted by the wall on the ball.\nB.\nThe shaded area is equal to the force exerted by the ball on the wall.\nC.\nThe gradient is equal to the force exerted by the wall on the ball.\nD.\nThe gradient is equal to the force exerted by the ball on the wall.",
 "ms_text": "C",
@@ -7463,20 +7373,8 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-2317": {
-"text": "17.\nA cylindrical conductor of length l, diameter D and resistivity ρ has resistance R.  A different\ncylindrical conductor of resistivity 2ρ, length 2l and diameter 2D has a resistance\nA.\n2R.\nB.\nR.\nC.\nR\n.\nD.\nR\n.",
-"ms_text": "B",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-2318": {
 "text": "18.\nIn the circuits below the cells have the same emf and zero internal resistance.  The resistors all have\nthe same resistance.\ncircuit Y\ncircuit X\nWhich of the following gives the ratio power dissipated in X\npower dissipated in Y  ?\nA.\nB.\nC.\nD.",
-"ms_text": "D",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-2319": {
-"text": "19.\nA small sphere X of mass M is placed a distance d from a point mass.  The gravitational force on\nsphere X is 90 N.  Sphere X is removed and a second sphere Y of mass 4M is placed a distance 3d\nfrom the same point mass.  The gravitational force on sphere Y is\nA.\n480 N.\nB.\n160 N.\nC.\n120 N.\nD.\n40 N.",
 "ms_text": "D",
 "figures": [],
 "source": "text-layer"
@@ -7499,51 +7397,15 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-2322": {
-"text": "22.\nThe relationship between proton number Z, neutron number N and nucleon number A is\nA.\nA = Z – N.\nB.\nZ = A + N.\nC.\nN = A – Z.\nD.\nN = A + Z.",
-"ms_text": "C",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-2323": {
-"text": "23.\nIn the Geiger–Marsden experiment α-particles are scattered by gold nuclei.  The experimental results\nprovide evidence that\nA.\nα-particles have discrete amounts of kinetic energy.\nB.\nmost of the mass and positive charge of an atom is concentrated in a small volume.\nC.\nthe nucleus contains protons and neutrons.\nD.\ngold atoms have a high binding energy per nucleon.",
-"ms_text": "B",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-2324": {
 "text": "24.\nA radio-isotope has an activity of 400 Bq and a half-life of 8 days.  After 32 days the activity of the\nsample is\nA.\n200 Bq.\nB.\n100 Bq.\nC.\n50 Bq.\nD.\n25 Bq.",
 "ms_text": "D",
 "figures": [],
 "source": "text-layer"
 },
-"p1a-2325": {
-"text": "25.\nWhich of the following energy sources results from the solar energy incident on Earth?\nA.\nNuclear fission\nB.\nWind energy\nC.\nNuclear fusion\nD.\nGeothermal energy",
-"ms_text": "B",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-2326": {
 "text": "26.\nWhich of the following is a renewable and non-renewable energy source?\nRenewable\nNon-renewable\nA.\nuranium\ncoal\nB.\ntidal\nuranium\nC.\nuranium\nbiogas\nD.\nnatural gas\nbiogas",
 "ms_text": "B",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-2327": {
-"text": "27.\nA thermal power station is 20 % efficient and generates useful electrical power at 1000 MW.\nThe fossil fuel used has an energy density of 50 MJ kg–1.  The mass of fuel in kg consumed\nevery second is given by which of the following?\nA.\n0.01\nB.\n0.25\nC.\nD.",
-"ms_text": "D",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-2328": {
-"text": "28.\nWhich of the following is likely to increase greenhouse gas concentrations in the atmosphere?\nA.\nUsing natural gas instead of coal to generate electrical energy\nB.\nIncineration of waste to generate electrical energy\nC.\nIncreased use of wind turbines to generate electrical energy\nD.\nCarbon dioxide capture and storage at the power station",
-"ms_text": "B",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-2329": {
-"text": "29.\nVenus and Earth may be regarded as behaving as black bodies.  The mean temperature at the\nsurface of Venus is about 600 K and at the surface of Earth is about 300 K.  Which of the following\nis the best estimate for the ratio\npower radiated per unit area on Earth\npower radiated per unit area on Venus ?\nA.\nB.\nC.\nD.",
-"ms_text": "D",
 "figures": [],
 "source": "text-layer"
 },
@@ -8087,12 +7949,6 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-2415": {
-"text": "5.\nWhich of the following is a correct statement of Newton’s second law of motion?\nA.\nA force acting on a body is proportional to the mass of the body.\nB.\nThe rate of change of momentum of a body is equal to the net external force acting on\nthe body.\nC.\nThe momentum of a body is proportional to the net external force acting on the body.\nD.\nA force acting on a body is proportional to the acceleration of the body.",
-"ms_text": "B",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-2416": {
 "text": "6.\nA ball of weight  W  is travelling horizontally towards a vertical wall.  It strikes the wall and rebounds\nhorizontally.   The change in the magnitude of the momentum of the ball is ∆p .  Which of the following\nis the magnitude of the impulse that the ball imparts to the wall?\nball\nW\nA.\nW\np\n+ ∆\nB.\nW\np\n−∆\nC.\nW\nD.\n∆p",
 "ms_text": "D",
@@ -8117,33 +7973,9 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-2420": {
-"text": "10.\nThe mole is defined as\nA.\n12 the mass of an atom of the isotope carbon-12.\nB.\nthe amount of a substance that contains as many elementary entities as the number of atoms in\n12 g of the isotope carbon-12.\nC.\nthe mass of one atom of the isotope carbon-12.\nD.\nthe amount of a substance that contains as many nuclei as the number of nuclei in 12 g of the\nisotope carbon-12.",
-"ms_text": "B",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-2421": {
-"text": "11.\nA gas is contained in a cylinder by a piston.\nThe gas is compressed rapidly by moving the piston in the direction shown.  The best explanation for\nthe resulting increase in temperature of the gas is that the molecules of the gas gain kinetic energy\nA.\nfrom the moving piston.\nB.\nby colliding more frequently with each other.\nC.\nby being pushed closer together.\nD.\nby colliding more frequently with the walls of the cylinder.",
-"ms_text": "A",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-2422": {
 "text": "12.\nThe graph shows how the velocity   v  of an object undergoing simple harmonic motion varies with\ntime  t  for one complete period of oscillation.\nt\nv\nWhich of the following sketch graphs best shows how the total energy  E  of the object varies with  t ?\nA.\nt\nE\nB.\nt\nE\nC.\nE\nt\nD.\nt\nE",
 "ms_text": "C",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-2423": {
-"text": "13.\nA force that varies sinusoidally is applied to a system that is lightly damped.  Which of the following\nmust be true of the force for resonance to occur?\nA.\nIt must always be in anti-phase with the oscillations of the system.\nB.\nIts direction must always be in the direction of motion of the oscillations of the system.\nC.\nIts frequency must be equal to the frequency of oscillation of the system.\nD.\nIts amplitude must be equal to the amplitude of oscillation of the system.",
-"ms_text": "C",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-2424": {
-"text": "14.\nWhich of the following is a value of wavelength that is found in the visible region of the\nelectromagnetic spectrum?\nA.\n4 10 5\n×\n−m\nB.\n4 10 7\n×\n−m\nC.\n4 10 9\n×\n−m\nD.\n4 10 11\n×\n−m",
-"ms_text": "B",
 "figures": [],
 "source": "text-layer"
 },
@@ -8162,12 +7994,6 @@
 "p1a-2427": {
 "text": "17.\nA resistor of resistance 12Ω is connected in series with a cell of negligible internal resistance.  The\npower dissipated in the resistor is  P.  The resistor is replaced with a resistor of  resistance 3.0 Ω.  What\nis the power dissipated in this resistor?\nA.\n0.25 P\nB.\nP\nC.\n2.0 P\nD.\n4.0 P",
 "ms_text": "D",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-2428": {
-"text": "18.\nThe electromotive force (emf) of a cell is defined as\nA.\nthe power supplied by the cell per unit current from the cell.\nB.\nthe force that the cell provides to drive electrons round a circuit.\nC.\nthe energy supplied by the cell per unit current from the cell.\nD.\nthe potential difference across the terminals of the cell.",
-"ms_text": "A",
 "figures": [],
 "source": "text-layer"
 },
@@ -8231,12 +8057,6 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-2439": {
-"text": "29.\nThe albedo for the oceans is lower than that for glaciers.  This is because, compared to ice, sea water\nA.\nhas a greater density.\nB.\nhas a greater specific heat capacity.\nC.\nhas a greater coefficient of volume expansion.\nD.\nabsorbs a greater amount of radiative power.",
-"ms_text": "D",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-2440": {
 "text": "30.\nWhich of the following is most likely to reduce the enhanced greenhouse effect?\nA.\nReplace the use of gas powered stations with oil powered stations\nB.\nReplace coal-fired power stations with nuclear power stations\nC.\nIncrease the use of all non-renewable energy sources\nD.\nDecrease the efficiency of power production",
 "ms_text": "B",
@@ -8279,32 +8099,14 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-2448": {
-"text": "8.\nA pump extracts water from a well of depth h at a constant rate of R kg s–1.  What is the power\nrequired to raise the water?\nA.\nR\ngh\nB.\nRgh\nC.\nRg\nh\nD.\nhg\nR",
-"ms_text": "B",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-2449": {
 "text": "9.\nA box that is at rest with respect to horizontal ground contains a fixed quantity of an ideal gas.\nThe internal energy of the gas is U and its temperature is T.  The box is now made to move at\nconstant speed with respect to the ground.  Which of the following gives the change, if any, in the\ninternal energy and the temperature of the gas after the box has been moving for some time?\nInternal energy\nTemperature\nA.\nno change\nno change\nB.\nno change\nincrease\nC.\nincrease\nno change\nD.\nincrease\nincrease",
 "ms_text": "A",
 "figures": [],
 "source": "text-layer"
 },
-"p1a-2450": {
-"text": "10.\nObject P has a mass mP and specific heat capacity cP.  Object Q has a mass mQ and specific\nheat capacity cQ.  The temperature of each object increases by the same amount.  Which of the\nfollowing gives the ratio\nthermal energy transferred to object P\nthermal energy transferred to object Q ?\nA.\nm c\nm c\nP\nQ\nQ\nP\nB.\nm c\nm c\nP\nP\nQ\nQ\nC.\nm c\nm c\nQ\nQ\nP\nP\nD.\nm c\nm c\nQ\nP\nP\nQ",
-"ms_text": "B",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-2451": {
 "text": "11.\nFor two objects to be in thermal equilibrium they must\nA.\nbe in contact with each other.\nB.\nradiate equal amounts of power.\nC.\nhave the same thermal capacity.\nD.\nbe at the same temperature.",
-"ms_text": "D",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-2452": {
-"text": "12.\nThe shock absorbers of a car, in good working condition, ensure that the vertical oscillations of\nthe car are\nA.\nundamped.\nB.\nlightly damped.\nC.\nmoderately damped.\nD.\ncritically damped.",
 "ms_text": "D",
 "figures": [],
 "source": "text-layer"
@@ -8363,12 +8165,6 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-2462": {
-"text": "22.\nWhich of the following decay sequences would result in the daughter nucleus having the same\nproton number as the parent nucleus?\nA.\nAlpha followed by gamma\nB.\nBeta (β– ) followed by gamma\nC.\nAlpha followed by beta (β– ) followed by beta (β– )\nD.\nBeta (β– ) followed by gamma followed by gamma",
-"ms_text": "C",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-2463": {
 "text": "23.\nThe difference between the mass of a 6\n12C nucleus and the sum of the masses of the individual\nnucleons is 0.1 u.  Which of the following is approximately the binding energy of the nucleus?\nA.\n90 MeV\nB.\n90 MeV c–2\nC.\n8 MeV\nD.\n8 MeV c–2",
 "ms_text": "A",
@@ -8384,12 +8180,6 @@
 "p1a-2465": {
 "text": "25.\nWhich of the following correctly shows a renewable and a non-renewable source of energy?\nRenewable\nNon-renewable\nA.\noil\ngeothermal\nB.\nwind\nbiofuels\nC.\nocean waves\nnuclear\nD.\nnatural gas\ncoal",
 "ms_text": "C",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-2466": {
-"text": "26.\nCritical mass refers to the amount of fissile material that\nA.\nwill allow fission to be sustained.\nB.\nis equivalent to 235 g of uranium.\nC.\nwill produce a growing chain reaction.\nD.\nis the minimum mass necessary for fission to take place.",
-"ms_text": "A",
 "figures": [],
 "source": "text-layer"
 },
@@ -8741,12 +8531,6 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-2525": {
-"text": "15.\nMonochromatic light travels from air into water.  Which of the following describes the changes in\nwavelength and speed?\nWavelength\nSpeed\nA.\nincreases\ndecreases\nB.\nincreases\nincreases\nC.\ndecreases\nincreases\nD.\ndecreases\ndecreases",
-"ms_text": "D",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-2526": {
 "text": "16.\nTwo resistors, made of the same material, are connected in series to a battery.  The length of\nresistor X is twice that of resistor Y, and X has twice the cross-sectional area of Y.\nX\nY\nWhich of the following gives resistance of X\nresistance of Y\n?\nA.\nB.\nC.\nD.",
 "ms_text": "C",
@@ -8795,18 +8579,6 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-2533": {
-"text": "23.\nThe Geiger–Marsden experiment provides evidence for\nA.\nthe existence of discrete atomic energy levels.\nB.\nthe existence of the neutron.\nC.\na dense positively charged nucleus.\nD.\nthe stability of some nuclei.",
-"ms_text": "C",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-2534": {
-"text": "24.\nA radioactive isotope has a half-life of two minutes.  A sample contains sixteen grams of the isotope.\nHow much time elapses until one gram of the isotope remains?\nA.\n6 minutes\nB.\n8 minutes\nC.\n10 minutes\nD.\n12 minutes",
-"ms_text": "B",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-2535": {
 "text": "25.\nData concerning nuclides are plotted using the axes below.\nY\nX\nWhat are the axis labels for this graph?\nY\nX\nA.\nbinding energy per nucleon\nnumber of nucleons\nB.\nbinding energy\nnumber of protons\nC.\nnumber of protons\nbinding energy per nucleon\nD.\nnumber of nucleons\nbinding energy",
 "ms_text": "A",
@@ -8815,12 +8587,6 @@
 },
 "p1a-2536": {
 "text": "26.\nWhich of the following is true about beta minus ( β – ) decay?\nA.\nAn antineutrino is absorbed.\nB.\nThe charge of the daughter nuclide is less than that of the parent nuclide.\nC.\nAn antineutrino is emitted.\nD.\nThe mass number of the daughter nuclide is less than that of the parent nuclide.",
-"ms_text": "C",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-2537": {
-"text": "27.\nA wave generator produces a power per unit length of 4.0 kW m–1 for waves of amplitude A\nand speed v.  The efficiency of the generator is constant.  The power per unit length obtained from\nwaves of amplitude 2A and speed 2v would be\nA.\n8.0 kW m–1.\nB.\n16 kW m–1.\nC.\n32 kW m–1.\nD.\n64 kW m–1.",
 "ms_text": "C",
 "figures": [],
 "source": "text-layer"
@@ -9371,12 +9137,6 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-2622": {
-"text": "2.\nThe current  I  through a resistor is measured with a digital ammeter to be 0.10 A.  The uncertainty in\nthe calculated value of I 2 will be\nA.\n1 %.\nB.\n2 %.\nC.\n5 %.\nD.\n20 %.",
-"ms_text": "D",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-2624": {
 "text": "4.\nJoseph runs along a long straight track.  The variation of his speed  v  with time  t  is shown below.\nt / s\nv / m s–1\nAfter 25 seconds Joseph has run 200 m.  Which of the following is correct at 25 seconds?\nInstantaneous speed / m s–1\nAverage speed / m s–1\nA.\n8 m s–1\n8 m s–1\nB.\n8 m s–1\n10 m s–1\nC.\n10 m s–1\n8 m s–1\nD.\n10 m s–1\n10 m s–1",
 "ms_text": "C",
@@ -9497,26 +9257,8 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-2644": {
-"text": "24.\nWhich of the following causes the greatest number of ionizations as it passes through 1 cm of air?\n(The total energy of the ionizing radiation is the same.)\nA.\nAn alpha particle\nB.\nA beta particle\nC.\nA gamma-ray\nD.\nAn X-ray",
-"ms_text": "A",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-2645": {
-"text": "25.\nWhat is the phenomenon that best explains why greenhouse gases absorb infrared radiation?\nA.\nResonance\nB.\nInterference\nC.\nRefraction\nD.\nDiffraction",
-"ms_text": "A",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-2646": {
 "text": "26.\nIn which of the following places will the albedo be greatest?\nA.\nA forest\nB.\nA grassland\nC.\nAn ocean\nD.\nA polar ice cap",
-"ms_text": "D",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-2647": {
-"text": "27.\nA wind turbine produces a power  P  when the wind speed is  v.  Assuming that the efficiency of the\nturbine is constant, the best estimate for the power produced when the wind speed becomes 2v is\nA.\n2P.\nB.\n4P.\nC.\n6P.\nD.\n8P.",
 "ms_text": "D",
 "figures": [],
 "source": "text-layer"
@@ -9524,12 +9266,6 @@
 "p1a-2648": {
 "text": "28.\nA spherical black body has absolute temperature  T1.  The surroundings are kept at a lower absolute\ntemperature  T2.  What is the net power per unit area lost by the body?\nA.\nσT1\nB.\nσT2\nC.\nσ T\nT\n−\n(\n)\nD.\nσ T\nT\n+\n(\n)",
 "ms_text": "C",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-2649": {
-"text": "29.\nThe design of a nuclear power station includes an electrical generator.  The function of the generator\nis to convert\nA.\nnuclear energy to kinetic energy.\nB.\nkinetic energy to thermal energy.\nC.\nthermal energy to electrical energy.\nD.\nkinetic energy to electrical energy.",
-"ms_text": "D",
 "figures": [],
 "source": "text-layer"
 },
@@ -9551,12 +9287,6 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-2652": {
-"text": "2.\nA body accelerates from rest with a uniform acceleration a for a time t.  The uncertainty in\na is 8 % and the uncertainty in t is 4 %.  The uncertainty in the speed is\nA.\n32 %.\nB.\n12 %.\nC.\n8 %.\nD.\n2 %.",
-"ms_text": "B",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-2653": {
 "text": "3.\nWhich of the following lists two scalar quantities?\nA.\nemf, momentum\nB.\nemf, weight\nC.\nimpulse, kinetic energy\nD.\ntemperature, kinetic energy",
 "ms_text": "D",
@@ -9572,12 +9302,6 @@
 "p1a-2655": {
 "text": "5.\nA car accelerates from rest.  The acceleration increases with time.  Which graph shows the variation\nwith time t of the speed v of the car?\nA.\nv\nB.\nv\nt\nt\nC.\nv\nD.\nv\nt\nt",
 "ms_text": "B",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-2656": {
-"text": "6.\nWhich of the following is the condition for a body to be in translational equilibrium?\nA.\nThe resultant force on the body in any direction is zero.\nB.\nThe velocity of the body in any direction is zero.\nC.\nNo external force is acting on the body.\nD.\nNo work is done on the body.",
-"ms_text": "A",
 "figures": [],
 "source": "text-layer"
 },
@@ -9629,12 +9353,6 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-2665": {
-"text": "15.\nTwo waves meet at a point.  The waves have a path difference of λ\n4 .  The phase difference between\nthe waves is\nA.\nπ\n8 rad.\nB.\nπ\n4 rad.\nC.\nπ\n2 rad.\nD.\nπ rad.",
-"ms_text": "C",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-2666": {
 "text": "16.\nTwo electrodes, separated by a distance d , in a vacuum are maintained at a constant potential\ndifference.  An electron, accelerated from one electrode to the other, gains kinetic energy Ek.\nThe distance between the electrodes is now changed to 1\n3 d.\nWhat is the gain in kinetic energy of an electron that is accelerated from one electrode to the other?\nA.\nEk\nB.\nEk\nC.\n3 Ek\nD.\n9 Ek",
 "ms_text": "B",
@@ -9644,12 +9362,6 @@
 "p1a-2667": {
 "text": "17.\nThe graph shows the I–V characteristics of two resistors.\nI / A\nX\nY\nV / V\nWhen resistors X and Y are connected in series, the current in the resistors is 2.0 A.  What is the\nresistance of the series combination of X and Y?\nA.\n7.0 Ω\nB.\n1.3 Ω\nC.\n1.1 Ω\nD.\n0.14 Ω",
 "ms_text": "A",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-2668": {
-"text": "18.\nThe definition of the ampere refers to the\nA.\nnumber of electrons passing a given point per second.\nB.\nforce between parallel current-carrying conductors.\nC.\npower dissipated per unit resistance.\nD.\namount of charge transferred per second.",
-"ms_text": "B",
 "figures": [],
 "source": "text-layer"
 },
@@ -9692,12 +9404,6 @@
 "p1a-2675": {
 "text": "25.\nThe Sankey diagram of a fossil-fuelled power station is shown below.\nWhich of the following best identifies the thermal energy removed by water and the useful\nelectrical energy output of the station?\nThermal energy\nremoved\nUseful electrical\nenergy output\nA.\nB.\nC.\nD.",
 "ms_text": "A",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-2676": {
-"text": "26.\nWorld energy resources include coal, nuclear fuel and geothermal energy.  Which of the following\nlists these resources in order of energy use in the world?\nA.\nnuclear, geothermal, coal\nB.\nnuclear, coal, geothermal\nC.\ncoal, geothermal, nuclear\nD.\ncoal, nuclear, geothermal",
-"ms_text": "D",
 "figures": [],
 "source": "text-layer"
 },
@@ -10049,33 +9755,15 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-2731": {
-"text": "11.\nWhich of the following is equivalent to a temperature of 350 K?\nA.\n– 623 C\n°\nB.\n– 77 C\n°\nC.\n+ 77 C\n°\nD.\n+ 623 C\n°",
-"ms_text": "C",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-2732": {
 "text": "12.\nA liquid-in-glass thermometer is in thermal equilibrium with some hot water.  The thermometer is\nleft in the water.  The water cools to the temperature of the surroundings.  Which of the following is\nunlikely to be true for the thermometer?\nA.\nIt is in thermal equilibrium with the water.\nB.\nIt is in thermal equilibrium with the surroundings.\nC.\nIt is at the same temperature as the water.\nD.\nIt has the same thermal capacity as the water.",
 "ms_text": "D",
 "figures": [],
 "source": "text-layer"
 },
-"p1a-2733": {
-"text": "13.\nThe equation for the velocity of an object performing simple harmonic motion is\n0 sin\nv\nv\nt\nω\n=\n.\nWhich of the following is a correct alternative form of the equation?\nA.\nsin\nv\nv\nt\nT\nπ\n\n\n=\n\n\n\n\nB.\n0 sin\nt\nv\nv\nT\n\n\n=\n\n\n\n\nC.\n0 sin 2\nv\nv\nTt\n=\nπ\nD.\n0 sin 2\nT\nv\nv\nt\n\n\n=\n\n\nπ\n\n",
-"ms_text": "A",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-2734": {
 "text": "14.\nThe diagram shows the variation of velocity v with time t for an object performing simple\nharmonic motion.\nv\nt\nWhich of the following shows how the acceleration a varies with t ?\nA.\nB.\nC.\nD.\na\nt\na\nt\na\nt\na\nt",
 "ms_text": "B",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-2735": {
-"text": "15.\nWhich of the following gives regions of the electromagnetic spectrum in the order of\ndecreasing frequency?\nA.\ngamma-ray, microwave, visible\nB.\nradio wave, infrared, microwave\nC.\nultraviolet, infrared, microwave\nD.\nvisible, gamma-ray, radio wave",
-"ms_text": "C",
 "figures": [],
 "source": "text-layer"
 },
@@ -10127,33 +9815,15 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-2743": {
-"text": "23.\nIn Geiger and Marsden’s experiments a thin gold foil was bombarded with alpha particles.  It was\nfound that\nA.\nall alpha particles were deflected from their original paths.\nB.\nno alpha particles were deflected by more than 90\u001f from their original paths.\nC.\na few alpha particles were deflected by more than 90\u001f from their original paths.\nD.\nmost alpha particles were deflected by more than 90\u001f from their original paths.",
-"ms_text": "C",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-2744": {
 "text": "24.\nWhich of the following affects the rate at which a sample of a radioactive material decays?\nA.\nThe mass of the sample\nB.\nThe temperature of the sample\nC.\nThe volume of the sample\nD.\nThe pressure acting on the sample",
 "ms_text": "A",
 "figures": [],
 "source": "text-layer"
 },
-"p1a-2745": {
-"text": "25.\nWhat is the SI unit of energy density?\nA.\nJ s–1\nB.\nJ kg–1\nC.\nJ m–2\nD.\nkg m–3",
-"ms_text": "B",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-2746": {
 "text": "26.\nIn a nuclear fission reaction neutrons are passed through a moderator.  The reason for this is to\nreduce the\nA.\nnumber of the neutrons.\nB.\nkinetic energy of the neutrons.\nC.\nthe number of collisions between neutrons.\nD.\npotential energy of the neutrons.",
 "ms_text": "B",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-2747": {
-"text": "27.\nWind of speed v is incident normally on a wind turbine of radius r.  The maximum theoretical power\noutput of the turbine is P.  For wind of speed 2v incident normally on a similar turbine of radius 1\n2 r,\nthe maximum theoretical power will be\nA.\n2 P.\nB.\nP.\nC.\n2P.\nD.\n4P.",
-"ms_text": "C",
 "figures": [],
 "source": "text-layer"
 },
@@ -10751,12 +10421,6 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-2838": {
-"text": "8.\nA car moves at constant speed around a horizontal circular track.  The resultant force on the car is\nalways equal to\nA.\nthe forward force from the engine.\nB.\nthe sideways friction between the tyres and the track.\nC.\nthe weight of the car.\nD.\nzero.",
-"ms_text": "B",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-2839": {
 "text": "9.\nThe total potential energy and random kinetic energy of the molecules of an object is equal to the\nA.\nheat energy in the object.\nB.\ninternal energy of the object.\nC.\nthermal energy in the object.\nD.\nwork stored in the object.",
 "ms_text": "B",
@@ -10772,18 +10436,6 @@
 "p1a-2840": {
 "text": "10.\nWhich of the following correctly distinguishes between the evaporation and the boiling of a liquid\nunder atmospheric pressure?\nEvaporation\nBoiling\nA.\ntakes place at one fixed temperature\noccurs at the surface of the liquid\nB.\ntakes place at all temperatures\noccurs at the surface of the liquid\nC.\ntakes place at one fixed temperature\noccurs throughout the body of the liquid\nD.\ntakes place at all temperatures\noccurs throughout the body of the liquid",
 "ms_text": "D",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-2841": {
-"text": "11.\nAn ideal gas has an absolute temperature  T.  The average random kinetic energy of the molecules of\nthe gas is\nA.\nindependent of  T.\nB.\nequal to  T.\nC.\nproportional to  T.\nD.\ninversely proportional to  T.",
-"ms_text": "C",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-2842": {
-"text": "12.\nAn object is undergoing simple harmonic motion (SHM) about a fixed point  P.  The magnitude of its\ndisplacement from  P  is  x.  Which of the following is correct?\nMagnitude of resultant force\nDirection of resultant force\nA.\nproportional to  x\ntowards  P\nB.\ninversely proportional to  x\ntowards  P\nC.\nproportional to  x\naway from  P\nD.\ninversely proportional to  x\naway from  P",
-"ms_text": "A",
 "figures": [],
 "source": "text-layer"
 },
@@ -10808,12 +10460,6 @@
 "p1a-2846": {
 "text": "16.\nThe ampere is defined in terms of\nA.\npower dissipated in a wire of known length, cross-sectional area and resistivity.\nB.\npotential difference across a resistance of known value.\nC.\nnumber of electrons flowing past a point in a circuit in a given time.\nD.\nforce per unit length between parallel current-carrying conductors.",
 "ms_text": "D",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-2847": {
-"text": "17.\nA battery of emf 6.0 V is connected to a 2.0 Ω resistor.  The current in the circuit is 2.0 A.  The internal\nresistance of the battery is\nA.\nzero.\nB.\n1.0 Ω.\nC.\n3.0 Ω.\nD.\n4.0 Ω.",
-"ms_text": "B",
 "figures": [],
 "source": "text-layer"
 },
@@ -10853,21 +10499,9 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-2854": {
-"text": "24.\nThe fraction of the world’s energy consumption provided by nuclear energy is\nA.\nless than 0.2 %.\nB.\nbetween 0.2 % and 2 %.\nC.\nbetween 2 % and 20 %.\nD.\ngreater than 20 %.",
-"ms_text": "C",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-2855": {
 "text": "25.\nThe burning of fossil fuels in power stations produces greenhouse gases.  Another potential\nenvironmental problem is that\nA.\nthe emissions can destroy the ozone layer.\nB.\nthe emissions can cause acid rain.\nC.\nthe maximum efficiency is very low.\nD.\nthe energy density of the fuels is low compared to renewable resources.",
 "ms_text": "B",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-2856": {
-"text": "26.\nIn a nuclear power station, in order to increase the chances of a chain reaction\nA.\nkinetic energy is removed from the neutrons.\nB.\nkinetic energy is given to the neutrons.\nC.\nsome neutrons are absorbed.\nD.\nextra neutrons are added.",
-"ms_text": "A",
 "figures": [],
 "source": "text-layer"
 },
@@ -10883,20 +10517,8 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-2859": {
-"text": "29.\nA natural process that could cause an increase in global warming is\nA.\nan increase in the radius of the Earth’s orbit around the Sun.\nB.\nan increase in the absorption of carbon dioxide by sea water.\nC.\na drop in mean sea-level.\nD.\ndeforestation as a result of natural ecosystem changes.",
-"ms_text": "D",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-286": {
 "text": "16.\nThree identical resistors are arranged in four different networks. The same potential difference is\napplied across each network. Which network dissipates the greatest electrical power?\nA.\nB.\nC.\nD.",
-"ms_text": "D",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-2860": {
-"text": "30.\nWhat is the unit for the coefficient of volume expansion?\nA.\nm3 K–1\nB.\nm3\nC.\nK\nD.\nK–1",
 "ms_text": "D",
 "figures": [],
 "source": "text-layer"
@@ -10925,12 +10547,6 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-2866": {
-"text": "6.\nA student makes three statements about situations in which no work is done on an object.\nI.\nThe object is moving with uniform circular motion.\nII.\nA force is applied to the object in the direction of its velocity.\nIII.\nA force is applied to the object in a direction opposite to its motion.\nWhich of the above statements is/are correct?\nA.\nI only\nB.\nI and II only\nC.\nI and III only\nD.\nIII only",
-"ms_text": "A",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-2867": {
 "text": "7.\nA block is attached to a stretched spring and then released.  It moves from X to Y along a\nhorizontal frictionless surface in the direction shown.  The mass of the spring is negligible.\ndirection of motion\nspring\nX\nP\ndirection of motion\nspring\nY\nP\nThe equilibrium position of the system is P.\nWhich of the following is correct with respect to the changes in kinetic energy and potential energy\nof the block and of the spring as the block moves from X to Y?\nBlock\nSpring\nA.\nkinetic energy decreases\npotential energy increases\nB.\nkinetic energy increases\npotential energy decreases\nC.\npotential energy decreases\nkinetic energy increases\nD.\npotential energy increases\nkinetic energy decreases",
 "ms_text": "B",
@@ -10955,12 +10571,6 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-2870": {
-"text": "10.\nWhich of the following changes on its own will increase the rate of evaporation of a liquid at\nconstant temperature?\nA.\nAn increase in the surface area of the liquid\nB.\nAn increase in the total pressure acting on the liquid\nC.\nA decrease in the surface area of the liquid\nD.\nA decrease in the volume of the liquid",
-"ms_text": "A",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-2871": {
 "text": "11.\nThe specific latent heat of a substance is defined as the energy required at constant temperature to\nA.\nchange the phase.\nB.\nchange the phase of 1 kg.\nC.\nchange the phase of 1 m3.\nD.\nchange the phase of 1 kg every second.",
 "ms_text": "B",
@@ -10979,21 +10589,9 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-2874": {
-"text": "14.\nA wave pulse is travelling along a dense thick rope which is connected to a less dense thin rope.\ndirection of travel\nWhich of the following is correct regarding the reflected and transmitted wave pulses after the\nwave pulse reaches the connection of the two ropes?\nReflected pulse\nTransmitted pulse\nA.\ninverted\ninverted\nB.\nnot inverted\ninverted\nC.\ninverted\nnot inverted\nD.\nnot inverted\nnot inverted",
-"ms_text": "D",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-2875": {
 "text": "15.\nTwo wave pulses travel along a string towards each other.  The diagram shows their positions at a\nmoment in time.\nv\nv\nWhich of the following shows a possible configuration of the pulses at a later time?\nA.\nv\nB.\nv\nC.\nD.\nv\nv",
 "ms_text": "C",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-2876": {
-"text": "16.\nA metal wire X with length L and radius r has a resistance R.  A wire Y of length 4L made from the\nsame material as X has the same resistance R.  What is the radius of Y?\nA.\n2r\nB.\n4r\nC.\nr\nD.\nr",
-"ms_text": "A",
 "figures": [],
 "source": "text-layer"
 },
@@ -11039,18 +10637,6 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-2883": {
-"text": "23.\nWhich of the following is correct for nuclear fuel in respect of both its energy density and its\nlong-term sustainability?\nEnergy density\nSustainability\nA.\nhigh\nrenewable\nB.\nlow\nrenewable\nC.\nhigh\nnon-renewable\nD.\nlow\nnon-renewable",
-"ms_text": "C",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-2884": {
-"text": "24.\nWhich of the following is the primary function of the moderator in a nuclear power station?\nA.\nTo control the rate of fission reactions\nB.\nTo absorb neutrons\nC.\nTo prevent the power station from becoming unsafe\nD.\nTo slow down neutrons",
-"ms_text": "D",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-2885": {
 "text": "25.\nThe half-life of a particular radioactive isotope is 8 days.  The initial activity of a pure sample of the\nisotope is A.\nWhich of the following is the time taken for the activity of the isotope to change by 7\n8 A?\nA.\n7 days\nB.\n24 days\nC.\n32 days\nD.\n56 days",
 "ms_text": "B",
@@ -11069,12 +10655,6 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-2888": {
-"text": "28.\nThe property of the molecules of greenhouse gases which leads to their ability to absorb infrared\nradiation is their\nA.\nresonant frequency.\nB.\nspeed of rotation.\nC.\ntotal electric charge.\nD.\ndiameter.",
-"ms_text": "A",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-2889": {
 "text": "29.\nGases in the Earth’s atmosphere believed to be responsible for the greenhouse effect include\nA.\nsulfur dioxide, nitrous oxide, water.\nB.\nmethane, carbon monoxide, ozone.\nC.\ncarbon dioxide, sulfur trioxide, carbon monoxide.\nD.\nwater, methane, nitrous oxide.",
 "ms_text": "D",
@@ -11083,12 +10663,6 @@
 },
 "p1a-289": {
 "text": "19.\nTwo loudspeakers are driven in phase and emit sound of the same frequency. A minimum intensity\nof sound is detected at point P.\nP is 4.0 m from one loudspeaker and 4.6 m from the other.\nP\n4.0 m\n4.6 m\nWhat is a possible wavelength of the sound?\nA.\n20 cm\nB.\n30 cm\nC.\n40 cm\nD.\n60 cm",
-"ms_text": "C",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-2890": {
-"text": "30.\nWhich of the following is the most likely cause of the enhanced greenhouse effect?\nA.\nIncreased volcanic activity\nB.\nDeforestation\nC.\nBurning of fossil fuels\nD.\nSolar flare activity",
 "ms_text": "C",
 "figures": [],
 "source": "text-layer"
@@ -11369,12 +10943,6 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-2933": {
-"text": "3.\nThe acceleration of free fall g is determined by the relationship\nl\ng\nt\nπ\n=\n.  The uncertainty in the\nvalue of l is 2 % and the uncertainty in the value of t is 5 %.  What is the uncertainty in g?\nA.\n3 %\nB.\n7 %\nC.\n8 %\nD.\n12 %",
-"ms_text": "D",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-2934": {
 "text": "4.\nWhat is the correct SI unit for momentum?\nA.\nkg m–1 s–1\nB.\nkg m2 s–1\nC.\nkg m s–1\nD.\nkg m s–2",
 "ms_text": "C",
@@ -11387,21 +10955,9 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-2936": {
-"text": "6.\nA ball of mass m travels horizontally with speed v before colliding with a vertical wall.\nThe ball rebounds at speed v in a direction opposite to its initial direction.  What is the magnitude\nof the change in momentum of the ball?\nA.\nB.\nmv\nC.\nmv\nD.\n2mv",
-"ms_text": "D",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-2937": {
 "text": "7.\nA block rests on a plane inclined at an angle  to the horizontal.  Which of the following gives the\nrelationships for the normal reaction N and the frictional force F with the weight W ?\nN\nF\n\nW\nN\nF\nA.\nW sin \nW sin \nB.\nW sin \nW cos \nC.\nW cos \nW sin \nD.\nW cos \nW cos ",
 "ms_text": "C",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-2938": {
-"text": "8.\nThree coplanar forces of 5 N, 6 N and 7 N act on an object.  Which force could not be the resultant\nof these three forces?\nA.\n0 N\nB.\n11 N\nC.\n13 N\nD.\n19 N",
-"ms_text": "D",
 "figures": [],
 "source": "text-layer"
 },
@@ -11438,12 +10994,6 @@
 "p1a-2943": {
 "text": "13.\nWhat is the temperature, in K, that is equivalent to 57  C\n° ?\nA.\nB.\nC.\nD.",
 "ms_text": "C",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-2944": {
-"text": "14.\nThe internal energy of any substance is made up of the\nA.\ntotal random kinetic and potential energy of its molecules.\nB.\ntotal potential energy of its molecules.\nC.\ntotal random kinetic energy of its molecules.\nD.\ntotal vibrational energy of its molecules.",
-"ms_text": "A",
 "figures": [],
 "source": "text-layer"
 },
@@ -11501,12 +11051,6 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-2953": {
-"text": "23.\nThe centres of two planets are separated by a distance R.  The gravitational force between the\ntwo planets is F.  What will be the force between the planets when their separation increases to 3R?\nA.\nF\nB.\nF\nC.\nF\nD.\n3F",
-"ms_text": "A",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-2954": {
 "text": "24.\nThe magnetic field produced by a current in a straight wire is in\nA.\nthe same direction as the current.\nB.\nthe opposite direction to the current.\nC.\nthe same plane as the wire.\nD.\nany plane perpendicular to the wire.",
 "ms_text": "D",
@@ -11519,21 +11063,9 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-2956": {
-"text": "26.\nFor a black-body at absolute temperature T the power emitted per unit area is P.  What is the\npower emitted per unit area when the temperature is decreased to 1\n2T?\nA.\nP\nB.\nP\nC.\nP\nD.\nP",
-"ms_text": "B",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-2957": {
 "text": "27.\nThe intensity of radiation from a star at the surface of one of its planets is I.  The distance between the\nstar and the planet is d.\nWhat is the intensity at the surface of another planet which is a distance\nd from the star?\nA.\n4I\nB.\n8I\nC.\n16I\nD.\n64I",
 "ms_text": "C",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-2958": {
-"text": "28.\nWhich of the following would not reduce the effects of the enhanced greenhouse effect?\nA.\nReplacing natural gas power stations with those using oil\nB.\nReplacing conventional vehicles with hybrid vehicles\nC.\nReplacing fossil fuel power stations with those using nuclear fuel\nD.\nIncreasing the use of carbon dioxide capture and storage",
-"ms_text": "A",
 "figures": [],
 "source": "text-layer"
 },
@@ -12095,18 +11627,6 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-3044": {
-"text": "4.\nTwo identical balls are dropped from a tall building, one a few seconds after the other.  Air resistance\nis not negligible.  As the balls fall, the distance between the balls will\nA.\ndecrease.\nB.\nincrease.\nC.\nincrease then remain constant.\nD.\nremain constant.",
-"ms_text": "C",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-3045": {
-"text": "5.\nWhich of the following is always true for an object moving in a straight line at constant speed?\nA.\nNo forces act on the object.\nB.\nNo resultant force acts on the object.\nC.\nThe momentum of the object is zero.\nD.\nNo work is being done on the object.",
-"ms_text": "B",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-3046": {
 "text": "6.\nA person of weight 600 N is standing on a weighing scale in a lift (elevator).  The lift is accelerating\nupwards at 1.0 m s–2.  Which of the following is the reading on the scale?\na =1.0 m s–2\nA.\n0 N\nB.\n540 N\nC.\n600 N\nD.\n660 N",
 "ms_text": "D",
@@ -12125,12 +11645,6 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-3049": {
-"text": "9.\n4.0 kg of water at 100  C\n° is mixed with 1.0 kg of water at 0  C\n° in a container insulated from\nthe surroundings.  Which of the following is the final temperature of the water?\nA.\n20  C\n°\nB.\n25  C\n°\nC.\n75  C\n°\nD.\n80  C\n°",
-"ms_text": "D",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-305": {
 "text": "35.\nA photon of wavelength λ0 scatters off an electron at rest. The shift in photon wavelength is ∆λ.\nWhat is the kinetic energy of the scattered electron?\nA.\nhc\nVó\nB.\nhc\nó\nó\n0 1 V\nC.\nhc\nhc\nó\nó\n3 V\nD.\nhc\nhc\nó\nó\nó\n1 V",
 "ms_text": "D",
@@ -12143,12 +11657,6 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-3051": {
-"text": "11.\nWhich of the following is the temperature of an object related to?\nA.\nThe kinetic energy of the object\nB.\nThe random kinetic energy of the particles in the object\nC.\nThe potential energy of the particles in the object\nD.\nThe sum of the random kinetic energy and potential energy of the particles in the object",
-"ms_text": "B",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-3052": {
 "text": "12.\nThe acceleration of an object executing simple harmonic motion is proportional to the\nA.\ndisplacement of the object from equilibrium.\nB.\nvelocity of the object.\nC.\namplitude of oscillation.\nD.\nfrequency of oscillation.",
 "ms_text": "A",
@@ -12158,12 +11666,6 @@
 "p1a-3053": {
 "text": "13.\nA system, consisting of a mass M connected to a spring, oscillates on a frictionless surface with\nsimple harmonic motion between two points, X and Y.  Point O is the centre of the oscillation.\nM\nX\nO\nY\nFor the system, at which of the following points is the elastic potential energy equal to the\nkinetic energy?\nA.\nO only\nB.\nX and Y only\nC.\nO, X and Y\nD.\nNeither O, X nor Y",
 "ms_text": "D",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-3054": {
-"text": "14.\nMicrowave ovens cause the water molecules in food to resonate.  Water molecules have a natural\nfrequency of vibration  f .  In order to heat the food most effectively, the frequency of the microwaves\nshould have a value\nA.\nless than  f .\nB.\nequal to  f .\nC.\ngreater than  f .\nD.\nas large as possible.",
-"ms_text": "B",
 "figures": [],
 "source": "text-layer"
 },
@@ -12209,12 +11711,6 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-3064": {
-"text": "24.\nThe reaction 14\nN\nO\np\nα\n+\n→\n+\nis an example of\nA.\nalpha decay.\nB.\nartificial transmutation.\nC.\nnuclear fusion.\nD.\nproton decay.",
-"ms_text": "B",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-3065": {
 "text": "25.\nThe diagram below shows an energy flow diagram (Sankey diagram) for a car.\nKinetic energy\nof car = 30 kJ\nEnergy from fuel\n= 100 kJ\nThermal energy to\nsurroundings = 70 kJ\nWhat is the efficiency of the car?\nA.\n30 %\nB.\n40 %\nC.\n70 %\nD.\n100 %",
 "ms_text": "A",
@@ -12239,21 +11735,9 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-3069": {
-"text": "29.\nCarbon dioxide is a greenhouse gas because\nA.\nit absorbs infrared light radiated by the Sun.\nB.\nit absorbs ultraviolet light radiated by the Earth.\nC.\nits natural frequency molecular oscillation lies in the infrared region.\nD.\nits natural frequency molecular oscillation lies in the ultraviolet region.",
-"ms_text": "C",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-307": {
 "text": "37.\nThe table shows how the count rate from a sample of a radioactive nuclide varies with time t.\nThe nuclide has a half-life of 50 s. The average background count rate is constant.\nt / s\nCount rate / s-1\nWhat count rate will the detector measure when t = 150 s?\nA.\n8 s-1\nB.\n16 s-1\nC.\n24 s-1\nD.\n32 s-1",
 "ms_text": "B",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-3070": {
-"text": "30.\nWhich of the following is most likely to increase the rate of global warming?\nA.\nDeforestation\nB.\nIncreasing the use of nuclear power stations\nC.\nIncreasing the use of renewable energy sources\nD.\nUsing natural gas instead of coal for electricity generation",
-"ms_text": "A",
 "figures": [],
 "source": "text-layer"
 },
@@ -12299,12 +11783,6 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-3079": {
-"text": "9.\nThe temperature of an object is 153 C\n°\n−\n.  Its temperature is raised to 273 C\n° .  What is the temperature\nchange of the object?\nA.\n699 K\nB.\n426 K\nC.\n153 K\nD.\n120 K",
-"ms_text": "B",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-308": {
 "text": "24.\nA nucleus of uranium-235 (\n235U) absorbs a neutron and decays into two nuclides,\nxenon-140 ( 54\n140Xe) and strontium-94 ( 38\n94Sr).\nHow many neutrons are released in this reaction?\nA.\nB.\nC.\nD.",
 "ms_text": "B",
@@ -12335,12 +11813,6 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-3086": {
-"text": "16.\nA copper wire with length L and radius r has a resistance R.\nWhat is the radius of a copper wire with length 2\nL and resistance R?\nA.\n2r\nB.\n2r\nC.\nr\nD.\nr",
-"ms_text": "C",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-3087": {
 "text": "17.\nAn electric circuit consists of three identical resistors of resistance R connected to a cell of emf ε and\nnegligible internal resistance.\nε\nR\nR\nR\nWhat is the magnitude of the current in the cell?\nA.\n3R\nε\nB.\n3R\nε\nC.\n2R\nε\nD.\nR\nε",
 "ms_text": "B",
@@ -12350,12 +11822,6 @@
 "p1a-3088": {
 "text": "18.\nA proton is accelerated from rest through a potential difference of 1000 V.  What is the potential\ndifference through which an alpha particle must be accelerated to gain the same kinetic energy as the\naccelerated proton?\nA.\n4000 V\nB.\n2000 V\nC.\n500 V\nD.\n250 V",
 "ms_text": "C",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-3089": {
-"text": "19.\nThe magnitude of the gravitational field strength at the surface of a planet of mass M and\nradius R is g.  What is the magnitude of the gravitational field strength at the surface of a planet\nof mass 2M and radius 2R?\nA.\ng\nB.\ng\nC.\ng\nD.\n2g",
-"ms_text": "B",
 "figures": [],
 "source": "text-layer"
 },
@@ -12374,12 +11840,6 @@
 "p1a-3091": {
 "text": "21.\nThree wires, P, Q and R, carry equal currents directed into the plane of the paper.\nW\nP\nX\nY\nR\nQ\nWhich arrow correctly identifies the direction of the magnetic force on wire P?\nA.\nW\nB.\nX\nC.\nY\nD.\nZ",
 "ms_text": "B",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-3092": {
-"text": "22.\nWhich particle is acted on by both the strong nuclear force and the Coulomb force?\nA.\nAntineutrino\nB.\nElectron\nC.\nNeutron\nD.\nProton",
-"ms_text": "D",
 "figures": [],
 "source": "text-layer"
 },
@@ -12413,12 +11873,6 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-3098": {
-"text": "28.\nAn oscillating water column (OWC) ocean-wave converter produces a power P.  What is the\npower output of this converter if the amplitude and speed of the waves are both doubled?\nA.\n2P\nB.\n4P\nC.\n8P\nD.\n16P",
-"ms_text": "C",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-3099": {
 "text": "29.\nThe graph shows the spectrum of a black-body.\nI\n\nWhich graph shows the spectrum of a body of emissivity 0.5 at the same temperature as the\nblack-body?  (The original graph is shown dotted.)\nA.\nI\nB.\nI\n\n\nC.\nI\nD.\nI\n\n",
 "ms_text": "C",
@@ -12428,12 +11882,6 @@
 "p1a-310": {
 "text": "25.\nThe stellar parallax method involves a measurement of...\nA.\nthe peak wavelength of radiation from a star.\nB.\nthe frequency shift of the lines in a stellar spectrum.\nC.\nthe position of a star in the sky at different times of year.\nD.\nthe intensity of radiation from a star at different wavelengths.\n\b",
 "ms_text": "C",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-3100": {
-"text": "30.\nA student states that the following factors may lead to global warming\nI.\ndecreased albedo of the Earth’s surface\nII.\nincrease in volcanic activity\nIII.\ndeforestation.\nWhich of the above statements are correct?\nA.\nI and II only\nB.\nII and III only\nC.\nI and III only\nD.\nI, II and III",
-"ms_text": "D",
 "figures": [],
 "source": "text-layer"
 },
@@ -12731,12 +12179,6 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-3147": {
-"text": "7.\nA force which increases uniformly from 0 to a maximum value of F is applied to an object.\nThe object does not move until the force exceeds 0.5F.  As the force increases from 0.5F to F the\nobject moves a distance x in the direction of the force.  What is the work done by this force?\nA.\n0.25Fx\nB.\n0.5Fx\nC.\n0.75Fx\nD.\nFx",
-"ms_text": "C",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-3148": {
 "text": "8.\nA body moves with uniform speed around a circle of radius r.  The period of the motion is T.\nWhat is the speed of the body?\nA.\n2 r\nT\nπ\nB.\n2 T\nr\nπ\nC.\nZero\nD.\n2r\nT\nπ",
 "ms_text": "A",
@@ -12767,12 +12209,6 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-3152": {
-"text": "12.\nFor a body undergoing simple harmonic motion the velocity and acceleration are\nA.\nalways in the same direction.\nB.\nalways in opposite directions.\nC.\nin the same direction for a quarter of the period.\nD.\nin the same direction for half the period.",
-"ms_text": "D",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-3153": {
 "text": "13.\nWhich graph of displacement x against time t represents the motion of a critically damped body?\nA.\nx\nt\nB.\nx\nt\nC.\nx\nt\nD.\nx\nt",
 "ms_text": "A",
@@ -12782,12 +12218,6 @@
 "p1a-3154": {
 "text": "14.\nWhich of the following correctly relates the direction of oscillation of the particles in a medium to the\ndirection of energy propagation for transverse and longitudinal waves?\nTransverse wave\nLongitudinal wave\nA.\nperpendicular\nperpendicular\nB.\nperpendicular\nparallel\nC.\nparallel\nperpendicular\nD.\nparallel\nparallel",
 "ms_text": "B",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-3155": {
-"text": "15.\nWhich of the following relates the amplitude A of a travelling wave to the intensity I ?\nA.\nA\nI −\n∝\nB.\nA\nI\n−\n∝\nC.\nA\nI\n∝\nD.\nA\nI\n∝",
-"ms_text": "C",
 "figures": [],
 "source": "text-layer"
 },
@@ -12833,21 +12263,9 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-3163": {
-"text": "23.\nIn a particular atom, the nucleon number is the total number of\nA.\nprotons.\nB.\nneutrons.\nC.\nelectrons.\nD.\nprotons and neutrons.",
-"ms_text": "D",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-3164": {
 "text": "24.\nFor which quantity can the unit MeV c–2 be used?\nA.\nMass\nB.\nMomentum\nC.\nKinetic energy\nD.\nBinding energy",
 "ms_text": "A",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-3165": {
-"text": "25.\nUranium-238 (\n)\n92U forms a nucleus of plutonium-239 (\n)\n94Pu as a result of\nA.\nelectron capture followed by alpha decay.\nB.\nelectron capture followed by beta decay.\nC.\nneutron capture followed by alpha decay.\nD.\nneutron capture followed by two beta decays.",
-"ms_text": "D",
 "figures": [],
 "source": "text-layer"
 },
@@ -13421,12 +12839,6 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-3252": {
-"text": "2.\nThe force of air resistance F that acts on a car moving at speed v is given by\nF\nkv\n=\nwhere k is\na constant.  What is the unit of k?\nA.\nkg m–1\nB.\nkg m–2 s2\nC.\nkg m–2\nD.\nkg m–2 s–2",
-"ms_text": "A",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-3253": {
 "text": "3.\nA body moves on a straight line.  The graphs show the variation of displacement with time.\nWhich graph shows motion with negative acceleration?\nA.\ndisplacement\ntime\nB.\ndisplacement\ntime\nC.\ndisplacement\ntime\nD.\ndisplacement\ntime",
 "ms_text": "D",
@@ -13442,12 +12854,6 @@
 "p1a-3257": {
 "text": "7.\nA cart of mass 4.0 kg is being pulled with a force of 24 N.  The cart accelerates at 3.0 m s–2.  What is\nthe net force on the cart?\nA.\n6.0 N\nB.\n8.0 N\nC.\n12 N\nD.\n24 N",
 "ms_text": "C",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-3258": {
-"text": "8.\nThe maximum speed with which a car can take a circular turn of radius R is v.  The maximum speed\nwith which the same car, under the same conditions, can take a circular turn of radius 2R is\nA.\n2v.\nB.\nv\n.\nC.\n4v.\nD.\nv\n.",
-"ms_text": "B",
 "figures": [],
 "source": "text-layer"
 },
@@ -13541,27 +12947,9 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-3274": {
-"text": "24.\nA radioactive sample has activity A0 at\nt =\n.  What will be the activity of the sample after two\nhalf-lives?\nA.\nzero\nB.\nA\nC.\nless than\nA if the sample is kept at high pressure\nD.\ngreater than\nA if the sample is kept at high temperature",
-"ms_text": "B",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-3275": {
-"text": "25.\nA natural gas power station has an output of 600 MW and an efficiency of 50 %.  The mass of natural\ngas that is burned per second is 20 kg.  What is the energy density of natural gas?\nA.\n15 MJ kg–1\nB.\n30 MJ kg–1\nC.\n40 MJ kg–1\nD.\n60 MJ kg–1",
-"ms_text": "D",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-3276": {
 "text": "26.\nA black body has kelvin temperature T and surface area A.  The total power radiated by the body is P.\nWhat is the new power radiated when T is doubled and A is halved?\nA.\n4P\nB.\n8P\nC.\n16P\nD.\n32P",
 "ms_text": "B",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-3277": {
-"text": "27.\nWhich of the following best defines non-renewable fuels?\nA.\nThey produce a lot of degraded energy in comparison with renewable fuels\nB.\nThey have very high energy density but produce greenhouse gases\nC.\nThey cannot be produced again\nD.\nTheir rate of consumption is much greater than the rate at which they are being produced",
-"ms_text": "D",
 "figures": [],
 "source": "text-layer"
 },
@@ -13607,12 +12995,6 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-3285": {
-"text": "5.\nIn the collision between two bodies, Newton’s third law\nA.\nonly applies if momentum is conserved in the collision.\nB.\nonly applies if energy is conserved in the collision.\nC.\nonly applies if both momentum and energy are conserved in the collision.\nD.\nalways applies.",
-"ms_text": "D",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-3286": {
 "text": "6.\nA ball X moving horizontally collides with an identical ball Y that is at rest.\nv\nX\nY\nX strikes Y with speed v.\nWhat is a possible outcome of the collision?\nA.\nstationary\nv\nX\nY\nB.\n2 v\n2 v\nX\nY\nC.\nv\nv\nX\nY\nD.\nv\nv\nX\nY",
 "ms_text": "A",
@@ -13643,18 +13025,6 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-3290": {
-"text": "10.\nTwo objects are in thermal contact.  For there to be no net transfer of thermal energy between the\nobjects they must\nA.\nhave the same thermal capacity and be at the same temperature.\nB.\nhave the same thermal capacity only.\nC.\nhave the same mass and be at the same temperature.\nD.\nbe at the same temperature only.",
-"ms_text": "D",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-3291": {
-"text": "11.\nThe specific latent heat is the energy required to change the phase of\nA.\none kilogram of a substance.\nB.\na substance at constant temperature.\nC.\na liquid at constant temperature.\nD.\none kilogram of a substance at constant temperature.",
-"ms_text": "D",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-3292": {
 "text": "12.\nAn ideal gas is contained in a thermally insulated cylinder by a freely moving piston.\nthermally insulated cylinder\nfreely moving piston\nThe gas is compressed by the piston and as a result the temperature of the gas increases.  What is the\nexplanation for the temperature rise?\nA.\nThe rate of collision between the molecules increases.\nB.\nEnergy is transferred to the molecules by the moving piston.\nC.\nThe molecules of the gas are pushed closer together.\nD.\nThe rate of collision between the molecules and the walls of the cylinder increases.",
 "ms_text": "B",
@@ -13670,12 +13040,6 @@
 "p1a-3296": {
 "text": "16.\nThe diagram shows, at a particular instant in time, part of a rope along which a wave is travelling.\nX\nW\nY\nZ\ndirection of travel\nThe wave is travelling from left to right.\nWhich arrow shows the direction of motion of the rope at the point shown?\nA.\nW\nB.\nX\nC.\nY\nD.\nZ",
 "ms_text": "B",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-3297": {
-"text": "17.\nWhich of the following is a statement of Ohm’s law?\nA.\nThe resistance of a conductor is constant.\nB.\nThe current in a conductor is inversely proportional to the potential difference across the\nconductor provided the temperature is constant.\nC.\nThe resistance of a conductor is constant provided that the temperature is constant.\nD.\nThe current in a conductor is proportional to the potential difference across it.",
-"ms_text": "C",
 "figures": [],
 "source": "text-layer"
 },
@@ -13697,21 +13061,9 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-3300": {
-"text": "20.\nThe gravitational field strength at a point X in a gravitational field is defined as the force\nA.\nper unit mass on a mass placed at X.\nB.\non a mass placed at X.\nC.\nper unit mass on a small point mass placed at X.\nD.\non a small point mass placed at X.",
-"ms_text": "C",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-3301": {
 "text": "21.\nFour point charges of equal magnitude W, X, Y and Z are each fixed to a corner of a square.\nW\nZ\nX\nY\nW is a positive charge and X is a negative charge.  The arrow shows the direction of the\nresultant electric field at the centre of the square.  What are the correct signs of charge Y and of\ncharge Z?\nY\nZ\nA.\npositive\npositive\nB.\nnegative\npositive\nC.\npositive\nnegative\nD.\nnegative\nnegative",
 "ms_text": "D",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-3302": {
-"text": "22.\nWhich of the following provides evidence for the existence of atomic energy levels?\nA.\nAbsorption spectra\nB.\nNuclear fission\nC.\nThe Geiger–Marsden experiment\nD.\nRadioactive decay",
-"ms_text": "A",
 "figures": [],
 "source": "text-layer"
 },
@@ -13733,27 +13085,9 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-3306": {
-"text": "26.\nA black body has absolute temperature T and surface area A.  The intensity of the radiation emitted\nby the body is I.  Another black body of surface area 2A has absolute temperature 2T.  What is the\nintensity of radiation emitted by this second black body?\nA.\n4I\nB.\n8I\nC.\n16I\nD.\n32I",
-"ms_text": "D",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-3307": {
-"text": "27.\nIn the production of energy from nuclear fission, fuel enrichment means increasing, in the fuel rods,\nthe amount of\nA.\nuranium-238.\nB.\nplutonium-239.\nC.\nuranium-235.\nD.\nuranium-235 and plutonium-239.",
-"ms_text": "C",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-3308": {
 "text": "28.\nIn a wind generator, the kinetic energy of the wind cannot be completely converted into mechanical\nkinetic energy.  This is because\nA.\nmomentum is not conserved in the collisions between air molecules and the blades.\nB.\nthe density of the air depends on the temperature of the air.\nC.\nthe air molecules cannot be brought completely to rest in collisions with the blades.\nD.\nthe wind speed does not remain constant.",
 "ms_text": "C",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-3309": {
-"text": "29.\nThe greenhouse effect can be explained by the fact that the infrared radiation emitted by the surface\nof Earth\nA.\nis absorbed by the atmosphere and then re-radiated in all directions.\nB.\nraises the temperature of the upper atmosphere.\nC.\nis trapped by the upper atmosphere.\nD.\nis absorbed by the atmosphere and then all of it is re-radiated back to the surface of Earth.",
-"ms_text": "A",
 "figures": [],
 "source": "text-layer"
 },
@@ -14051,12 +13385,6 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-3354": {
-"text": "4.\nWhich of the following is a condition for an object to be in translational equilibrium?\nA.\nThe object must be moving at constant speed.\nB.\nThe velocity of the object in any direction must be zero.\nC.\nThe forces acting horizontally on the object must equal the forces acting vertically on the object.\nD.\nThe resultant force acting on the object must be zero.",
-"ms_text": "D",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-3356": {
 "text": "6.\nNo external forces act on a given system during an inelastic collision.  For this system, which is\ncorrect about the conservation of kinetic energy and the conservation of linear momentum?\nKinetic energy\nLinear momentum\nA.\nmust be conserved\nmay be conserved\nB.\nmust be conserved\nmust be conserved\nC.\nis not conserved\nmay be conserved\nD.\nis not conserved\nmust be conserved",
 "ms_text": "D",
@@ -14075,21 +13403,9 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-3359": {
-"text": "9.\nTwo objects are in thermal contact, initially at different temperatures.  Which of the following\ndetermines the transfer of thermal energy between the objects?\nI.\nThe mass of each object\nII.\nThe thermal capacity of the objects\nIII.\nThe temperature of the objects\nA.\nI only\nB.\nI and II only\nC.\nII and III only\nD.\nIII only",
-"ms_text": "D",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-336": {
 "text": "17.\nWhich is a statement of one of Kepler’s laws of orbital motion?\nA.\nThe square of the planet’s orbital period is proportional to the cube of the length of the\nsemi-major axis of its orbit.\nB.\nA line segment joining a planet and the Sun sweeps out equal arc lengths during equal\nintervals of time.\nC.\nA planet’s orbital period is proportional to the cube of the length of the semi-major axis of\nits orbit.\nD.\nThe orbit of a planet is an ellipse with the Sun positioned at the centre.",
 "ms_text": "A",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-3360": {
-"text": "10.\nAn electrical heating coil of power P is used to transfer thermal energy to a body of mass m.\nIn a time t the body changes temperature by θ\n∆.  What is the thermal capacity of the body?\nA.\nPt\nm θ\n∆\nB.\nP\ntm θ\n∆\nC.\nPt\nθ\n∆\nD.\nP\nt θ\n∆",
-"ms_text": "C",
 "figures": [],
 "source": "text-layer"
 },
@@ -14101,18 +13417,6 @@
 },
 "p1a-3362": {
 "text": "12.\nA high solid wall separates two gardens X and Y.  Music from a loudspeaker in X can be heard\nin Y even though X cannot be seen from Y.  The music can be heard in Y due to\nA.\nabsorption.\nB.\ndiffraction.\nC.\nreflection.\nD.\nrefraction.",
-"ms_text": "B",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-3363": {
-"text": "13.\nX and Y are two sources of waves with identical amplitudes and frequencies.  Waves from X and Y\ninterfere constructively at a detector after travelling the same distance from source to detector.\nAt the detector, the ratio intensity of the resultant of the two waves\nintensity of one wave alone\nis\nA.\n.\nB.\n1.\nC.\n2.\nD.\n4.",
-"ms_text": "D",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-3364": {
-"text": "14.\nThe natural frequency of vibration of a system\nA.\nis the frequency at which it oscillates when it is driven by another system.\nB.\nis the frequency at which it oscillates when it is not driven by another system.\nC.\ndepends on the damping in the system.\nD.\ndepends on the amplitude of the oscillation of the system.",
 "ms_text": "B",
 "figures": [],
 "source": "text-layer"
@@ -14210,12 +13514,6 @@
 "p1a-338": {
 "text": "28.\nA point mass of 5 kg is placed at point P located on one of three gravitational equipotential lines,\neach separated by a distance of 100 km, as shown.\nP\n100 km\n100 km\n−5 MJ kg−1\n−3 MJ kg−1\n−1 MJ kg−1\nWhat is the initial acceleration of the point mass?\nA.\n4 m s−2 to the left\nB.\n4 m s−2 to the right\nC.\n20 m s−2 to the left\nD.\n20 m s−2 to the right",
 "ms_text": "C",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-3380": {
-"text": "30.\nThe coefficient of volume expansion for sea water is γ .  What is the fractional change in the depth of\nthe ocean when its temperature changes by 1 K and its area remains constant?\nA.\nγ\nB.\nγ\nC.\n3γ\nD.\n3 γ",
-"ms_text": "B",
 "figures": [],
 "source": "text-layer"
 },
@@ -14765,12 +14063,6 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-3465": {
-"text": "5.\nWhich statement applies to an object in translational equilibrium?\nA.\nThe object must be stationary.\nB.\nThe object must be moving with constant acceleration.\nC.\nThe resultant force acting on the object must be zero.\nD.\nThere must be no external forces acting on the object.",
-"ms_text": "C",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-3466": {
 "text": "6.\nA constant horizontal force F is applied to a block Y.  Block Y is in contact with a separate block X.\nF\nY\nX\nThe blocks remain in contact as they accelerate along a horizontal frictionless surface.  Y has a\ngreater mass than X.  Air resistance is negligible.\nWhich statement is correct?\nA.\nThe force F is equal to the product of the mass of Y and the acceleration of Y.\nB.\nThe force that Y exerts on X is less than F.\nC.\nThe force that Y exerts on X is less than the force that X exerts on Y.\nD.\nThe force that Y exerts on X is equal to F.",
 "ms_text": "B",
@@ -14803,12 +14095,6 @@
 },
 "p1a-3470": {
 "text": "10.\nMolecules leave a boiling liquid to form a vapour.  The vapour and the liquid have the same\ntemperature.\nWhat is the change of the average potential energy and the change of the average random kinetic\nenergy of these molecules when they move from the liquid to the vapour?\nAverage\npotential energy\nAverage random\nkinetic energy\nA.\nincreases\nincreases\nB.\nincreases\nno change\nC.\nno change\nincreases\nD.\nno change\nno change",
-"ms_text": "B",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-3471": {
-"text": "11.\nIn the kinetic model of an ideal gas, which of the following is not assumed?\nA.\nThe molecules collide elastically.\nB.\nThe kinetic energy of a given molecule is constant.\nC.\nThe time taken for a molecular collision is much less than the time between collisions.\nD.\nThe intermolecular potential energy of the molecules is zero.",
 "ms_text": "B",
 "figures": [],
 "source": "text-layer"
@@ -14855,12 +14141,6 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-3479": {
-"text": "19.\nWhich single condition enables Newton’s universal law of gravitation to be used to predict the force\nbetween the Earth and the Sun?\nA.\nThe Earth and the Sun both have a very large radius.\nB.\nThe distance between the Earth and the Sun is approximately constant.\nC.\nThe Earth and the Sun both have a very large mass.\nD.\nThe Earth and the Sun behave as point masses.",
-"ms_text": "D",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-348": {
 "text": "23.\nWhich two components of a nuclear power station are primarily responsible for ensuring that a\ncontrolled chain reaction is maintained?\nA.\nControl rods and heat exchangers\nB.\nModerators and shielding\nC.\nShielding and heat exchangers\nD.\nModerators and control rods",
 "ms_text": "D",
@@ -14885,39 +14165,15 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-3483": {
-"text": "23.\nNucleus P decays by a sequence of emissions to form nucleus Q.  One α particle and two\nβ− particles are emitted during the sequence.  Which statement is correct?\nA.\nNucleus P has the same number of neutrons as nucleus Q.\nB.\nNucleus P is an isotope of nucleus Q.\nC.\nNucleus P has a greater charge than nucleus Q.\nD.\nNucleus P has fewer protons than nucleus Q.",
-"ms_text": "B",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-3484": {
-"text": "24.\nIn a nuclear fission reaction, nucleus X splits into nucleus Y and nucleus Z.\nWhich of the following gives a possible order of the nuclei from lowest to highest binding energy\nper nucleon?\nA.\nZ → Y → X\nB.\nZ → X → Y\nC.\nY → X → Z\nD.\nX → Z → Y",
-"ms_text": "D",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-3485": {
 "text": "25.\nWhat is the unit of energy density?\nA.\nJ kg−1\nB.\nJ kg−1 m3\nC.\nJ mol−1\nD.\nJ K−1",
 "ms_text": "A",
 "figures": [],
 "source": "text-layer"
 },
-"p1a-3486": {
-"text": "26.\nIn nuclear power production, what is one advantage of a nuclear fusion reactor over a nuclear\nfission reactor?\nA.\nThe operating temperature of the fusion reactor is lower.\nB.\nThe nuclear reactants are more easily confined within the core of the fusion reactor.\nC.\nThe disposal of the nuclear waste products from the fusion reactor is more straightforward.\nD.\nThe nuclear fusion reaction is more easily sustained for long periods of time.",
-"ms_text": "C",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-3487": {
 "text": "27.\nThe Earth rotates about an axis XY, as shown below.\nP and Q are positions on the Earth’s surface that receive solar radiation from the Sun.  Why is the\nintensity of the solar radiation incident at P significantly greater than the intensity at Q?\nA.\nThe same amount of solar power is spread over a larger surface area at P.\nB.\nThe path length through the Earth’s atmosphere of the solar radiation is shorter for P.\nC.\nThe distance travelled by the solar radiation to reach the top of the Earth’s atmosphere is\nshorter for P.\nD.\nThe periodic variations in the solar power radiated from the Sun’s surface have more effect\nat P.\nX\nQ\nP\nsolar radiation\nY\nEarth",
 "ms_text": "B",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-3488": {
-"text": "28.\nWhich type of power-production system is most suitable for responding to a sudden high increase\nin demand for electrical power?\nA.\nA wind generator\nB.\nA tidal water storage hydroelectric scheme\nC.\nAn ocean-wave energy converter\nD.\nA pump storage hydroelectric scheme",
-"ms_text": "D",
 "figures": [],
 "source": "text-layer"
 },
@@ -14933,12 +14189,6 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-3490": {
-"text": "30.\nWhich could increase the rate of global warming?\nA.\nReplacing fossil fuel power stations with nuclear reactors\nB.\nReplacing gas-fired power stations with coal-fired power stations\nC.\nUsing carbon dioxide capture and storage at power stations\nD.\nReplacing conventional fossil fuel power stations with combined heating and power\n(CHP) systems",
-"ms_text": "B",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-3491": {
 "text": "1.\nWhich of the following expresses the watt in terms of fundamental units?\nA.\nkg m2 s\nB.\nkg m2 s–1\nC.\nkg m2 s–2\nD.\nkg m2 s–3",
 "ms_text": "D",
@@ -14948,12 +14198,6 @@
 "p1a-3492": {
 "text": "2.\nThe graph shows a set of experimental results to determine the density of oil.  The results have\nsystematic errors and random errors.\nmass / g\nvolume / cm3\nUsing the information on the graph, what can be said about the measurements used to find the\ndensity of oil?\nSystematic errors\nRandom errors\nA.\nsmall\nsmall\nB.\nsmall\nlarge\nC.\nlarge\nsmall\nD.\nlarge\nlarge",
 "ms_text": "C",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-3493": {
-"text": "3.\nA body moves in a straight line.  In order for the equations for uniformly accelerated motion to be\napplied, which condition must be true?\nA.\nA constant net force acts on the body of fixed mass.\nB.\nA constant net force acts on the body.\nC.\nThe body falls towards the surface of a planet.\nD.\nThe body has an initial velocity of zero.",
-"ms_text": "A",
 "figures": [],
 "source": "text-layer"
 },
@@ -14996,18 +14240,6 @@
 "p1a-350": {
 "text": "25.\nA star is found to have a parallax angle of 0.25 arc-seconds. What is the distance to the star in\nlight years?\nA.\n4.0\nB.\nC.\n6.0 × 1011\nD.\n38 × 1015\n\b",
 "ms_text": "B",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-3500": {
-"text": "10.\nEqual masses of water at 80 °C and paraffin at 20 °C are mixed in a container of negligible thermal\ncapacity.  The specific heat capacity of water is twice that of paraffin.  What is the final temperature\nof the mixture?\nA.\n30 °C\nB.\n40 °C\nC.\n50 °C\nD.\n60 °C",
-"ms_text": "D",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-3501": {
-"text": "11.\nWhich of the following is an assumption of the kinetic model of an ideal gas?\nA.\nThe gas is at high pressure.\nB.\nThere are weak forces of attraction between the particles in the gas.\nC.\nThe collisions between the particles are elastic.\nD.\nThe energy of the particles is proportional to the absolute temperature.",
-"ms_text": "C",
 "figures": [],
 "source": "text-layer"
 },
@@ -15065,12 +14297,6 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-3510": {
-"text": "20.\nAn electron is held close to the surface of a negatively charged sphere and then released.\nWhich describes the velocity and the acceleration of the electron after it is released?\nVelocity\nAcceleration\nA.\ndecreasing\nconstant\nB.\ndecreasing\ndecreasing\nC.\nincreasing\nconstant\nD.\nincreasing\ndecreasing",
-"ms_text": "D",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-3511": {
 "text": "21.\nA long, straight, current-carrying wire is placed between a pair of magnets as shown.  What is the\ndirection of the force on the wire?\nS\nmagnet\nN\nwire\nS\nmagnet\nN",
 "ms_text": "C",
@@ -15092,12 +14318,6 @@
 "p1a-3514": {
 "text": "24.\nThe initial number of atoms in a pure radioactive sample is N.  The radioactive half-life of the\nsample is defined as the\nA.\ntime taken for one atom to undergo decay.\nB.\nprobability for N\n2 atoms to undergo decay.\nC.\ntime taken for N\n2 atoms to undergo decay.\nD.\nprobability that one atom will decay per unit time.",
 "ms_text": "C",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-3515": {
-"text": "25.\nWhat is the approximate percentage of the world’s energy needs that are provided by\nrenewable energy sources?\nA.\n10 %\nB.\n30 %\nC.\n50 %\nD.\n70 %",
-"ms_text": "A",
 "figures": [],
 "source": "text-layer"
 },
@@ -15128,12 +14348,6 @@
 "p1a-352": {
 "text": "2.\nA projectile is launched with an initial velocity v at an angle θ  above the horizontal. The projectile\nlands at the same height from which it was released. Air resistance is negligible.\nv\nθ\nWhat is the time of flight of the projectile?\nA.\nv\ng\nsinθ\nB.\n2v\ng\nsinθ\nC.\n2v\ng\ncosθ\nD.\n2v\ng\nsin cos\nθ\nθ",
 "ms_text": "B",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-3520": {
-"text": "30.\nMethane and carbon dioxide are both greenhouse gases that are believed to cause\nglobal warming.  The reason for this is that these gases\nA.\nabsorb incoming radiation from the Sun.\nB.\ntransmit the incoming radiation from the Sun and radiation from the Earth.\nC.\nreflect incoming radiation from the Sun.\nD.\ntransmit incoming radiation from the Sun and absorb outgoing radiation from the Earth.",
-"ms_text": "D",
 "figures": [],
 "source": "text-layer"
 },
@@ -15401,12 +14615,6 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-3564": {
-"text": "4.\nWhich of the following is proportional to the net external force acting on a body?\nA.\nSpeed\nB.\nVelocity\nC.\nRate of change of speed\nD.\nRate of change of velocity",
-"ms_text": "D",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-3565": {
 "text": "5.\nA small positively charged sphere is suspended from a thread and placed close to a\nnegatively charged rod.  When the thread is at 45° to the vertical the system is in equilibrium.\nThe weight of the sphere is W and the magnitude of the electrostatic force between the rod\nand the sphere is F.\n45°\nF\nsphere\nW\nrod\n(not to scale)\nWhat is the magnitude of W compared with the magnitude of F ?\nA.\nW\nF\n=\nB.\nF\nW\nF\n<\n<\nC.\nW    =  F\nD.\nW > F",
 "ms_text": "C",
@@ -15416,12 +14624,6 @@
 "p1a-3566": {
 "text": "6.\nAn object of mass m is initially at rest.  When an impulse I acts on the object its final kinetic energy\nis EK.  What is the final kinetic energy when an impulse of 2I acts on an object of mass 2m initially\nat rest?\nA.\nEK\nB.\nEK\nC.\n2EK\nD.\n4EK",
 "ms_text": "C",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-3567": {
-"text": "7.\nA heat engine does 300 J of work during one cycle.  In this cycle 900 J of energy is wasted.\nWhat is the efficiency of the engine?\nA.\n0.25\nB.\n0.33\nC.\n0.50\nD.\n0.75",
-"ms_text": "A",
 "figures": [],
 "source": "text-layer"
 },
@@ -15443,12 +14645,6 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-3570": {
-"text": "10.\nWhen 1800 J of energy is supplied to a mass m of liquid in a container, the temperature of\nthe liquid and the container changes by 10 K.  When the mass of the liquid is doubled to 2m,\n3000 J of energy is required to change the temperature of the liquid and container by 10 K.\nWhat is the specific heat capacity of the liquid in J kg–1 K–1 ?\nA.\nm\nB.\nm\nC.\nm\nD.\nm",
-"ms_text": "B",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-3571": {
 "text": "11.\nTwo objects are in thermal contact and are at different temperatures.  What is/are determined by\nthe temperatures of the two objects?\nI.\nThe direction of thermal energy transfer between the objects\nII.\nThe quantity of internal energy stored by each object\nIII.\nThe process by which energy is transferred between the objects\nA.\nI only\nB.\nII only\nC.\nI and II only\nD.\nI, II and III",
 "ms_text": "C",
@@ -15464,12 +14660,6 @@
 "p1a-3573": {
 "text": "13.\nA particle of mass m oscillates with simple harmonic motion (SHM) of angular frequency ω.\nThe amplitude of the SHM is A.  What is the kinetic energy of the particle when it is half way\nbetween the equilibrium position and one extreme of the motion?\nA.\nmA2\nω\nB.\nmA ω\nC.\nmA ω\nD.\nmA ω",
 "ms_text": "B",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-3574": {
-"text": "14.\nA transverse travelling wave has an amplitude x0 and wavelength λ.  What is the minimum distance\nbetween a crest and a trough measured in the direction of energy propagation?\nA.\n2x0\nB.\nx0\nC.\nλ\nD.\nλ",
-"ms_text": "D",
 "figures": [],
 "source": "text-layer"
 },
@@ -15515,12 +14705,6 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-3581": {
-"text": "21.\nWhat is the correct definition of gravitational field strength?\nA.\nThe mass per unit weight\nB.\nThe weight of a small test mass\nC.\nThe force acting on a small test mass\nD.\nThe force per unit mass acting on a small test mass",
-"ms_text": "D",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-3582": {
 "text": "22.\nA +3 C charge and a − 4 C charge are a distance x apart.  P is a distance x from the +3 C charge on\nthe straight line joining the charges.\nx\nx\nP\n+3 C\n− 4 C\nWhat is the magnitude of the electric field strength at P?\nA.\nε\nπ\nx\nB.\n2 ε\nπ\nx\nC.\n4 ε\nπ\nx\nD.\n7 ε\nπ\nx",
 "ms_text": "B",
@@ -15551,21 +14735,9 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-3587": {
-"text": "27.\nIt is suggested that the solar power incident at a point on the Earth’s surface depends on\nI.\ndaily variations in the Sun’s power output\nII.\nthe location of the point\nIII.\nthe cloud cover at the point.\nWhich suggestion(s) is/are correct?\nA.\nIII only\nB.\nI and II only\nC.\nII and III only\nD.\nI, II and III",
-"ms_text": "D",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-3588": {
 "text": "28.\nWaves are incident on an oscillating water column (OWC) ocean-wave energy converter with\nan available power P.  What is the available power for this converter when the wave amplitude\nis halved and the wave speed is doubled?\nA.\nP\nB.\nP\nC.\nP\nD.\n4P",
 "ms_text": "B",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-3589": {
-"text": "29.\nThe average surface temperature of Mars is about 200 K.  The average surface temperature of\nEarth is about 300 K.  Both can be regarded as black bodies.\nWhat is the ratio energy radiated per second per unit area on Mars\nenergy radiated per second per unit area on Earth ?\nA.\n0.7\nB.\n0.4\nC.\n0.3\nD.\n0.2",
-"ms_text": "D",
 "figures": [],
 "source": "text-layer"
 },
@@ -15881,44 +15053,14 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-3639": {
-"text": "9.\nA particle is undergoing simple harmonic motion.  When it is at its maximum displacement from its\nequilibrium position, which one of the following about its velocity and acceleration is correct?\nmaximum\nmaximum\nD.\nzero\nmaximum\nC.\nzero\nzero\nB.\nmaximum\nzero\nA.\nAcceleration\nVelocity",
-"ms_text": "A",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-364": {
 "text": "14.\nTwo loudspeakers are driven in phase and emit sound of the same frequency. A minimum intensity\nof sound is detected at point P.\nP is 4.0 m from one loudspeaker and 4.6 m from the other.\nP\n4.0 m\n4.6 m\nWhat is a possible wavelength of the sound?\nA.\n20 cm\nB.\n30 cm\nC.\n40 cm\nD.\n60 cm",
 "ms_text": "C",
 "figures": [],
 "source": "text-layer"
 },
-"p1a-3640": {
-"text": "10.\nThe temperature of an ideal gas is a measure of the gas molecules’\nA.\naverage velocity.\nB.\nmaximum velocity.\nC.\naverage kinetic energy.\nD.\ntotal kinetic energy.",
-"ms_text": "C",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-3641": {
 "text": "11.\nA vacuum flask (or Dewar flask) is an insulated container useful for storing hot or cold liquids (coffee,\ntea, liquid nitrogen, etc.).  In its construction a vacuum is used to minimise energy transfer with the\nenvironment.\nvacuum\nbetween walls\nThe vacuum reduces\nA.\nradiation, convection and conduction losses.\nB.\nconvection and conduction losses.\nC.\nconvection losses only.\nD.\nradiation losses only.",
-"ms_text": "B",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-3642": {
-"text": "12.\nTwo identical containers P and Q hold two different ideal gases at the same temperature.  The number of\nmoles of each gas is the same.  The molecular weight of the gas in container P is twice that of the gas\nin Q.  The ratio of the pressure in P to that of Q will be\nA.\n.\nB.\n1.\nC.\n.\nD.\n2.",
-"ms_text": "B",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-3643": {
-"text": "13.\nRadio waves of wavelength 30 cm have a frequency of about\nA.\n10 MHz.\nB.\n90 MHz.\nC.\n1000 MHz.\nD.\n9000 MHz.",
-"ms_text": "C",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-3644": {
-"text": "14.\nFor an organ pipe of length L, the fundamental frequency is proportional to\nA.\nL.\nB.\n.\nL\nC.\n.\nL\nD.\n.\nL",
 "ms_text": "B",
 "figures": [],
 "source": "text-layer"
@@ -15932,12 +15074,6 @@
 "p1a-3646": {
 "text": "16.\nThe diagram below shows a plane P wave (pressure wave) from an earthquake, approaching the boundary\nbetween two different rock types.  The speed of propagation in rock type 2 is greater than in rock type 1.\nrock type 2\nrock type 1\nWhich one of the following figures correctly shows the wavefronts for the refracted wave?\nrock type 2\nrock type 1\nD.\nrock type 2\nrock type 1\nC.\nrock type 2\nrock type 1\nB.\nrock type 2\nrock type 1\nA.",
 "ms_text": "A",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-3647": {
-"text": "17.\nInterference phenomena can be demonstrated using light.  This is evidence that\nA.\nunder some conditions light behaves as a stream of particles.\nB.\nlight is a transverse wave.\nC.\nlight is electromagnetic in character.\nD.\nlight has wave characteristics.",
-"ms_text": "D",
 "figures": [],
 "source": "text-layer"
 },
@@ -16229,12 +15365,6 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-3692": {
-"text": "3.\nWhen a car is moving at a speed v in a straight line the total force opposing its motion is F. The\nproduct Fv is a measure of the\nA.\npower developed by the car.\nB.\nrate of change of momentum of the car.\nC.\nwork done by the car against the frictional forces.\nD.\nrate of change of kinetic energy of the car.",
-"ms_text": "A",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-3693": {
 "text": "4.\nThe diagram shows a glider travelling on a friction-free linear air track.\na pump\nair holes\nvehicle\nopaque  card\nair from\nbuffer\nbuffer\nair track\nWhich one of the following graphs best represents the variation of velocity with time as the glider\nbounces back and forth between the elastic buffers?\nvelocity\nvelocity\nvelocity\nvelocity\ntime\ntime\ntime\ntime\nGraph B\nGraph A\nGraph D\nGraph C",
 "ms_text": "B",
@@ -16255,12 +15385,6 @@
 },
 "p1a-3696": {
 "text": "7.\nA block of mass M is pushed along a horizontal, frictionless surface by a force of magnitude F. The force\nmakes an angle θ with the horizontal.\nθ\nM\nF\nThe magnitude of the acceleration of the block is\nA.\nzero.\nB.\n.\ncos\nF\nM\nθ\nC.\n.\nsin\nF\nM\nθ\nD.\n.\nF\nM",
-"ms_text": "B",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-3697": {
-"text": "8.\nThe diagram shows two balls P and Q at the same height above the ground.  Ball P is projected\nhorizontally and at the same instant ball Q is allowed to fall vertically.\nP\nQ\nground\nWhich one of the following statements is true?\nA.\nBoth balls hit the ground with the same velocity.\nB.\nBoth balls take the same time to reach the ground.\nC.\nBoth balls hit the ground with the same speed.\nD\nThe balls have different accelerations whilst falling",
 "ms_text": "B",
 "figures": [],
 "source": "text-layer"
@@ -16343,12 +15467,6 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-3710": {
-"text": "21.\nTwo resistors of equal resistance are connected in series to a battery with negligible internal resistance.\nThe current drawn from the battery is 1.0 A.\nWhen the two resistors are connected in parallel to the battery the current drawn will be\nA.\n0.5 A.\nB.\n1.0 A.\nC.\n2.0 A.\nD.\n4.0 A.",
-"ms_text": "D",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-3711": {
 "text": "22.\nIn the diagram the voltmeter V has a resistance of 100 kΩ and is connected such as to measure the\npotential difference across the 100 kΩ resistor.  The battery has an emf of 5.0 V and negligible internal\nresistance.\nV\n100 k ✡\n200 k ✡\n100 k ✡\n5.0 V\nThe reading on the voltmeter will be\nA.\n4.0 V.\nB.\n2.5 V.\nC.\n1.0 V.\nD.\nzero.",
 "ms_text": "C",
@@ -16388,12 +15506,6 @@
 "p1a-3717": {
 "text": "28.\nAn alpha particle is fired at a thin piece of gold foil and as a result passes close to a gold nucleus.  As it\napproaches the gold nucleus which one of the following is true about the potential energy and the\nmagnitude of the momentum of the alpha particle?\nunchanged\nincreases\nD.\ndecreases\ndecreases\nC.\ndecreases\nincreases\nB.\nunchanged\ndecreases\nA.\nmomentum\npotential energy",
 "ms_text": "B",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-3718": {
-"text": "29.\nThe isotope Francium–224 has a half-life of 20 minutes.  A sample of the isotope has an initial activity of\n800 disintegrations s\n.  The approximate activity of the sample an hour later will be\n−1\nA.\n270 disintegrations s\n.\n−1\nB.\n200 disintegrations s\n.\n−1\nC.\n100 disintegrations s\n.\n−1\nD.\nzero.",
-"ms_text": "C",
 "figures": [],
 "source": "text-layer"
 },
@@ -16448,12 +15560,6 @@
 "p1a-3726": {
 "text": "3.\nA projectile is launched horizontally from a high tower.  Which one of the following graphs best\nrepresents the vertical component of the projectile’s velocity from the time it is launched to the time it\nhits the ground?  Assume negligible air resistance.\nvelocity\ntime\nA.\nB.\nC.\nD.\nvelocity\nvelocity\nvelocity\ntime\ntime\ntime",
 "ms_text": "C",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-3727": {
-"text": "4.\nAn astronaut drops an apple on the surface of the Moon where the acceleration due to gravity is\nof that\non Earth.  The time it takes for the apple to fall to the ‘ground’ compared with an apple dropped from the\nsame height on Earth is\nA.\nthe same.\nB.\ntimes as long.\nC.\n6 times as long.\nD.\n36 times as long.",
-"ms_text": "B",
 "figures": [],
 "source": "text-layer"
 },
@@ -16859,12 +15965,6 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-3794": {
-"text": "1.\nRepeated measurements of a quantity can reduce the effects of\nA.\nboth random and systematic errors.\nB.\nonly random errors.\nC.\nonly systematic errors.\nD.\nneither random nor systematic errors.",
-"ms_text": "B",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-3795": {
 "text": "2.\nA vector v makes an angle ! with the x axis as shown.\ny\nx\nv\n!\nAs the angle ! increases from\n, how do the x and y components of v vary?\n0 to 90\n!\n!\nDecreases\nDecreases\nD.\nIncreases\nDecreases\nC.\nDecreases\nIncreases\nB.\nIncreases\nIncreases\nA.\ny component\nx component",
 "ms_text": "C",
@@ -16943,12 +16043,6 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-3807": {
-"text": "14.\nEqual masses of water and alcohol, initially at different temperatures, are mixed.  The specific heat\ncapacity of water is greater than that of alcohol.  The final temperature of the mixture will be\nA.\nequal to the sum of the two original temperatures.\nB.\nexactly midway between the two original temperatures.\nC.\ncloser to the original temperature of the water than of the alcohol.\nD.\ncloser to the original temperature of the alcohol than of the water.",
-"ms_text": "C",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-3808": {
 "text": "15.\nA lead bullet is fired into an iron plate, where it deforms and stops.  As a result, the temperature of the\nlead increases by an amount \"T.  For an identical bullet hitting the plate with twice the speed, what is the\nbest estimate of the temperature increase?\nA.\n\"T\nB.\nT\n∆\nC.\n2 \"T\nD.\n4 \"T",
 "ms_text": "D",
@@ -17003,18 +16097,6 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-3816": {
-"text": "23.\nA charged oil drop is between two parallel plates.  The potential difference between the plates is adjusted\nso that the drop is at rest.  If the oil drop coalesces (combines) with another uncharged oil drop, then the\ncombined drop will\nA.\nmove upwards.\nB.\nmove downwards.\nC.\nremain at rest.\nD.\nmove either upwards or downwards depending on the mass of the second drop.",
-"ms_text": "B",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-3817": {
-"text": "24.\nA potential difference is applied across a pair of parallel plates in a vacuum.  A proton between the plates\nexperiences an acceleration of magnitude a.  What would be the acceleration of an alpha particle?\nA.\na\nB.\na\nC.\na\nD.\n2a",
-"ms_text": "B",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-3818": {
 "text": "25.\nTwo resistors\nin parallel form part of a circuit.\nhas three times the resistance of\n, and\nand\nR\nR\nR\nR\nthe total current flowing into the parallel pair is 12 A as shown.\n12 A\nThe current through\nis\nR\nA.\n3 A.\nB.\n4 A.\nC.\n8 A.\nD.\n9 A.\nR\nR",
 "ms_text": "A",
@@ -17048,12 +16130,6 @@
 "p1a-3822": {
 "text": "29.\nThermionic emission is\nA.\nthe emission of radiation from a hot object.\nB.\nthe emission of particles from a radioactive substance.\nC.\nthe ejection of electrons from a surface by incident radiation.\nD.\nthe emission of electrons from a hot object.",
 "ms_text": "D",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-3823": {
-"text": "30.\nNuclide X decays with a half-life of 20 days to stable nuclide Y. At a particular time, a sample consists of\nnuclides X and Y in the ratio 1 : 1.  How much time will elapse before the ratio becomes 1 : 3?\nA.\n20 days\nB.\n40 days\nC.\n60 days\nD.\n80 days",
-"ms_text": "A",
 "figures": [],
 "source": "text-layer"
 },
@@ -17447,12 +16523,6 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-3884": {
-"text": "21.\nTo start a car with a flat battery, the battery can be connected to the battery in another car using two\ncables.  These are called “jumper cables” or “jump leads” and have low resistance.  Suppose a good\nquality jumper cable has resistance R. A cheaper cable of the same length but half the cable diameter\nwould have resistance\nA.\n.\nR\nB.\n.\nR\nC.\n2R.\nD.\n4R.",
-"ms_text": "D",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-3885": {
 "text": "22.\nA student constructs a “voltage divider” which will provide an output voltage of 6 V from an input voltage\nof 9 V.  She connects two resistors\nand\nas shown.\nR\nR\n6 V\n9 V\nThe ratio of the resistances\n:\nmust be\nR\nR\nA.\n1 : 2 .\nB.\n2 : 1 .\nC.\n2 : 3 .\nD.\n3 : 2 .\nR\nR",
 "ms_text": "A",
@@ -17813,18 +16883,6 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-3941": {
-"text": "8.\nA ball is thrown vertically upwards into the air.  At the highest point, its acceleration is\nA.\nzero but about to become upwards.\nB.\nzero but about to become downwards.\nC.\nupwards.\nD.\ndownwards.",
-"ms_text": "D",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-3942": {
-"text": "9.\nA varying force acts upon an object.  The graph below shows how the force varies with time.\nForce / N\n0.1\n0.2\nTime / s\nThe impulse received by the object is\nA.\n100 N s.\nB.\n10 N s.\nC.\n2 N s.\nD.\n1 N s.",
-"ms_text": "D",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-3943": {
 "text": "10.\nA car accelerates uniformly from rest.  It attains a speed v after having travelled a distance d.  If air\nresistance can be ignored, the best estimate for the speed attained after having travelled a distance 2 d is\nA.\nv.\nB.\n.\n2 v\nC.\n2 v.\nD.\n4 v.",
 "ms_text": "B",
@@ -17851,12 +16909,6 @@
 },
 "p1a-3947": {
 "text": "14.\nA fixed volume of an ideal gas is at a temperature of 27\n.  In order to double the pressure at constant\nC\nD\nvolume the temperature must be\nA.\ndecreased to minus 123\n.\nC\nD\nB.\ndecreased to 13.5\n.\nC\nD\nC.\nincreased to 54\n.\nC\nD\nD.\nincreased to 327\n.\nC\nD",
-"ms_text": "D",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-3948": {
-"text": "15.\nWhen a gas is compressed at constant temperature, the pressure increases.  This is because the molecules\nof the gas\nA.\nrepel each other.\nB.\nare squashed together.\nC.\nhit the walls of the container at a greater average speed.\nD\nhit the walls of the container more often in a given time",
 "ms_text": "D",
 "figures": [],
 "source": "text-layer"
@@ -17923,12 +16975,6 @@
 },
 "p1a-3958": {
 "text": "25.\nJorge builds a simple electric motor but makes a mistake.  He forgets to include the commutator and\nbrushes and connects the coil directly to the power supply.  The setup is represented in the diagram below\n(only one turn of the coil is shown).\nWith the coil in the position shown, when the switch S is closed the coil will\nA.\nrotate normally – but the wires would tangle.\nB.\nstop after half a revolution.\nC.\nstop after a quarter of a revolution.\nD.\nnot move.\ncoil\nconnecting wires\nS",
-"ms_text": "C",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-3959": {
-"text": "26.\nThe output voltage from a step-up transformer is greater than the input voltage.  This does not contradict\nthe law of conservation of energy because\nA.\nenergy is taken from the mains supply.\nB.\nenergy is taken from the magnetic field.\nC.\nthe output current is less than the input current.\nD.\nthe efficiency of the transformer is greater than 1.",
 "ms_text": "C",
 "figures": [],
 "source": "text-layer"
@@ -18275,12 +17321,6 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-4014": {
-"text": "11.\nTwo satellites of equal mass,\nand\n, orbit the Earth.\nis orbiting at a distance r from the Earth’s\n1S\nS\n1S\ncentre at speed v.\norbits at a distance 2r from the Earth’s centre at speed\n.  The ratio of the\nS\nv\ncentripetal force on\nto the centripetal force on\nis\n1S\nS\nA.\n.\nB.\n.\nC.\n4.\nD.\n8.",
-"ms_text": "C",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-4015": {
 "text": "12.\nThe graph below shows the variation with displacement d of the force F applied by a spring on a cart.\nF / N\n/10\nd\nm\n−\nThe work done by the force in moving the cart through a distance of 2 cm is\nA.\n.\n10 10\nJ\n−\n×\nB.\n.\n7 10\nJ\n−\n×\nC.\n.\n5 10\nJ\n−\n×\nD.\n.\n2.5 10\nJ\n−\n×",
 "ms_text": "C",
@@ -18296,12 +17336,6 @@
 "p1a-4017": {
 "text": "14.\nThe specific latent heat of vaporization of a substance is the quantity of energy required to\nA.\nraise the temperature of a unit mass of a substance by one degree Celsius.\nB.\nconvert a unit mass of liquid to vapour at constant temperature and pressure.\nC.\nconvert a unit mass of solid to vapour at constant temperature and pressure.\nD.\nconvert a unit mass of liquid to vapour at a temperature of\nand a pressure of one atmosphere.\n100 C\nD",
 "ms_text": "B",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-4018": {
-"text": "15.\nWhen a gas in a cylinder is compressed at constant temperature by a piston, the pressure of the gas\nincreases.  Consider the following three statements.\nI.\nThe rate at which the molecules collide with the piston increases.\nII.\nThe average speed of the molecules increases.\nIII.\nThe molecules collide with each other more often.\nWhich statement(s) correctly explain the increase in pressure?\nA.\nI only\nB.\nII only\nC.\nI and II only\nD.\nI and III only",
-"ms_text": "A",
 "figures": [],
 "source": "text-layer"
 },
@@ -18356,12 +17390,6 @@
 "p1a-4026": {
 "text": "23.\nThe graph below shows the current/voltage characteristics of a filament lamp.\nCurrent / 10\nA\n−\n×\nVoltage / V\nThe resistance of the filament at 4.0 V is\nA.\n.\nB.\n4 000\n.\nC.\n8 000\n.\nD.\n64 000\n.",
 "ms_text": "A",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-4027": {
-"text": "24.\nAn electric motor is used to raise a weight of 2.0 N.  When connected to a 4.0 V supply, the current in the\nmotor is 1.5 A.  Assuming no energy losses, the best estimate for the maximum steady speed at which the\nweight can be raised is\nA.\n.\n0.3ms−\nB.\n.\n3.0ms−\nC.\n.\n9.0ms−\nD.\n.\n12.0ms−",
-"ms_text": "B",
 "figures": [],
 "source": "text-layer"
 },
@@ -18671,12 +17699,6 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-4074": {
-"text": "1.\nThe ratio\nis approximately equal to\ndiameter of a nucleus\ndiameter of an atom\nA.\n.\n10−\nB.\n.\n10−\nC.\n.\n10−\nD.\n.\n10−",
-"ms_text": "C",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-4075": {
 "text": "2.\nWhich one of the following lists a fundamental unit and a derived unit?\nkilogram\nmetre\nD.\nnewton\ncoulomb\nC.\nkilogram\ncoulomb\nB.\nsecond\nampere\nA.",
 "ms_text": "B",
@@ -18695,12 +17717,6 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-4078": {
-"text": "5.\nTwo forces of magnitudes 7 N and 5 N act at a point.  Which one of the following is not a possible value\nfor the magnitude of the resultant force?\nA.\n1 N\nB.\n3 N\nC.\n5 N\nD.\n7 N",
-"ms_text": "A",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-4079": {
 "text": "6.\nAn athlete runs round a circular track at constant speed.  Which one of the following graphs best\nrepresents the variation with time t of the magnitude d of the displacement of the athlete from the starting\nposition during one lap of the track?\nB.\nd\nt\n0 0\nA.\nd\nt\n0 0\nD.\nd\nt\n0 0\nC.\nd\nt\n0 0",
 "ms_text": "C",
@@ -18710,12 +17726,6 @@
 "p1a-408": {
 "text": "12.\nUnder what conditions of density and pressure is a real gas best described by the equation of state\nfor an ideal gas?\nA.\nLow density and low pressure\nB.\nLow density and high pressure\nC.\nHigh density and low pressure\nD.\nHigh density and high pressure",
 "ms_text": "A",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-4080": {
-"text": "7.\nA ball is released from rest near the surface of the Moon.  Which one of the following quantities increases\nat a constant rate?\nA.\nOnly distance fallen\nB.\nOnly speed\nC.\nOnly speed and distance fallen\nD.\nOnly speed and acceleration",
-"ms_text": "B",
 "figures": [],
 "source": "text-layer"
 },
@@ -18775,12 +17785,6 @@
 },
 "p1a-409": {
 "text": "9.\nHorizontally polarized light of intensity I0 enters a polarizer P whose polarization axis makes an\nangle of θ degrees with the horizontal.  Light from P is then incident on a polarizer A with fi xed\nvertical polarization axis.\nθ\npolarizer A\npolarizer P\nhorizontally polarized light\nintensity I0\ntransmitted light\nintensity I\nThe angle θ is varied from 0 to 90 degrees.  Which of the following represents the variation with θ\nof the intensity I of the light transmitted through A?\nA.\nI\nI0\n0.5\n0.4\n0.3\n0.2\n0.1\n0.0\nB.\nI\nI0\n0.5\n0.4\n0.3\n0.2\n0.1\n0.0\nθ / °\nθ / °\nC.\nI\nI0\n0.5\n0.4\n0.3\n0.2\n0.1\n0.0\nD.\nI\nI0\n0.5\n0.4\n0.3\n0.2\n0.1\n0.0\nθ / °\nθ / °",
-"ms_text": "B",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-4090": {
-"text": "17.\nA container holds 20 g of neon (mass number 20) and also 8 g of helium (mass number 4).\nWhat is the ratio\n?\nnumber of atoms of neon\nnumber of atoms of helium\nA.\n0.4\nB.\n0.5\nC.\n2.0\nD.\n2.5",
 "ms_text": "B",
 "figures": [],
 "source": "text-layer"
@@ -18848,18 +17852,6 @@
 "p1a-4100": {
 "text": "27.\nThe diagram shows a coil of wire that can rotate between the poles of a magnet about the axis XY.\ncoil\nY\nN\nS\nX\nA current is passed through the coil by means of a commutator connected to the ends of the coil.  What is\nthe position of the coil in the magnetic field so that its turning effect is a maximum and what is the\nposition of the coil when the current is reversed so that the coil rotates continuously?\nnormal to direction of field\nnormal to direction of field\nD.\nnormal to direction of field\nparallel to direction of field\nC.\nparallel to direction of field\nnormal to direction of field\nB.\nparallel to direction of field\nparallel to direction of field\nA.\nplane of coil for reversal of current\nplane of coil for maximum turning effect\npole of magnet\npole of magnet",
 "ms_text": "C",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-4101": {
-"text": "28.\nWhich one of the following provides direct evidence for the existence of discrete energy levels in an atom?\nA.\nThe continuous spectrum of the light emitted by a white-hot metal.\nB.\nThe line emission spectrum of a gas at low pressure.\nC.\nThe emission of gamma radiation from radioactive atoms.\nD.\nThe ionization of gas atoms when bombarded by alpha particles.",
-"ms_text": "B",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-4102": {
-"text": "29.\nA sample of material initially contains atoms of only one radioactive isotope.  Which one of the following\nquantities is reduced to one half of its initial value during a time equal to the half-life of the radioactive\nisotope?\nA.\nTotal mass of the sample\nB.\nTotal number of atoms in the sample\nC.\nTotal number of nuclei in the sample\nD.\nActivity of the radioactive isotope in the sample",
-"ms_text": "D",
 "figures": [],
 "source": "text-layer"
 },
@@ -19421,12 +18413,6 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-4188": {
-"text": "5.\nPeter and Susan both stand on the edge of a vertical cliff.\nV (Peter)\n(Susan)\nV\nsea\nSusan throws a stone vertically downwards and, at the same time, Peter throws a stone vertically upwards.\nThe speed V with which both stones are thrown is the same.  Neglecting air resistance, which one of the\nfollowing statements is true?\nA.\nThe stone thrown by Susan will hit the sea with a greater speed than the stone thrown by Peter.\nB.\nBoth stones will hit the sea with the same speed no matter what the height of the cliff.\nC.\nIn order to determine which stone hits the sea first, the height of the cliff must be known.\nD.\nIn order to determine which stone hits the sea first both the height of the cliff and the mass of each\nstone must be known.",
-"ms_text": "B",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-4189": {
 "text": "6.\nA small electrically charged sphere is suspended vertically from a thread.  An oppositely charged rod is\nbrought close to the sphere such that the sphere is in equilibrium when displaced from the vertical by an\nangle of\n.\n45!\n–\n+\nWhich one of the following best represents the free body diagram for the sphere?\nB.\nA.\nD.\nC.",
 "ms_text": "D",
@@ -19435,12 +18421,6 @@
 },
 "p1a-419": {
 "text": "29.\nWhat is the correct order of energy transformations in a coal power station?\nA.\nthermal → chemical → kinetic → electrical\nB.\nchemical → thermal → kinetic → electrical\nC.\nchemical → kinetic → thermal → electrical\nD.\nkinetic → chemical → electrical → thermal",
-"ms_text": "B",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-4190": {
-"text": "7.\nAn elevator (lift) is used to either raise or lower sacks of potatoes.  In the diagram, a sack of potatoes of mass\n10 kg is resting on a scale that is resting on the floor of an accelerating elevator.  The scale reads 12 kg.\n10 kg\nelevator\nscale\nThe best estimate for the acceleration of the elevator is\nA.\ndownwards.\n2.0 ms−\nB.\nupwards.\n2.0 ms−\nC.\ndownwards.\n1.2 ms−\nD.\nupwards.\n1.2 ms−",
 "ms_text": "B",
 "figures": [],
 "source": "text-layer"
@@ -19505,12 +18485,6 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-4200": {
-"text": "17.\nThe specific latent heat of fusion of a substance is defined as the amount of thermal energy required to\nchange the phase of\nA.\nthe substance at constant temperature.\nB.\nunit mass of the substance to liquid at constant temperature.\nC.\nunit mass of the substance at constant temperature.\nD.\nthe substance to gas at constant temperature.",
-"ms_text": "B",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-4201": {
 "text": "18.\nA fixed mass of an ideal gas is heated at constant volume.  Which one of the following graphs best shows\nthe variation with Celsius temperature t with pressure p of the gas?\nB.\np\n0 0\n/ C\nt\n°\nA.\np\n0 0\n/ C\nt\n°\nD.\np\n0 0\n/ C\nt\n°\nC.\np\n0 0\n/ C\nt\n°",
 "ms_text": "A",
@@ -19529,12 +18503,6 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-4204": {
-"text": "21.\nA pipe, open at both ends, has a length L.  The speed of sound in the air in the pipe is v.  The frequency of\nvibration of the fundamental (first harmonic) standing wave that can be set up in the pipe is\nA.\n.\nv\nL\nB.\n.\nL\nv\nC.\n.\n4v\nL\nD.\n.\nL\nv",
-"ms_text": "A",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-4205": {
 "text": "22.\nJeremy is walking alongside a building and is approaching a road junction.  A fire engine is sounding its\nsiren and approaching the road along which Jeremy is walking.\nFire engine\nJeremy\nBuilding\nJeremy cannot see the fire engine but he can hear the siren.  This is due mainly to\nA.\nreflection.\nB.\nrefraction.\nC.\nthe Doppler effect.\nD.\ndiffraction.",
 "ms_text": "D",
@@ -19549,12 +18517,6 @@
 },
 "p1a-4207": {
 "text": "24.\nTwo positive point charges P and Q are held a certain distance apart.\nQ\nX\nZ\nP\nY\n+\n+\nAt which point(s) could the electric field strength, due to the charges, be zero?\nA.\nX only\nB.\nY only\nC.\nZ only\nD.\nX and Z only",
-"ms_text": "B",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-4208": {
-"text": "25.\nThe ampere is defined in terms of\nA.\nthe force between a magnet and a coil carrying a current.\nB.\nthe force between two long current carrying wires.\nC.\nthe amount of charge that passes any cross-sectional area of a wire in unit time.\nD.\nthe number of electrons that pass any cross-sectional area of a wire in unit time.",
 "ms_text": "B",
 "figures": [],
 "source": "text-layer"
@@ -19586,18 +18548,6 @@
 "p1a-4212": {
 "text": "29.\nIn a laboratory when aluminium nuclei are bombarded with \"-particles, the following reaction may take\nplace.\nHe\nAl\nP\nn\n+\n→\n+\nThis reaction is an example of\nA.\nnuclear fission.\nB.\nnuclear fusion.\nC.\nnatural radioactive decay.\nD.\nartificial transmutation.",
 "ms_text": "D",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-4213": {
-"text": "30.\nIsotopes provide evidence for the existence of\nA.\nprotons.\nB.\nelectrons.\nC.\nnuclei.\nD.\nneutrons.",
-"ms_text": "D",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-4214": {
-"text": "1.\nThe number of heartbeats of a person at rest in one hour, to the nearest order of magnitude is\nA.\n10 .\nB.\n10 .\nC.\n10 .\nD.\n10 .",
-"ms_text": "C",
 "figures": [],
 "source": "text-layer"
 },
@@ -19655,12 +18605,6 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-4223": {
-"text": "10.\nA constant force is applied to a ball of mass m.  The velocity of the ball changes from\nto\n.  The\n1v\n2v\nimpulse received by the ball is\nA.\n(\n).\nm v\nv\n+\nB.\n(\n).\nm v\nv\n−\nC.\n(\n).\nm v\nv\n+\nD.\n(\n).\nm v\nv\n−",
-"ms_text": "B",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-4224": {
 "text": "11.\nAn electric train develops a power of 1.0 MW when travelling at a constant speed of\n.  The net\n50 ms−\nresistive force acting on the train is\nA.\n50 MN.\nB.\n200 kN.\nC.\n20 kN.\nD.\n200 N.",
 "ms_text": "C",
@@ -19685,39 +18629,15 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-4228": {
-"text": "15.\nSome liquid is contained in a shallow dish that is open to the atmosphere.  The rate of evaporation of the\nliquid does not depend on\nA.\nthe temperature of the liquid.\nB.\nthe temperature of the atmosphere.\nC.\nthe depth of the liquid.\nD.\nthe pressure of the atmosphere.",
-"ms_text": "C",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-4229": {
-"text": "16.\nThe equation of state for an ideal gas, pV  nRT, describes the behaviour of real gases\n=\nA.\nonly at low pressures and large volumes.\nB.\nonly at high temperatures.\nC.\nonly at large volumes and large pressures.\nD.\nat all pressures and volumes.",
-"ms_text": "A",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-423": {
 "text": "23.\nIn a double-slit interference experiment, the following intensity pattern is observed for light of\nwavelength λ.\nintensity of light /\narbitrary units\ndiffraction\nangle / rad\n0.02\n0.04\n0.06\n–0.02\n–0.04\n–0.06\n0.2\n0.4\n0.6\n0.8\n1.0\nThe distance between the slits is d. What can be deduced about the value of the ratio λ\nd\nand the\neffect of single-slit diffraction in this experiment?\nλ\nd\nSingle-slit\ndiffraction\nA.\nnon-negligible\nB.\n0.01\nnon-negligible\nC.\nnegligible\nD.\n0.01\nnegligible",
 "ms_text": "B",
 "figures": [],
 "source": "text-layer"
 },
-"p1a-4230": {
-"text": "17.\nThe temperature of an ideal gas is reduced.  Which one of the following statements is true?\nA.\nThe molecules collide with the walls of the container less frequently.\nB.\nThe molecules collide with each other more frequently.\nC.\nThe time of contact between the molecules and the wall is reduced.\nD.\nThe time of contact between molecules is increased.",
-"ms_text": "A",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-4231": {
 "text": "18.\nOn which one of the following graphs is the wavelength \u001b and the amplitude a of a wave correctly\nrepresented?\nA.\nDisplacement\na\n0 0\n\u001b\nDistance along\nwave\nB.\nDisplacement\na\n0 0\n\u001b\nDistance along\nwave\nC.\nDistance along\nwave\nDisplacement\na\n0 0\n\u001b\nD.\nDisplacement\na\n0 0\n\u001b\nDistance along\nwave",
 "ms_text": "D",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-4232": {
-"text": "19.\nStanding waves in an open pipe come about as a result of\nA.\nreflection and superposition.\nB.\nreflection and diffraction.\nC.\nsuperposition and diffraction.\nD.\nreflection and refraction.",
-"ms_text": "A",
 "figures": [],
 "source": "text-layer"
 },
@@ -19745,12 +18665,6 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-4237": {
-"text": "24.\nWhich one of the following is a fundamental unit?\nA.\nCoulomb\nB.\nOhm\nC.\nVolt\nD.\nAmpere",
-"ms_text": "D",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-4238": {
 "text": "25.\nA battery is connected in series with a resistor R.  The battery transfers 2 000 C of charge completely\nround the circuit.  During this process, 2 500 J of energy is dissipated in the resistor R and 1 500 J is\nexpended in the battery.\nThe e.m.f. of the battery is\nA.\n2.00 V.\nB.\n1.25 V.\nC.\n0.75 V.\nD.\n0.50 V.",
 "ms_text": "A",
@@ -19772,12 +18686,6 @@
 "p1a-4240": {
 "text": "27.\nA charged particle of mass m and charge q is travelling in a uniform magnetic field with speed v such that\nthe magnetic force on the particle is F.  The magnetic force on a particle of mass 2m, charge q and speed\n2v travelling in the same direction in the magnetic field is\nA.\n4F.\nB.\n2F.\nC.\nF.\nD.\nF.",
 "ms_text": "B",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-4241": {
-"text": "28.\nAn isotope of radium has a half-life of 4 days.  A freshly prepared sample of this isotope contains N atoms.\nThe time taken for\nof the atoms of this isotope to decay is\nN\nA.\n32 days.\nB.\n16 days.\nC.\n12 days.\nD.\n8 days.",
-"ms_text": "C",
 "figures": [],
 "source": "text-layer"
 },
@@ -20111,12 +19019,6 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-4292": {
-"text": "9.\nThe inertial mass of an object defines the property that\nA.\nkeeps the object moving when no force acts on it.\nB.\nis the ratio of resultant force acting on the object and its acceleration.\nC.\ngives a measure of the amount of substance in the object.\nD.\nis inversely proportional to the acceleration of the object.",
-"ms_text": "B",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-4293": {
 "text": "10.\nWhich of the following quantities are conserved in an inelastic collision in an isolated system of two\nobjects?\nLinear momentum of system\nKinetic energy of system\nA.\nYes\nYes\nB.\nYes\nNo\nC.\nNo\nYes\nD.\nNo\nNo",
 "ms_text": "B",
@@ -20141,21 +19043,9 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-4297": {
-"text": "14.\nA temperature scale is to be constructed using the property X of a substance.\nWhich of the following must be a characteristic of the property X?\nA.\nThe value of the property must be zero at zero kelvin.\nB.\nThe property must increase with increase of temperature.\nC.\nThe property must have a different value at each temperature to be measured.\nD.\nThe value of the property must vary linearly with kelvin temperature.",
-"ms_text": "C",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-4298": {
 "text": "15.\nThermal energy may be transferred\nI.\nin a fluid as a result of density changes of the fluid.\nII.\nin a non-metallic substance as a result of lattice vibrations.\nWhich of the following correctly identifies each of these energy transfers?\nTransfer I\nTransfer II\nA.\nConvection\nConvection\nB.\nEvaporation\nConvection\nC.\nConvection\nConduction\nD.\nEvaporation\nConduction",
 "ms_text": "C",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-4299": {
-"text": "16.\nWhich of the following is not an assumption on which the kinetic model of an ideal gas is based?\nA.\nAll molecules behave as if they are perfectly elastic spheres.\nB.\nThe mean-square speed of the molecules is proportional to the kelvin temperature.\nC.\nUnless in contact, the forces between molecules are negligible.\nD.\nThe molecules are in continuous random motion.",
-"ms_text": "B",
 "figures": [],
 "source": "text-layer"
 },
@@ -20246,12 +19136,6 @@
 "p1a-4312": {
 "text": "29.\nThe existence of isotopes provides evidence for the presence of\nA.\nelectrons in atomic energy levels.\nB.\nelectrons in the nuclei of atoms.\nC.\nneutrons in the nuclei of atoms.\nD.\nprotons in the nuclei of atoms.",
 "ms_text": "C",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-4313": {
-"text": "30.\nWhen a high-energy α-particle collides with an aluminium-27 13\n27Al\n(\n)  nucleus, a nucleus of phosphorus\nmay be produced.  Which of the following equations correctly shows this transmutation?\nA.\nAl\nHe\nP\nn\n+\n→\n+\nB.\nAl\nHe\nP\np\n+\n→\n+\nC.\nAl\nHe\nP\np\n+\n→\n+\nD.\nAl\nHe\nP\nn\n+\n→\n+",
-"ms_text": "A",
 "figures": [],
 "source": "text-layer"
 },
@@ -20783,33 +19667,15 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-4394": {
-"text": "1.\nThe order of magnitude of the weight of an apple is\nA.\n10 4\n−N.\nB.\n10 2\n−N.\nC.\n1 N.\nD.\n102 N.",
-"ms_text": "C",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-4395": {
 "text": "2.\nWhich one of the following contains three fundamental units?\nA.\nMetre\nKilogram\nCoulomb\nB.\nSecond\nAmpere\nNewton\nC.\nKilogram\nAmpere\nKelvin\nD.\nKelvin\nCoulomb\nSecond",
 "ms_text": "C",
 "figures": [],
 "source": "text-layer"
 },
-"p1a-4396": {
-"text": "3.\nThe reading of a constant potential difference is made four times by a student.  The readings are\n1.176 V\n1.178 V\n1.177 V\n1.176 V.\nThe student averages these readings but does not take into account the zero error on the voltmeter.\nThe average measurement of the potential difference is\nA.\nprecise and accurate.\nB.\nprecise but not accurate.\nC.\naccurate but not precise.\nD.\nnot accurate and not precise.",
-"ms_text": "B",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-4397": {
 "text": "4.\nThe variation with time t of the speed v of an object is given by the expression\nv\nu\nat\n=\n+\nwhere u and a are constants.\nA graph of the variation with time t of speed v is plotted.  Which one of the following correctly shows\nhow the constants may be determined from this graph?\nA.\nv\n– u\nt\ngradient = a\nB.\nv\n– u\nt\ngradient = 1\na\nC.\nv\nu\nt\ngradient = a\nD.\nv\nu\nt\ngradient = 1\na",
 "ms_text": "A",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-4398": {
-"text": "5.\nWhich one of the following is a correct definition of displacement?\nA.\nDistance from a fixed point\nB.\nDistance moved from a fixed point\nC.\nDistance from a fixed point in a given direction\nD.\nDistance moved in a given direction",
-"ms_text": "C",
 "figures": [],
 "source": "text-layer"
 },
@@ -20885,12 +19751,6 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-4410": {
-"text": "17.\nThe equation of state of an ideal gas is\npV\nnRT\n=\n.\nIn this equation, the constant n is the number of\nA.\natoms in the gas.\nB.\nmolecules in the gas.\nC.\nparticles in the gas.\nD.\nmoles of the gas.",
-"ms_text": "D",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-4411": {
 "text": "18.\nThe wavelength of a progressive transverse wave is defined as\nA.\nthe distance between a crest and its neighbouring trough.\nB.\nthe distance between any two crests of the wave.\nC.\nthe distance moved by a wavefront during one oscillation of the source.\nD.\nthe distance moved by a particle in the wave during one oscillation of the source.",
 "ms_text": "C",
@@ -20912,12 +19772,6 @@
 "p1a-4414": {
 "text": "21.\nThe leaf and cap of an uncharged gold-leaf electroscope are shown below.\ncap\nleaf\nA positively charged rod is brought near to the cap of the electroscope.\nWhich diagram best shows the distribution of charge on the electroscope?\nA.\nB.\nC.\nD.",
 "ms_text": "D",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-4415": {
-"text": "22.\nThe electric field strength at a point may be defined as\nA.\nthe force exerted on unit positive charge placed at that point.\nB.\nthe force per unit positive charge on a small test charge placed at that point.\nC.\nthe work done on unit positive charge to move the charge to that point from infinity.\nD.\nthe work done per unit positive charge to move a small test charge to that point from infinity.",
-"ms_text": "B",
 "figures": [],
 "source": "text-layer"
 },
@@ -20963,18 +19817,6 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-4422": {
-"text": "29.\nRadioactive decay is a random process.  This means that\nA.\na radioactive sample will decay continuously.\nB.\nsome nuclei will decay faster than others.\nC.\nit cannot be predicted how much energy will be released.\nD.\nit cannot be predicted when a particular nucleus will decay.",
-"ms_text": "D",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-4423": {
-"text": "30.\nA freshly-prepared sample of cobalt-64 (\n)\n64Co decays by the emission of γ-ray photons.  The decay\nmay be represented by the nuclear equation\nCo\nCo\nenergy\n→\n+\n.\nAfter this decay, the binding energy per nucleon has\nA.\nincreased in magnitude because energy has been emitted from the nucleus.\nB.\ndecreased in magnitude because energy has been emitted from the nucleus.\nC.\nstayed constant because the number of nucleons in the nucleus is unchanged.\nD.\nstayed constant because the proton number is unchanged.",
-"ms_text": "A",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-4424": {
 "text": "1.\nThe ratio diameter of hydrogen atom\ndiameter of hydrogen nucleus to the nearest order of magnitude is\nA.\n102.\nB.\n105 .\nC.\n1010 .\nD.\n1015 .",
 "ms_text": "B",
@@ -20989,12 +19831,6 @@
 },
 "p1a-4426": {
 "text": "3.\nThe diagram below shows the position of the meniscus of the mercury in a mercury-in-glass\nthermometer.\nT / °C\nWhich of the following best expresses the indicated temperature with its uncertainty?\nA.\n( .\n. )\n6 0\n0 5\n±\n°C\nB.\n( .\n. )\n6 1 0 1\n±\n°C\nC.\n( .\n. )\n6 2\n0 2\n±\n°C\nD.\n( .\n. )\n6 2\n0 5\n±\n°C",
-"ms_text": "C",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-4427": {
-"text": "4.\nWhich of the following represents two vector quantities?\nA.\ndistance, acceleration\nB.\nkinetic energy, work\nC.\nforce, momentum\nD.\nelectric field strength, electric potential",
 "ms_text": "C",
 "figures": [],
 "source": "text-layer"
@@ -21035,12 +19871,6 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-4433": {
-"text": "10.\nThe momentum of a system is conserved if\nA.\nno external forces act on the system.\nB.\nno friction forces act within the system.\nC.\nno kinetic energy is lost or gained by the system.\nD.\nthe forces acting on the system are in equilibrium.",
-"ms_text": "A",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-4434": {
 "text": "11.\nA box of mass m is moved horizontally against a constant frictional force f through a distance s at\nconstant speed v.  The work done on the box is\nA.\n0.\nB.\nmgs.\nC.\n2 mv2.\nD.\nfs.",
 "ms_text": "D",
@@ -21065,12 +19895,6 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-4438": {
-"text": "15.\nThe specific latent heat of vaporisation of a substance is defined as the amount of thermal energy\nrequired to\nA.\nchange a liquid to vapour at constant pressure.\nB.\nchange a liquid to vapour at constant temperature.\nC.\nchange unit mass of liquid to vapour at constant pressure.\nD.\nchange unit mass of liquid to vapour at constant temperature.",
-"ms_text": "D",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-4439": {
 "text": "16.\nA gas is contained in a cylinder fitted with a piston as shown below.\npiston\ngas\nWhen the gas is compressed rapidly by the piston its temperature rises because the molecules of the\ngas\nA.\nare squeezed closer together.\nB.\ncollide with each other more frequently.\nC.\ncollide with the walls of the container more frequently.\nD.\ngain energy from the moving piston.",
 "ms_text": "D",
@@ -21092,12 +19916,6 @@
 "p1a-4442": {
 "text": "19.\nSound waves move faster in warm air than in cold air.  The diagram below shows plane waves in cold\nair moving towards a boundary with warm air.\nI\nwarm air\nII\nIII\ncold air\nboundary\nIV\nWhich of the arrows shows the possible direction of waves after reaching the boundary?\nA.\nI\nB.\nII\nC.\nIII\nD.\nIV",
 "ms_text": "C",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-4443": {
-"text": "20.\nThe speed of sound in still air is c.  A source of sound moves away from an observer at speed v.  What\nwill be the speed of sound as measured by the observer?\nA.\nc\nB.\nc + v\nC.\nc – v\nD.\nv – c",
-"ms_text": "A",
 "figures": [],
 "source": "text-layer"
 },
@@ -21131,12 +19949,6 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-4449": {
-"text": "26.\nA magnetic force acts on an electric charge in a magnetic field when\nA.\nthe charge is not moving.\nB.\nthe charge moves in the direction of the magnetic field.\nC.\nthe charge moves in the opposite direction to the magnetic field.\nD.\nthe charge moves at right angles to the lines of the magnetic field.",
-"ms_text": "D",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-445": {
 "text": "5.\nA stone is falling at a constant velocity vertically down a tube filled with oil.  Which of the following\nstatements about the energy changes of the stone during its motion are correct?\nI.\nThe gain in kinetic energy is less than the loss in gravitational potential energy.\nII.\nThe sum of kinetic and gravitational potential energy of the stone is constant.\nIII.\nThe work done by the force of gravity has the same magnitude as the work done by\nfriction.\nA.\nI and II only\nB.\nI and III only\nC.\nII and III only\nD.\nI, II and III",
 "ms_text": "B",
@@ -21146,12 +19958,6 @@
 "p1a-4450": {
 "text": "27.\nThe emission and absorption spectra of different elements provides evidence for the existence of\nA.\nisotopes.\nB.\nneutrons.\nC.\nprotons.\nD.\natomic energy levels.",
 "ms_text": "D",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-4451": {
-"text": "28.\nThe nucleus of an atom contains protons.  The protons are prevented from flying apart by\nA.\nthe presence of orbiting electrons.\nB.\nthe presence of gravitational forces.\nC.\nthe presence of strong attractive nuclear forces.\nD.\nthe absence of Coulomb repulsive forces at nuclear distances.",
-"ms_text": "C",
 "figures": [],
 "source": "text-layer"
 },
@@ -21431,12 +20237,6 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-4495": {
-"text": "2.\nWhich one of the following is a fundamental unit in the SI system?\nA.\nAmpere\nB.\nVolt\nC.\nOhm\nD.\nTesla",
-"ms_text": "A",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-4496": {
 "text": "3.\nWhich one of the following measurements is stated correctly to two significant digits?\nA.\n0.006 m\nB.\n0.06 m\nC.\n600 m\nD.\n620 m",
 "ms_text": "D",
@@ -21476,12 +20276,6 @@
 "p1a-4501": {
 "text": "8.\nA horse pulls a boat along a canal at constant speed in a straight-line as shown below.\nhorse\nP\nF\nL\nboat\ndirection of travel\nThe horse exerts a constant force F on the boat.  The water exerts a constant drag force L and a\nconstant force P on the boat.  The directions of F, L and P are as shown.  Which one of the following\nbest represents a free-body diagram for the boat?\nA.\nF\nL\nP\nB.\nF\nL\nP\nC.\nF\nL\nP\nD.\nF\nL\nP",
 "ms_text": "B",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-4502": {
-"text": "9.\nIf the resultant external force acting on a particle is zero, the particle\nA.\nmust have constant speed.\nB.\nmust be at rest.\nC.\nmust have constant velocity.\nD.\nmust have zero momentum.",
-"ms_text": "C",
 "figures": [],
 "source": "text-layer"
 },
@@ -21533,12 +20327,6 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-4510": {
-"text": "17.\nTwo ideal gases X and Y, are contained in a cylinder at constant temperature.  The mass of the atoms\nof X is m and of Y is 4m.\nWhich one of the following is the correct value of the ratio\naverage kinetic energy of the atoms of Y\naverage kinetic energy of the atoms of X ?\nA.\nB.\nC\nD.",
-"ms_text": "A",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-4511": {
 "text": "18.\nContainer X below has volume V and holds n moles of an ideal gas at kelvin temperature T.  Container Y\nhas volume 2V and holds 3n moles of an ideal gas also at kelvin temperature T.\nvolume V\ntemperature T\nn moles\npressure PX\nvolume 2V\ntemperature T\n3n moles\npressure PY\ncontainer X\ncontainer Y\nThe pressure of the gas in X is PX and in Y is PY.\nThe ratio P\nP\nX\nY\nis\nA.\n.\nB.\n.\nC.\n5.\nD.\n6.",
 "ms_text": "A",
@@ -21584,12 +20372,6 @@
 "p1a-4518": {
 "text": "25.\nIn the two circuits X and Y below, each cell has an e.m.f. E and negligible internal resistance.  Each\nresistor has a resistance R.\ncircuit X\nE\nR\ncircuit Y\nE\nR\nR\nThe power dissipated in circuit X is P.\nThe best estimate for the power dissipated in circuit Y is\nA.\nP\n4 .\nB.\nP\n2 .\nC.\n2P.\nD.\n4P.",
 "ms_text": "C",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-4519": {
-"text": "26.\nThe drift velocity of the electrons in a copper wire in which there is an electric current is\nA.\nequal to the speed of light.\nB.\nclose to that of the speed of light.\nC.\nof the order of a few kilometres per second.\nD.\nof the order of a few millimetres per second.",
-"ms_text": "D",
 "figures": [],
 "source": "text-layer"
 },
@@ -22139,12 +20921,6 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-4604": {
-"text": "1.\nAn object has an acceleration of 2.0 m s−2.  Which of the following gives the change in the speed of\nthe object after 7.00 s to the correct number of significant digits?\nA.\n14 m s−1\nB.\n14.0 m s−1\nC.\n14.00 m s−1\nD.\n14.000 m s−1",
-"ms_text": "A",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-4605": {
 "text": "2.\nA particle is moving in a circular path of radius r.  The time taken for one complete revolution is T.\nThe acceleration a of the particle is given by the expression\na\nr\nT\n= 4\nπ\n.\nWhich of the following graphs would produce a straight-line?\nA.\na against T\nB.\na against T  2\nC.\na against 1\nT\nD.\na against 1\nT",
 "ms_text": "D",
@@ -22193,12 +20969,6 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-4612": {
-"text": "9.\nAn object of mass m is initially at rest.  An impulse I acts on the object.  The change in kinetic energy\nof the object is\nA.\nI\nm\n.\nB.\nI\nm\n.\nC.\nI 2m.\nD.\n2I 2m.",
-"ms_text": "A",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-4613": {
 "text": "10.\nThe graph below shows the variation with displacement d of the force F acting on a particle.\nF\ns\nr\nd\ndmax\nThe area that represents the work done by the force between d = 0 and d = dmax is\nA.\ns − r.\nB.\nr.\nC.\ns.\nD.\ns + r.",
 "ms_text": "D",
@@ -22214,12 +20984,6 @@
 "p1a-4615": {
 "text": "12.\nTwo points P and Q are at distances r and 2r respectively from the centre of a compact disc (CD) as\nshown.\nP\nr\n2r\nQ\nWhen the disc is rotating about its centre, the ratio of the acceleration at P\nacceleration at Q is\nA.\n.\nB.\n1.\nC.\n2.\nD.\n2.",
 "ms_text": "A",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-4616": {
-"text": "13.\nThe internal energy of a solid substance is equal to the\nA.\naverage kinetic energy of the molecules.\nB.\ntotal kinetic energy of the molecules.\nC.\ntotal potential energy of the molecules.\nD.\ntotal potential and total kinetic energy of the molecules.",
-"ms_text": "D",
 "figures": [],
 "source": "text-layer"
 },
@@ -22310,12 +21074,6 @@
 "p1a-463": {
 "text": "23.\nPlanet X has mass M and radius R.  Planet Y has mass 2M and radius 3R.  The gravitational field\nstrength at the surface of planet X is g.  What is the gravitational field strength at the surface of\nplanet Y?\nA.\ng\nB.\ng\nC.\ng\nD.\ng",
 "ms_text": "A",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-4630": {
-"text": "27.\nWhich of the following identifies the significant interaction(s) between nucleons inside the nucleus?\nA.\nNuclear only\nB.\nCoulomb only\nC.\nNuclear and Coulomb\nD.\nGravitational, nuclear and Coulomb",
-"ms_text": "C",
 "figures": [],
 "source": "text-layer"
 },
@@ -22415,20 +21173,8 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-4647": {
-"text": "14.\nA lump of metal is initially at a temperature of 100°C.  The metal is heated so that its temperature rises\nby θ degrees, as measured on the Celsius scale.  The rise in temperature, as measured on the Kelvin\nscale is\nA.\nθ − 273.\nB.\nθ.\nC.\nθ + 273.\nD.\nθ + 373.",
-"ms_text": "B",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-4648": {
 "text": "15.\nMetals are, in general, better thermal conductors than non-metals.  The explanation for this difference\nis that, in a metal, the main mechanism by which energy is transferred is by\nA.\nlattice vibrations.\nB.\nfree electrons.\nC.\npositive ions.\nD.\nphotons.",
-"ms_text": "B",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-4649": {
-"text": "16.\nA large mass M of ice of specific latent heat L is at its melting point (0 C\n° ).  A small mass m of water\nat θ °C is poured on to the block of ice.  The specific heat capacity of water is S.  Which one of the\nfollowing is a correct expression for the mass of ice melted?\nA.\nmL\nSθ\nB.\nmS\nL\nθ\nC.\nMS\nL\nθ\nD.\nML\nSθ",
 "ms_text": "B",
 "figures": [],
 "source": "text-layer"
@@ -22508,12 +21254,6 @@
 "p1a-4661": {
 "text": "28.\nThe nuclear notation for cadmium-114 is 48\n114Cd.  Which one of the following correctly shows the\ncomposition of this nucleus?\nNumber of protons\nNumber of neutrons\nNumber of nucleons\nA.\nB.\nC.\nD.",
 "ms_text": "A",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-4662": {
-"text": "29.\nA sample of a radioactive isotope of half-life T1\n2 initially contains N atoms.  Which one of the following\ngives the number of atoms of this isotope that have decayed after a time 3\n2T ?\nA.\n8 N\nB.\n3 N\nC.\n3 N\nD.\n8 N",
-"ms_text": "D",
 "figures": [],
 "source": "text-layer"
 },
@@ -22781,12 +21521,6 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-4705": {
-"text": "2.\nThe volume of the Earth is approximately 1012 km3 and the volume of a grain of sand is\napproximately 1 mm3.  The order of magnitude of the number of grains of sand that can fit in the\nvolume of the Earth is\nA.\n1012.\nB.\n1018.\nC.\n1024.\nD.\n1030.",
-"ms_text": "D",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-4706": {
 "text": "3.\nThree forces of magnitude F1 =3.0 N, F2 =4.0 N and F3 =6.0 N act at a point.  The point is in equilibrium.\nThe magnitude of the resultant of F1 and F2 is\nA.\n1.0 N.\nB.\n5.0 N.\nC.\n6.0 N.\nD.\n7.0 N.",
 "ms_text": "C",
@@ -22796,12 +21530,6 @@
 "p1a-4707": {
 "text": "4.\nThe graph below shows the variation with time t of the displacement d of a body moving along a\nstraight-line.\nd\nt\nWhich graph best represents the variation with time t of the velocity v of this body?\nA.\nv\nB.\nv\nt\nt\nC.\nv\nD.\nv\nt\nt",
 "ms_text": "B",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-4708": {
-"text": "5.\nA body starting from rest moves along a straight-line under the action of a constant force.  After\ntravelling a distance d the speed of the body is v.\ninitial position\nd\nv\nThe speed of the body when it has travelled a distance d\n2 from its initial position is\nA.\nv\n.\nB.\nv\n.\nC.\nv\n.\nD.\nv\n2 2\n.",
-"ms_text": "C",
 "figures": [],
 "source": "text-layer"
 },
@@ -22841,12 +21569,6 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-4714": {
-"text": "11.\nA body moving along a straight-line has mass 3.0 kg and kinetic energy 24 J.  The motion is then\nopposed by a net force of 4.0 N.  The body will come to rest after travelling a distance of\nA.\n2.0 m.\nB.\n6.0 m.\nC.\n8.0 m.\nD.\n12 m.",
-"ms_text": "B",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-4715": {
 "text": "12.\nA brick is placed on the surface of a flat horizontal disc as shown in the diagram below.  The disc is\nrotating at constant speed about a vertical axis through its centre.  The brick does not move relative to\nthe disc.\nbrick\ndisc\naxis of rotation\nWhich of the diagrams below correctly represents the horizontal force or forces acting on the brick?\nA.\nB.\nC.\nD.",
 "ms_text": "D",
@@ -22868,12 +21590,6 @@
 "p1a-4718": {
 "text": "15.\nA metal rod and a rubber rod are at the same temperature.  When held in the hand, the metal rod\n“feels” colder than the rubber rod.  The best explanation for this observation is that the metal\nA.\nhas a lower specific heat capacity than rubber.\nB.\nhas a higher melting point than rubber.\nC.\nis a better conductor of thermal energy than rubber.\nD.\nis a better absorber of thermal energy than rubber.",
 "ms_text": "C",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-4719": {
-"text": "16.\nA fixed quantity of an ideal gas is compressed at constant temperature.  The best explanation for the\nincrease in pressure is that the molecules\nA.\nare moving faster.\nB.\nare colliding more frequently with the container walls.\nC.\nexert greater forces on each other.\nD.\nare colliding more frequently with each other.",
-"ms_text": "B",
 "figures": [],
 "source": "text-layer"
 },
@@ -22915,12 +21631,6 @@
 },
 "p1a-4725": {
 "text": "22.\nX and Y are two identical conducting spheres separated by a distance d.  X has a charge +6 µC and\nY has a charge –2 µC.  The electric force between them is + F (i.e. attractive).  The spheres are touched\ntogether and are then returned to their original separation d.  The force between them now is\nA.\n+ F.\nB.\n– F.\nC.\n+ F\n.\nD.\n−F\n.",
-"ms_text": "D",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-4726": {
-"text": "23.\nAn electrically neutral conducting sphere is suspended vertically from an insulating thread.\nQ\nthread\nsphere\nA point charge of magnitude Q is brought near the sphere.  The electric force between the point charge\nand the sphere\nA.\ndepends on whether Q is positive or negative.\nB.\nis always zero.\nC.\nis always repulsive.\nD.\nis always attractive.",
 "ms_text": "D",
 "figures": [],
 "source": "text-layer"
@@ -23453,12 +22163,6 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-4807": {
-"text": "1.\nThe time interval between human heartbeats is of the order of\nA.\n10–2 s.\nB.\n10–1 s.\nC.\n100 s.\nD.\n101 s.",
-"ms_text": "C",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-4808": {
 "text": "2.\nThe kilowatt-hour is equivalent to approximately\nA.\n60 J.\nB.\n3.6  103 J.\nC.\n8.6  104 J.\nD.\n3.6  106 J.",
 "ms_text": "D",
@@ -23492,12 +22196,6 @@
 "p1a-4812": {
 "text": "6.\nAn object is dropped from rest from a point several hundred metres above the surface of the Earth at\ntime t = 0.  The object strikes the ground at t = T and air resistance is not negligible.\nWhich of the following sketch graphs best shows the variation with time t, of the speed v of\nthe object?\nB.\nD.\nA.\nC.\nT\nt\nT\nT\nT\nt\nt\nt\nv\nv\nv\nv",
 "ms_text": "C",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-4813": {
-"text": "7.\nWhich of the following is a correct definition of average acceleration?\nA.\nchange in velocity\ntime taken\nB.\nvelocity\ntime taken\nC.\nchange in speed\ntime taken\nD.\nspeed\ntime taken",
-"ms_text": "A",
 "figures": [],
 "source": "text-layer"
 },
@@ -23609,12 +22307,6 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-4830": {
-"text": "24.\nWhich of the following is a correct statement of Ohm’s law?\nA.\nThe resistance of a conductor is always constant.\nB.\nThe current in a conductor is always proportional to the potential difference across the\nconductor.\nC.\nThe resistance of a conductor increases with increasing temperature.\nD.\nThe resistance of a conductor is constant only if the temperature of the conductor is constant.",
-"ms_text": "D",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-4831": {
 "text": "25.\nAn electron and a proton are accelerated from rest through potential differences of the same\nmagnitude.  After acceleration the speed of the electron is ve and the speed of the proton is vp .\nWhich of the following is the best estimate for the ratio v\nv\np\ne\n?\nA.\nB.\nC.\nD.",
 "ms_text": "C",
@@ -23696,12 +22388,6 @@
 "p1a-4843": {
 "text": "7.\nA rocket is moving through space.  The rocket engine ejects a mass m of exhaust gases in time t.\nThe speed of the exhaust gases, relative to the rocket, is v as shown below.\nexhaust gases, speed v\nrocket\ndirection of motion\nof rocket\nWhich of the following expressions is the magnitude of the force exerted on the rocket by the\nexhaust gases?\nA.\nmv\nB.\nmv2\nC.\nmvt\nD.\nmv\nt",
 "ms_text": "D",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-4844": {
-"text": "8.\nAn object is suspended from the roof of a lift (elevator) as shown below.\nlift (elevator)\nobject\nWhen the lift is moving upwards at constant speed, the weight of the object is W and its mass is M.\nWhich of the following correctly gives the mass and the weight of the object as the lift is\naccelerating upwards?\nMass\nWeight\nA.\nM\nW\nB.\nM\ngreater than W\nC.\ngreater than M\nW\nD.\ngreater than M\ngreater than W",
-"ms_text": "B",
 "figures": [],
 "source": "text-layer"
 },
@@ -23837,12 +22523,6 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-4865": {
-"text": "29.\nWhich of the following statements best describes the random nature of radioactive decay?\nA.\nThe decaying nucleus emits either an α-particle , or a β-particle or a          photon.\nB.\nThe type of radiation emitted by the decaying nucleus cannot be predicted.\nC.\nThe time at which a particular nucleus will decay cannot be predicted.\nD.\nThe decay of a nucleus is unaffected by environmental conditions.\nγ-ray",
-"ms_text": "C",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-4866": {
 "text": "30.\nThe graph below illustrates the variation with nucleon number (mass number) N of the binding energy\nper nucleon E of nuclei.\nWhich of the labelled nuclei is the most stable?\nE\nC\nB\nD\nA\nN",
 "ms_text": "C",
@@ -23972,12 +22652,6 @@
 "p1a-4885": {
 "text": "19.\nA string with both ends fixed is made to vibrate in the second harmonic mode as shown by the\ndashed lines in the diagram below.\nP\nQ\nThe solid line shows a photograph of the string at a particular instant of time.  Two points on the\nstring have been marked P and Q.\nWhich of the following correctly compares both the period of vibration of P and Q and the\naverage speed of P and Q?\nPeriod\nAverage speed\nA.\nsame\nsame\nB.\nsame\ndifferent\nC.\ndifferent\nsame\nD.\ndifferent\ndifferent",
 "ms_text": "B",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-4886": {
-"text": "20.\nThe phenomenon of diffraction is associated with\nA.\nsound waves only.\nB.\nlight waves only.\nC.\nwater waves only.\nD.\nall waves.",
-"ms_text": "D",
 "figures": [],
 "source": "text-layer"
 },
@@ -24113,12 +22787,6 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-4907": {
-"text": "1.\nWhich of the following contains only fundamental SI units?\nA.\nampere\nnewton\nsecond\nB.\nvolt\nsecond\nkelvin\nC.\nmole\nampere\nkilogram\nD.\nkilogram\nmetre\ntesla",
-"ms_text": "C",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-4908": {
 "text": "2.\nThe mass of a body is measured to be 0.600 kg and its acceleration to be 3 m s–2 .  The net force\non the body, expressed to the correct number of significant figures is\nA.\n1.8 N.\nB.\n1.80 N.\nC.\n2 N .\nD.\n2.0 N.",
 "ms_text": "C",
@@ -24133,12 +22801,6 @@
 },
 "p1a-491": {
 "text": "21.\nWhen an alpha particle collides with a nucleus of nitrogen-14 14\n(\nN), a nucleus X can be produced\ntogether with a proton.  What is X?\nA.\n8X\nB.\n8X\nC.\n9X\nD.\n9X",
-"ms_text": "B",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-4910": {
-"text": "4.\nBoth random and systematic errors are present in the measurement of a particular quantity.\nWhat changes, if any, would repeated measurements of this quantity have on the random and\nsystematic errors?\nRandom\nSystematic\nA.\nreduced\nreduced\nB.\nreduced\nunchanged\nC.\nunchanged\nreduced\nD.\nunchanged\nunchanged",
 "ms_text": "B",
 "figures": [],
 "source": "text-layer"
@@ -24191,45 +22853,15 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-4919": {
-"text": "13.\nA force of magnitude F1 accelerates a body of mass m from rest to a speed v.  A force of\nmagnitude F2 accelerates a body of mass 2m from rest to a speed 2v.\nThe ratio\nwork done by\nwork done by\nF\nF is\nA.\n2.\nB.\n4.\nC.\n8.\nD.\n16.",
-"ms_text": "C",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-492": {
 "text": "22.\nThe mass defect for deuterium is 4 ´ 10–30 kg.  What is the binding energy of deuterium?\nA.\n4 ´ 10–7 eV\nB.\n8 ´ 10–2 eV\nC.\n2 ´ 106 eV\nD.\n2 ´ 1012 eV",
 "ms_text": "C",
 "figures": [],
 "source": "text-layer"
 },
-"p1a-4920": {
-"text": "14.\nTwo bodies are brought into thermal contact with each other.  No thermal energy transfer takes place\nbetween the bodies.  It may be deduced therefore, that the bodies must have the same\nA.\nspecific heat capacity.\nB.\nheat capacity.\nC.\ntemperature.\nD.\ninternal energy.",
-"ms_text": "C",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-4921": {
-"text": "15.\nAn ideal gas is kept in a container of fixed volume at a temperature of 30°C and a pressure of 6.0 atm.\nThe gas is heated at constant volume to a temperature of 330°C.\npressure 6.0 atm\nnew pressure?\ntemperature 30°C\ntemperature 330°C\ngas\ngas\nThe new pressure of the gas is about\nA.\n0.60 atm.\nB.\n3.0 atm.\nC.\n12 atm.\nD.\n66 atm.",
-"ms_text": "C",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-4922": {
-"text": "16.\nA liquid is heated in a well-insulated container.  The power input to the liquid and its specific heat\ncapacity are known.\nWhich of the following quantities must be known in order to calculate the rate at which the\ntemperature increases?\nA.\nThe time for which the liquid is heated\nB.\nThe initial temperature of the liquid\nC.\nThe final temperature of the liquid\nD.\nThe mass of the liquid",
-"ms_text": "D",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-4923": {
 "text": "17.\nWhich of the following is not an assumption of the kinetic theory of gases?\nA.\nThe volume of the molecules is negligible compared to the volume of the gas.\nB.\nThe average kinetic energy of the molecules is proportional to the absolute temperature.\nC.\nThe collisions of molecules with the walls and with each other are elastic.\nD.\nThere are no forces between the molecules except during contact.",
 "ms_text": "B",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-4924": {
-"text": "18.\nThe phenomenon of diffraction is associated with\nA.\nsound waves only.\nB.\nlight waves only.\nC.\nwater waves only.\nD.\nall waves.",
-"ms_text": "D",
 "figures": [],
 "source": "text-layer"
 },
@@ -24289,12 +22921,6 @@
 },
 "p1a-4933": {
 "text": "27.\nA positively charged particle enters a region of uniform magnetic field.  The direction of the\nparticle’s velocity is parallel to the direction of the magnetic field as shown in the diagram below.\ncharged particle\nregion of uniform magnetic field\nWhich of the following diagrams correctly shows the path of the charged particle while in the region\nof magnetic field?\nA.\nB.\nC.\nD.",
-"ms_text": "A",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-4934": {
-"text": "28.\nThe Geiger-Marsden alpha particle scattering experiment provides evidence for the existence of\nA.\natomic nuclei.\nB.\nneutrons.\nC.\nprotons.\nD.\nnuclear energy levels.",
 "ms_text": "A",
 "figures": [],
 "source": "text-layer"
@@ -24839,21 +23465,9 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-5017": {
-"text": "1.\nWhich list gives the masses of the particles in ascending order of magnitude?\nleast → greatest\nA.\nα-particle\nβ-particle\nproton\nB.\nproton\nα-particle\nβ-particle\nC.\nproton\nβ-particle\nα-particle\nD.\nβ-particle\nproton\nα-particle",
-"ms_text": "D",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-5018": {
 "text": "2.\nThe kilowatt-hour (kW h) is equivalent to\nA.\n6.0 × 104 J .\nB.\n6.0 × 104 W .\nC.\n3.6 × 106 J .\nD.\n3.6 × 106 W .",
 "ms_text": "C",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-5019": {
-"text": "3.\nA small steel ball falls from rest through a distance of 3 m.  When calculating the time of fall,\nair resistance can be ignored because\nA.\nair is less dense than steel.\nB.\nair resistance increases with the speed of the ball.\nC.\nthe air is not moving.\nD.\nair resistance is much less than the weight of the ball.",
-"ms_text": "D",
 "figures": [],
 "source": "text-layer"
 },
@@ -24875,12 +23489,6 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-5022": {
-"text": "6.\nTwo identical metal spheres are held above the ground as shown.\nspheres\n(not to scale)\nground\nThe separation between them is small compared to their distance above the ground.  When the spheres\nare released, the separation of the spheres will\nA.\nremain constant.\nB.\ndecrease continuously.\nC.\nincrease continuously.\nD.\nincrease initially and then remain constant.",
-"ms_text": "A",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-5023": {
 "text": "7.\nAn object is falling, in air, towards the Earth’s surface.\nWhat changes occur in the acceleration and in the velocity of the object as it approaches\nterminal velocity?\nacceleration\nvelocity\nA.\ndecreases to zero\nincreases continuously\nB.\ndecreases to zero\nincreases to a constant value\nC.\nconstant\nincreases to a constant value\nD.\nconstant\nincreases continously",
 "ms_text": "B",
@@ -24893,27 +23501,9 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-5025": {
-"text": "9.\nWhat is the condition for an object to be in translational equilibrium?\nA.\nThe forces acting upwards are equal to the forces acting downwards.\nB.\nThe object must be at rest.\nC.\nThe object must be moving at constant speed.\nD.\nThere is no resultant force on the object in any direction.",
-"ms_text": "D",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-5026": {
 "text": "10.\nA ball of mass M hits a wall at speed V normal to the wall.  It rebounds with speed v normal to the\nwall as shown below.\nwall\nM\nV\nv\nleft\nright\nWhat is the magnitude of the change in momentum of the ball and the direction of the force that the\nwall exerts on the ball?\nchange in momentum\ndirection of force\nA.\nM(V – v)\nto the right\nB.\nM(V – v)\nto the left\nC.\nM(V + v)\nto the right\nD.\nM(V + v)\nto the left",
 "ms_text": "D",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-5027": {
-"text": "11.\nA rocket is fired vertically into the air.  When the rocket reaches its maximum height, the rocket\nexplodes.\nWhat change, if any, occurs in the momentum and in the kinetic energy of the rocket during\nthe explosion?\nmomentum\nkinetic energy\nA.\nincreases\nincreases\nB.\nincreases\nconstant\nC.\nconstant\nincreases\nD.\nconstant\nconstant",
-"ms_text": "C",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-5028": {
-"text": "12.\nA box of weight W is moved at constant velocity v along a horizontal floor.  There is a constant\nfrictional force F between the box and the floor.\nWhat is the power required to move the box through a distance s?\nA.\nFs\nB.\nFv\nC.\nWs\nD.\nWv",
-"ms_text": "B",
 "figures": [],
 "source": "text-layer"
 },
@@ -24947,20 +23537,8 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-5033": {
-"text": "17.\nA sample of an ideal gas is contained in a cylinder.  The volume of the gas is suddenly decreased.\nA student makes the following statements to explain the change in pressure of the gas.\nI.\nThe average kinetic energy of the gas atoms increases.\nII.\nThe atoms of the gas hit the walls of the cylinder more frequently.\nIII.\nThere are more atoms that are able to collide with the walls of the cylinder.\nWhich of these statements is true?\nA.\nI and II only\nB.\nI and III only\nC.\nII and III only\nD.\nI, II and III",
-"ms_text": "A",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-5034": {
 "text": "18.\nA transverse travelling wave has amplitude A0 and wavelength λ.\nThe distance between a crest and its neighbouring trough, measured in the direction of energy transfer\nof the wave is equal to\nA.\nA0 .\nB.\n2A0 .\nC.\nλ\n.\nD.\nλ .",
-"ms_text": "C",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-5035": {
-"text": "19.\nA light wave travelling through a vacuum is incident on a block of glass.  What change, if any,\noccurs in the frequency and amplitude of the wave as it travels into the glass?\nfrequency\namplitude\nA.\ndecreases\ndecreases\nB.\ndecreases\nconstant\nC.\nconstant\ndecreases\nD.\nconstant\nconstant",
 "ms_text": "C",
 "figures": [],
 "source": "text-layer"
@@ -25037,12 +23615,6 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-5047": {
-"text": "1.\nAn elephant has a life expectancy of 60 years.  Which of the following gives the order of magnitude\nof this lifetime?\nA.\n1011 s\nB.\n109 s\nC.\n107 s\nD.\n105 s",
-"ms_text": "B",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-5048": {
 "text": "2.\nThe frequency f of waves of wavelength λ travelling on the surface of deep water is given by\nf\ng\n=\n2πλ\nwhere g is the acceleration of free fall.\nWhich of the following will yield a straight-line graph?\ny-axis\nx-axis\nA.\nf  2\nλ\nB.\nf  2\nλ\nC.\nf\nλ\nD.\nf\nλ",
 "ms_text": "A",
@@ -25075,12 +23647,6 @@
 },
 "p1a-5052": {
 "text": "6.\nA steel sphere is dropped from rest in oil.  Which of the following graphs best represents the variation\nwith time of the speed of the sphere?\nA.\nspeed\nB.\nspeed\ntime\ntime\nC.\nspeed\nD.\nspeed\ntime\ntime",
-"ms_text": "A",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-5053": {
-"text": "7.\nAn electric motor has an input power of 160 W.  In raising a load, 120 W of power is dissipated.\nThe best estimate for the efficiency of the motor is\nA.\n25 %.\nB.\n33 %.\nC.\n57 %.\nD.\n75 %.\n\nQuestions 8 and 9 both refer to the following information and graph.\nThe graph below shows the variation with load of the length of a spring.\nlength L\nZ\nY\nX\nW\nload\nFor a load W the length of the spring is L.",
 "ms_text": "A",
 "figures": [],
 "source": "text-layer"
@@ -25178,12 +23744,6 @@
 "p1a-5068": {
 "text": "22.\nThe diagram below shows the displacement-position graph at a particular instant for a\nlongitudinal wave travelling along a spring.\ndisplacement to right\ndisplacement to left\n+\n–\nC\nB\nD\nA\nposition\nA positive displacement on the graph indicates that the coils of the spring are displaced to the right of\ntheir equilibrium position.\nAt which position along the spring is the displacement of two adjacent coils a maximum?\nA.\nA\nB.\nB\nC.\nC\nD.\nD",
 "ms_text": "B",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-5069": {
-"text": "23.\nWhich of the following is a unit for electrical resistance?\nA.\nW A–2\nB.\nA V –1\nC.\nV W –2 s\nD.\nW V –2",
-"ms_text": "A",
 "figures": [],
 "source": "text-layer"
 },
@@ -25493,18 +24053,6 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-5117": {
-"text": "1.\nThe diameter of a proton is of the order of which of the following?\nA.\n10–12 m\nB.\n10–13 m\nC.\n10–14 m\nD.\n10–15 m",
-"ms_text": "D",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-5118": {
-"text": "2.\nWhich of the following is a list of fundamental units only?\nA.\nkilogram, mole, kelvin\nB.\nkilogram, coulomb, kelvin\nC.\nampere, mole, centigrade\nD.\ncoulomb, mole, celsius",
-"ms_text": "A",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-5119": {
 "text": "3.\nThe speed of sound v in a gas is related to the pressure p and density D of the gas by the formula\nv\np\nD\n=\nγ\nwhere γ is a constant.\nThe speed v is measured at constant density for different values of pressure p.  Which of the following\ngraphs should produce a straight line?\nA.\nv against p\nB.\nv2 against p\nC.\nv against γ p\nD.\nv against p\nD",
 "ms_text": "B",
@@ -25535,12 +24083,6 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-5123": {
-"text": "7.\nA feather is dropped from rest at a height of 9.0 m above the surface of the Moon.  It takes 3.0 s to\nreach the surface.  Based on this observation, which of the following is the best estimate of the\nacceleration of free fall at the surface of the Moon?\nA.\n0.50 m s–2\nB.\n1.0 m s–2\nC.\n2.0 m s–2\nD.\n3.0 m s–2",
-"ms_text": "C",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-5124": {
 "text": "8.\nA small object P is suspended by a vertical light string.  It is then pulled to one side by a force equal\nin magnitude to the weight of the object and held stationary in the position shown below.\nP\nWhich of the following is the correct free-body diagram for the forces acting on P in the position\nshown above?\nA.\nB.\nC.\nD.",
 "ms_text": "A",
@@ -25550,12 +24092,6 @@
 "p1a-5125": {
 "text": "9.\nA body of weight W is sliding down an inclined plane at constant speed.  The plane makes an\nangle θ to the horizontal.\nθ\nW\nWhich of the following is the magnitude of the frictional force acting on the block?\nA.\nW\nB.\nW cos θ\nC.\nW tan θ\nD.\nW sin θ",
 "ms_text": "D",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-5126": {
-"text": "10.\nWhich of the following is a correct statement of Newton’s second law?\nA.\nThe change in momentum of a body is proportional to the external force acting on the body.\nB.\nThe force acting on a body is equal to the acceleration of the body.\nC.\nThe rate of change of momentum of a body is equal to the external force acting on the body.\nD.\nThe force acting on a body is proportional to the mass of the body.",
-"ms_text": "C",
 "figures": [],
 "source": "text-layer"
 },
@@ -25595,21 +24131,9 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-5133": {
-"text": "17.\nAn isolated container is divided into two equal volumes by a partition.  In each part of the container\nthere is an ideal gas.  They have the same pressure P.  The partition is removed.  Which of the\nfollowing is the final pressure?\nA.\nP\nB.\nP\nC.\nP\nD.\n2P",
-"ms_text": "B",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-5134": {
 "text": "18.\nWhen a balloon is inflated the walls of the balloon experience a pressure due to the gas inside.\nAccording to the kinetic theory of gases this pressure is caused by the\nA.\nmolecular forces between gas molecules.\nB.\ntransfer of momentum from the gas molecules to the walls.\nC.\nstrong nuclear force between the gas molecules and the walls.\nD.\ntransfer of mass from the gas molecules to the walls.",
 "ms_text": "B",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-5135": {
-"text": "19.\nA transverse wave is moving along a string.  Two points on the string are separated by half a wavelength.\nThe velocities of these points are always\nA.\nconstant.\nB.\nin a direction parallel to the direction of propagation of the wave.\nC.\nopposite to each other.\nD.\nthe same as each other.",
-"ms_text": "C",
 "figures": [],
 "source": "text-layer"
 },
@@ -25661,18 +24185,6 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-5143": {
-"text": "27.\nTwo long, parallel wires are separated by a distance of 1.0 m.  The current in each wire is 1.0 A.\nWhich of the following is the magnitude of the force on 1.0 m length of each wire?\nA.\n2π×107 N\nB.\n2×107 N\nC.\n2π×10–7 N\nD.\n2×10–7 N",
-"ms_text": "D",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-5144": {
-"text": "28.\nWhich of the following gives evidence to support the existence of atomic energy levels?\nA.\nα-particle scattering\nB.\nAbsorption spectra\nC.\nThe existence of isotopes\nD.\nβ-decay",
-"ms_text": "B",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-5145": {
 "text": "29.\nAn α-particle is produced in a nuclear reaction.  The equation for the reaction is shown below.\nLi\nn\nX\n+\n=\n+\nα\nWhich of the following correctly identifies the atomic number and mass number of the nuclide X?\nAtomic number\nMass number\nA.\nB.\nC.\nD.",
 "ms_text": "C",
@@ -25682,12 +24194,6 @@
 "p1a-5146": {
 "text": "30.\nA freshly prepared sample contains 4.0 µg of the isotope iodine-131.  The half-life of iodine-131\nis 8 days.  Which of the following is the best estimate for the mass of the iodine-131 remaining\nafter 24 days?\nA.\n1.3 µg\nB.\n1.0 µg\nC.\n0.5 µg\nD.\nZero",
 "ms_text": "C",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-5147": {
-"text": "1.\nInstantaneous velocity is defined as...\nA.\ndisplacement\ntime taken\n.\nB.\nrate of change of position.\nC.\ndistance moved\ntime taken\n.\nD.\nrate of change of distance.",
-"ms_text": "B",
 "figures": [],
 "source": "text-layer"
 },
@@ -25709,45 +24215,9 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-5151": {
-"text": "5.\nA spring obeys Hooke’s law and has a spring constant k.\nThe spring is extended horizontally. The extension of the spring is x.\nWhen released, the spring returns to its original length in time Dt.\nWhat is the average power developed by the spring as it returns to its original length?\nA.\nk\nt\nx\n2D\nB.\nk\nt\nx\nD\nC.\nk\nt\nx2\n2D\nD.\nk\nt\nx2\nD",
-"ms_text": "C",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-5152": {
-"text": "6.\nAn object of mass 5.0 kg is initially at rest. An impulse of 2.0 N s acts on the object.\nWhat is the final kinetic energy of the object?\nA.\n0.40 J\nB.\n10 J\nC.\n20 J\nD.\n40 J",
-"ms_text": "A",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-5153": {
-"text": "7.\nA block of ice of mass M is at its melting point.\nA smaller mass m of water at a temperature of T °C is placed on the top surface of the ice and\nremains there.\nwater\nice\nThe specific latent heat of fusion of ice is L and the specific heat capacity of water is c.\nWhat mass of ice melts?\nA.\nmcT\nL\nB.\nmLT\nc\nC.\nMcT\nL\nD.\nMLT\nc",
-"ms_text": "A",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-5154": {
-"text": "8.\nWhat is a primary cause of the enhanced greenhouse effect?\nA.\nMelting of ice at Earth’s poles\nB.\nIncreases in volcanic activity\nC.\nDeforestation of rain forests\nD.\nBurning of fossil fuels",
-"ms_text": "D",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-5155": {
-"text": "9.\nAn ideal gas is held in a cylinder by a piston. The piston compresses the gas rapidly.\ngas\nThe average speed of the gas molecules increases because the gas molecules...\nA.\nhave a smaller volume available in which they can move.\nB.\nreceive thermal energy transferred from outside the cylinder.\nC.\nreceive energy from the piston as they collide with it.\nD.\nmake more collisions every second with each other.",
-"ms_text": "C",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-5156": {
 "text": "10.\nThree combinations of resistors are shown. The resistors are identical.\nP\nQ\nR\nWhat is the total resistance of each combination of resistors in order of increasing resistance?\nA.\nP Q R\nB.\nQ P R\nC.\nP R Q\nD.\nQ R P",
 "ms_text": "D",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-5157": {
-"text": "11.\nA continuous belt of width 0.60 m travels at a constant speed of 2.5 m s-1. The belt has a uniform\ndistribution of charge of 5.0 mC m-2 on its surface.\nAs the belt passes a point all the charge is removed and is carried as a current in a wire.\nwire\n2.5 m s−1\n0.60 m\nbelt\nWhat is the current in the wire?\nA.\n1.2 mA\nB.\n7.5 mA\nC.\n19 mA\nD.\n21 mA",
-"ms_text": "B",
 "figures": [],
 "source": "text-layer"
 },
@@ -25781,24 +24251,6 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-5163": {
-"text": "17.\nA planet P has a diameter one-third that of the Earth. The mass of Earth is 18 times that of P.\nThe gravitational field strength at the surface of the Earth is g.\nWhat is the gravitational field strength at the surface of P?\nA.\ng\nB.\ng\nC.\n2g\nD.\n6g",
-"ms_text": "B",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-5164": {
-"text": "18.\nThe unit of m 0 × e 0 expressed in fundamental SI units is...\nA.\nm-2 s2.\nB.\nT C N-1 m-1 s.\nC.\nm2 s-2.\nD.\nT C2 A-1 N-1 m-1.",
-"ms_text": "A",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-5165": {
-"text": "19.\nCharge is moving in a wire that is at right angles to a uniform magnetic field.\nThe length of the wire is 0.32 m.\nWhen the current in the wire is increased by 5.0 A, the force acting on the wire increases\nby 4.0 mN.\nWhat is the strength of the magnetic field?\nA.\n2.5 mT\nB.\n25 mT\nC.\n40 T\nD.\n40 kT",
-"ms_text": "A",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-5166": {
 "text": "20.\nNegative charge carriers travel counter-clockwise in a circular coil that lies in the plane of the page.\nThe coil is in a uniform magnetic field directed into the page.\ncoil\nWhat is the magnetic effect on the coil?\nA.\nThe coil will rotate clockwise in the plane of the paper.\nB.\nThe coil will rotate counter-clockwise in the plane of the paper.\nC.\nThe diameter of the coil will tend to increase.\nD.\nThe diameter of the coil will tend to decrease.",
 "ms_text": "C",
@@ -25808,36 +24260,6 @@
 "p1a-5167": {
 "text": "21.\nIn this question, all diagrams are drawn to scale.\nPart of the emission spectrum of an atom is shown.\nincreasing wavelength\nWhich set of energy levels can give rise to this part of the emission spectrum?\nA.\nenergy\nground\nstate\nB.\nenergy\nground\nstate\nC.\nenergy\nground\nstate\nD.\nenergy\nground\nstate",
 "ms_text": "A",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-5168": {
-"text": "22.\nAn ion X contains the following particles:\n•\t 53 protons\n•\t 89 neutrons\n•\t 54 electrons.\nWhat is the nuclear notation for X?\nA.\n142X\nB.\n89X\nC.\n143X\nD.\n107X",
-"ms_text": "A",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-5169": {
-"text": "23.\nA suitable material for use as a moderator in a nuclear reactor is...\nA.\ncadmium.\nB.\nconcrete.\nC.\nuranium-238.\nD.\nwater.",
-"ms_text": "D",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-5170": {
-"text": "24.\nIn a simple model of a nuclear reactor, four neutrons are emitted per fission on average.\nThe average number of neutrons absorbed by the control rods is Nc per fission.\nThe average number of neutrons that are lost through the walls of the reactor is N1 per fission.\nAny remaining neutrons induce further fissions.\nWhat are possible values for Nc and N1 for the reactor to maintain a steady reaction?\nNc\nN1\nA.\nB.\nC.\nD.",
-"ms_text": "C",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-5171": {
-"text": "25.\nA star has a parallax angle of 1 × 10-2 arc-second at the orbit of the Earth.\nWhat is the distance from the Sun to the star?\nA.\n0.01 pc\nB.\n0.02 pc\nC.\n50 pc\nD.\n100 pc\n\b",
-"ms_text": "D",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-5172": {
-"text": "1.\nA ball is initially 50 m above the ground. The ball is thrown vertically upwards and takes 5.0 s to\nreach the ground. Air resistance is negligible.\nWhat is the initial speed of the ball?\nA.\n10 m s-1\nB.\n15 m s-1\nC.\n25 m s-1\nD.\n35 m s-1",
-"ms_text": "B",
 "figures": [],
 "source": "text-layer"
 },
@@ -25859,24 +24281,6 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-5176": {
-"text": "5.\nSphere X falls through a fluid with terminal velocity v. Sphere Y is made of the same material and\nfalls through the same fluid. The radius of sphere Y is double that of sphere X.\nWhat is the terminal velocity of sphere Y?\nA.\nv\nB.\nv\nC.\n2v\nD.\n4v",
-"ms_text": "D",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-5177": {
-"text": "6.\nX and Y are two spherical black-body radiators. X has a radius R and emits half the total power\nof Y. The absolute temperature of X is double that of Y.\nWhat is the radius of Y?\nA.\n2 2R\nB.\n4R\nC.\n4 2R\nD.\n16R",
-"ms_text": "C",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-5178": {
-"text": "7.\nThe albedo of the atmosphere above a small region on the Earth’s surface is 0.25. The solar\nconstant is S.\nWhat is the incoming intensity of solar radiation incident on this region when the Sun is\ndirectly overhead?\nA.\nS\nB.\nS\nC.\nS\nD.\nS",
-"ms_text": "C",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-5179": {
 "text": "8.\nA gas is held in a container. An identical container holds the same number of more massive\nmolecules of another gas at the same temperature.\nWhat is true about the density and pressure in both containers?\nDensity in both containers\nPressure in both containers\nA.\nsame\nsame\nB.\nsame\ndifferent\nC.\ndifferent\nsame\nD.\ndifferent\ndifferent",
 "ms_text": "C",
@@ -25889,21 +24293,9 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-5180": {
-"text": "9.\nA wire of length L is used in an electric heater. When the potential difference across the wire is\n200 V, the power transferred in the wire is 500 W. A second wire is made from the same metal and\nhas the same cross-sectional area. When a potential difference of 400 V is applied across the\nsecond wire, the power transferred is 2000 W.\nWhat is the length of the second wire?\nA.\nL\nB.\nL\nC.\nL\nD.\n2L",
-"ms_text": "C",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-5181": {
 "text": "10.\nFour identical resistors are connected as shown.\nX\nY\nWhat is current in X\ncurrent in Y ?\nA.\nB.\nC.\nD.",
 "ms_text": "D",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-5182": {
-"text": "11.\nA pendulum of length L oscillates with an angular frequency ω. The mass of the pendulum is\ndoubled and its length is changed to L\n4 .\nWhat is the new angular frequency of the pendulum?\nA.\nω\nB.\nω\nC.\n2ω\nD.\n2 2ω",
-"ms_text": "C",
 "figures": [],
 "source": "text-layer"
 },
@@ -25913,20 +24305,8 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-5184": {
-"text": "13.\nAn ultraviolet wave is travelling in a vacuum.\nWhat is the frequency and the nature of the wave?\nWave frequency / Hz\nNature of the wave\nA.\ntransverse\nB.\nlongitudinal\nC.\n10-7\ntransverse\nD.\n10-7\nlongitudinal",
-"ms_text": "A",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-5185": {
 "text": "14.\nA pipe of length 0.75 m is closed at one end. The speed of sound of the air in the pipe is 330 m s-1.\nWhat are the frequencies of the first two harmonics in the pipe?\nA.\n110 Hz and 220 Hz\nB.\n110 Hz and 330 Hz\nC.\n220 Hz and 440 Hz\nD.\n220 Hz and 660 Hz",
-"ms_text": "B",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-5186": {
-"text": "15.\nFor a lightly damped oscillation…\nA.\nthe amplitude goes to zero within one period of oscillation.\nB.\nthe oscillation frequency does not change with time.\nC.\nenergy is transferred from the oscillation as quickly as possible.\nD.\nthe oscillation frequency equals the undamped oscillation frequency.",
 "ms_text": "B",
 "figures": [],
 "source": "text-layer"
@@ -25955,12 +24335,6 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-5190": {
-"text": "19.\nTwo parallel wires X and Y carry the same current. There is a repulsive force per unit length F  on\neach wire. The direction of the current in each wire is reversed. The current in X is doubled and the\ncurrent in Y stays the same. The separation of X and Y is also doubled.\nWhat is the magnitude and direction of the force per unit length on each wire?\nMagnitude\nDirection\nA.\nF\nrepulsive\nB.\nF\nattractive\nC.\nF\nrepulsive\nD.\nF\nattractive",
-"ms_text": "A",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-5191": {
 "text": "20.\nGases in the atmosphere are compounds of 6\n12C, 1\n1H, 8\n16O and 7\n14N.\nFour of these gases are CO2, N2O, CH4 and H2O. A pure sample of each gas is produced.\nEach sample has the same volume, pressure, and temperature.\nWhich sample has the smallest mass?\nA.\nCH4\nB.\nN2O\nC.\nCO2\nD.\nH2O",
 "ms_text": "A",
@@ -25970,36 +24344,6 @@
 "p1a-5192": {
 "text": "21.\nSome transitions between the energy states of an atom are shown.\nn = 4\nn = 3\nn = 2\nn = 1\nE2\nE4\nE1\nE3\nWhich transition will emit a photon with the longest wavelength?\nA.\nE1\nB.\nE2\nC.\nE3\nD.\nE4",
 "ms_text": "D",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-5193": {
-"text": "22.\nA fusion reaction of one nucleus of hydrogen-2 and one nucleus of hydrogen-3 converts a mass\nof 0.024 u into energy. A fission reaction of one nucleus of uranium-235 converts a mass of 0.48 u\ninto energy.\nWhat is energy released per unit mass of hydrogen\nenergy released per unit mass of uranium ?\nA.\n0.050\nB.\n0.426\nC.\n2.35\nD.\n20.0",
-"ms_text": "C",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-5194": {
-"text": "23.\nThree statements about gamma radiation are:\nI.\nIt travels faster than beta radiation in a vacuum.\nII.\nIt has a greater penetration ability than beta radiation.\nIII.\nIt has a greater ionizing ability than beta radiation.\nWhich statements are correct?\nA.\nI and II only\nB.\nI and III only\nC.\nII and III only\nD.\nI, II and III",
-"ms_text": "A",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-5195": {
-"text": "24.\nThe moderator in a nuclear power station…\nA.\nincreases the proportion of U-235 in the fuel source.\nB.\ntransfers internal energy from the reactor to the turbines.\nC.\nallows operators to regulate the rate of power production.\nD.\ndecreases the kinetic energy of neutrons in the reactor.",
-"ms_text": "D",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-5196": {
-"text": "25.\nStars X and Y have the same surface temperature. Star X has a radius R and is a distance d from\nEarth. The distance of star Y from Earth is d\n2 . The apparent brightness of Y is double that of X.\nWhat is the radius of star Y?\nA.\nR\nB.\n2 R\nC.\nR\nD.\n2R\n\b",
-"ms_text": "B",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-5197": {
-"text": "1.\nA car decelerates uniformly to rest. From an initial velocity v to a velocity v\n2 , it covers a distance d.\nHow much further does it travel before coming to rest?\nA.\nd\nB.\nd\nC.\nd\nD.\nd",
-"ms_text": "B",
 "figures": [],
 "source": "text-layer"
 },
@@ -26027,32 +24371,8 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-5201": {
-"text": "5.\nA ball of mass m collides with a stationary ball of mass 3m. After colliding, the two balls\nmove together.\nWhat is the percentage loss in kinetic energy of the system?\nA.\n0 %\nB.\n25 %\nC.\n50 %\nD.\n75 %",
-"ms_text": "D",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-5202": {
 "text": "6.\nA ball of mass 0.4 kg is attached to a string of length 0.8 m. The ball is rotated in a vertical circle\nsuch that the speed at the lowest position is 6.0 m s- 1.\n0.8 m\nWhat is the tension in the string when the ball is at the lowest position?\nA.\n4.0 N\nB.\n14 N\nC.\n18 N\nD.\n22 N",
-"ms_text": "D",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-5203": {
-"text": "7.\nA liquid is heated at a constant rate in an open container. The temperature of the liquid rises by\n0.50 °C per second until it boils. In a period of 10 minutes after reaching boiling point, half the mass\nof the liquid has vaporized.\nWhat is\nspecific heat capacity of the liquid\nspecific latent heat of vaporization of the liquid ?\nA.\nB.\nC.\nD.",
-"ms_text": "A",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-5204": {
-"text": "8.\nStar X has a surface temperature T, luminosity L and radius R.\nThe luminosity of star Y is 4L and the surface temperature is 2T.\nWhat is the radius of star Y?\nA.\nR\nB.\nR\nC.\n2R\nD.\n4R",
-"ms_text": "A",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-5205": {
-"text": "9.\nA student makes three statements about Earth’s albedo.\nI.\nIt varies daily.\nII.\nIt depends on latitude.\nIII.\nIt depends on cloud formation.\nWhich of the statements are correct?\nA.\nI and II only\nB.\nI and III only\nC.\nII and III only\nD.\nI, II and III",
 "ms_text": "D",
 "figures": [],
 "source": "text-layer"
@@ -26075,12 +24395,6 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-5209": {
-"text": "13.\nA simple pendulum oscillates with period T on Earth. The mass of the pendulum is doubled and\noscillates on the Moon where the acceleration due to gravity is 1\n6 that of Earth. The length of the\npendulum stays the same.\nWhat is the period of the pendulum on the Moon?\nA.\n12 T\nB.\n6 T\nC.\n3 T\nD.\n2 T",
-"ms_text": "B",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-5210": {
 "text": "14.\nThe diagram below shows a snapshot of a transverse wave on a rope. Points P and Q are two\npoints on the rope at a position shown in the diagram. The subsequent motion of P is upwards.\nQ\nP\nWhat is the direction of motion of Q and the direction of travel of the wave?\nDirection of motion of Q\nDirection of travel of the wave\nA.\nUpwards\nLeft to right\nB.\nDownwards\nLeft to right\nC.\nUpwards\nRight to left\nD.\nDownwards\nRight to left",
 "ms_text": "C",
@@ -26093,27 +24407,9 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-5212": {
-"text": "16.\nS1 and S2 are two coherent sound sources with no phase difference. The wavelength of both\nwaves is 0.20 m. P is a point 6.0 m away from S1 and 6.5 m away from S2 respectively. At P the\namplitude of the wave from S1 is x0 and from S2 is 2 x0.\nWhat is the resultant amplitude at P?\nA.\nB.\nx0\nC.\n2 x0\nD.\n3 x0",
-"ms_text": "B",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-5213": {
-"text": "17.\nThe relationship between the period of a planet’s orbit T and the distance to the Sun R can be\nexpressed as T n ∝ R m where n and m are constants.\nWhat is a possible pair of values for n and m?\nn\nm\nA.\n1.0\n3.0\nB.\n1.0\n1.5\nC.\n2.0\n1.5\nD.\n2.0\n1.0",
-"ms_text": "B",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-5214": {
 "text": "18.\nPoint X is at a distance d from the centre of Earth. d is larger than the radius of Earth. The\ngravitational field strength at X is gX. Point Y is at a distance 3d from the centre of Earth.\nWhat is the difference in the magnitude of gravitational field strengths between X and Y?\nA.\ngX\nB.\ngX\nC.\ngX\nD.\ngX",
 "ms_text": "A",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-5215": {
-"text": "19.\nTwo isolated identical point charges, Q1 and Q2, are separated by distance d. The electrostatic\nforce on each charge is F. The charge of Q1 is halved.\nWhat is the electrostatic force on each charge?\nForce on Q1\nForce on Q2\nA.\nF\nF\nB.\nF\nF\nC.\nF\nF\nD.\nF\nF",
-"ms_text": "C",
 "figures": [],
 "source": "text-layer"
 },
@@ -26126,24 +24422,6 @@
 "p1a-5217": {
 "text": "21.\nThe energy levels of an atom in which an electron transitions from E1 to E4 are shown. E1 is the\nground state.\ndiagram to scale\nE3\nE2\nE1\nE5 E4\nHow many different wavelengths can be emitted when electrons return to the ground state\nfrom E4?\nA.\nB.\nC.\nD.",
 "ms_text": "C",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-5218": {
-"text": "22.\nThorium-232 (\n232Th) is an unstable nuclide. It decays by emitting an alpha particle followed by a\nbeta minus (β−) particle.\nWhat is the number of protons and neutrons in the final nuclide?\nNumber of protons\nNumber of neutrons\nA.\nB.\nC.\nD.",
-"ms_text": "C",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-5219": {
-"text": "23.\nA pure sample of radon-222 decays into polonium with a half-life of 4 days. A measurement is\nmade of its radioactivity. The initial count rate is 420 counts per second. The measured background\ncount is 20 counts per second.\nWhat is the measured count rate after 8 days?\nA.\nB.\nC.\nD.",
-"ms_text": "D",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-5220": {
-"text": "24.\nWhich component is responsible for slowing down neutrons in a nuclear reactor to increase the\nlikelihood of nuclear fission?\nA.\nModerator\nB.\nControl rods\nC.\nFuel rods\nD.\nHeat exchanger",
-"ms_text": "A",
 "figures": [],
 "source": "text-layer"
 },
@@ -26186,18 +24464,6 @@
 "p1a-5227": {
 "text": "25.\nA long straight wire is in the plane of a rectangular conducting loop of wire.  The straight wire carries a\nconstant current I as shown in the figure below and is moved towards the rectangular loop.\nI\nWhile the wire is being moved towards the rectangular loop, the current in the loop\nA.\nis always zero.\nB.\nflows clockwise around the loop.\nC.\nflows counterclockwise around the loop.\nD.\nalternates, first one way then the opposite way around the loop.",
 "ms_text": "C",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-5228": {
-"text": "26.\nThomson conducted an experiment to measure the ratio of the charge to mass of cathode rays.  At one\npoint in the experiment, an electric field was aligned\nA.\nparallel to the gravitational field.\nB.\nperpendicular to the gravitational field.\nC.\nparallel to a magnetic field.\nD.\nperpendicular to a magnetic field.",
-"ms_text": "D",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-5229": {
-"text": "27.\nThe electron-volt is a unit of\nA.\ncharge.\nB.\nenergy.\nC.\nelectrical potential difference.\nD.\nelectric field.",
-"ms_text": "B",
 "figures": [],
 "source": "text-layer"
 },
@@ -26285,21 +24551,9 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-5242": {
-"text": "14.\nA surfer is out beyond the breaking surf in a deep-water region where the ocean waves are sinusoidal in\nshape.  The crests are 20 m apart and the surfer rises a vertical distance of 4.0 m from wave trough to\ncrest, in a time of 2.0 s.  What is the speed of the waves?\nA.\n1.0\nms−\nB.\n2.0\nms−\nC.\n5.0\nms−\nD.\n10.0\nms−",
-"ms_text": "C",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-5243": {
 "text": "15.\nA street musician is playing an instrument in a large, open city square.  Although Abdul cannot see the\nmusician around the corner, he can still be heard.  The main phenomenon that allows Abdul to hear the\nmusician is\nmusician\nAbdul\nA.\nthe Doppler effect.\nB.\ndiffraction.\nC.\nrefraction.\nD.\nreflection.",
 "ms_text": "B",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-5244": {
-"text": "16.\nWhich one of the following is not an electromagnetic wave?\nA.\nradio\nB.\nmicrowaves\nC.\nultrasound\nD.\nX-rays",
-"ms_text": "C",
 "figures": [],
 "source": "text-layer"
 },
@@ -26318,12 +24572,6 @@
 "p1a-5247": {
 "text": "19.\nA piano tuner is making use of the phenomenon of beats in order to tune a piano.  He sounds a tuning fork\nwhich produces a pure tone and at the same time strikes a key on the piano.  As he tunes the piano note\nmore closely to the tuning fork note, the beats he hears will become\nA.\nless frequent.\nB.\nmore frequent.\nC.\nsofter.\nD\nlouder",
 "ms_text": "A",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-5248": {
-"text": "20.\nIf the refractive indices of water and a particular glass are 1.33 and 1.56 respectively, then total internal\nreflection at an interface between them\nA.\ncan never occur.\nB.\nmay occur only when the light goes from glass to water.\nC.\nmay occur only when the light goes from water to glass.\nD.\nmay occur for light going either from water to glass or from glass to water.",
-"ms_text": "B",
 "figures": [],
 "source": "text-layer"
 },
@@ -26363,12 +24611,6 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-5254": {
-"text": "26.\nWhen two bodies are in contact, the direction of thermal energy transfer depends on their\nA.\nsurface areas.\nB.\nmasses.\nC.\nspecific heat capacities.\nD.\ntemperatures.",
-"ms_text": "D",
-"figures": [],
-"source": "text-layer"
-},
 "p1a-5255": {
 "text": "27.\nA pair of charged, parallel metal plates have voltages as shown in the figure below.\nThe work required to move a small positive test charge from Plate 2 to Plate 1 is\nA.\ngreatest for path X.\nB.\ngreatest for path Y.\nC.\ngreatest for path Z.\nD.\nthe same for all paths.\nPlate 1\nPlate 2\n+12.0 V\n0 V\nX\nY\nZ",
 "ms_text": "D",
@@ -26384,12 +24626,6 @@
 "p1a-5257": {
 "text": "29.\nTwo parallel wires carry currents\nand\nin the same direction as shown, and\n= 2\nThe magnitude of\n1I\n2I\n2I\n1I.\nthe force on wire 1 due to the current in wire 2 is\nThe magnitude of the force on wire 2 due to the current\n1F.\nin wire 1 is\nA.\n4 1F.\nB.\n2 1F.\nC.\n1F.\nD.\n1F .\nwire 1\nwire 2\nI1\nI 2 = 2 I1",
 "ms_text": "C",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-5258": {
-"text": "30.\nAn electron and a proton travelling with the same velocity are injected into a region of uniform magnetic\nfield at\nto the magnetic field direction.  The initial magnetic forces on them are\n90!\nA.\nequal in magnitude and direction.\nB.\nequal in magnitude and opposite in direction.\nC.\nequal in magnitude and perpendicular to each other.\nD.\nin opposite directions and differing in magnitude by the ratio of their masses.",
-"ms_text": "B",
 "figures": [],
 "source": "text-layer"
 },
@@ -26438,12 +24674,6 @@
 "p1a-5265": {
 "text": "37.\nIn order that an electron has a de Broglie wavelength equal to that of a proton\nA.\ntheir momenta must be equal.\nB.\ntheir kinetic energies must be equal.\nC.\ntheir velocities must be equal.\nD.\nthe ratio of their energies must be equal to the ratio of their masses.",
 "ms_text": "A",
-"figures": [],
-"source": "text-layer"
-},
-"p1a-5266": {
-"text": "38.\nNuclei with a Z number greater than about 20 and which are stable against radioactive decay have\nA.\nequal numbers of neutrons and protons.\nB.\nmore neutrons than protons.\nC.\nfewer neutrons than protons.\nD.\nno neutrons.",
-"ms_text": "B",
 "figures": [],
 "source": "text-layer"
 },
@@ -27521,12 +25751,6 @@
 "figures": [],
 "source": "text-layer"
 },
-"p1a-5350": {
-"text": "A small block of metal is taken out of boiling water, where it had come to equilibrium at $100\\,^\\circ\\mathrm{C}$, and placed into a calorimeter containing water at $0\\,^\\circ\\mathrm{C}$. The mass of the block is equal to the mass of cold water. The specific heat capacity of the metal is less than that of the water. Ignoring any transfer of thermal energy to the container, the equilibrium temperature of the block plus water will be\n\nA. less than $50\\,^\\circ\\mathrm{C}$.\nB. $50\\,^\\circ\\mathrm{C}$.\nC. more than $50\\,^\\circ\\mathrm{C}$.\nD. $100\\,^\\circ\\mathrm{C}$.",
-"ms_text": "A",
-"figures": [],
-"source": "vision"
-},
 "p1a-5351": {
 "text": "A bimetallic strip is made of brass and iron as shown below. At room temperature, it is straight.\n\n[F1]\n\nThe coefficients of linear expansion for brass and iron are given below:\n\n$\\alpha_{\\mathrm{brass}} = 2.4\\times10^{-5}\\ \\mathrm{K^{-1}}$\n$\\alpha_{\\mathrm{iron}} = 1.1\\times10^{-5}\\ \\mathrm{K^{-1}}$\n\nWhich one of the following correctly states what will happen when the temperature of the strip is increased or decreased?\n\n| | Temperature of strip increased | Temperature of strip decreased |\n|---|---|---|\n| A. | Bends down | Bends up |\n| B. | Bends down | Bends down |\n| C. | Bends up | Bends up |\n| D. | Bends up | Bends down |",
 "ms_text": "A",
@@ -27880,12 +26104,6 @@
 "id": "2F6"
 }
 ],
-"source": "vision"
-},
-"p1a-5378": {
-"text": "*Force at the top.* A ball is thrown vertically upwards. At the **top** of its path, what forces, if any, act on the ball?\n\nA. No forces\nB. Only a downward force\nC. Only an upward force\nD. Both an upward and a downward force",
-"ms_text": "B",
-"figures": [],
 "source": "vision"
 },
 "p1a-5379": {
