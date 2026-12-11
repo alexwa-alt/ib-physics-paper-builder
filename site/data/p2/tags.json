@@ -141012,6 +141012,7 @@
   "suggested_section": null,
   "difficulty": 2,
   "text": "From a photograph of flashing wing-light images and two fixed lights 30 m apart, find the scale of the film, the average velocities between spots, and the average acceleration of the aeroplane.",
+  "band": 3,
   "types": [
    "calculation"
   ],
@@ -141054,6 +141055,7 @@
   "suggested_section": null,
   "difficulty": 2,
   "text": "From a graph of a transverse wave on a spring at two times, determine direction, wavelength, amplitude, speed and frequency. Then analyse the motion of particle P: direction, average speed and period.",
+  "band": 3,
   "types": [
    "calculation",
    "data"
@@ -141099,6 +141101,7 @@
   "suggested_section": null,
   "difficulty": 2,
   "text": "Write the beta-minus decay equation for carbon-14. Explain why activity falls despite a constant decay probability, and calculate the age of a bowl from its count rate relative to new wood.",
+  "band": 3,
   "types": [
    "explanation",
    "calculation"
@@ -141139,8 +141142,9 @@
   ],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 3,
   "text": "A van hits a stationary braked car and the two skid 15 m together. Find the van's speed before impact using momentum conservation and friction work, then explain whether a seat belt and a headrest protect the driver.",
+  "band": 4,
   "types": [
    "calculation",
    "explanation"
@@ -141185,6 +141189,7 @@
   "suggested_section": null,
   "difficulty": 2,
   "text": "A body slides from rest down a smooth ramp and leaves horizontally from height h2 above the floor. Sketch its path and show the landing distance is d = 2√(h1h2).",
+  "band": 3,
   "types": [
    "data",
    "explanation"
@@ -141225,6 +141230,7 @@
   "suggested_section": null,
   "difficulty": 2,
   "text": "Four 3 Ω bulbs on a 15 V battery in a series-parallel circuit: compare brightness, find equivalent resistance and bulb D's I, V, P. Then discuss non-ohmic filaments, resistance changes, meter connection and a burnt-out bulb.",
+  "band": 3,
   "types": [
    "calculation",
    "explanation",
@@ -141270,6 +141276,7 @@
   "suggested_section": null,
   "difficulty": 2,
   "text": "A student mixes ice at -12 °C with warm water in an insulated jug and measures the final temperature. Students set up the energy balance for the latent heat of fusion, explain each term, state an assumption, and explain the constant temperature during melting at molecular level.",
+  "band": 3,
   "types": [
    "explanation",
    "recall"
@@ -141311,6 +141318,7 @@
   "suggested_section": null,
   "difficulty": 2,
   "text": "A cottage wall has two layers of equal thickness, board with half the conductivity of wood, in steady state with surface temperatures 25 °C and -5 °C. Students compare the energy transfer rates, compare the temperature differences, and calculate the interface temperature.",
+  "band": 3,
   "types": [
    "explanation",
    "calculation"
@@ -141354,6 +141362,7 @@
   "suggested_section": null,
   "difficulty": 2,
   "text": "A 4.0 N block on an incline is just about to slip at 30°. Students draw the forces, show the coefficient of friction is 0.60, and calculate the initial acceleration at 60°.",
+  "band": 3,
   "types": [
    "data",
    "explanation",
@@ -141398,6 +141407,7 @@
   "suggested_section": null,
   "difficulty": 2,
   "text": "Using a graph of gravitational potential against distance from a planet's centre, find the potential at the surface, the energy to move 1 kg to a higher point, the kind of energy it then has, the energy to reach infinity, and the escape velocity.",
+  "band": 3,
   "types": [
    "recall",
    "calculation"
@@ -141439,6 +141449,7 @@
   "suggested_section": null,
   "difficulty": 1,
   "text": "A car travels at constant speed round a circular bend. Calculate its acceleration, give its direction and identify the origin of the force causing it.",
+  "band": 1,
   "types": [
    "calculation",
    "recall"
@@ -141478,6 +141489,7 @@
   "suggested_section": null,
   "difficulty": 2,
   "text": "Questions on the neutron: why it was postulated, the evidence from Chadwick's experiment that the radiation was neutral, the principles behind measuring its mass, and the equation for free neutron decay.",
+  "band": 3,
   "types": [
    "recall"
   ],
@@ -141519,6 +141531,7 @@
   "suggested_section": null,
   "difficulty": 2,
   "text": "For the fusion reaction 2H + 2H -> 3He + n with mass change 0.0035 u, calculate the energy released and say what form it takes. Then show that the deuterium in 1 kg of water could power a 4 kW household for nearly 60 hours.",
+  "band": 3,
   "types": [
    "calculation",
    "recall",
@@ -141563,6 +141576,7 @@
   "suggested_section": null,
   "difficulty": 1,
   "text": "Give a renewable and a non-renewable energy source and explain the classification. Show that 35 000 MWh per year from ten turbines is about 400 kW per turbine, and state two disadvantages of wind power.",
+  "band": 1,
   "types": [
    "explanation",
    "recall"
@@ -141609,6 +141623,7 @@
   "suggested_section": null,
   "difficulty": 2,
   "text": "A heat engine operates between reservoirs at 1327 °C and 527 °C. The question asks why it cannot be 100% efficient, for the Carnot efficiency, for the energy rejected in one hour at 20% efficiency, and how an isothermal expansion is consistent with the Kelvin statement.",
+  "band": 3,
   "types": [
    "explanation",
    "calculation"
@@ -141648,8 +141663,9 @@
   "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 3,
+  "difficulty": 2,
   "text": "Blood flow question: explain how blood pressure depends on body posture, compare mean velocity and flow resistance of two arteries of different diameter, and explain artery changes during exercise.",
+  "band": 3,
   "types": [
    "explanation",
    "calculation"
@@ -141688,8 +141704,9 @@
   "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 3,
   "text": "Scaling in mammals: explain with estimates why a baby is more at risk from cold than an adult, and state one assumption made.",
+  "band": 4,
   "types": [
    "explanation",
    "recall"
@@ -141728,6 +141745,7 @@
   "suggested_section": null,
   "difficulty": 2,
   "text": "Questions on human hearing: explain conductive hearing loss, why a hearing-aid user gains little from a Hi-Fi system, and estimate the least detectable intensity given a 40 dB loss at 1000 Hz.",
+  "band": 3,
   "types": [
    "explanation",
    "calculation"
@@ -141764,6 +141782,7 @@
   "suggested_section": null,
   "difficulty": 2,
   "text": "Questions on models of the solar system: why planets are 'wanderers', how Copernicus differed from Ptolemy, and how the Copernican model explains Mars' apparent wandering using a diagram.",
+  "band": 3,
   "types": [
    "explanation"
   ],
@@ -141800,8 +141819,9 @@
   ],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 1,
   "text": "Questions on Newton: why the Principia was in Latin, the modern term for 'quantity of matter', and why rockets can work in space using Newton's laws.",
+  "band": 1,
   "types": [
    "application",
    "recall",
@@ -141844,6 +141864,7 @@
   "suggested_section": null,
   "difficulty": 2,
   "text": "Derive photon momentum p = h/λ and relate it to the de Broglie hypothesis. Then show, using the momentum of electrons accelerated through 1000 V, why a crystal was needed to measure their wavelength.",
+  "band": 3,
   "types": [
    "explanation"
   ],
@@ -141885,6 +141906,7 @@
   "suggested_section": null,
   "difficulty": 2,
   "text": "State three pieces of information obtainable from a star's spectrum. Then, for a spectrum whose lines split into pairs and recombine over time, describe the system producing it and explain with diagrams.",
+  "band": 3,
   "types": [
    "recall",
    "explanation"
@@ -141922,6 +141944,7 @@
   "suggested_section": null,
   "difficulty": 2,
   "text": "Show that an infinite, static universe with uniformly distributed stars predicts a uniformly bright sky (Olbers' paradox). Then suggest alternative postulates that explain the dark night sky.",
+  "band": 3,
   "types": [
    "explanation",
    "recall"
@@ -141957,8 +141980,9 @@
   "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 3,
   "text": "A swimmer crosses a river with a current; calculate the times for the across-current and up-and-down-current routes and their ratio. Then relate the analogy to the Michelson-Morley experiment (ether, assumption, null result).",
+  "band": 4,
   "types": [
    "calculation",
    "recall"
@@ -142000,8 +142024,9 @@
   ],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 1,
   "text": "Use time dilation to find the relative speed of two observers from their measured time intervals. Then explain the relativity of simultaneity.",
+  "band": 2,
   "types": [
    "calculation",
    "explanation"
@@ -142039,6 +142064,7 @@
   "suggested_section": null,
   "difficulty": 1,
   "text": "Explain Einstein's account of gravity as spacetime curvature. Explain gravitational redshift.",
+  "band": 2,
   "types": [
    "explanation"
   ],
@@ -142074,6 +142100,7 @@
   "suggested_section": null,
   "difficulty": 2,
   "text": "Explain how a virtual image in a plane mirror can be seen. Then discuss convex mirrors for shop security, and find the position, size and nature of the image of a 1.8 m customer 2.5 m from a convex mirror of radius 1.0 m.",
+  "band": 3,
   "types": [
    "explanation",
    "recall",
@@ -142117,6 +142144,7 @@
   "suggested_section": null,
   "difficulty": 2,
   "text": "Sketch the intensity pattern for double-slit interference when the slits are narrow compared with their separation, and when the slit width is comparable to their separation. Explain why the two patterns differ.",
+  "band": 3,
   "types": [
    "data",
    "explanation"
@@ -142154,6 +142182,7 @@
   "suggested_section": null,
   "difficulty": 2,
   "text": "Explain why Polaroid sunglasses give a clearer view of the pond bottom than ordinary sunglasses. Find the angle to the normal at which the person should look, given n = 1.3.",
+  "band": 3,
   "types": [
    "explanation",
    "calculation"
@@ -142193,6 +142222,7 @@
   "suggested_section": null,
   "difficulty": 2,
   "text": "Distance against time squared graph for an object rolling down an incline. Asks what the gradient represents, systematic error, proportionality, acceleration, and drawing error-bar gradient lines.",
+  "band": 3,
   "types": [
    "explanation",
    "calculation"
@@ -142235,8 +142265,9 @@
   ],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 1,
   "text": "Water falls 75 m at 6.0 m^3/s. Outline the energy changes, estimate the available power with an assumption, and calculate the water's temperature rise given 70% conversion to internal energy.",
+  "band": 2,
   "types": [
    "explanation",
    "calculation"
@@ -142278,8 +142309,9 @@
   ],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 1,
   "text": "Ionisation chamber with radon (alpha emitter) at 400 V gives a small current. Describe how the current arises, why it diminishes, and plot current against time for a 60 s half-life from 80 pA.",
+  "band": 2,
   "types": [
    "explanation",
    "data"
@@ -142324,6 +142356,7 @@
   "suggested_section": null,
   "difficulty": 2,
   "text": "Standing waves on a violin string: sketch modes, calculate wavelength, frequency and finger position. Also explain beats and describe Young's double slit experiment and its pattern.",
+  "band": 3,
   "types": [
    "data",
    "calculation",
@@ -142371,6 +142404,7 @@
   "suggested_section": null,
   "difficulty": 2,
   "text": "A d.c. motor: forces, poles, commutator, measuring and efficiency of a motor lifting a mass. Then transformer principles, turns ratio and efficiency.",
+  "band": 3,
   "types": [
    "calculation",
    "explanation"
@@ -142416,8 +142450,9 @@
   ],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 3,
   "text": "A ball dropped from 20 m bounces elastically; find fall time and speed, sketch displacement and velocity graphs, analyse collision forces, acceleration and whether motion is SHM.",
+  "band": 4,
   "types": [
    "explanation",
    "data",
@@ -142464,8 +142499,9 @@
   ],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 3,
   "text": "A bungee jumper falls 45 m with a 25 m unstretched cord. Students complete an energy-change table, estimate the speed at A, find the resultant force at the lowest point, and find the final extension.",
+  "band": 4,
   "types": [
    "calculation"
   ],
@@ -142509,8 +142545,9 @@
   ],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 3,
   "text": "Projectiles are launched horizontally from a mountain on the Moon. Students show g_m = 1.62 m s^-2, find the minimum launch speed to clear the mountain, and find the speed for a circular orbit.",
+  "band": 4,
   "types": [
    "explanation",
    "calculation"
@@ -142554,8 +142591,9 @@
   ],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 3,
   "text": "Questions on nuclear stability, binding energy and the binding energy per nucleon curve. Students explain why both fusion and fission can occur naturally.",
+  "band": 4,
   "types": [
    "explanation",
    "recall",
@@ -142599,8 +142637,9 @@
   ],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 3,
   "text": "Describe how He+ and He++ ions can be separated before injection into an accelerator, and how a high-speed He++ beam could be obtained in the early 1930s. Explain why the Bohr model works for He+ ionisation but not for neutral He.",
+  "band": 4,
   "types": [
    "explanation",
    "application"
@@ -142646,6 +142685,7 @@
   "suggested_section": null,
   "difficulty": 2,
   "text": "Heat pump question: label the diagram, state the first law relationship, and explain the second law 'other change'. Then calculate the COP of an ideal heat pump and the work input needed for a 1.5 kW house heat loss, and say how a real pump differs.",
+  "band": 3,
   "types": [
    "recall",
    "explanation",
@@ -142684,6 +142724,7 @@
   "suggested_section": null,
   "difficulty": 1,
   "text": "Complete an energy conversion matrix by naming processes or devices for the empty boxes (electrical to thermal, mechanical to electrical, mechanical to mechanical, thermal to mechanical, thermal to thermal).",
+  "band": 1,
   "types": [],
   "marks": 4,
   "era": "guide1999",
@@ -142716,8 +142757,9 @@
   "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 3,
   "text": "Explain, using scaling of quantities, why a child 70% as tall as her father loses body heat at about half his rate. Then explain why she still cannot survive cold exposure for as long as he can.",
+  "band": 5,
   "types": [
    "explanation"
   ],
@@ -142755,6 +142797,7 @@
   "suggested_section": null,
   "difficulty": 2,
   "text": "State two assumptions needed for Poiseuille's equation to apply to blood flow. Explain, using the equation, how thickened and hardened arteries affect flow rate, blood pressure and control of flow.",
+  "band": 3,
   "types": [
    "recall",
    "explanation"
@@ -142791,6 +142834,7 @@
   "suggested_section": null,
   "difficulty": 2,
   "text": "Three air-conduction audiograms are shown. Students describe how audiogram data are obtained and identify which patient fits presbycusis and which fits otosclerosis, with reasons.",
+  "band": 3,
   "types": [
    "explanation"
   ],
@@ -142831,8 +142875,9 @@
   ],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 1,
   "text": "Newton's work on gravitation: his mathematical method, meaning of universal, central force and inverse square law. Then calculate the Moon's orbital acceleration from g, Earth's radius and Earth-Moon distance.",
+  "band": 2,
   "types": [
    "recall",
    "explanation",
@@ -142874,8 +142919,9 @@
   ],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 1,
   "text": "Mayer equated the PE lost by 1 kg falling 365 m to heating 1 kg water by 1 °C; find the percentage error. Then state Joule's principle and sketch apparatus for the mechanical equivalent of heat.",
+  "band": 2,
   "types": [
    "calculation",
    "recall",
@@ -142918,8 +142964,9 @@
   ],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 1,
   "text": "Asks for Einstein's explanation of the photoelectric effect and why it was controversial. Also asks for one feature the wave model failed to explain, with the explanation from the photon model.",
+  "band": 2,
   "types": [
    "explanation"
   ],
@@ -142957,6 +143004,7 @@
   "suggested_section": null,
   "difficulty": 1,
   "text": "Rank five astronomical objects (red giant, Jupiter, solar system, galaxy, neutron star) by increasing size.",
+  "band": 1,
   "types": [],
   "marks": 3,
   "era": "guide1999",
@@ -142994,6 +143042,7 @@
   "suggested_section": null,
   "difficulty": 2,
   "text": "About stellar spectra: what absorption lines reveal, why they are shifted, features of a spectroscopic binary's light, and how a red-giant Sun's light would differ.",
+  "band": 3,
   "types": [
    "explanation"
   ],
@@ -143036,6 +143085,7 @@
   "suggested_section": null,
   "difficulty": 1,
   "text": "Questions on the 3 K cosmic microwave background: find the peak wavelength with Wien's law, name its spectral region and telescope, explain its importance, why several wavelengths were measured, and how it changes in an open universe.",
+  "band": 2,
   "types": [
    "calculation",
    "recall",
@@ -143078,6 +143128,7 @@
   "suggested_section": null,
   "difficulty": 2,
   "text": "Explain light deflection near the Sun using general relativity, and describe Eddington's 1919 eclipse experiment.",
+  "band": 3,
   "types": [
    "explanation"
   ],
@@ -143119,6 +143170,7 @@
   "suggested_section": null,
   "difficulty": 3,
   "text": "A melon dropped in a moving rail car is viewed by three observers: sketch trajectories at low speeds, find the time for B at relativistic speeds, sketch spacetime paths, and give the measured mass.",
+  "band": 4,
   "types": [
    "data",
    "calculation",
@@ -143160,8 +143212,9 @@
   "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 1,
   "text": "A concave mirror (f = 10.0 cm) has an object 30.0 cm away. Students draw rays to locate the image, extend a given ray, calculate the image distance and state the image type. They then say where to put a candle to make a beam and name the shape of a torch reflector.",
+  "band": 2,
   "types": [
    "data",
    "calculation",
@@ -143201,8 +143254,9 @@
   "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 3,
   "text": "Thin-film interference in an air wedge between two glass plates. Students sketch the bands, explain how they form, show how the wedge thickness t is found, say what changes with white light, and name the light model that fits.",
+  "band": 4,
   "types": [
    "data",
    "explanation",
@@ -143248,6 +143302,7 @@
   "suggested_section": null,
   "difficulty": 2,
   "text": "A multiflash photograph of a jet accelerating on a runway, with two fixed lights 30 m apart as a scale. Students find the scale, average velocities, and average acceleration from measurements, then explain why constant thrust gives constant speed in the climb.",
+  "band": 3,
   "types": [
    "calculation",
    "explanation"
@@ -143292,6 +143347,7 @@
   "suggested_section": null,
   "difficulty": 2,
   "text": "A snapshot of a transverse wave on a spring at t=0 and t=0.1 s is given. Find direction, wavelength, amplitude, speed and frequency, then the motion, average speed and period of particle P.",
+  "band": 3,
   "types": [
    "calculation",
    "data"
@@ -143334,6 +143390,7 @@
   "suggested_section": null,
   "difficulty": 2,
   "text": "Two parallel wires 5 mm apart carry current; wire B lifts off when the magnetic force balances its weight. Find the current direction, minimum current, and explain the subsequent acceleration.",
+  "band": 3,
   "types": [
    "recall",
    "calculation",
@@ -143374,8 +143431,9 @@
   ],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 3,
   "text": "Electrons accelerated through V1 enter parallel plates with p.d. V2. Draw field lines, give the direction of a magnetic field that balances the electric force, and derive B in terms of V1, V2, d, e, m.",
+  "band": 4,
   "types": [
    "data",
    "explanation"
@@ -143416,8 +143474,9 @@
   ],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 3,
   "text": "A van hits a stationary braked car and the two skid 15 m to rest. Find the van's speed before impact using momentum conservation and friction work, then explain whether a seat belt and a headrest would protect the driver.",
+  "band": 4,
   "types": [
    "calculation",
    "explanation"
@@ -143459,8 +143518,9 @@
   ],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 3,
   "text": "A body slides down a smooth ramp and leaves horizontally. Sketch the path, then show the landing distance d = 2√(h1h2) and the landing angle tanθ = √(h2/h1).",
+  "band": 4,
   "types": [
    "data",
    "explanation"
@@ -143503,6 +143563,7 @@
   "suggested_section": null,
   "difficulty": 2,
   "text": "A circuit has four identical 3 Ω bulbs on a 15 V battery. Compare brightness, calculate current, p.d. and power for bulb D, and explain filament heating, non-ohmic effects, meter connection and a burnt-out bulb.",
+  "band": 3,
   "types": [
    "explanation",
    "calculation",
@@ -143545,6 +143606,7 @@
   "suggested_section": null,
   "difficulty": 2,
   "text": "A heartbeat trace on a CRO with given vertical sensitivity and time-base settings is analysed for amplitude and pulse rate. Students sketch the trace for a doubled pulse rate and choose settings to examine the small signal A.",
+  "band": 3,
   "types": [
    "calculation",
    "data",
@@ -143590,6 +143652,7 @@
   "suggested_section": null,
   "difficulty": 2,
   "text": "A student finds the latent heat of fusion of ice by mixing ice with warm water. Students set up the energy balance equation, explain its terms, state an assumption and explain at molecular level why temperature stays constant during melting.",
+  "band": 3,
   "types": [
    "explanation",
    "recall"
@@ -143629,8 +143692,9 @@
   ],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 1,
   "text": "A cottage wall has two layers of equal thickness, board with half the thermal conductivity of wood. Students compare the energy transfer rates and calculate the interface temperature in steady state.",
+  "band": 2,
   "types": [
    "explanation",
    "calculation"
@@ -143666,8 +143730,9 @@
   "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 3,
   "text": "Sketch the interatomic potential energy curve, use its asymmetry and atomic vibrations to explain thermal expansion, and show that an iron rod expands by about 0.1% for a 100 °C rise.",
+  "band": 4,
   "types": [
    "data",
    "explanation"
@@ -143706,8 +143771,9 @@
   ],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 3,
   "text": "Uranium-235 fission: neutrons, chain reaction, mass-energy, power station calculations (reaction rate, water cooling, fuel mass), Sr-90 decay and comparison with fossil-fuel stations.",
+  "band": 4,
   "types": [
    "explanation",
    "calculation",
@@ -143753,6 +143819,7 @@
   "suggested_section": null,
   "difficulty": 2,
   "text": "Blood flow: explain how posture affects blood pressure, compare mean velocity and flow resistance in two arteries of different diameter, and explain artery changes during exercise.",
+  "band": 3,
   "types": [
    "explanation",
    "calculation"
@@ -143789,8 +143856,9 @@
   "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 3,
   "text": "Explain, using estimates, why a baby is at greater risk of dying from cold than an adult (surface area to volume ratio). State one assumption made.",
+  "band": 4,
   "types": [
    "explanation",
    "recall"
@@ -143828,6 +143896,7 @@
   "suggested_section": null,
   "difficulty": 2,
   "text": "Questions on human hearing: define conductive hearing loss, why Hi-Fi is of little use to such a person, and estimate the least detectable intensity given a 40 dB hearing loss.",
+  "band": 3,
   "types": [
    "explanation",
    "calculation"
@@ -143865,6 +143934,7 @@
   "suggested_section": null,
   "difficulty": 2,
   "text": "X-ray attenuation: name two attenuation mechanisms, use an ln(I) versus x graph to find the linear attenuation coefficient and half-value thickness, and explain X-ray tissue damage.",
+  "band": 3,
   "types": [
    "calculation",
    "explanation"
@@ -143904,6 +143974,7 @@
   "suggested_section": null,
   "difficulty": 2,
   "text": "Asks why planets are called wanderers, how Copernicus' model differs from Ptolemy's, and how the Copernican model explains Mars' apparent wandering (retrograde motion), using an Earth-Mars orbit diagram.",
+  "band": 3,
   "types": [
    "explanation"
   ],
@@ -143945,6 +144016,7 @@
   "suggested_section": null,
   "difficulty": 1,
   "text": "Questions about Newton's Principia: why Latin was used, the modern term for 'quantity of matter', and using Newton's laws to refute the claim that rockets cannot work in space.",
+  "band": 2,
   "types": [
    "application",
    "recall",
@@ -143987,6 +144059,7 @@
   "suggested_section": null,
   "difficulty": 2,
   "text": "Derive photon momentum in terms of wavelength and relate it to the de Broglie hypothesis. Then show, using the momentum of electrons accelerated through 1000 V, why Davisson and Germer used a crystal.",
+  "band": 3,
   "types": [
    "explanation"
   ],
@@ -144024,6 +144097,7 @@
   "suggested_section": null,
   "difficulty": 2,
   "text": "Asks how Kelvin's interpretation of entropy differed from Boltzmann's, and about Maxwell's demon: describe it, what it tries to show, and why it fails.",
+  "band": 3,
   "types": [
    "explanation"
   ],
@@ -144059,6 +144133,7 @@
   "suggested_section": null,
   "difficulty": 1,
   "text": "Tick which quantities are always conserved in particle interactions, then explain why conservation laws are useful.",
+  "band": 1,
   "types": [
    "recall",
    "explanation"
@@ -144098,6 +144173,7 @@
   "suggested_section": null,
   "difficulty": 2,
   "text": "State three pieces of information obtainable from a star's spectrum. Then identify the system that gives a spectrum whose lines split and then recombine, and explain it with diagrams.",
+  "band": 3,
   "types": [
    "recall",
    "explanation"
@@ -144135,6 +144211,7 @@
   "suggested_section": null,
   "difficulty": 2,
   "text": "Show that an infinite, static universe with uniformly distributed stars predicts a uniformly bright sky (Olbers' paradox). Then suggest alternative postulates that explain a dark night sky.",
+  "band": 3,
   "types": [
    "explanation"
   ],
@@ -144173,8 +144250,9 @@
   ],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 1,
+  "difficulty": 2,
   "text": "About the supernova SN1987A: identify the type of progenitor star and its mass relative to the Sun, what may happen to the matter not ejected, and what property determines the final fate.",
+  "band": 3,
   "types": [
    "recall",
    "explanation"
@@ -144214,8 +144292,9 @@
   ],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 1,
   "text": "Use Hubble's law to show a star 1.65×10^6 light years away recedes at about 25 km/s. Then calculate the observed wavelength of 5.00×10^-9 m light emitted by it.",
+  "band": 2,
   "types": [
    "explanation",
    "calculation"
@@ -144257,6 +144336,7 @@
   "suggested_section": null,
   "difficulty": 2,
   "text": "Use time dilation to find the relative speed of two observers from two measured time intervals. Then explain the relativity of simultaneity for events at different places, and whether true simultaneity can be determined.",
+  "band": 3,
   "types": [
    "calculation",
    "explanation"
@@ -144294,8 +144374,9 @@
   "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 3,
   "text": "Questions on Einstein's explanation of gravity, gravitational redshift and its evidence. Calculate the frequency shift for light over 90 m height and comment.",
+  "band": 4,
   "types": [
    "explanation",
    "calculation"
@@ -144334,8 +144415,9 @@
   ],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 3,
+  "difficulty": 2,
   "text": "Electrons accelerated through 1.8×10^5 V: find relativistic mass, velocity, total energy and momentum. Then find the relative velocity of two oppositely directed beams.",
+  "band": 3,
   "types": [
    "calculation"
   ],
@@ -144373,6 +144455,7 @@
   "suggested_section": null,
   "difficulty": 2,
   "text": "Explain how a virtual image in a plane mirror can be seen, with diagrams. Then give the advantage and disadvantage of convex mirrors in shops, and find the position, size and nature of the image of a 1.8 m customer 2.5 m from a convex mirror of radius 1.0 m.",
+  "band": 3,
   "types": [
    "explanation",
    "recall",
@@ -144419,6 +144502,7 @@
   "suggested_section": null,
   "difficulty": 2,
   "text": "Sketch the double-slit intensity patterns for narrow slits and for slits whose width is comparable to their separation. Explain why the patterns differ.",
+  "band": 3,
   "types": [
    "data",
    "explanation"
@@ -144459,6 +144543,7 @@
   "suggested_section": null,
   "difficulty": 2,
   "text": "Explain why a car's two headlights are first seen as one source and later as two, then estimate the distance at which they are resolved using sensible estimates of the headlight separation and pupil size.",
+  "band": 3,
   "types": [
    "explanation",
    "calculation"
@@ -144498,6 +144583,7 @@
   "suggested_section": null,
   "difficulty": 2,
   "text": "Explain why Polaroid sunglasses give a clearer view of a pond bottom by reducing reflected glare, and find the angle of viewing for the clearest view (Brewster angle, n=1.3).",
+  "band": 3,
   "types": [
    "explanation",
    "calculation"
@@ -144538,8 +144624,9 @@
   ],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 3,
   "text": "Analyse photoelectric stopping-potential data for lithium: find the threshold frequency, add error bars, find Planck's constant from the gradient, and sketch photocurrent-voltage graphs at two intensities.",
+  "band": 4,
   "types": [
    "application",
    "calculation",
@@ -144586,6 +144673,7 @@
   "suggested_section": null,
   "difficulty": 2,
   "text": "Draw labelled force arrows on a parachute mass, a car and a conical pendulum bob, then discuss how the forces give constant speed in each case.",
+  "band": 3,
   "types": [
    "data",
    "explanation"
@@ -144627,8 +144715,9 @@
   ],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 3,
   "text": "A refrigerator is modelled as a reversed gas cycle of two adiabatic and two isobaric processes. Sketch the cycle on a P-V diagram, identify the heat-in and heat-out stages, explain the second law, and calculate the maximum heat extraction rate for a 150 W motor between 0 °C and 25 °C.",
+  "band": 4,
   "types": [
    "data",
    "recall",
@@ -144675,6 +144764,7 @@
   "suggested_section": null,
   "difficulty": 3,
   "text": "An ionisation chamber with a thorium-230 alpha source: describe how the current arises, estimate ionisations per second from 50 pA, and find alpha energy. Then explain discrete nuclear energy levels, decay constant and mass of the source, and mass defect.",
+  "band": 5,
   "types": [
    "explanation",
    "calculation"
@@ -144720,8 +144810,9 @@
   ],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 3,
   "text": "Standing waves on a violin string: sketch modes, compute wavelength, harmonic frequency, tension and shortened length. Then explain beats and Young's double-slit experiment with monochromatic and white light.",
+  "band": 4,
   "types": [
    "data",
    "calculation",
@@ -144766,8 +144857,9 @@
   ],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 3,
   "text": "Ball dropped from 20 m bounces elastically: kinematics, velocity-time graph, momentum conservation and SHM justification. Then a bullet embedded in a block with friction, and a turntable with a mass dropped on it (angular momentum).",
+  "band": 5,
   "types": [
    "explanation",
    "data",
@@ -144817,6 +144909,7 @@
   "suggested_section": null,
   "difficulty": 2,
   "text": "DC motor structure, commutator, efficiency of a motor lifting a mass, transformer, and converting to an AC generator with output graph.",
+  "band": 3,
   "types": [
    "calculation",
    "explanation"
@@ -144859,8 +144952,9 @@
   "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 3,
   "text": "Explain by scaling why a child 70% as tall loses heat at about half her father's rate, and why she still cannot survive cold exposure as long.",
+  "band": 5,
   "types": [
    "explanation"
   ],
@@ -144897,6 +144991,7 @@
   "suggested_section": null,
   "difficulty": 2,
   "text": "Asks for two assumptions needed to apply Poiseuille's equation to blood flow. Then asks how arterial thickening and hardening affect flow rate, blood pressure and flow control.",
+  "band": 3,
   "types": [
    "recall",
    "explanation"
@@ -144937,6 +145032,7 @@
   "suggested_section": null,
   "difficulty": 2,
   "text": "Three audiograms are shown. Asks to describe how audiogram data are obtained, then to match patients to presbycusis, otosclerosis and noise-induced hearing loss with reasons.",
+  "band": 3,
   "types": [
    "explanation"
   ],
@@ -144976,8 +145072,9 @@
   ],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 3,
   "text": "Radioactive tracers in medicine: explain what a tracer is, and choose the best nuclide for blood volume measurement from half-life and decay data. Then explain biological half-life and find the fraction remaining after 24 h given physical and biological half-lives.",
+  "band": 4,
   "types": [
    "explanation",
    "calculation"
@@ -145022,6 +145119,7 @@
   "suggested_section": null,
   "difficulty": 2,
   "text": "Newton and gravitation: the mathematical form he used in the Principia, the meaning of a universal force, a central force and an inverse square law. Then use g, the Earth's radius and the Moon's orbit data to compare the inverse-square-law acceleration with the centripetal acceleration.",
+  "band": 3,
   "types": [
    "recall",
    "explanation",
@@ -145065,8 +145163,9 @@
   ],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 1,
   "text": "Mayer's mechanical equivalent of heat: find the percentage error from the gravitational PE of 1 kg falling 365 m compared with the heat needed to warm 1 kg of water by 1 °C. Then state the principle Joule established, sketch his apparatus with the two quantities measured, and give two sources of uncertainty.",
+  "band": 2,
   "types": [
    "calculation",
    "recall",
@@ -145108,8 +145207,9 @@
   "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 1,
   "text": "Using tables of particle properties, give the quark content of a neutron. For neutron beta decay via a W particle, state the interaction, the W's charge, baryon number and lepton number, and the quark change.",
+  "band": 2,
   "types": [
    "recall",
    "calculation",
@@ -145153,6 +145253,7 @@
   "suggested_section": null,
   "difficulty": 1,
   "text": "Order five astronomical objects by size, then state what determines a star's final fate. Describe the Sun's evolution after the red giant stage and say which remnant it forms.",
+  "band": 2,
   "types": [
    "recall",
    "explanation"
@@ -145197,8 +145298,9 @@
   ],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 3,
   "text": "Explain the origin of dark lines in stellar spectra and what they reveal. Explain the wavelength shift, deduce what a 3.0% increase implies, and describe a feature of light from a non-visual binary.",
+  "band": 4,
   "types": [
    "explanation",
    "calculation"
@@ -145241,8 +145343,9 @@
   ],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 1,
   "text": "Explain Wien's law and sketch black-body curves, then calculate the peak wavelength of the 3 K background radiation. Discuss why the radiation matters, why multi-wavelength measurements are needed, and what an open universe implies.",
+  "band": 2,
   "types": [
    "explanation",
    "calculation",
@@ -145289,6 +145392,7 @@
   "suggested_section": null,
   "difficulty": 3,
   "text": "Three observers in relative motion watch a ball dropped in a carriage. Sketch trajectories for low speeds, then use relativistic velocity addition, time dilation and spacetime diagrams for 0.40c and 0.80c.",
+  "band": 5,
   "types": [
    "data",
    "calculation",
@@ -145332,8 +145436,9 @@
   ],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 3,
   "text": "Show the energy released in carbon-14 beta decay from atomic masses. Then find the ratio of the beta's kinetic to rest energy if it takes half the energy, and its speed.",
+  "band": 4,
   "types": [
    "explanation",
    "calculation"
@@ -145371,8 +145476,9 @@
   "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 1,
+  "difficulty": 2,
   "text": "Explain light deflection near the Sun using general relativity, and describe Eddington's 1919 measurement.",
+  "band": 3,
   "types": [
    "explanation"
   ],
@@ -145410,8 +145516,9 @@
   ],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 1,
   "text": "Explains total internal reflection at a boundary between two materials (n2>n1) with ray diagrams. Also asks why TIR beats mirror reflection, and why optic fibre cladding is used with only slightly lower index.",
+  "band": 2,
   "types": [
    "explanation",
    "recall"
@@ -145451,6 +145558,7 @@
   "suggested_section": null,
   "difficulty": 3,
   "text": "Thin air-wedge interference between glass plates: draw fringes, explain their formation, find the sample thickness, effect of white light, and the model of light.",
+  "band": 4,
   "types": [
    "data",
    "explanation",
@@ -145491,6 +145599,7 @@
   "suggested_section": null,
   "difficulty": 2,
   "text": "Simple camera with fixed thin lens at 35 mm from the film: explain with a diagram why a smaller aperture sharpens the image, give the focal length, and calculate lens movement for an object 1.20 m away.",
+  "band": 3,
   "types": [
    "explanation",
    "recall",
@@ -145526,8 +145635,9 @@
   "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 1,
   "text": "Explain why no light is seen through two Polaroid sheets (crossed polarisers), then sketch intensity against rotation angle of sheet B through 360°.",
+  "band": 2,
   "types": [
    "explanation",
    "data"
