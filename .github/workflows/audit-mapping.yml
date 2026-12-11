@@ -1,0 +1,53 @@
+name: 12. Audit the mapping to the current guide (a few dollars)
+
+# An independent Claude reader (not shown the existing mapping) re-maps a stratified sample of the old questions;
+# the report says how often it agrees. See scripts/audit_mapping.py. Results: tagging/audit/report.md
+on:
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Only show the size and estimated cost"
+        type: boolean
+        default: true
+      max_usd:
+        description: "Stop if the spend would pass this many US dollars"
+        default: "10"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: audit-mapping
+  cancel-in-progress: false
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    environment: claude
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt "anthropic>=2.15,<3"
+      - name: Audit
+        env:
+          CLAUDE_API_KEY: ${{ secrets.CLAUDE_API_KEY }}
+          DRY: ${{ inputs.dry_run }}
+          MAX: ${{ inputs.max_usd }}
+        shell: bash
+        run: |
+          extra=""; [ "$DRY" = true ] && extra="--dry-run"
+          python scripts/audit_mapping.py all $extra --max-usd "$MAX" 2>&1 | tee log.txt
+          { echo '```'; head -40 log.txt; echo '```'; [ -f tagging/audit/report.md ] && cat tagging/audit/report.md; } >> "$GITHUB_STEP_SUMMARY"
+      - name: Commit results
+        if: ${{ !inputs.dry_run }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add tagging/audit
+          if git diff --staged --quiet; then echo "Nothing new"; exit 0; fi
+          git commit -m "Mapping audit results"
+          bash scripts/push_retry.sh
