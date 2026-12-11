@@ -25,8 +25,9 @@ from pathlib import Path
 
 import numpy as np
 import pymupdf
+from PIL import Image
 
-from common import bank_paths, bank_papers, get_bank, load_config, save_json, split_allows
+from common import to_16_grey, bank_paths, bank_papers, get_bank, load_config, save_json, split_allows
 from ingest_ib import MS_SCALE, QP_SCALE, find_files, open_pdfs, parse_id, render
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -82,7 +83,18 @@ def join_items(pages, ms=False):
         if p.get("kind") != ("markscheme" if ms else "question"):
             continue
         for it in p.get("items", []):
+            if "top" not in it or "bottom" not in it:
+                if not ms:
+                    continue
+                it = dict(it, top=it.get("top", 0.08), bottom=it.get("bottom", 0.97))   # a few scheme items: whole page
             label = (it.get("label") or "").strip().rstrip(".")
+            m = re.fullmatch(r"([A-Z]\d+)[.\s]+(\d{1,2})", label)
+            if m:                                     # "B3. 2" read as one label: the group label and the question number
+                label = m[1]
+                if not sub_number(it.get("text")):
+                    it = dict(it, text=f"{m[2]}. " + (it.get("text") or ""))
+            if label and not re.fullmatch(r"[A-Z]\d+|\d{1,2}", label):
+                label = ""                             # a part label such as "(c)" is not a question: continue the last one
             if label:
                 sub = sub_number(it.get("text"))
                 key = f"{label}.{sub}" if sub else label
@@ -150,6 +162,8 @@ def main():
 
     for qp_id in sorted(f for f in files if want(f)):
         meta = parse_id(qp_id)
+        if meta["component"] not in bank_papers(bank) or (bank["kind"] == "mcq") != (meta["component"] == "1"):
+            continue                                         # Paper 1 goes to the multiple-choice bank only
         ms_id = qp_id.replace("_qp_", "_ms_")
         qp_json, ms_json = SCAN / f"{qp_id}.json", SCAN / f"{ms_id}.json"
         if not qp_json.exists():
@@ -158,6 +172,63 @@ def main():
         qp_pages = json.loads(qp_json.read_text())
         ms_pages = json.loads(ms_json.read_text()) if ms_json.exists() else {}
         qa, ma = files[qp_id][0], files.get(ms_id, (0, -1))[0]
+        if bank["kind"] == "mcq":
+            keys = {}
+            for pg in ms_pages.values():
+                for it in pg.get("items", []) if pg.get("kind") == "markscheme" else []:
+                    m = re.search(r"\b([A-D])\b", it.get("text") or "")
+                    if m and (it.get("label") or "").strip().isdigit():
+                        keys[int(it["label"])] = m[1]
+            for key, label, segs in sorted(join_items(qp_pages), key=lambda q: int(q[0]) if q[0].isdigit() else 999):
+                if not key.isdigit() or (qp_id, int(key)) in have:
+                    continue
+                n, ref = int(key), f"{qp_id} Q{key}"
+                sn += 1
+                imgs, figs, texts = [], [], []
+                for pg, it in segs:
+                    page = doc[qa + pg - 1]
+                    rect = tight_rect(page, it["top"], it["bottom"])
+                    if rect is None:
+                        continue
+                    pix = page.get_pixmap(clip=rect, dpi=dpi)
+                    imgs.append(Image.frombytes("RGB", (pix.width, pix.height), pix.samples))
+                    texts.append(clean(it.get("text")))
+                    for f in it.get("figures", []):
+                        fr = tight_rect(page, f["top"], f["bottom"], f["left"], f["right"], snap=False)
+                        if fr is not None:
+                            fname = f"{sn}_fig{pg}{f['id']}.png"
+                            render(doc, qa + pg - 1, fr, dpi, out_folder / fname, QP_SCALE)
+                            figs.append({"image": f"{prefix}/{fname}", "kind": f.get("kind"),
+                                         "description": f.get("description"), "page": pg, "id": f"{pg}{f['id']}"})
+                if not imgs:
+                    warnings.append(f"{ref}: no content, left out")
+                    sn -= 1
+                    continue
+                img = imgs[0]
+                if len(imgs) > 1:                                      # a question split over two pages: stack the pieces
+                    img = Image.new("RGB", (max(i.width for i in imgs), sum(i.height for i in imgs)), "white")
+                    img.paste(imgs[0], (0, 0))
+                    y = imgs[0].height
+                    for i in imgs[1:]:
+                        img.paste(i, (0, y))
+                        y += i.height
+                img = to_16_grey(img)
+                name = f"{sn}.png"
+                img.save(out_folder / name, optimize=True)
+                ans = keys.get(n)
+                if not ans:
+                    warnings.append(f"{ref}: no answer found in the markscheme")
+                qid = f'{bank.get("id_prefix", "q")}{sn}'
+                added.append({"id": qid, "image": f"{prefix}/{name}", "w_mm": round(img.width / dpi * 25.4, 1),
+                              "h_mm": round(img.height / dpi * 25.4, 1), "chapter": None, "section": None,
+                              "levels": [meta["level"]], "answer": ans,
+                              "refs": [{"sn": sn, "q": n, "paper": qp_id, "session": meta["session"], "year": meta["year"],
+                                        "component": "1", "level": meta["level"], "tz": meta["tz"], "answer": ans}]})
+                side[qid] = {"text": "\n\n".join(t for t in texts if t), "ms_text": ans or "", "figures": figs, "source": "vision"}
+                review.append((qid, ref, 1, side[qid], [{"image": f"{prefix}/{name}"}]))
+            nq = sum(1 for a in added if a["refs"][0]["paper"] == qp_id)
+            print(f"  {qp_id}: {nq} questions, {len(keys)} answers")
+            continue
         qs = sorted(join_items(qp_pages), key=lambda q: label_sort(q[0]))
         ms_by_key = {k: (k, lab, segs) for k, lab, segs in join_items(ms_pages, ms=True)} if ms_pages else {}
         for key, label, segs in qs:
