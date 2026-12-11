@@ -1,0 +1,71 @@
+name: 10. Read scanned papers (the 1999 papers, a few dollars)
+
+# The 1999 papers are scans with no text layer. This reads each page with Claude vision (one request per page) and saves
+# the raw structured answer in tagging/scan/<file id>.json: question text, marks, figure positions and descriptions.
+# Pages already saved are skipped. Nothing is imported into the banks here; scripts/ingest_ib_scan.py does that without AI.
+# See scripts/scan_read.py.
+on:
+  workflow_dispatch:
+    inputs:
+      only:
+        description: "File id prefix, e.g. ibphys_sl_1999may_qp_p2 (one paper) or ibphys_sl_1999 (every SL 1999 paper)"
+        type: string
+        default: "ibphys_sl_1999may_qp_p2"
+      with_ms:
+        description: "Also read the matching mark schemes"
+        type: boolean
+        default: true
+      dry_run:
+        description: "Only count the pages and estimate the cost"
+        type: boolean
+        default: true
+      release_tag:
+        description: "Release holding the compiled PDFs (empty = the latest release)"
+        type: string
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: scan-read
+  cancel-in-progress: false
+
+jobs:
+  read:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    environment: claude
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt "anthropic>=2.15,<3"
+      - name: Fetch the compiled PDFs from the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ inputs.release_tag }}
+        run: |
+          gh release download ${TAG:+"$TAG"} --pattern "$(python scripts/common.py asset physics-p2)" --dir input --clobber
+      - name: Read the pages
+        env:
+          CLAUDE_API_KEY: ${{ secrets.CLAUDE_API_KEY }}
+          ONLY: ${{ inputs.only }}
+          MS: ${{ inputs.with_ms }}
+          DRY: ${{ inputs.dry_run }}
+        shell: bash
+        run: |
+          extra=""; [ "$MS" = true ] && extra="$extra --with-ms"; [ "$DRY" = true ] && extra="$extra --dry-run"
+          python scripts/scan_read.py --pdf input/ib_physics_compiled_part*.pdf --only "$ONLY" $extra 2>&1 | tee log.txt
+          { echo '```'; cat log.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+      - name: Commit results
+        if: ${{ always() && !inputs.dry_run }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add tagging/scan
+          if git diff --staged --quiet; then echo "Nothing new"; exit 0; fi
+          git commit -m "Read scanned papers: ${{ inputs.only }}"
+          bash scripts/push_retry.sh
