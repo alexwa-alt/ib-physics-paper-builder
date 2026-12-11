@@ -1,7 +1,7 @@
 name: 9. Difficulty ranking trial (text only, a few dollars)
 
 # Ranks questions by difficulty within their topic from the saved question text (no images) and writes
-# tagging/difficulty-trial.md and difficulty-trial.json. Changes nothing on the site. See scripts/rank_difficulty.py.
+# tagging/difficulty-report.md and difficulty.json. Changes nothing on the site. See scripts/rank_difficulty.py.
 on:
   workflow_dispatch:
     inputs:
@@ -41,13 +41,13 @@ jobs:
         run: |
           extra=""; [ -n "$BANK" ] && extra="$extra --bank $BANK"; [ "$DRY" = true ] && extra="$extra --dry-run"
           python scripts/rank_difficulty.py $extra 2>&1 | tee log.txt
-          { echo '```'; cat log.txt; echo '```'; [ -f tagging/difficulty-trial.md ] && cat tagging/difficulty-trial.md; } >> "$GITHUB_STEP_SUMMARY"
+          { echo '```'; cat log.txt; echo '```'; [ -f tagging/difficulty-report.md ] && cat tagging/difficulty-report.md; } >> "$GITHUB_STEP_SUMMARY"
       - name: Commit results
         if: ${{ !inputs.dry_run }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add tagging/difficulty-trial.json tagging/difficulty-trial.md
+          git add tagging/difficulty.json tagging/difficulty-report.md
           if git diff --staged --quiet; then echo "Nothing new"; exit 0; fi
           git commit -m "Difficulty ranking trial (text only)"
           bash scripts/push_retry.sh

@@ -1,4 +1,4 @@
-"""Trial: rank questions by difficulty WITHIN a topic, from their saved text (no images), into five bands.
+"""Rank questions by difficulty WITHIN a topic, from their saved text (no images), into five bands.
 
 Why: the existing difficulty tag (1-3, one label per question) puts 57-83% of questions in the middle band. Here Claude
 sees a whole group of questions on the same topic at once and has to spread them over bands 1-5.
@@ -7,7 +7,7 @@ How: questions are grouped by bank and syllabus topic (first two numbers of the 
 to 48 is ranked in one request. A bigger group first has 12 spread-out "anchor" questions ranked, then the rest are ranked in
 chunks of 36 with the anchors shown at their fixed bands, so the chunks share one scale.
 
-Writes tagging/difficulty-trial.json ({question id: band}) and tagging/difficulty-trial.md (how the bands fall, against the
+Writes tagging/difficulty.json ({question id: band}) and tagging/difficulty-report.md (how the bands fall, against the
 current 1-3 tag and against marks). Changes nothing on the site.
 
 Usage: python scripts/rank_difficulty.py [--bank p2] [--limit-groups N] [--model ...] [--dry-run]
@@ -138,9 +138,9 @@ def main():
     cost = usage["in"] / 1e6 * PRICE_IN + usage["out"] / 1e6 * PRICE_OUT
     print(f"ranked {len(result)} of {n}; {usage['in']:,} in / {usage['out']:,} out tokens = US${cost:.2f}")
     (ROOT / "tagging").mkdir(exist_ok=True)
-    (ROOT / "tagging" / "difficulty-trial.json").write_text(json.dumps(result, separators=(",", ":")))
+    (ROOT / "tagging" / "difficulty.json").write_text(json.dumps(result, separators=(",", ":")))
     by = {i["id"]: i for i in items}
-    md = ["# Difficulty ranking trial (text only, Sonnet)", "", f"{len(result)} of {n} questions ranked. Cost US${cost:.2f}.", ""]
+    md = ["# Difficulty ranking (text only, Sonnet)", "", f"{len(result)} of {n} questions ranked. Cost US${cost:.2f}.", ""]
     for bank in BANKS:
         ids = [i for i in result if by[i]["bank"] == bank]
         if not ids:
@@ -169,7 +169,7 @@ def main():
         for i in rnd.sample(pool, min(5, len(pool))):
             md.append(f"- `{i}` (old {by[i]['old']}): {by[i]['text'][:240]}")
         md.append("")
-    (ROOT / "tagging" / "difficulty-trial.md").write_text("\n".join(md), encoding="utf-8")
+    (ROOT / "tagging" / "difficulty-report.md").write_text("\n".join(md), encoding="utf-8")
 
 
 if __name__ == "__main__":
