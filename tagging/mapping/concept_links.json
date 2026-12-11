@@ -1,0 +1,4750 @@
+{
+"absolute_uncertainty": {
+"coverage": "skill",
+"codes": [],
+"confidence": 0.95,
+"old_home": "Measurements and uncertainties",
+"reason": "Uncertainty propagation is a general skill tool."
+},
+"absolute_uncertainty_propagation": {
+"coverage": "skill",
+"codes": [],
+"confidence": 0.95,
+"old_home": "Topic 1 Measurements and uncertainties",
+"reason": "Propagating uncertainties in a difference is a general uncertainty skill, not in themes A-E."
+},
+"absorbed_dose": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Option Medical physics / Radiation dosimetry",
+"reason": "Absorbed dose, dose equivalent and quality factor are not in the current guide."
+},
+"accuracy_vs_precision": {
+"coverage": "skill",
+"codes": [],
+"confidence": 0.95,
+"old_home": "Topic 1 Measurement and uncertainties",
+"reason": "Accuracy and precision belong to the uncertainties and errors skill."
+},
+"acid_rain": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.7,
+"old_home": "Topic 8 Energy production, environmental impact",
+"reason": "Acid rain and ozone are not in the current guide."
+},
+"acoustic_impedance": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Option (Medical physics): ultrasound",
+"reason": "Acoustic impedance and ultrasound imaging are not in the current guide."
+},
+"additive_colour_mixing": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.88,
+"old_home": "Option: Human physics (eye and vision)",
+"reason": "Colour vision, cone response and colour mixing are not in the current guide."
+},
+"age_of_universe": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.8,
+"old_home": "Option D Astrophysics (cosmology)",
+"reason": "The age of the universe and cosmology are not in the current guide."
+},
+"air_conduction": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.8,
+"old_home": "Option: Biomedical physics / human ear and hearing",
+"reason": "Ear conduction and the decibel scale are not in the current guide."
+},
+"air_resistance": {
+"coverage": "partial",
+"codes": [
+"A.1.9",
+"A.3.5",
+"E.3.2"
+],
+"confidence": 0.6,
+"old_home": "Core mechanics and nuclear physics",
+"reason": "Fluid resistance, energy and fission binding energy are covered, but neutron excess in stable nuclei is only partly covered (E.3.15 at HL)."
+},
+"amplitude_modulation": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.92,
+"old_home": "Option: Communications (AM/FM)",
+"reason": "Modulation and communications are not in the current guide."
+},
+"analogue_storage": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Option: Digital technology (data storage)",
+"reason": "Analogue and digital storage and bit calculations are not in the current guide."
+},
+"analogue_to_digital_conversion": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.95,
+"old_home": "Option Digital technology / Communications",
+"reason": "ADC, bit rate and fibre attenuation are not in the current guide."
+},
+"angular_magnification": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Option (Imaging): optical instruments",
+"reason": "Magnifiers, microscopes, telescopes and radio arrays are not in the current guide."
+},
+"angular_resolution": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Option: Imaging / Astrophysics (Rayleigh criterion, resolution)",
+"reason": "Rayleigh criterion and telescope resolution are not in the current guide; only single-slit θ=λ/b (C.3.12) is related, not resolution of sources."
+},
+"angular_resolution_rayleigh_criterion": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.6,
+"old_home": "Topic 9.6 / Option resolution",
+"reason": "The Rayleigh criterion and resolution are not in the current guide; only single-slit diffraction (C.3.12) is listed."
+},
+"antiparticle": {
+"coverage": "partial",
+"codes": [
+"E.3.8",
+"E.3.9"
+],
+"confidence": 0.6,
+"old_home": "Particle physics (antiparticles, Feynman diagrams)",
+"reason": "Only β+ and antineutrinos appear; Feynman diagrams, exchange particles and strangeness are absent."
+},
+"antiproton_production": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.8,
+"old_home": "Option/Topic: Particle physics",
+"reason": "Threshold energy for particle production and conservation laws in particle reactions are not in the current guide."
+},
+"apparent_depth": {
+"coverage": "partial",
+"codes": [
+"C.3.5",
+"C.3.6"
+],
+"confidence": 0.6,
+"old_home": "Topic 4 waves / refraction",
+"reason": "Snell's law and refraction are covered, but apparent depth and travelling microscope methods are not explicit; uncertainty is a skill."
+},
+"apparent_magnitude": {
+"coverage": "partial",
+"codes": [
+"B.1.15",
+"B.1.16",
+"E.5.5"
+],
+"confidence": 0.7,
+"old_home": "Option D Astrophysics",
+"reason": "Apparent brightness, luminosity, HR diagram and parallax are covered, but the magnitude scales are not."
+},
+"apparent_motion_of_sun": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Option: Astrophysics (Ptolemaic/Copernican models)",
+"reason": "Geocentric/heliocentric models and observed solar paths are not covered; only Kepler's laws appear in D.1.1."
+},
+"aristarchus_model": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.7,
+"old_home": "Option: Astrophysics / Models of the Universe (historical)",
+"reason": "Historical models of the Universe are not in the current guide."
+},
+"aristotelian_motion": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "1999 Option on history of physics (Aristotle and Galileo)",
+"reason": "Aristotle's theory of motion is not in the current guide."
+},
+"aristotle_projectile_theory": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.6,
+"old_home": "Option history of physics",
+"reason": "Aristotle's theory is historical and not in the guide; only A.1.8 and A.2.1 cover the modern analysis."
+},
+"aristotle_vs_galileo": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.8,
+"old_home": "Option: History of physics (Aristotle, Galileo)",
+"reason": "The history of mechanics is not an objective; only Newton's laws appear."
+},
+"artificial_transmutation": {
+"coverage": "full",
+"codes": [
+"E.3.8",
+"E.3.4"
+],
+"confidence": 0.6,
+"old_home": "Nuclear physics",
+"reason": "Balancing nuclear reaction equations is covered, though the term artificial transmutation is not used."
+},
+"asteroid_belt": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.92,
+"old_home": "Option: Astrophysics (solar system)",
+"reason": "Asteroids and constellation visibility are not listed."
+},
+"astronomical_refracting_telescope": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Option (Astrophysics / Imaging)",
+"reason": "Telescope optics and satellite telescopes are not in the current guide."
+},
+"astronomical_scales": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.7,
+"old_home": "Option astrophysics",
+"reason": "Comparative sizes of astronomical objects are not an objective."
+},
+"astronomical_telescope": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.95,
+"old_home": "Option Astrophysics / Optical instruments",
+"reason": "Telescope ray diagrams and lens optics are not in the current guide."
+},
+"astronomical_telescope_angular_magnification": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Option: Astrophysics / Imaging (telescopes)",
+"reason": "Telescope optics, angular magnification and reflector mountings are not in the current guide."
+},
+"astronomical_telescope_normal_adjustment": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Option (Imaging / Astrophysics)",
+"reason": "Telescopes, microscopes and lens magnification are not in the current guide."
+},
+"astronomical_units": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.75,
+"old_home": "Option D Astrophysics",
+"reason": "AU and light year definitions and comets are not listed; only the parsec appears, in E.5.6."
+},
+"asymptotic_freedom": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.92,
+"old_home": "Option: Particle physics",
+"reason": "Asymptotic freedom, the Higgs and Feynman diagrams are not in the current guide."
+},
+"attenuation": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Option: Communications (2009 Option F/ fibre optics)",
+"reason": "Signal attenuation, noise, dB gain and pulse broadening in cables and fibres are not in the current guide."
+},
+"attenuation_coefficient": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Option (Medical physics): imaging",
+"reason": "X-ray attenuation and medical imaging are not in the current guide."
+},
+"attenuation_decibel": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Option: Communications / fibre optics (2016 Option B-ish)",
+"reason": "Fibre attenuation in dB, pulse delay and graded-index dispersion are not in the current guide (only total internal reflection in C.3.5 is related)."
+},
+"audible_frequency_range": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Option: Human hearing and sound",
+"reason": "Audible range, intensity level in dB and the cochlea are not in the guide; C.2.3 covers only the nature of sound."
+},
+"audiogram": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.93,
+"old_home": "Option Biomedical physics / Human hearing",
+"reason": "Hearing and audiograms are not in the current guide."
+},
+"barium_meal": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Option: Medical imaging (X-ray, ultrasound, NMR)",
+"reason": "Medical imaging techniques are not in the guide."
+},
+"baryon_meson_quark_structure": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Core: Particle physics (quarks, Feynman diagrams)",
+"reason": "Quarks, Feynman diagrams and the Pauli principle for hadrons were dropped."
+},
+"baryon_number": {
+"coverage": "partial",
+"codes": [
+"E.3.7",
+"E.3.8",
+"E.3.9"
+],
+"confidence": 0.7,
+"old_home": "Particle physics (leptons/baryons)",
+"reason": "Beta decay equations and neutrinos are covered, but baryon and lepton number conservation is not explicit."
+},
+"baryon_octet": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Core/Option: Particle physics (quarks, hadrons)",
+"reason": "Quarks, baryon classification and interaction types are not in the current guide."
+},
+"baryon_quark_structure": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Topic 7 Particle physics (quarks, Feynman diagrams)",
+"reason": "The standard model, quarks and Feynman diagrams were dropped from the current guide."
+},
+"basal_metabolic_rate": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Option biomedical physics",
+"reason": "Human thermoregulation and metabolism are not in the current guide."
+},
+"beats": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.7,
+"old_home": "Waves: superposition",
+"reason": "Beats are not listed, though superposition in C.3.7 is related."
+},
+"bernoulli_equation": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.8,
+"old_home": "Option B Engineering physics (fluids)",
+"reason": "Bernoulli equation, laminar/turbulent flow and Reynolds number are not in the current guide; A.1.9 and A.2.5 mention only viscous drag and fluid resistance qualitatively."
+},
+"beta_decay_weak_interaction": {
+"coverage": "partial",
+"codes": [
+"E.3.7",
+"E.3.8",
+"E.3.9"
+],
+"confidence": 0.6,
+"old_home": "Option Particle physics / Topic 7 particle physics",
+"reason": "Beta decay and neutrinos are covered, but exchange particles, quark changes and the Higgs boson are not."
+},
+"big_bang_model": {
+"coverage": "partial",
+"codes": [
+"C.5.4",
+"E.5.4"
+],
+"confidence": 0.55,
+"old_home": "Option: Astrophysics (cosmology)",
+"reason": "Redshift as information about motion of galaxies is covered by C.5.4, but the Big Bang model, CMB and Hubble's law are not listed."
+},
+"big_bang_nucleosynthesis": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Option: Cosmology",
+"reason": "Early-universe nucleosynthesis is not in the current guide."
+},
+"binary_encoding": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Option: Digital technology (CDs, CCD)",
+"reason": "Binary encoding, CD storage and CCD capacitance are not in the current guide."
+},
+"binary_number_conversion": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Option: Digital technology / Imaging",
+"reason": "Binary and decimal conversion for digital data is not in the current guide."
+},
+"binary_numbers": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.95,
+"old_home": "Option digital technology",
+"reason": "Binary representation and digital storage are not in the current guide."
+},
+"binary_star": {
+"coverage": "partial",
+"codes": [
+"B.1.14",
+"B.1.17",
+"E.5.5"
+],
+"confidence": 0.6,
+"old_home": "Option D Astrophysics / Topic 8",
+"reason": "Wien's law, Stefan-Boltzmann radius and HR diagram placement are covered, but binary star definitions and the mass-luminosity relation are not listed."
+},
+"binary_to_decimal": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.8,
+"old_home": "Option digital technology / Communications",
+"reason": "Binary number systems are not in the current guide."
+},
+"binding_energy": {
+"coverage": "full",
+"codes": [
+"E.3.2",
+"E.3.5"
+],
+"confidence": 0.8,
+"old_home": "Topic 7.1 / 12 mass defect",
+"reason": "Mass defect and binding energy are covered, with the strong force as the source."
+},
+"binding_energy_thermal_energy": {
+"coverage": "partial",
+"codes": [
+"B.1.5",
+"E.3.2"
+],
+"confidence": 0.6,
+"old_home": "Option: Particle physics/Cosmology (string theory)",
+"reason": "Binding energy and Ek=3/2kT are covered, but the standard model versus string theory is not."
+},
+"biological_half_life": {
+"coverage": "partial",
+"codes": [
+"E.3.11",
+"E.3.12"
+],
+"confidence": 0.55,
+"old_home": "Option (2009) medical physics / 1999 option on medical physics",
+"reason": "Only the physical half-life calculation is covered; biological and effective half-life and tracer use are not in the guide."
+},
+"bit_rate": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Option: Digital technology (CD storage)",
+"reason": "Digital data storage is not in the current guide."
+},
+"black_hole": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.8,
+"old_home": "Option: Astrophysics / Relativity (general relativity)",
+"reason": "Black holes, the Schwarzschild radius and general relativity are not in the current guide."
+},
+"bragg_diffraction": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.8,
+"old_home": "Option: Quantum/Atomic physics (X-ray diffraction, 2009 Topic 13)",
+"reason": "Bragg scattering of X-rays from crystal planes is not in the current guide; C.3.14 gratings is only an analogue."
+},
+"bremsstrahlung": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Option/HL X-ray production",
+"reason": "X-ray production and the cut-off wavelength are not in the guide."
+},
+"bremsstrahlung_continuous_spectrum": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Option/Medical physics (X-rays) or atomic physics",
+"reason": "X-ray tube spectra are not in the current guide."
+},
+"bremsstrahlung_cutoff_wavelength": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.8,
+"old_home": "Option/Topic: X-rays (Atomic physics)",
+"reason": "X-ray tube spectra and the minimum wavelength are not in the current guide."
+},
+"brewster_angle": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Topic 9 Wave phenomena (polarization, Brewster's law)",
+"reason": "Brewster's angle and polarization by reflection are not in the current guide."
+},
+"bubble_chamber": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Option: Particle physics detectors (2009 Topic 13/Option)",
+"reason": "Particle detectors such as bubble chambers are not in the current guide; the spiral track partially touches D.3.2 but the detector itself is absent."
+},
+"caloric_theory": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.9,
+"old_home": "1999 Option on the history of physics (thermal)",
+"reason": "The history of heat theories (caloric, Rumford, Joule) is not in the current guide."
+},
+"capacitance": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Old HL/Option capacitors and CCDs (Topic 11/ Option)",
+"reason": "Capacitance and CCDs are not in the current guide; B.5 covers only resistive circuits."
+},
+"capacitance_from_graph": {
+"coverage": "skill",
+"codes": [],
+"confidence": 0.6,
+"old_home": "Core/Option electrostatics: capacitance (Topic 11/Option)",
+"reason": "Capacitance is not in the current guide; plotting, best-fit gradient and units deduction are general graph skills."
+},
+"capacitance_scaling": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.8,
+"old_home": "Topic 11.3 / capacitance (HL)",
+"reason": "Capacitors are not in the current guide."
+},
+"capacitance_with_dielectric": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Topic 11.3 Capacitance (HL)",
+"reason": "Capacitors and dielectrics are not in the current guide."
+},
+"capacitor_charge": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "AHL capacitance",
+"reason": "Capacitor charge and energy are not in the current guide."
+},
+"capacitor_charge_voltage": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.8,
+"old_home": "Option (Digital technology/CCD) capacitance",
+"reason": "Capacitance and CCD pixels are not in the current guide."
+},
+"capacitor_charging": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "AHL Topic 11 / Option: capacitance and RC circuits",
+"reason": "Capacitors and time constants were removed from the guide."
+},
+"capacitor_charging_energy": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Topic 11.3 Capacitance (HL)",
+"reason": "Capacitor charging and energy are not in the current guide."
+},
+"capacitor_combination": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Topic 11.3 Capacitance (HL)",
+"reason": "Capacitor combinations are not in the current guide."
+},
+"capacitor_discharge": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "HL Topic 12 electromagnetic induction: capacitance, RC",
+"reason": "Capacitor discharge and time constants are not in the current guide."
+},
+"capacitor_discharge_rc": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Topic 11 capacitance (HL)",
+"reason": "Capacitor discharge is not in the current guide."
+},
+"capacitor_energy": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Capacitance (HL Topic 11/Option)",
+"reason": "Capacitors, their energy and RC discharge are not in the current guide."
+},
+"capacitors_in_series": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Topic 11/12 Electromagnetic induction / Capacitance (HL)",
+"reason": "Capacitors and their combinations are not in the current guide."
+},
+"capacitors_series_parallel": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Topic 11 / Option capacitance (2016)",
+"reason": "Capacitors are not in the current guide."
+},
+"capillary_action": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Option: Biophysics (surface tension, capillarity)",
+"reason": "Capillary rise and surface tension are not in the guide."
+},
+"carbon_fixation": {
+"coverage": "partial",
+"codes": [
+"B.2.7",
+"B.2.3",
+"B.2.10"
+],
+"confidence": 0.5,
+"old_home": "Option/Topic 8 Energy production, climate change",
+"reason": "Albedo, greenhouse gases and the enhanced greenhouse effect are covered, but carbon fixation by forests is not explicitly listed."
+},
+"carrier_wave": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.92,
+"old_home": "Option (2009) communications",
+"reason": "Carrier and signal waves, AM/FM and bandwidth are not in the current guide."
+},
+"cathode_rays": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Option: Particle physics / Atomic physics history",
+"reason": "The discovery of cathode rays and the electron is not in the current guide."
+},
+"ccd": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Option: Imaging (CCD) / Digital technology",
+"reason": "CCDs are not in the current guide."
+},
+"ccd_image_retrieval": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.8,
+"old_home": "Option: Imaging / Digital technology",
+"reason": "CCDs, data storage and optical disc reading are not in the current guide."
+},
+"ccd_imaging": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Option Imaging / Astrophysics (CCD)",
+"reason": "CCDs, magnification and resolution of images are not in the current guide."
+},
+"ccd_magnification": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Option imaging / Medical physics, CCDs",
+"reason": "CCDs and quantum efficiency are not in the current guide."
+},
+"ccd_operation": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Option: Imaging/Digital technology (CCD)",
+"reason": "CCDs, quantum efficiency and digitisation are not in the current guide."
+},
+"ccd_photon_detection": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Option Imaging (CCDs)",
+"reason": "CCDs and quantum efficiency were in the old imaging option and are not in the current guide."
+},
+"ccd_pixel": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.8,
+"old_home": "Option imaging/Medical physics (CCD)",
+"reason": "CCDs are not in the current guide."
+},
+"ccd_pixel_charge": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Option: Imaging / Digital technology (CCD)",
+"reason": "CCDs and digital imaging are not in the current guide."
+},
+"ccd_pixel_size": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Option: Imaging (CCDs)",
+"reason": "CCD pixels, quantum efficiency and resolution are not in the current guide."
+},
+"ccd_pixel_spacing": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Option imaging (CCD)",
+"reason": "CCDs and imaging are not in the current guide."
+},
+"ccd_quantum_efficiency": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Option: Imaging / Digital technology (CCDs)",
+"reason": "CCDs and quantum efficiency are not in the current guide."
+},
+"ccd_resolution": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Option imaging (CCD)",
+"reason": "CCD resolution is not in the current guide."
+},
+"ccd_structure": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Option: Imaging/Digital technology (CCD)",
+"reason": "CCD pixel structure and imaging are not in the current guide."
+},
+"cd_data_storage": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Option: Digital technology (CDs, CCDs)",
+"reason": "CD storage and CCD imaging are not in the current guide; pit depth from wavelength loosely touches wave interference but the topic is dropped."
+},
+"cd_laser_reading": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Option: Digital technology (CD storage)",
+"reason": "CD laser reading and storage capacity calculations are not in the current guide."
+},
+"cd_pit_interference": {
+"coverage": "partial",
+"codes": [
+"C.3.9",
+"C.3.10"
+],
+"confidence": 0.6,
+"old_home": "Option: Digital technology (CDs)",
+"reason": "Destructive interference path-difference condition is covered, but CD storage, sampling and playing time are not."
+},
+"cellular_exchange": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.95,
+"old_home": "Option F Communications (mobile phones)",
+"reason": "Mobile phone networks are not in the current guide."
+},
+"cellular_network": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.95,
+"old_home": "Option communications",
+"reason": "Mobile phone cell systems are not in the current guide."
+},
+"centre_of_gravity": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.6,
+"old_home": "Topic 1/Mechanics (centre of gravity and equilibrium)",
+"reason": "Locating the centre of gravity of laminas is not in the guide; torque (A.4.x) is HL and does not cover finding the centre of gravity."
+},
+"centre_of_mass": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.8,
+"old_home": "Core 2.2 Mechanics / equilibrium (centre of gravity)",
+"reason": "Locating the centre of gravity of a composite shape is not in the current guide (only torque and rotational equilibrium, HL)."
+},
+"cepheid_variables": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.8,
+"old_home": "Option: Astrophysics (stellar distances, 1999/2009 option)",
+"reason": "Cepheid variables, magnitudes and period-luminosity distance methods are not in the current guide, which has only parallax and luminosity."
+},
+"chadwick_neutron_discovery": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.7,
+"old_home": "Atomic and nuclear physics / Option history of particle physics",
+"reason": "The historical experiment is not listed; only isotopes and nuclear notation are in E.1.2 and E.3.1, and the neutron's discovery is not covered."
+},
+"characteristic_x_rays": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.75,
+"old_home": "Option/Topic: X-rays (Atomic physics)",
+"reason": "Characteristic X-ray lines are not in the guide, though E.1.3 on discrete energy levels is related."
+},
+"charge_conservation": {
+"coverage": "partial",
+"codes": [
+"E.3.8",
+"E.3.9"
+],
+"confidence": 0.5,
+"old_home": "Topic 7.3 particle physics conservation laws",
+"reason": "Charge and nucleon number conservation in decay equations is covered, but lepton and baryon number rules and the particle reactions are not."
+},
+"charge_coupled_device": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Option: Digital technology CCD",
+"reason": "CCDs are not in the current guide."
+},
+"charge_to_mass_ratio": {
+"coverage": "partial",
+"codes": [
+"E.1.2",
+"D.2.6"
+],
+"confidence": 0.5,
+"old_home": "Topic 7 / 12 Particle physics and nuclear (2016)",
+"reason": "Nuclear notation and charge are covered, but the specific particle charge and mass comparison is only implicit."
+},
+"chromatic_aberration": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Option imaging (lens aberrations)",
+"reason": "Lens aberrations are not in the guide."
+},
+"circular_aperture_diffraction": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.8,
+"old_home": "Option Optics / Wave phenomena: circular aperture, Rayleigh criterion",
+"reason": "The guide has only single-slit and grating diffraction, not circular apertures or Rayleigh resolution."
+},
+"closed_universe": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Option E astrophysics cosmology",
+"reason": "Cosmological models and R-t curves are not in the current guide."
+},
+"cmb_anisotropies": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Option D Cosmology",
+"reason": "The cosmic microwave background is not in the guide."
+},
+"cmb_radiation": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.8,
+"old_home": "Option (Astrophysics): cosmology",
+"reason": "The CMB and Big Bang cosmology are not in the current guide; only Wien's law and Doppler shift of spectral lines appear."
+},
+"coaxial_cable_attenuation": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Option: Digital technology / communications (fibre optics)",
+"reason": "Coaxial cable vs optic fibre, ADC bits and sampling are not in the current guide."
+},
+"coefficient_of_performance": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.7,
+"old_home": "Thermodynamics, refrigerators (old option/HL)",
+"reason": "Refrigerators and coefficient of performance are not in the current guide, which has heat engines only."
+},
+"coefficient_of_volume_expansion": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Core: Thermal physics, climate change",
+"reason": "The volume expansion coefficient is not in the current guide."
+},
+"coherence": {
+"coverage": "full",
+"codes": [
+"C.3.8",
+"C.3.9",
+"C.3.10"
+],
+"confidence": 0.85,
+"old_home": "Topic 4/9: Wave interference",
+"reason": "Coherent sources, path difference, double slit and diffraction gratings are all covered."
+},
+"colour_addition": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.8,
+"old_home": "Option: Human vision/Colour",
+"reason": "Colour mixing is not in the guide; the refraction part (C.3.6) is only tangential."
+},
+"colour_filters": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Option A/Option 2009 Human hearing/eye and vision (Medical physics)",
+"reason": "Eye, colour addition and rods and cones are not in the current guide."
+},
+"colour_vision": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Option: Human vision (receptors, colour)",
+"reason": "Colour vision and receptor absorption are not in the current guide."
+},
+"comet_orbits": {
+"coverage": "partial",
+"codes": [
+"D.1.1"
+],
+"confidence": 0.5,
+"old_home": "Option astrophysics (solar system, galaxies)",
+"reason": "Kepler's laws cover orbit shape, but estimating the number of stars in a galaxy is not covered."
+},
+"comets": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.93,
+"old_home": "Option: Astrophysics (solar system)",
+"reason": "Comets are not in the guide."
+},
+"commutator": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.7,
+"old_home": "Old core/option electromagnetic motors (d.c. motor)",
+"reason": "D.3.5 covers force on a conductor but the split-ring commutator and motor operation are not listed."
+},
+"compound_microscope": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Option: Imaging / Optical instruments",
+"reason": "Optical instruments, microscopes, telescopes and aberrations are not in the guide."
+},
+"compton_scattering": {
+"coverage": "full",
+"codes": [
+"E.2.7",
+"E.2.8",
+"E.2.9"
+],
+"confidence": 0.95,
+"old_home": "Atomic/quantum physics (Compton scattering)",
+"reason": "The Compton wavelength shift formula and the increase in wavelength are directly covered by these HL objectives."
+},
+"computed_tomography": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Option (2009) medical imaging",
+"reason": "CT and X-ray half-value thickness attenuation are not in the current guide."
+},
+"concave_mirror_ray_diagram": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.8,
+"old_home": "Option (Imaging) / geometric optics",
+"reason": "Mirrors, ray-diagram image formation and aberrations are not in the current guide; C.3 covers only refraction, diffraction and interference."
+},
+"conductive_hearing_loss": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.92,
+"old_home": "Option: Physics of the human body / Sound and hearing",
+"reason": "Hearing physiology and audiograms are not in the current guide."
+},
+"conservation_laws": {
+"coverage": "partial",
+"codes": [
+"A.2.7",
+"D.2.3",
+"E.3.8"
+],
+"confidence": 0.6,
+"old_home": "Particle physics (old Topic 7 / Option)",
+"reason": "Momentum, charge and energy conservation are covered, but lepton and baryon number and strangeness are not in the guide."
+},
+"conservation_laws_nuclear": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.7,
+"old_home": "Topic 7.3 / 7.1 particle physics, conservation laws",
+"reason": "Baryon and lepton number conservation and the Standard Model are not listed; only decay equations are covered (E.3.8)."
+},
+"conservation_laws_particle_physics": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Topic 7 / Option (Particle physics): standard model",
+"reason": "Particle-reaction conservation laws, Feynman diagrams and quarks are not in the current guide."
+},
+"continuity_equation": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Option: Fluid dynamics / Biomedical",
+"reason": "The continuity equation and flow in pipes are not in the guide."
+},
+"continuous_x_ray_spectrum": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.75,
+"old_home": "Quantum/atomic physics (X-ray production)",
+"reason": "X-ray spectra and cutoff wavelength are not in the current guide."
+},
+"control_variables": {
+"coverage": "skill",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Data analysis/experimental design",
+"reason": "Controlled variables, error bars and hypothesis testing are general experimental skills."
+},
+"converging_lens": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.8,
+"old_home": "Option (Imaging) / Option A Optics",
+"reason": "Thin-lens image formation, the lens equation and aberrations are not in the current guide; only Snell's law and refraction appear."
+},
+"converging_mirror_ray_diagram": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Option C Imaging / Optics",
+"reason": "Mirrors, lenses, ray diagrams and aberrations are not in the guide."
+},
+"convex_lens": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Option (Imaging / Optics): lenses, microscope, aberrations",
+"reason": "Ray diagrams for lenses, the compound microscope and spherical aberration are not in the current guide."
+},
+"convex_lens_ray_diagram": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Option: Optics/Imaging (lenses, magnifier)",
+"reason": "Lens ray diagrams and image formation are not in the current guide."
+},
+"cosmic_microwave_background": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.8,
+"old_home": "Option: Astrophysics / Cosmology",
+"reason": "The CMB and cosmology are not in the current guide; only stellar topics and Doppler shifts of spectral lines (C.5.4) are listed."
+},
+"cosmic_scale_factor": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Option astrophysics (cosmology)",
+"reason": "The scale factor, CMB and dark energy are not in the current guide."
+},
+"cosmological_principle": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Option: Cosmology (Astrophysics)",
+"reason": "Cosmological principle, CMB and Planck are not in the current guide's objectives."
+},
+"cosmological_redshift": {
+"coverage": "partial",
+"codes": [
+"C.5.3",
+"C.5.4"
+],
+"confidence": 0.7,
+"old_home": "Option D Astrophysics (cosmology)",
+"reason": "Doppler redshift of spectral lines is covered, but cosmological expansion, scale factor, Hubble law, age of universe, dark matter and rotation curves are not in the guide."
+},
+"coulombs_law_history": {
+"coverage": "partial",
+"codes": [
+"D.2.2"
+],
+"confidence": 0.7,
+"old_home": "Electrostatics history (Priestley, Franklin, Coulomb)",
+"reason": "Coulomb's law is covered, but the historical approaches are not."
+},
+"critical_density": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Option D Astrophysics (cosmology)",
+"reason": "Critical density, fate of the universe and dark matter are not in the current guide."
+},
+"cro_trace_reading": {
+"coverage": "skill",
+"codes": [],
+"confidence": 0.6,
+"old_home": "Core/Option: oscilloscope (CRO) measurements, old electricity/waves",
+"reason": "Reading amplitude and period from an oscilloscope trace with sensitivity and time-base settings is a general measurement skill, not a theme A-E objective."
+},
+"ct_scan": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.92,
+"old_home": "Option: Medical imaging / X-ray imaging",
+"reason": "CT scanning and X-ray imaging in medicine are not in the current guide."
+},
+"cyclotron": {
+"coverage": "partial",
+"codes": [
+"D.3.2",
+"D.3.1"
+],
+"confidence": 0.55,
+"old_home": "Option H/Particle physics - accelerators",
+"reason": "Motion of charges in electric and magnetic fields is covered, but cyclotron/synchrotron design and relativistic energies are not."
+},
+"damped_oscillation": {
+"coverage": "partial",
+"codes": [
+"C.4.5",
+"C.4.6"
+],
+"confidence": 0.6,
+"old_home": "Core 4 Oscillations and waves / damping, plus data analysis",
+"reason": "Damping is covered, with the graph and uncertainty analysis being skills."
+},
+"dark_energy": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Option D Astrophysics cosmology",
+"reason": "Dark energy and dark matter are not listed."
+},
+"dark_matter": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Option D Astrophysics (cosmology)",
+"reason": "Dark matter, dark energy and galaxy rotation curves are not listed."
+},
+"data_analysis": {
+"coverage": "skill",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Paper 3 data analysis / Topic 1",
+"reason": "Graph plotting, linearisation, uncertainty and gradient analysis are general skills."
+},
+"de_broglie_wavelength": {
+"coverage": "full",
+"codes": [
+"E.2.6",
+"E.2.5"
+],
+"confidence": 0.85,
+"old_home": "Topic 7/13 Quantum physics",
+"reason": "λ=h/p is covered; the accelerated-charge version needs only energy and momentum relations. The electron microscope resolving-power context is minor."
+},
+"decibel_scale": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Option: Communications (dB, attenuation)",
+"reason": "The decibel scale and attenuation in dB/km are not in the current guide."
+},
+"deep_inelastic_scattering": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Option (Particle physics) / Topic 7",
+"reason": "Quarks, gluons, colour and asymptotic freedom are not in the current guide."
+},
+"density": {
+"coverage": "skill",
+"codes": [
+"B.1.2"
+],
+"confidence": 0.8,
+"old_home": "Uncertainties and errors",
+"reason": "Propagating percentage uncertainties through the density formula is an uncertainty skill."
+},
+"density_anomaly_water": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.6,
+"old_home": "Thermal physics: thermometric properties",
+"reason": "The anomalous expansion of water and thermometer design are not in the guide."
+},
+"depth_of_vision": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Option: Human Hearing/Vision (eye and vision)",
+"reason": "Depth of vision and colour mixing in the eye are not in the current guide."
+},
+"derived_units": {
+"coverage": "skill",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Topic 1 units",
+"reason": "SI units and dimensional deduction are a general skill."
+},
+"destructive_interference_pit_depth": {
+"coverage": "partial",
+"codes": [
+"C.3.10"
+],
+"confidence": 0.6,
+"old_home": "Option: Digital technology (CD) / interference",
+"reason": "The destructive interference condition is covered, but CD pits, track length and environmental impact are not."
+},
+"dielectric_insertion": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Topic 11 capacitance (HL)",
+"reason": "Capacitors and dielectrics are not in the current guide."
+},
+"diffraction_limit": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.75,
+"old_home": "Topic 11.4 Resolution (HL, Rayleigh criterion)",
+"reason": "Circular-aperture resolution and the Rayleigh criterion are not in the current guide; only single-slit diffraction (C.3.12) is."
+},
+"digital_sampling": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Option: Digital technology / communications",
+"reason": "Digital storage and sampling are not in the current guide."
+},
+"digital_storage": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Option: Digital technology / communications",
+"reason": "Digitisation and data storage are not in the current guide."
+},
+"digital_transmission": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.92,
+"old_home": "Option (2009) communications, digital",
+"reason": "ADC, sampling, digital transmission and modal dispersion are not in the current guide."
+},
+"digital_vs_analogue": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Option: Communications/Digital technology",
+"reason": "Analogue and digital storage and its societal implications are not in the current guide."
+},
+"digital_vs_analogue_storage": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Option: Digital technology / Communications (2009 Option)",
+"reason": "Analogue/digital storage, CD/DVD data and running time are not in the current guide."
+},
+"dimensional_analysis": {
+"coverage": "skill",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Measurements and uncertainties / data analysis",
+"reason": "Units, graph linearisation and experimental precision are general skills."
+},
+"diode_bridge_rectifier": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Topic 12 Electromagnetic induction: rectification",
+"reason": "Diodes and rectification circuits are not in the current guide."
+},
+"diode_rectification": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Topic 11.3 Electromagnetic induction (rectification, diodes)",
+"reason": "Diodes and rectification are not in the current guide."
+},
+"direct_proportionality": {
+"coverage": "skill",
+"codes": [],
+"confidence": 0.7,
+"old_home": "Experimental data analysis",
+"reason": "Graph processing, error bars, systematic error and critique of a hypothesis are general skills."
+},
+"dispersion": {
+"coverage": "partial",
+"codes": [
+"C.3.6",
+"C.3.2"
+],
+"confidence": 0.6,
+"old_home": "Option (Fibre optics / Waves, Topic 4/ Option)",
+"reason": "Refraction with refractive index (Snell's law) is covered, but dispersion itself, fibre dispersion and noise are not named; EM wave production by an oscillating charge is only loosely in C.2.4."
+},
+"diverging_lens": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.8,
+"old_home": "Option: Geometrical optics / lenses",
+"reason": "Lens ray diagrams and magnification are not in the guide; only refraction (C.3.5, C.3.6) is."
+},
+"diverging_mirror": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Option imaging (mirrors and ray diagrams)",
+"reason": "Mirrors and lens or mirror ray diagrams are not in the current guide."
+},
+"doppler_effect": {
+"coverage": "partial",
+"codes": [
+"C.5.1",
+"C.5.3"
+],
+"confidence": 0.6,
+"old_home": "Option: Medical physics ultrasound Doppler",
+"reason": "The Doppler effect is covered, but the reflected-wave factor of 2 and the cosθ blood-flow application are not."
+},
+"doppler_redshift": {
+"coverage": "full",
+"codes": [
+"C.5.3",
+"C.5.4"
+],
+"confidence": 0.9,
+"old_home": "Option D / Topic 9 Doppler",
+"reason": "Doppler shift of spectral lines with Δλ/λ≈v/c is directly covered."
+},
+"dose_equivalent": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Option (2009) medical physics / radiation in medicine",
+"reason": "Dose equivalent, quality factor and radiation protection are not in the current guide."
+},
+"double_slit_interference": {
+"coverage": "full",
+"codes": [
+"C.3.11",
+"C.3.8",
+"C.3.9"
+],
+"confidence": 0.93,
+"old_home": "Topic 9/11 Wave phenomena: interference",
+"reason": "Coherence, path difference conditions and s=λD/d cover these questions."
+},
+"dvd_data_reading": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.8,
+"old_home": "Option (Digital technology / Communications)",
+"reason": "Optical data storage on DVD and Blu-ray is not in the current guide; only basic diffraction and wavelength ideas relate."
+},
+"ear_impedance_matching": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Option Human hearing / Medical physics",
+"reason": "Ear structure, impedance matching and the dB intensity level are not in the current guide."
+},
+"ear_ossicles_lever": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Option: Human physics (ear and hearing)",
+"reason": "Ear structure, impedance matching, loudness and hearing threshold are not in the current guide."
+},
+"early_universe_temperature": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.8,
+"old_home": "Option: Particle physics / Cosmology (2009 Option)",
+"reason": "Early-universe temperature, pair production thresholds, matter-antimatter asymmetry and the Higgs boson are not in the current guide."
+},
+"earth_magnetic_field": {
+"coverage": "partial",
+"codes": [
+"D.2.10"
+],
+"confidence": 0.5,
+"old_home": "Electromagnetism: magnetic fields",
+"reason": "Magnetic field lines are covered, but the Earth's field as a bar magnet model is not listed."
+},
+"eclipsing_binary": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.8,
+"old_home": "Option Astrophysics (binary stars)",
+"reason": "Eclipsing binaries and light curves are not in the current guide."
+},
+"effective_half_life": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.8,
+"old_home": "Option C/Medical physics: radiation in medicine",
+"reason": "Biological and effective half-life is not in the guide; only physical half-life (E.3.11, E.3.12) is covered, which does not cover the question."
+},
+"electric_potential_energy_change": {
+"coverage": "full",
+"codes": [
+"B.5.5",
+"D.2.16"
+],
+"confidence": 0.8,
+"old_home": "Topic 5 Electric currents / potential difference",
+"reason": "Work done moving a charge through a potential difference, W=qΔV, is covered."
+},
+"electromagnetic_nature_of_light": {
+"coverage": "full",
+"codes": [
+"C.2.4"
+],
+"confidence": 0.75,
+"old_home": "Option: Electromagnetic waves",
+"reason": "The nature of electromagnetic waves and the spectrum are covered in C.2.4."
+},
+"electron_diffraction": {
+"coverage": "full",
+"codes": [
+"E.2.4",
+"E.2.5"
+],
+"confidence": 0.9,
+"old_home": "Quantum physics (Topic 13)",
+"reason": "Diffraction of particles as evidence of the wave nature of matter covers the Davisson-Germer experiment."
+},
+"electron_in_box": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.6,
+"old_home": "Topic 12 Quantum physics, electron in a box (HL)",
+"reason": "The electron-in-a-box model is not listed, though de Broglie (E.2.6) is related."
+},
+"electron_positron_annihilation": {
+"coverage": "partial",
+"codes": [
+"A.2.7",
+"A.3.1",
+"E.3.4"
+],
+"confidence": 0.5,
+"old_home": "Particle physics",
+"reason": "Conservation of momentum, energy and mass-energy equivalence are covered, but antiparticles, lepton number and annihilation are not listed."
+},
+"electronvolt": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.5,
+"old_home": "Core: atomic and nuclear physics / units",
+"reason": "The eV unit is not named in any listed objective, though it is used implicitly in E.1.10 and E.3.2."
+},
+"elementary_particle": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Topic 7 / Option: Particle physics",
+"reason": "Quarks, leptons, exchange bosons and Feynman diagrams are not in the current guide."
+},
+"energy_conversion": {
+"coverage": "partial",
+"codes": [
+"A.3.1",
+"A.3.3"
+],
+"confidence": 0.55,
+"old_home": "Topic 8 energy sources / energy conversions",
+"reason": "Conservation and transfer of energy are covered, but naming devices in a conversion matrix is not."
+},
+"energy_degradation": {
+"coverage": "partial",
+"codes": [
+"A.3.1",
+"A.3.10"
+],
+"confidence": 0.5,
+"old_home": "Energy sources (Topic 8 / core energy)",
+"reason": "Conservation of energy and efficiency are covered, but the term 'degraded energy' and its link to useful work is not explicit."
+},
+"energy_density": {
+"coverage": "skill",
+"codes": [
+"A.3.11"
+],
+"confidence": 0.5,
+"old_home": "Topic 1 units/dimensions",
+"reason": "This is a units-analysis question (energy per volume equals pressure); A.3.11 covers fuel energy density only loosely."
+},
+"energy_density_of_fuel": {
+"coverage": "partial",
+"codes": [
+"A.3.11",
+"A.3.10"
+],
+"confidence": 0.5,
+"old_home": "Topic 8 Energy production: fossil fuels/power stations",
+"reason": "Energy density and efficiency are covered, but the CO2 emissions and gas versus oil turbine comparison is not."
+},
+"energy_gain_in_potential_difference": {
+"coverage": "full",
+"codes": [
+"B.5.5",
+"D.2.16",
+"D.3.1"
+],
+"confidence": 0.7,
+"old_home": "Core 5 Electric currents / potential difference",
+"reason": "Energy gained by a charge through a potential difference follows from V=W/q and W=qΔV, with the charged particle motion in a field in D.3.1."
+},
+"energy_source_origins": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.6,
+"old_home": "Topic 8 Energy production (renewable sources)",
+"reason": "The origin of wind energy as solar radiation is not an objective; the current guide has no renewable energy sources section, only energy density of fuels (A.3.11) and solar cells (B.5.2)."
+},
+"energy_time_uncertainty": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.8,
+"old_home": "Topic 12/13 Quantum physics (Heisenberg uncertainty)",
+"reason": "The Heisenberg uncertainty principle is not in the current guide."
+},
+"energy_transfer": {
+"coverage": "full",
+"codes": [
+"A.3.1",
+"A.3.2",
+"A.3.3"
+],
+"confidence": 0.8,
+"old_home": "Topic 2/8 Energy transformations",
+"reason": "Energy conservation and transfers between forms are covered."
+},
+"energy_transformations": {
+"coverage": "full",
+"codes": [
+"A.3.1",
+"A.3.3"
+],
+"confidence": 0.8,
+"old_home": "Core Energy / Energy resources",
+"reason": "Energy-flow and Sankey diagrams with conservation of energy are covered."
+},
+"energy_unit_conversion": {
+"coverage": "skill",
+"codes": [],
+"confidence": 0.6,
+"old_home": "Topic 1 Units and Topic 2 Energy",
+"reason": "Unit conversion such as kWh and eV is a general units skill."
+},
+"energy_units": {
+"coverage": "skill",
+"codes": [
+"A.3.2"
+],
+"confidence": 0.65,
+"old_home": "Topic 1 Units (SI base units)",
+"reason": "Identifying units of energy is a units skill, loosely tied to work and energy."
+},
+"enhanced_greenhouse_effect": {
+"coverage": "full",
+"codes": [
+"B.2.10",
+"B.2.7",
+"B.2.4"
+],
+"confidence": 0.7,
+"old_home": "Topic 8 Climate change",
+"reason": "Causes of enhanced global warming and greenhouse gases are covered by these objectives."
+},
+"entropy": {
+"coverage": "partial",
+"codes": [
+"B.4.4",
+"B.4.5",
+"B.4.6"
+],
+"confidence": 0.6,
+"old_home": "Option: thermodynamics (entropy, second law, Maxwell's demon)",
+"reason": "The guide covers entropy as disorder, S = kB ln Ω and the second law (HL), but not the historical Kelvin vs Boltzmann interpretations or Maxwell's demon."
+},
+"equivalence_principle": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Option H General relativity",
+"reason": "General relativity and the equivalence principle are not in the guide, and A.5 covers special relativity only."
+},
+"error_bars": {
+"coverage": "skill",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Topic 1 Uncertainties and graphs",
+"reason": "Error bars, best-fit lines and graph linearisation are general data skills."
+},
+"estimation_significant_figures": {
+"coverage": "skill",
+"codes": [],
+"confidence": 0.95,
+"old_home": "Measurement and uncertainties",
+"reason": "Estimation and significant figures is a general skill."
+},
+"evaporation": {
+"coverage": "partial",
+"codes": [
+"B.1.8",
+"B.1.1"
+],
+"confidence": 0.5,
+"old_home": "Topic 3 Thermal physics",
+"reason": "Phase change and molecular theory are covered, but evaporation rate factors are not explicit."
+},
+"event_horizon": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Option astrophysics/general relativity (black holes)",
+"reason": "Black holes, Schwarzschild radius and gravitational time dilation are not in the guide."
+},
+"exchange_particle_range": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Core: Particle physics (exchange particles, Higgs)",
+"reason": "Exchange particles, interaction range and the Higgs boson are not covered, nor is the uncertainty principle."
+},
+"exchange_particles": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Particle physics (Topic 7 / Option)",
+"reason": "Feynman diagrams, exchange particles and virtual particles are not in the current guide; only E.3.5 mentions the strong force."
+},
+"expanding_universe": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.8,
+"old_home": "Option D Astrophysics (cosmology, Big Bang, critical density)",
+"reason": "Cosmology, Hubble expansion and critical density are not in the current guide; only Doppler shifts of spectral lines (C.5.4) are mentioned."
+},
+"exponential_decay_linearisation": {
+"coverage": "skill",
+"codes": [],
+"confidence": 0.8,
+"old_home": "Uncertainties and graphs",
+"reason": "Linearising an exponential relationship with logarithms is a graphing skill."
+},
+"exposure_ionisation_of_air": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Option: Medical physics (radiation dosimetry)",
+"reason": "Exposure and absorbed dose are not in the current guide, which has only ionizing ability of radiation (E.3.10)."
+},
+"eye_accommodation": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Option: Visual physics / Sight and wave phenomena (2009 option)",
+"reason": "Human eye accommodation is not in the current guide."
+},
+"fermions_and_bosons": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.8,
+"old_home": "Option (2009) Particle physics (Option J, HL)",
+"reason": "Fermions, bosons, exchange particles and Feynman diagrams are not in the current guide, though E.3.5 mentions the strong force only briefly."
+},
+"feynman_diagram": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Topic 7 / Option: particle physics, Feynman diagrams",
+"reason": "Particle physics, quarks and exchange particles are absent from the current guide."
+},
+"film_badge": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.8,
+"old_home": "Option Medical physics (radiation in medicine)",
+"reason": "Film badges, quality factor and effective half-life are not covered; only basic decay and half-life appear in E.3."
+},
+"fixed_stars": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.8,
+"old_home": "Option: Astronomy / history of astronomy",
+"reason": "Aristotelian and Copernican models of the stars are not in the guide."
+},
+"floating_ice_melting": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.8,
+"old_home": "Option B Engineering physics (fluids)",
+"reason": "Fluid statics and continuity/Bernoulli are not in the current guide, apart from buoyancy as a contact force (A.2.5)."
+},
+"fluid_pressure": {
+"coverage": "partial",
+"codes": [
+"B.3.1"
+],
+"confidence": 0.5,
+"old_home": "Option: Biomedical physics (blood pressure)",
+"reason": "Pressure P=F/A is covered, but hydrostatic pressure (ρgh) and blood pressure physiology are not listed."
+},
+"fluid_pressure_depth": {
+"coverage": "partial",
+"codes": [
+"B.3.1",
+"A.2.5"
+],
+"confidence": 0.6,
+"old_home": "Option: Biomedical / Fluid dynamics",
+"reason": "Only basic pressure and viscous drag are covered; hydrostatic pressure in blood, Bernoulli and the Reynolds number are not."
+},
+"fossil_fuel_depletion": {
+"coverage": "partial",
+"codes": [
+"A.3.11",
+"B.2.7",
+"B.2.10"
+],
+"confidence": 0.5,
+"old_home": "Topic 8 energy production",
+"reason": "Energy density of fuels and the enhanced greenhouse effect are covered, but finite resources and economic issues of energy sources are not."
+},
+"fossil_fuel_origin": {
+"coverage": "partial",
+"codes": [
+"A.3.11",
+"A.3.10"
+],
+"confidence": 0.7,
+"old_home": "Energy sources / Option: Energy production",
+"reason": "Energy density of fuels and efficiency are covered, but fossil fuel origin and wind turbine comparisons are not."
+},
+"fractional_uncertainty": {
+"coverage": "skill",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Topic 1 Measurement and uncertainties",
+"reason": "Uncertainty propagation is a general skill assessed outside themes A-E."
+},
+"fractional_uncertainty_propagation": {
+"coverage": "skill",
+"codes": [],
+"confidence": 0.95,
+"old_home": "Topic 1 Measurements and uncertainties",
+"reason": "Uncertainty propagation is a general skill."
+},
+"free_fall": {
+"coverage": "full",
+"codes": [
+"A.1.6",
+"A.1.7"
+],
+"confidence": 0.9,
+"old_home": "Mechanics: kinematics",
+"reason": "Uniformly accelerated motion under gravity with no air resistance is covered by the equations of motion."
+},
+"free_fall_g_measurement": {
+"coverage": "skill",
+"codes": [
+"A.1.6"
+],
+"confidence": 0.8,
+"old_home": "Paper 3 experimental question / uncertainties",
+"reason": "Mainly uncertainty propagation using the equations of motion."
+},
+"frequency_modulation": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.95,
+"old_home": "Option Communications (AM/FM)",
+"reason": "Modulation and radio communication are not in the current guide."
+},
+"frequency_set_by_source": {
+"coverage": "partial",
+"codes": [
+"C.5.1",
+"C.2.2"
+],
+"confidence": 0.5,
+"old_home": "Core 4 Waves / Doppler effect",
+"reason": "The Doppler effect is covered, but the wind effect on sound frequency is not explicit; it follows from the idea that frequency is set by the source."
+},
+"fuel_enrichment": {
+"coverage": "partial",
+"codes": [
+"E.4.1",
+"E.4.3"
+],
+"confidence": 0.6,
+"old_home": "Nuclear energy production (Topic 8)",
+"reason": "Fission and reactors are covered, but fuel enrichment is not explicitly listed."
+},
+"full_wave_rectification": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Topic 11 AC / diode bridge rectification (2016 core/AHL)",
+"reason": "Rectification, diodes and smoothing capacitors were dropped."
+},
+"fundamental_forces": {
+"coverage": "partial",
+"codes": [
+"A.2.6",
+"E.3.5"
+],
+"confidence": 0.6,
+"old_home": "Topic 7/Option: Particle physics, fundamental forces",
+"reason": "Gravitational, electric, magnetic and strong forces appear, but the relative strengths and the exchange particles (photons, gluons, W and Z) are not covered."
+},
+"fundamental_interactions": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Topic 7/Option particle physics (fundamental forces and exchange particles)",
+"reason": "The four fundamental interactions and their exchange particles are not listed; only the strong force is mentioned (E.3.5)."
+},
+"fundamental_particles": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Particle physics (Topic 7/Option)",
+"reason": "The classes of fundamental particles (leptons, quarks, exchange bosons) are not in the current guide."
+},
+"galaxy_vs_supercluster": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.7,
+"old_home": "Option: Astrophysics / Cosmology",
+"reason": "Galaxies, superclusters and the Hubble age of the universe are not in the current guide; C.5.4 covers only the Doppler shift."
+},
+"gamma_diagnostic_tracer": {
+"coverage": "partial",
+"codes": [
+"E.3.10",
+"E.3.11",
+"E.3.12"
+],
+"confidence": 0.6,
+"old_home": "Option: Medical physics (radiation in medicine)",
+"reason": "Half-life and radiation properties are covered, but dosimetry, dose equivalent and medical therapy are not."
+},
+"geiger_nuttall_law": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.8,
+"old_home": "Option: Nuclear physics / Higher-level nuclear topic (alpha decay data analysis)",
+"reason": "The Geiger-Nuttall law is not in the guide; only the graphing and data-analysis skills remain, which are covered separately as a skill."
+},
+"general_relativity": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Option: Relativity (general relativity)",
+"reason": "The guide covers only special relativity; spacetime curvature and gravitational redshift are absent."
+},
+"geocentric_model": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Option Astrophysics/History of physics: geocentric and heliocentric models",
+"reason": "Historical solar system models are not in the current guide."
+},
+"geostationary_orbit": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Option F Communications (satellites)",
+"reason": "Satellite communication systems are not in the current guide, though orbital speed (D.1.14) touches on the physics."
+},
+"graded_index_fibre": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.8,
+"old_home": "Option: Communications / fibre optics",
+"reason": "Optic fibres and dispersion are not in the current guide; only C.3.5 on total internal reflection is related."
+},
+"gradient_uncertainty": {
+"coverage": "skill",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Topic 1 uncertainties and graphs",
+"reason": "Uncertainty in a gradient from maximum and minimum lines is a general skill."
+},
+"graph_best_fit": {
+"coverage": "skill",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Topic 1 data analysis",
+"reason": "Error bars, best-fit line and proportionality tests are general graphical and uncertainty skills."
+},
+"graph_interpretation": {
+"coverage": "skill",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Topic 1 data analysis",
+"reason": "Best-fit lines, proportionality tests, intercepts and linearising graphs are general graphical skills."
+},
+"graph_plotting": {
+"coverage": "skill",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Data analysis / uncertainties and graphs",
+"reason": "Graph plotting, best-fit curves and uncertainty judgements are general skills."
+},
+"gravitational_lensing": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.8,
+"old_home": "Option: General relativity (2016 Option H/relativity)",
+"reason": "Gravitational lensing, event horizons, gravitational redshift and spacetime curvature are not in the current guide; A.5 covers only special relativity."
+},
+"gravitational_light_bending": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.8,
+"old_home": "Option Relativity: general relativity",
+"reason": "General relativity and light bending are not in the current guide, which has only special relativity."
+},
+"gravitational_light_deflection": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Option general relativity",
+"reason": "General relativity and Eddington's experiment are not in the current guide."
+},
+"gravitational_redshift": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Option H General relativity",
+"reason": "Gravitational frequency shift and black holes are general relativity, which is not in the guide; C.5 covers only the Doppler effect."
+},
+"gravitational_time_dilation": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Option D Astrophysics/General relativity (2016 Option A/D)",
+"reason": "The guide has special relativity time dilation only, with no gravitational redshift or time dilation."
+},
+"hadrons": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Core 13 Quantum physics / particle physics (hadrons, mesons, baryons)",
+"reason": "Particle classification is not in the 2025 guide."
+},
+"half_life": {
+"coverage": "partial",
+"codes": [
+"E.3.11",
+"E.3.12",
+"E.3.19"
+],
+"confidence": 0.6,
+"old_home": "Option: Medical physics",
+"reason": "Half-life and decay calculations are covered, but biological half-life and dose equivalent are not."
+},
+"half_value_thickness": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Option: Medical physics (X-ray attenuation)",
+"reason": "X-ray attenuation and half-value thickness are not in the guide; the half-life exponential decay in E.3 is only analogous."
+},
+"half_wave_rectification": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Topic 11 ac generators, rectification (HL)",
+"reason": "Diodes, rectification and smoothing capacitors are not in the current guide."
+},
+"hearing_loss": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Option: Physics of the human body / Sound and hearing",
+"reason": "Hearing loss and decibel-based intensity levels are not in the current guide."
+},
+"hearing_loss_types": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Option: Biomedical physics (physics of hearing)",
+"reason": "Hearing loss, audiograms and logarithmic loudness are not in the guide."
+},
+"hearing_threshold": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Option: Human hearing (Biomedical physics)",
+"reason": "Hearing thresholds, dB intensity level and hearing defects are not in the current guide."
+},
+"heat_capacity": {
+"coverage": "full",
+"codes": [
+"B.1.9"
+],
+"confidence": 0.6,
+"old_home": "Topic 3 Thermal physics / Option climate",
+"reason": "Heat capacity via Q=mcΔT is covered, so unit analysis is possible, although surface heat capacity was an old-guide term."
+},
+"heat_pump": {
+"coverage": "partial",
+"codes": [
+"B.4.11",
+"B.4.12"
+],
+"confidence": 0.45,
+"old_home": "Thermodynamics (Option/HL)",
+"reason": "Heat engine cycles and energy flows are covered, but heat pumps and refrigerators are not mentioned."
+},
+"heat_pump_energy_transfer": {
+"coverage": "partial",
+"codes": [
+"B.4.11",
+"B.4.12"
+],
+"confidence": 0.45,
+"old_home": "Thermodynamics (Option/HL)",
+"reason": "Heat engine cycles and energy flows are covered, but heat pumps and refrigerators are not mentioned."
+},
+"heisenberg_uncertainty_principle": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.75,
+"old_home": "Topic 12 / Option: quantum physics, uncertainty principle",
+"reason": "The Heisenberg uncertainty principle is not listed; E.2 covers wave-particle duality only."
+},
+"heliocentric_model": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.8,
+"old_home": "Option: Astronomy / history of astronomy",
+"reason": "Historical development of Copernican and Galileo models is not in the current guide; only Kepler's laws (D.1.1) are listed."
+},
+"helmholtz_coils": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.6,
+"old_home": "Option / data-based experimental question on the Earth's magnetic field",
+"reason": "Helmholtz coils and the Earth's horizontal field component are not in the guide, though the experimental skills are."
+},
+"higgs_boson": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Topic 7.3 Particle physics (2016)",
+"reason": "The Standard Model and the Higgs boson are not in the current guide."
+},
+"history_of_mechanics": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.8,
+"old_home": "Option: History of physics (Aristotle, Galileo)",
+"reason": "The Aristotelian vs Galilean theories of motion are not examined in the current guide."
+},
+"hubble_constant": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.8,
+"old_home": "Option: Astrophysics/Cosmology (Hubble law)",
+"reason": "Hubble's law and recession speed are not in the current guide; only Doppler shifts of spectral lines (C.5.4) are mentioned."
+},
+"hubble_law": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.75,
+"old_home": "Astrophysics option: cosmology",
+"reason": "Hubble's law and the age of the universe are not listed; C.5.4 only covers spectral shifts as evidence of motion."
+},
+"human_ear_hearing": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Option Human hearing",
+"reason": "Hearing, intensity level in dB and loudness are not in the current guide."
+},
+"human_ear_structure": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Option: Human hearing and sound",
+"reason": "Ear structure, the cochlea and the dB scale are not in the current guide."
+},
+"human_eye": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Option: Biomedical physics / Human eye and vision",
+"reason": "Eye structure, rods, cones and accommodation are not in the current guide."
+},
+"hydrogen_atom_model": {
+"coverage": "full",
+"codes": [
+"E.1.11",
+"D.2.2",
+"A.2.15"
+],
+"confidence": 0.6,
+"old_home": "Atomic physics (Topic 7)",
+"reason": "The Bohr-model electron orbit is held by the electrostatic force acting as the centripetal force."
+},
+"ideal_ammeter": {
+"coverage": "partial",
+"codes": [
+"B.5.3",
+"B.5.8"
+],
+"confidence": 0.5,
+"old_home": "Topic 5 Electric currents",
+"reason": "Circuit measurements are implied, but ideal meter resistances are not explicitly listed in the guide."
+},
+"ideal_op_amp": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.95,
+"old_home": "Option Analogue electronics (op-amps)",
+"reason": "Op-amps are not in the current guide."
+},
+"ideal_transformer": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.8,
+"old_home": "Core: Topic 12 Electromagnetic induction (AC)",
+"reason": "Transformers and AC rms are not in the current guide; D.4 covers only induction and a rotating coil."
+},
+"ideal_transformer_power": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.6,
+"old_home": "Electromagnetic induction (transformers)",
+"reason": "Transformer turns and power relations are not in the current guide."
+},
+"ideal_transformer_turns_ratio": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.8,
+"old_home": "Topic 12 Electromagnetic induction: transformers",
+"reason": "Transformers and AC power transmission are not in the guide; D.4 covers only induction and the rotating coil."
+},
+"inertial_mass": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.6,
+"old_home": "Old Topic 2/Option gravitational vs inertial mass",
+"reason": "The distinction between gravitational and inertial mass is not an explicit objective, though A.2.1 and A.2.6 touch on mass and weight."
+},
+"inertial_vs_gravitational_mass": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.6,
+"old_home": "Option: History/Mechanics (equivalence principle)",
+"reason": "The equivalence of inertial and gravitational mass is not stated in the current guide."
+},
+"intensity_amplitude_relation": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.6,
+"old_home": "Core: Waves (intensity proportional to amplitude squared)",
+"reason": "The intensity-amplitude relation and inverse-square intensity for waves are not stated in the current guide, which has only inverse-square apparent brightness (B.1.16)."
+},
+"intensity_definition": {
+"coverage": "skill",
+"codes": [],
+"confidence": 0.6,
+"old_home": "Topic 1 SI units",
+"reason": "This is a derivation of SI base units; wave intensity itself is barely covered."
+},
+"interatomic_potential": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.7,
+"old_home": "Thermal physics / solid properties (thermal expansion)",
+"reason": "Interatomic potential curves and asymmetry explaining thermal expansion are not in the current guide."
+},
+"interatomic_potential_energy": {
+"coverage": "none",
+"codes": [
+"B.1.1"
+],
+"confidence": 0.6,
+"old_home": "Thermal physics / thermal properties of matter (thermal expansion, interatomic p",
+"reason": "The current guide has only molecular theory of solids, liquids and gases (B.1.1) and internal energy (B.1.6). It does not cover the potential energy curve, its asymmetry or thermal expansion."
+},
+"inverse_proportionality_test": {
+"coverage": "skill",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Topic 1 data analysis",
+"reason": "Testing a proportionality, linearising with logs, and extrapolating are graph skills."
+},
+"inverse_square_law": {
+"coverage": "partial",
+"codes": [
+"B.1.16",
+"D.1.4",
+"D.2.2"
+],
+"confidence": 0.55,
+"old_home": "Waves/Fields intensity from a point source",
+"reason": "The inverse square law appears for brightness, gravity and Coulomb force, but not wave intensity or amplitude with distance in general."
+},
+"inverse_square_law_intensity": {
+"coverage": "partial",
+"codes": [
+"B.1.16"
+],
+"confidence": 0.6,
+"old_home": "Topic 4 waves / intensity",
+"reason": "Inverse-square relation is covered via apparent brightness b=L/(4πd²), but intensity proportional to amplitude squared is not explicit."
+},
+"inverting_amplifier": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Option: Electronics/Engineering physics, op-amps",
+"reason": "Operational amplifiers are not in the current guide."
+},
+"ionizing_radiation_cell_damage": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.7,
+"old_home": "Option: Medical physics / Biological effects of radiation (1999 guide)",
+"reason": "Biological effects of ionizing radiation on cells are not in the current guide; E.3.10 only covers ionizing ability."
+},
+"jeans_criterion": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Option D Astrophysics (star formation)",
+"reason": "The Jeans criterion and supernova types are beyond the stellar objectives E.5.1-E.5.4."
+},
+"joule_experiment": {
+"coverage": "partial",
+"codes": [
+"A.3.1",
+"B.1.9"
+],
+"confidence": 0.7,
+"old_home": "Thermal physics / Energy (mechanical equivalent of heat)",
+"reason": "Energy conservation and specific heat capacity are covered, but Joule's experiment itself is not named."
+},
+"kaon_quark_structure": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Option Particle physics (quarks, conservation laws)",
+"reason": "Quark structure and particle conservation laws are not in the current guide."
+},
+"kepler_laws": {
+"coverage": "partial",
+"codes": [
+"D.1.1",
+"D.1.2"
+],
+"confidence": 0.7,
+"old_home": "Option: history of physics (planetary motion) / Topic 6 gravitation",
+"reason": "Kepler's laws and Newton's gravitation are covered, but the Copernican model and Tycho Brahe history are not."
+},
+"kirchhoff_voltage_law": {
+"coverage": "partial",
+"codes": [
+"B.5.13",
+"B.5.14",
+"B.5.5"
+],
+"confidence": 0.6,
+"old_home": "Topic 5 Electric currents (2016)",
+"reason": "Series/parallel circuits, emf and potential difference are covered, but Kirchhoff's laws are not named explicitly."
+},
+"laminar_flow_velocity_profile": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.8,
+"old_home": "Option: Biomedical physics (fluid flow, Poiseuille)",
+"reason": "Laminar flow and the Poiseuille r^4 law are not in the guide."
+},
+"laser": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Option Medical physics/Optics lasers",
+"reason": "Population inversion and lasers are not in the current guide."
+},
+"laser_light": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Option Medical physics/Optics lasers",
+"reason": "Population inversion and lasers are not in the current guide."
+},
+"laser_production": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Option: Optics / Quantum physics (lasers)",
+"reason": "Stimulated emission and lasers are not in the current guide."
+},
+"lens_power": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Option Optics / Astrophysics: thin lenses, lens power, telescope",
+"reason": "Lens power, ray tracing and telescope magnification are not in the current guide."
+},
+"lensmaker_equation": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Option: Optics / Sight defects",
+"reason": "Thin lens equation, lens power and sight defects are not in the guide."
+},
+"lepton_number_conservation": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Topic 7 / 12 particle physics, standard model",
+"reason": "Standard model, exchange particles and lepton number are not in the current guide (only neutrinos in beta decay, E.3.9)."
+},
+"leptons": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Particle physics",
+"reason": "Lepton classification is not in the current guide; neutrinos appear only in beta decay (E.3.9)."
+},
+"light_dependent_resistor": {
+"coverage": "partial",
+"codes": [
+"B.5.15",
+"B.5.13"
+],
+"confidence": 0.6,
+"old_home": "Topic 5 Electric currents / potential divider",
+"reason": "Variable resistance (B.5.15) and series resistor circuits are covered, but the LDR's specific light dependence is not named, though it follows from variable resistance."
+},
+"line_of_best_fit": {
+"coverage": "skill",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Data analysis / Topic 1",
+"reason": "Graphing, best-fit lines, linearisation and uncertainty propagation are general skills."
+},
+"line_of_best_fit_uncertainty": {
+"coverage": "skill",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Topic 1 uncertainties and graphs",
+"reason": "Uncertainty in the intercept of a line of best fit is a general skill."
+},
+"linear_absorption_coefficient": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Option (Medical physics)",
+"reason": "X-ray attenuation and absorption coefficients are not in the current guide."
+},
+"linear_accelerator": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Option: Particle physics (accelerators, 2009 Option)",
+"reason": "Linear accelerators, threshold energies, deep inelastic scattering and gluons are not in the current guide."
+},
+"linear_graph_equation": {
+"coverage": "skill",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Topic 1 Measurement and uncertainties (graphs)",
+"reason": "Interpreting gradient and intercept of a straight-line graph is a general graphing skill."
+},
+"linear_graph_interpretation": {
+"coverage": "skill",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Topic 1 Measurement and uncertainties (graphs)",
+"reason": "Interpreting gradient and intercept of a straight-line graph is a general graphing skill."
+},
+"linear_thermal_expansion": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Topic 3/Option thermal physics (thermal expansion)",
+"reason": "Coefficient of linear expansion is not mentioned in any current objective."
+},
+"linearisation": {
+"coverage": "skill",
+"codes": [
+"B.3.5"
+],
+"confidence": 0.8,
+"old_home": "Data analysis/practical",
+"reason": "Linearising, plotting, gradients and uncertainties are general skills; the context (gas pressure) is incidental."
+},
+"linearisation_exponential": {
+"coverage": "skill",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Topic 1 graphs/log plots",
+"reason": "Linearising an exponential relationship with ln plots is a graphing skill."
+},
+"linearising_data": {
+"coverage": "skill",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Topic 1 measurement and uncertainties",
+"reason": "Linearising graphs, gradient/intercept and uncertainty propagation is a general skill tool."
+},
+"linearising_graphs": {
+"coverage": "skill",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Topic 1 measurement and data analysis",
+"reason": "Linearising data, graphs and error bars are general skills outside themes A–E."
+},
+"liquid_crystal_display": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Option: Optics/Imaging LCDs",
+"reason": "LCDs are not in the current guide."
+},
+"magnetic_field_of_current": {
+"coverage": "partial",
+"codes": [
+"D.3.6",
+"D.2.10"
+],
+"confidence": 0.6,
+"old_home": "Topic 5/12 Electromagnetic effects, fields due to currents",
+"reason": "Magnetic field lines and force between parallel wires are covered, but the field direction and magnitude due to a current in a coil or wire are not explicitly stated."
+},
+"magnetic_field_of_long_straight_wire": {
+"coverage": "partial",
+"codes": [
+"D.2.10",
+"D.3.6"
+],
+"confidence": 0.55,
+"old_home": "Topic 5/6 Magnetic effects of currents",
+"reason": "Magnetic field lines and force between wires are covered, but the field direction around a straight current (right-hand rule) is not explicitly listed."
+},
+"magnification": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Option: Imaging / Medical physics (lenses, CCD)",
+"reason": "Lens magnification and CCD imaging are not in the current guide."
+},
+"magnifying_glass": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Option Optics: simple magnifier, near point, lens equation",
+"reason": "Lens imaging and the simple magnifier are not in the current guide."
+},
+"main_sequence_lifetime": {
+"coverage": "partial",
+"codes": [
+"E.5.4",
+"E.5.2"
+],
+"confidence": 0.6,
+"old_home": "Option D Astrophysics",
+"reason": "Stellar evolution and fusion are covered, but fusion stopping at iron, heavy-element processes and lifetime ratios are not, though E.3.3 touches iron via the binding energy curve."
+},
+"malus_law": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Wave phenomena: polarization (Topic 4/9/Option)",
+"reason": "Polarization and Malus's law are not in the current guide."
+},
+"mass_attenuation_coefficient": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Option: Medical physics / imaging (X-rays)",
+"reason": "X-ray attenuation coefficients are not in the current guide."
+},
+"mass_luminosity_relation": {
+"coverage": "partial",
+"codes": [
+"E.5.4",
+"E.5.5",
+"B.1.16"
+],
+"confidence": 0.6,
+"old_home": "Option: Astrophysics (stellar evolution)",
+"reason": "Stellar evolution and luminosity are covered, but the mass-luminosity relation and lifetime scaling are not."
+},
+"mass_spectrometer": {
+"coverage": "partial",
+"codes": [
+"E.3.1",
+"D.3.2"
+],
+"confidence": 0.5,
+"old_home": "Core 12 Atomic and nuclear physics / isotopes",
+"reason": "Isotopes and charged particle motion in magnetic fields are covered, but mass spectrometer data interpretation is not explicit."
+},
+"material_dispersion": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.88,
+"old_home": "Option: Communications/Fibre optics",
+"reason": "Optical fibre dispersion and satellite communications are not in the current guide."
+},
+"material_dispersion_optic_fibre": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Option: Fibre optics / communications",
+"reason": "Dispersion in fibres and pulse broadening are not in the current guide; only refractive index and speed (C.3.6) are touched."
+},
+"matter_antimatter_asymmetry": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Option Cosmology / Particle physics",
+"reason": "Early-universe matter-antimatter asymmetry and nucleosynthesis temperatures are not in the current guide."
+},
+"maxwell_boltzmann_distribution": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.65,
+"old_home": "Thermal physics (kinetic theory)",
+"reason": "The Maxwell-Boltzmann speed distribution is not in the guide, although kinetic theory is covered by B.3.6."
+},
+"measurement_uncertainty": {
+"coverage": "skill",
+"codes": [],
+"confidence": 0.95,
+"old_home": "Topic 1 measurement and uncertainties",
+"reason": "Reading instruments and quoting uncertainties is a general skill."
+},
+"mechanical_advantage": {
+"coverage": "partial",
+"codes": [
+"A.4.1",
+"A.4.2"
+],
+"confidence": 0.6,
+"old_home": "Option: Biomechanics / human body levers",
+"reason": "Torque equilibrium (HL) underlies the lever explanation, but mechanical advantage and muscle-bone systems are not named."
+},
+"medical_ultrasound": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Option (Medical physics)",
+"reason": "Ultrasound generation and acoustic impedance are not in the current guide."
+},
+"mesons": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Particle physics",
+"reason": "Hadrons and mesons are not in the current guide."
+},
+"metabolic_rate": {
+"coverage": "partial",
+"codes": [
+"A.3.9",
+"A.3.10"
+],
+"confidence": 0.55,
+"old_home": "Option: Physics of the human body (energy and metabolism)",
+"reason": "Power and efficiency are covered, but metabolic rate and oxygen-intake context are not."
+},
+"michelson_morley_experiment": {
+"coverage": "partial",
+"codes": [
+"A.5.1",
+"A.5.5"
+],
+"confidence": 0.55,
+"old_home": "Option relativity (Michelson-Morley)",
+"reason": "Reference frames and the postulates of special relativity are covered, but the experiment and the ether are not named."
+},
+"middle_ear_pressure_amplification": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Option: Human hearing/Medical physics",
+"reason": "Ear physiology, loudness and the decibel scale are not in the guide."
+},
+"minimum_wavelength": {
+"coverage": "partial",
+"codes": [
+"E.2.1",
+"E.2.6"
+],
+"confidence": 0.5,
+"old_home": "Option: X-rays / diffraction",
+"reason": "Photon energy eV=hf, h/p and the idea of photon energy are covered, but X-ray tube cutoff and Bragg's law are not in the guide."
+},
+"mobile_phone_cells": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Option Communications (cellular phones)",
+"reason": "Mobile phone systems are not in the current guide."
+},
+"mobile_phone_environmental_impact": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.92,
+"old_home": "Option: Communications",
+"reason": "Environmental issues of mobile phones are not in the guide."
+},
+"mobile_phone_issues": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Option: Communications/Digital technology social issues",
+"reason": "Ethical and environmental issues of mobile phones are not in the guide."
+},
+"mobile_phone_network": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.95,
+"old_home": "Option F Communications",
+"reason": "Cellular networks are not in the current guide."
+},
+"modulation": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.92,
+"old_home": "Option (2009) communications, radio",
+"reason": "AM/FM modulation and bandwidth are not in the current guide."
+},
+"mri_vs_xray": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.95,
+"old_home": "Option (Medical physics imaging)",
+"reason": "MRI and X-ray imaging are not in the current guide."
+},
+"muon_decay": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.7,
+"old_home": "Core/Option: Particle physics (standard model, Higgs)",
+"reason": "Decay products, conservation laws and the Higgs boson are not in the current guide; A.5.15 covers only muon decay as time dilation evidence, and E.3.9 covers neutrinos."
+},
+"nature_of_science_paradigm_shift": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.6,
+"old_home": "Nature of science (Topic 1/ general)",
+"reason": "Paradigm shifts are not an explicit objective in the current guide."
+},
+"near_point": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Option: Imaging (lenses, magnifying glass, microscope)",
+"reason": "Lens imaging and angular magnification are not in the guide."
+},
+"neutral_current": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Option: Particle physics / Feynman diagrams",
+"reason": "Neutral currents, Feynman diagrams and pair production are not in the current guide."
+},
+"neutron_capture": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.6,
+"old_home": "Topic 8/Option Nuclear energy (breeder reactors, plutonium production)",
+"reason": "Plutonium production by neutron capture is not stated, though E.4.1 and E.4.4 cover fission and its products."
+},
+"neutron_discovery": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.7,
+"old_home": "Atomic physics history (Chadwick)",
+"reason": "The discovery of the neutron and the comparison with electron properties are not in the current guide."
+},
+"newton_cooling": {
+"coverage": "partial",
+"codes": [
+"B.1.7",
+"B.1.10"
+],
+"confidence": 0.6,
+"old_home": "Option: Heat/thermal physics, cooling experiment (Newton's law of cooling)",
+"reason": "Thermal transfer by convection and conduction is covered, but Newton's law of cooling is not named; the graph analysis and error bars belong to the skills."
+},
+"newtonian_cosmology": {
+"coverage": "partial",
+"codes": [
+"C.5.4"
+],
+"confidence": 0.5,
+"old_home": "Option: Cosmology",
+"reason": "Red-shift as spectral-line Doppler shift is covered, but Newton's static universe model and cosmology are not."
+},
+"newtonian_universe": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.8,
+"old_home": "Option: Astrophysics (cosmology, Newtonian universe)",
+"reason": "The Newtonian cosmological model and the evidence against it are not in the current guide."
+},
+"newtonian_universe_model": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.8,
+"old_home": "Option D Astrophysics (cosmology)",
+"reason": "Newton's static universe model, the Big Bang and cosmological red-shift evidence are not in the guide; only Doppler shifts of spectral lines (C.5.4) are."
+},
+"non_inverting_amplifier": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.95,
+"old_home": "Option C Communications / Analogue electronics (op-amps)",
+"reason": "Op-amp circuits are not in the current guide."
+},
+"non_renewable_energy": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.6,
+"old_home": "Topic 8 Energy production",
+"reason": "Renewable versus non-renewable resources are not in the guide beyond energy density (A.3.11)."
+},
+"non_renewable_fuels": {
+"coverage": "partial",
+"codes": [
+"A.3.11"
+],
+"confidence": 0.5,
+"old_home": "Topic 8 Energy production (fuel sources)",
+"reason": "Only the energy density of fuels is covered; the definition of non-renewable resources is not."
+},
+"nuclear_energy_levels": {
+"coverage": "full",
+"codes": [
+"E.3.17",
+"E.3.18"
+],
+"confidence": 0.9,
+"old_home": "Topic 7 Atomic and nuclear physics",
+"reason": "E.3.17 says alpha and gamma spectra give evidence for discrete nuclear levels, while the continuous beta spectrum is evidence for the neutrino."
+},
+"nuclear_magnetic_resonance": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.92,
+"old_home": "Option: Medical imaging (NMR)",
+"reason": "NMR imaging is not in the current guide."
+},
+"nuclear_magnetic_resonance_imaging": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Option: Medical physics / Imaging",
+"reason": "NMR imaging is not in the current guide."
+},
+"nuclear_mass_estimation": {
+"coverage": "partial",
+"codes": [
+"E.1.2",
+"E.3.1"
+],
+"confidence": 0.5,
+"old_home": "Topic 1/Atomic physics: orders of magnitude",
+"reason": "Nuclear notation and nucleon number are covered, but the order-of-magnitude estimate of atomic mass is only a general skill and no objective states nucleon mass."
+},
+"nuclear_power_share": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.7,
+"old_home": "Topic 8 Energy production",
+"reason": "World energy statistics and energy sources are not in the current guide."
+},
+"nuclear_radius": {
+"coverage": "partial",
+"codes": [
+"E.1.7"
+],
+"confidence": 0.55,
+"old_home": "Core: Atomic structure / orders of magnitude",
+"reason": "R=R0A^(1/3) at HL gives nuclear size, but orders of magnitude for a proton are not stated explicitly."
+},
+"number_density": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.8,
+"old_home": "Option: Astrophysics (stars and galaxies)",
+"reason": "Number density of stars and galaxies is not covered; only stellar parallax and HR diagram are listed."
+},
+"numerical_answer": {
+"coverage": "skill",
+"codes": [],
+"confidence": 0.3,
+"old_home": "unknown",
+"reason": "Only answer options are given, so the physics cannot be identified; treated as a generic quantitative skill."
+},
+"oersted_experiment": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.88,
+"old_home": "Option: history of physics (electromagnetism)",
+"reason": "The history of Oersted, Ampère and Faraday is not in the guide, although the physics of magnetic forces on currents is."
+},
+"olbers_paradox": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Astrophysics option cosmology",
+"reason": "Olbers' paradox and Big Bang cosmology are not in the current guide."
+},
+"op_amp_comparator": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.92,
+"old_home": "Option (2009) electronics / analogue signal processing",
+"reason": "Op-amps, comparators and Schmitt triggers are not in the current guide."
+},
+"op_amp_gain": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Option: Electronics (operational amplifiers)",
+"reason": "Op-amps are not in the current guide."
+},
+"open_closed_flat_universe": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Option D Astrophysics: cosmology",
+"reason": "Universe models and critical density are not in the current guide."
+},
+"open_clusters": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Option D Astrophysics (star clusters)",
+"reason": "Open and globular clusters are not in the guide."
+},
+"open_vs_globular_clusters": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Option D Astrophysics (clusters, Cepheids)",
+"reason": "Clusters, Cepheid variables and standard-candle distances are not in the guide."
+},
+"operational_amplifier": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Option (Electronics / Engineering physics)",
+"reason": "Op-amps and Schmitt triggers are not in the current guide."
+},
+"optic_fibre_advantages": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Option: Communications (fibre optics)",
+"reason": "Optic fibre communication and attenuation in dB are not in the current guide."
+},
+"optic_fibre_dispersion": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Option: Communications (fibre optics, digital electronics)",
+"reason": "Fibre dispersion, noise and the Schmitt trigger are not in the guide."
+},
+"optical_activity": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Option C Imaging / Option A (polarization, optical activity)",
+"reason": "Optical activity and polarization rotation are not in the current guide."
+},
+"optical_fibre": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Option communications/imaging (fibre optics, attenuation)",
+"reason": "Fibre optics and attenuation in dB are not in the guide, though total internal reflection (C.3.5) is."
+},
+"optical_fibre_attenuation": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Option: Communications / Fibre optics (2009/2016 option)",
+"reason": "Attenuation, dispersion and dB calculations in optic fibres are not in the current guide (only critical angle/TIR in C.3.5)."
+},
+"optical_fibre_types": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Option (Communications)",
+"reason": "Optical fibre types and dispersion are not in the guide; only total internal reflection (C.3.5) is related."
+},
+"orbital_energy": {
+"coverage": "full",
+"codes": [
+"D.1.7",
+"D.1.14",
+"D.1.6"
+],
+"confidence": 0.8,
+"old_home": "Core/Option: Gravitational fields",
+"reason": "Gravitational potential energy -GMm/r and orbital speed give kinetic and total orbital energy, though total energy is not stated explicitly."
+},
+"order_of_magnitude": {
+"coverage": "skill",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Topic 1 Measurement",
+"reason": "Orders of magnitude and unit prefixes are a general skill."
+},
+"order_of_magnitude_estimation": {
+"coverage": "skill",
+"codes": [],
+"confidence": 0.8,
+"old_home": "Topic 1 Measurement and uncertainties",
+"reason": "Orders of magnitude and estimation are a general tool skill that belongs to no theme."
+},
+"ossicles_lever_system": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Option: Human hearing/Medical physics (ear)",
+"reason": "Ear mechanics and the dB intensity level are not in the guide."
+},
+"pair_production": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.8,
+"old_home": "Topic 7/12 Atomic, nuclear and particle physics",
+"reason": "Pair production and annihilation are not listed in the current guide."
+},
+"pair_production_temperature": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.8,
+"old_home": "Option Cosmology / Particle physics",
+"reason": "Pair production by thermal fluctuations and matter dominance are not in the current guide."
+},
+"pair_production_threshold": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.8,
+"old_home": "Option: Particle physics and cosmology (synchrotrons)",
+"reason": "Pair production, early-universe cosmology and synchrotrons are not in the guide."
+},
+"paradigm_shift": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.7,
+"old_home": "Core: Nature of science",
+"reason": "Paradigm shift is a nature-of-science concept with no objective in themes A-E."
+},
+"parallax_error": {
+"coverage": "skill",
+"codes": [],
+"confidence": 0.8,
+"old_home": "Topic 1 Measurement and uncertainties",
+"reason": "Reading instruments and parallax error belongs to experimental skills."
+},
+"parallel_plate_capacitor": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "AHL capacitance and electromagnetic induction (transformers)",
+"reason": "Capacitance, dielectrics and transformers are not in the current guide."
+},
+"particle_accelerator": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.8,
+"old_home": "Option/Particle physics (accelerators, threshold energy)",
+"reason": "Particle accelerators and pair-production threshold energies are not in the current guide; only E=mc² in nuclear reactions (E.3.4) is loosely related."
+},
+"particle_classification": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Particle physics (leptons, hadrons, exchange bosons)",
+"reason": "The classification of particles is not in the current guide."
+},
+"particle_in_a_box": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.7,
+"old_home": "Topic 13 Quantum physics (electron in a box)",
+"reason": "The electron-in-a-box model is not listed; only the Bohr model and discrete energy levels are."
+},
+"particle_masses": {
+"coverage": "partial",
+"codes": [
+"E.1.2",
+"E.3.7"
+],
+"confidence": 0.5,
+"old_home": "Atomic and nuclear physics",
+"reason": "Alpha and beta particles are covered, but a comparison of their relative masses is not stated."
+},
+"pauli_exclusion_principle": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Core: Particle physics (kaon, quark confinement, interactions)",
+"reason": "Fundamental interactions, quark confinement and Feynman diagrams are not in the guide."
+},
+"peak_vs_rms_values": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.7,
+"old_home": "Topic 12 Alternating current (rms)",
+"reason": "AC rms and peak values are not in the current guide objectives."
+},
+"peer_review": {
+"coverage": "skill",
+"codes": [],
+"confidence": 0.7,
+"old_home": "Nature of science",
+"reason": "Nature of science, scientific practice, not a theme objective."
+},
+"percentage_uncertainty": {
+"coverage": "skill",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Topic 1 Measurements and uncertainties",
+"reason": "Combining percentage uncertainties is a general uncertainty skill rather than a theme A-E topic."
+},
+"permittivity_permeability_speed_of_light": {
+"coverage": "partial",
+"codes": [
+"D.2.2",
+"D.3.6",
+"C.2.4"
+],
+"confidence": 0.6,
+"old_home": "Core: electromagnetism and units",
+"reason": "The constants ε0 and μ0 appear in Coulomb's law and the force between wires, and the unit analysis is a skill, but c=1/√(μ0ε0) is not an objective."
+},
+"phlogiston_theory": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.93,
+"old_home": "Option: history of physics (theories of heat)",
+"reason": "The history of heat theories (phlogiston, Lavoisier, Rumford) is not in the current guide."
+},
+"photoelectric_absorption": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Option: Medical physics (X-ray imaging, dosimetry)",
+"reason": "X-ray attenuation, dose and radiation therapy are not in the current guide."
+},
+"photoelectric_effect": {
+"coverage": "full",
+"codes": [
+"E.2.1",
+"E.2.2",
+"E.2.3"
+],
+"confidence": 0.85,
+"old_home": "Quantum physics (Topic 13/7)",
+"reason": "E.2 covers the photoelectric effect, threshold frequency and Emax=hf−Φ (HL); the CCD-pixel part is not covered."
+},
+"photon_energy": {
+"coverage": "full",
+"codes": [
+"E.1.5",
+"E.2.6"
+],
+"confidence": 0.7,
+"old_home": "Topic 7 / 12 quantum physics",
+"reason": "E=hf with c=fλ and p=h/λ are covered at HL."
+},
+"photon_momentum": {
+"coverage": "partial",
+"codes": [
+"E.2.6",
+"E.2.7"
+],
+"confidence": 0.5,
+"old_home": "Topic 7.1 / 12 quantum physics",
+"reason": "Photon momentum is only implicit in de Broglie λ=h/p and Compton scattering, at HL."
+},
+"photopic_vision": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.92,
+"old_home": "Option (2009) human vision / biomedical physics",
+"reason": "Photopic and scotopic vision are not in the current guide."
+},
+"photovoltaic_cell": {
+"coverage": "partial",
+"codes": [
+"B.5.2"
+],
+"confidence": 0.6,
+"old_home": "Topic 8 Energy production, solar power",
+"reason": "Solar cells are mentioned as an energy source in circuits, but their semiconductor operation and solar heating panels are not covered."
+},
+"physical_half_life": {
+"coverage": "partial",
+"codes": [
+"E.3.11",
+"E.3.12"
+],
+"confidence": 0.6,
+"old_home": "Option (2009) medical physics / radiation in medicine",
+"reason": "Half-life and fraction of activity remaining are covered, but the biological half-life, effective half-life and tracer/medical-imaging context are not in the guide."
+},
+"physical_pendulum": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.5,
+"old_home": "Topic 4/Option (oscillations, centre of mass of extended bodies)",
+"reason": "Period depends on the centre of mass of an extended body; the guide covers only the simple pendulum (C.1.6), though A.4.6 touches moment of inertia."
+},
+"piezoelectric_effect": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Option: Medical imaging (ultrasound, acoustic impedance)",
+"reason": "Ultrasound, acoustic impedance and reflection coefficient are not in the current guide."
+},
+"piezoelectric_transducer": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Option C Medical Physics / Imaging",
+"reason": "Ultrasound generation and acoustic impedance are not in the current guide."
+},
+"plane_mirror_image": {
+"coverage": "partial",
+"codes": [
+"C.3.2"
+],
+"confidence": 0.6,
+"old_home": "Option: Geometrical optics / mirrors",
+"reason": "Reflection at boundaries is covered, but image location and corner reflectors are not."
+},
+"plane_polarization": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.8,
+"old_home": "Core Waves / Option: polarization",
+"reason": "Polarization is not listed in the current guide's wave objectives."
+},
+"planet_masses": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.8,
+"old_home": "Option Astrophysics (solar system facts)",
+"reason": "Ordering planets by mass is a factual recall item that no objective covers."
+},
+"poiseuille_equation": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Option Biomedical physics: fluid dynamics of the cardiovascular system",
+"reason": "Poiseuille flow and the continuity equation are not in the current guide."
+},
+"polar_orbit": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.88,
+"old_home": "Option F Communications (satellites)",
+"reason": "Satellite communication and time-division multiplexing are not in the current guide."
+},
+"polarisation_of_unpolarised_light": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.8,
+"old_home": "Topic 9/Option waves (polarization, Malus's law)",
+"reason": "Polarization is not in the current guide."
+},
+"polarization": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Wave phenomena (Topic 4/9) - polarization, Malus's law",
+"reason": "No objective in the current guide covers polarization, polarizers or Malus's law; C.2.1 only distinguishes transverse and longitudinal waves."
+},
+"polarization_of_light": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.8,
+"old_home": "Waves / Option (polarization, Malus's law)",
+"reason": "Polarizers and Malus's law do not appear in the current guide; only the transverse nature of waves is listed (C.2.1)."
+},
+"polarizing_filter": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Topic 4.4 / 9.x polarization, Malus's law",
+"reason": "Polarization is not in the current guide."
+},
+"power_conservation_transformer": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.6,
+"old_home": "Electromagnetic induction (transformers), HL",
+"reason": "Transformers are not listed; only Faraday's law (D.4.2) and power/energy conservation (A.3.1) are, so this is not directly covered."
+},
+"power_law": {
+"coverage": "skill",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Topic 1 Measurement/graphs (log-log)",
+"reason": "Linearizing power-law relationships with log graphs is a general data-analysis skill."
+},
+"power_law_linearisation": {
+"coverage": "skill",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Topic 1 graphs/log plots",
+"reason": "Using log-log plots to find constants is a graphing skill."
+},
+"power_transmission_losses": {
+"coverage": "partial",
+"codes": [
+"B.5.12"
+],
+"confidence": 0.5,
+"old_home": "Topic 5 / 11 electric power transmission",
+"reason": "I²R heating is covered but ac high-voltage transmission and transformers are not."
+},
+"powers_of_ten": {
+"coverage": "skill",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Topic 1 Measurement (orders of magnitude)",
+"reason": "Ratios and orders of magnitude are a general quantitative skill."
+},
+"precision": {
+"coverage": "skill",
+"codes": [],
+"confidence": 0.95,
+"old_home": "Measurement and uncertainties",
+"reason": "Precision and accuracy is a general measurement skill."
+},
+"pressure_force_area": {
+"coverage": "partial",
+"codes": [
+"B.3.1"
+],
+"confidence": 0.6,
+"old_home": "Option: Biomedical physics (hearing, ear)",
+"reason": "Pressure as F/A is covered, but the ossicle lever and ear physiology context are not."
+},
+"primary_energy_sources": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.7,
+"old_home": "Topic 8 Energy production",
+"reason": "Classifying primary energy sources is not in the guide; only energy density of fuels (A.3.11) is."
+},
+"primary_vs_secondary_energy_sources": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.7,
+"old_home": "Topic 8 Energy production",
+"reason": "Primary and secondary sources are not in the current guide, which has only energy density (A.3.11) and fission."
+},
+"probability_density": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.8,
+"old_home": "Topic 13 quantum physics (HL, Schrödinger model)",
+"reason": "Wavefunction probability density is not in the current guide."
+},
+"ptolemaic_model": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "1999 Option Historical physics / Astronomy",
+"reason": "Ptolemaic and Aristotelian models are not in the current guide; D.1.1 covers only Kepler's laws."
+},
+"pulse_broadening": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Option: Communications (optic fibres, multiplexing, satellites)",
+"reason": "Fibre optics, multiplexing and satellite communication are not in the guide."
+},
+"pulse_oximetry": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Option (2009) medical physics / lasers in medicine",
+"reason": "Laser use in pulse oximetry is not in the current guide."
+},
+"pumped_storage_hydroelectricity": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.75,
+"old_home": "Energy production (Topic 8 / Option)",
+"reason": "Types of power stations and the suitability of energy sources for meeting demand are not in the current guide, apart from energy density."
+},
+"pupil_aperture_power": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.8,
+"old_home": "Option: Human vision/Medical physics (eye and ear)",
+"reason": "Iris aperture, rods and cones and eye resolution are not in the current guide; the Rayleigh criterion is not listed either."
+},
+"quality_factor": {
+"coverage": "partial",
+"codes": [
+"C.4.5",
+"C.4.6"
+],
+"confidence": 0.6,
+"old_home": "Option/Topic oscillations & damping (Q factor); medical physics radiation",
+"reason": "Damping effects on oscillations are covered, but the Q factor itself is not named, and the radiation quality factor (dose equivalent) is not in the guide."
+},
+"quantized_energy_levels": {
+"coverage": "partial",
+"codes": [
+"E.1.3",
+"E.1.10"
+],
+"confidence": 0.5,
+"old_home": "Topic 12 Quantum physics (electron in a box)",
+"reason": "Discrete atomic energy levels are covered (Bohr model for hydrogen at HL), but the electron-in-a-box model is not."
+},
+"quantum_efficiency": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Option: Imaging (CCD)",
+"reason": "CCDs and quantum efficiency are not in the guide."
+},
+"quantum_tunnelling": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.7,
+"old_home": "Topic 12 / Option: Quantum physics (alpha decay tunnelling)",
+"reason": "Tunnelling is not listed in the current guide; E.3.7 covers alpha decay only as a change in the nucleus."
+},
+"quark_composition": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Topic 7/13 Particle physics (quarks, hadrons, standard model)",
+"reason": "Quarks, baryons, strangeness and exchange particles do not appear in the current guide."
+},
+"quark_confinement": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Option: Particle physics (quarks, Feynman diagrams)",
+"reason": "Quark confinement, neutral currents and Feynman diagrams are no longer in the guide."
+},
+"quark_content": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Option/Topic 13 Particle physics (quarks, hadrons, conservation laws)",
+"reason": "Quark structure, strangeness, baryon octet and exchange particles are not in the current guide's objectives."
+},
+"quark_model": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Topic 7.3 / 12 Particle physics (quarks, W boson)",
+"reason": "Quarks and the Standard Model are not in the current guide."
+},
+"quark_structure": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Topic 7/13 Particle physics (quarks, Feynman diagrams, colour)",
+"reason": "Quark structure, Feynman diagrams and deep inelastic scattering are not in the current guide."
+},
+"quarks": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Core: Particle physics (quarks and the standard model)",
+"reason": "Quarks and elementary particle classification were dropped from the current guide."
+},
+"quasars": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.7,
+"old_home": "Option: Astrophysics (cosmology)",
+"reason": "Quasars are not in the current guide."
+},
+"r_process": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Option D Astrophysics nucleosynthesis",
+"reason": "Neutron-capture nucleosynthesis is not listed."
+},
+"radiation_damage_cells": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Option: Medical physics (biological effects of radiation)",
+"reason": "Biological damage mechanisms are not covered; only ionizing ability appears in E.3.10."
+},
+"radiation_exposure": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Option: Medical physics / Biomedical physics (dosimetry)",
+"reason": "Exposure, absorbed dose, dose equivalent and tracer half-lives are not in the current guide."
+},
+"radiotherapy": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.8,
+"old_home": "Option: Medical physics (radiation in medicine)",
+"reason": "Radiotherapy and biological half-life are not in the guide; only generic half-life (E.3.11) is shared."
+},
+"random_and_systematic_error": {
+"coverage": "skill",
+"codes": [],
+"confidence": 0.95,
+"old_home": "Measurements and uncertainties",
+"reason": "Error types are a general skill."
+},
+"random_error": {
+"coverage": "skill",
+"codes": [],
+"confidence": 0.95,
+"old_home": "Topic 1 Measurements and errors",
+"reason": "Random and systematic errors are a general experimental skill."
+},
+"ray_diagram_converging_lens": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.7,
+"old_home": "Option: Optical instruments / Geometrical optics",
+"reason": "Lenses, ray diagrams and microscopes are not in the current guide."
+},
+"ray_diagram_lenses": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Option: Optical instruments (Imaging)",
+"reason": "Lens ray diagrams, microscopes and telescopes are not in the current guide; only refraction in general (C.3.5, C.3.6) is covered."
+},
+"rayleigh_criterion": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.8,
+"old_home": "Option/HL wave phenomena: resolution",
+"reason": "The Rayleigh criterion and resolution are not listed; C.3.12 only covers single-slit diffraction, not circular apertures or resolution."
+},
+"rayleigh_scattering": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.75,
+"old_home": "Option (Astrophysics/Light and optics): scattering",
+"reason": "Rayleigh scattering of light by the atmosphere is not in any current objective."
+},
+"rc_time_constant": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Topic 11 / 12 capacitance (HL)",
+"reason": "Capacitors and RC time constants are not in the current guide."
+},
+"recombination": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.8,
+"old_home": "Option: Cosmology (Big Bang)",
+"reason": "Early-universe cosmology and recombination are not in the current guide."
+},
+"red_shift": {
+"coverage": "partial",
+"codes": [
+"C.5.3",
+"C.5.4"
+],
+"confidence": 0.7,
+"old_home": "Option: Astrophysics (cosmology, Hubble's law)",
+"reason": "Doppler shift velocity is covered, but Hubble's law, the age of the universe and magnitude-based distances are not."
+},
+"reference_frame": {
+"coverage": "partial",
+"codes": [
+"A.5.1",
+"D.3.4"
+],
+"confidence": 0.5,
+"old_home": "Option H/A Relativity",
+"reason": "Reference frames and magnetic force are covered, but the relativistic transformation of electromagnetic fields between frames is not."
+},
+"reflecting_telescope": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.93,
+"old_home": "Option D Astrophysics / Option F Astronomy (telescopes)",
+"reason": "Telescope optics, focal length and radio arrays are not in the current guide."
+},
+"refracting_telescope": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Option (Imaging / Astrophysics)",
+"reason": "Telescope and microscope optics, radio interferometry and resolution are not in the guide."
+},
+"relative_biological_effectiveness": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Option: Medical physics (dosimetry)",
+"reason": "RBF, quality factor and dose in sieverts are not in the current guide."
+},
+"relative_velocity": {
+"coverage": "partial",
+"codes": [
+"A.1.1",
+"A.5.4"
+],
+"confidence": 0.5,
+"old_home": "Topic 1.3 Vectors and scalars (2016) / Relativity",
+"reason": "Vector motion is in A.1, and Galilean velocity addition is in A.5.4 (HL), but SL relative-velocity problems are not explicit."
+},
+"relativistic_energy_conservation": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.6,
+"old_home": "Option relativity / particle physics",
+"reason": "Relativistic energy and momentum (E² = p²c² + m²c⁴) are not in the objectives, which cover kinematics only."
+},
+"relativistic_energy_momentum_relation": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.7,
+"old_home": "Option: Relativity / Particle physics",
+"reason": "The guide has no E²=p²c²+m²c⁴ and no relativistic energy or momentum; A.5 covers only kinematics, and E=mc² appears only in E.3.4 for nuclear reactions."
+},
+"relativistic_kinetic_energy": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.75,
+"old_home": "Option/HL relativity and particle physics",
+"reason": "Relativistic kinetic energy, momentum and accelerating potentials are beyond A.5, and annihilation is also absent."
+},
+"relativistic_momentum": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.6,
+"old_home": "Option A Relativity / Topic 13 Quantum and nuclear physics (HL)",
+"reason": "Relativistic momentum and energy of particles accelerated through a potential difference are not listed in A.5; only Lorentz transformations, time dilation and length contraction are."
+},
+"relativistic_speed_limit": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.75,
+"old_home": "Option Relativity: relativistic dynamics, energy and acceleration",
+"reason": "Relativistic energy and momentum and speed-versus-energy are not among the listed objectives, which cover kinematics only."
+},
+"relativistic_total_energy": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.8,
+"old_home": "Option/HL relativity & particle physics (E=γmc², E²=p²c²+m²c⁴)",
+"reason": "The current guide has no relativistic energy or momentum (A.5 covers kinematics only); E.3.4 gives only E=mc² for nuclear reactions."
+},
+"renewable_energy_share": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Energy sources (Topic 8)",
+"reason": "Knowledge of the world's energy mix and renewable percentages is not in the current guide."
+},
+"renewable_energy_sources": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.7,
+"old_home": "Topic 8 Energy production",
+"reason": "Classifying energy sources as renewable or non-renewable is not in the guide."
+},
+"renewable_vs_nonrenewable": {
+"coverage": "partial",
+"codes": [
+"A.3.1",
+"A.3.3",
+"A.3.11"
+],
+"confidence": 0.6,
+"old_home": "Topic 8 energy sources",
+"reason": "Energy density and transformations are covered, but renewable versus non-renewable sources and power station comparisons are not."
+},
+"repeat_measurements": {
+"coverage": "skill",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Topic 1 measurement and uncertainties",
+"reason": "Repeat readings, random error, accuracy and recording uncertainty are general experimental skills."
+},
+"repeated_measurement_uncertainty": {
+"coverage": "skill",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Topic 1 measurement and uncertainties",
+"reason": "Uncertainty from repeated measurements is a general skill (tools for physics) not tied to a theme."
+},
+"resistance_temperature_dependence": {
+"coverage": "partial",
+"codes": [
+"B.5.8",
+"B.5.11"
+],
+"confidence": 0.6,
+"old_home": "Core 5 Electric currents / resistance, plus data analysis",
+"reason": "Resistance and non-ohmic behaviour are covered, but the R=R0(1+αθ) form is not, so this is mostly a graph and uncertainty skill."
+},
+"resistance_vs_temperature": {
+"coverage": "skill",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Data analysis / graphs and extrapolation",
+"reason": "Plotting, extrapolation and percentage error are general skills."
+},
+"resolution_limit": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Option: Digital imaging CCD resolution",
+"reason": "CCD pixel resolution and magnification are not in the current guide."
+},
+"resolution_of_microscope": {
+"coverage": "partial",
+"codes": [
+"C.3.3",
+"C.3.12"
+],
+"confidence": 0.45,
+"old_home": "Option imaging / Topic 11 wave phenomena",
+"reason": "Diffraction and θ=λ/b underlie it, but resolution and the Rayleigh criterion are not explicit."
+},
+"rest_mass": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.7,
+"old_home": "Option A Relativity (relativistic mechanics, 1999 syllabus)",
+"reason": "Relativistic mass and dynamics are not in A.5, which covers kinematics only."
+},
+"rest_mass_energy": {
+"coverage": "partial",
+"codes": [
+"E.3.4",
+"A.5.5"
+],
+"confidence": 0.5,
+"old_home": "Option A Relativity (1999)",
+"reason": "E=mc² in nuclear reactions is covered, but relativistic total energy, rest energy and accelerating potential to 0.98c are not."
+},
+"retrograde_motion": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Option Astronomy (celestial sphere, planetary motion models)",
+"reason": "Retrograde motion and geocentric versus heliocentric models are not in the current guide, although Kepler's laws are."
+},
+"rms_current": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Topic 5/12 Alternating current (rms values)",
+"reason": "AC and rms values are not in the current guide; only DC circuits are covered."
+},
+"rms_current_and_power": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.8,
+"old_home": "Alternating current (Topic 12)",
+"reason": "The current guide has no rms values or AC power, apart from D.4.5 on sinusoidal emf."
+},
+"rms_value": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.7,
+"old_home": "Core: Electric currents / AC (Option/HL power generation)",
+"reason": "The current guide has no rms or alternating current content; D.4.5 covers only the sinusoidal emf in a rotating coil, not rms values or average ac power."
+},
+"rms_voltage": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.6,
+"old_home": "Topic 5/12 Alternating current (HL option)",
+"reason": "AC rms and peak values are not in the current guide, which only covers DC and rotating-coil sinusoidal emf qualitatively."
+},
+"rod_cells": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Option: Human vision",
+"reason": "Rod and cone cells and the retina are not in the current guide."
+},
+"rod_cells_spectral_response": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Option Human vision (Medical physics)",
+"reason": "The spectral response of rod cells is not in the current guide."
+},
+"rods_and_cones": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Option: Visual physics / Sight and wave phenomena (2009 option)",
+"reason": "Rods and cones and eye vision are not in the current guide; the Rayleigh criterion is also absent."
+},
+"rutherford_model": {
+"coverage": "partial",
+"codes": [
+"E.1.1",
+"E.1.2"
+],
+"confidence": 0.6,
+"old_home": "Atomic physics / nuclear models, discovery of the neutron",
+"reason": "The Rutherford nuclear model is covered, but neutron discovery and the ideal-gas link are not."
+},
+"rydberg_constant": {
+"coverage": "partial",
+"codes": [
+"E.1.3",
+"E.1.5",
+"E.1.10"
+],
+"confidence": 0.7,
+"old_home": "Atomic physics (Balmer/Rydberg spectra)",
+"reason": "Hydrogen energy levels and photon emission are covered (Bohr model at HL), but the Rydberg constant and Balmer's formula are not."
+},
+"rydberg_formula": {
+"coverage": "partial",
+"codes": [
+"E.1.10",
+"E.1.3"
+],
+"confidence": 0.7,
+"old_home": "Topic 7/12 atomic physics (Rydberg, Bohr model)",
+"reason": "Bohr energy levels and spectra are covered, but the empirical Rydberg formula and Bohr model limitations are not."
+},
+"sampling_frequency": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Option: Communications / Digital technology",
+"reason": "Digital sampling, bits and multiplexing are not in the current guide."
+},
+"sampling_rate": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Option: Digital technology (analogue to digital)",
+"reason": "Sampling and digital conversion are not in the current guide."
+},
+"scalar_vector_distinction": {
+"coverage": "partial",
+"codes": [
+"A.1.4",
+"A.3.6"
+],
+"confidence": 0.55,
+"old_home": "Topic 1.3 Vectors and scalars",
+"reason": "Distance and displacement are covered, but the general scalar/vector classification is not stated as an objective."
+},
+"scalar_vector_quantities": {
+"coverage": "partial",
+"codes": [
+"A.1.4",
+"A.2.3"
+],
+"confidence": 0.5,
+"old_home": "Topic 1 Physics and measurement",
+"reason": "Distance versus displacement and forces as vectors are covered, but no objective states scalar versus vector classification generally."
+},
+"scalar_vs_vector": {
+"coverage": "skill",
+"codes": [
+"A.1.4"
+],
+"confidence": 0.6,
+"old_home": "Topic 1 Measurement and uncertainties: vectors and scalars",
+"reason": "Distinguishing scalars from vectors is a general tool; A.1.4 only touches it through distance versus displacement."
+},
+"scale_factor_vs_time": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Option (Astrophysics: cosmology)",
+"reason": "Cosmic scale factor, dark energy and dark matter are not in the current guide."
+},
+"scaling": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.8,
+"old_home": "Option (Physics and the human body / scaling, 1999)",
+"reason": "Scaling of mass, area and volume with size is not in the current guide."
+},
+"scaling_arguments": {
+"coverage": "skill",
+"codes": [],
+"confidence": 0.6,
+"old_home": "Option: Biomedical physics / scaling",
+"reason": "Scaling and estimation reasoning is a general quantitative skill, not tied to a theme objective."
+},
+"scaling_laws": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.6,
+"old_home": "Option (Biophysics) / scaling",
+"reason": "Area-to-volume scaling in biology is not a current objective; only density and pressure basics appear."
+},
+"scaling_surface_area_to_volume": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.8,
+"old_home": "Old 1999 core/option scaling (thermal energy loss)",
+"reason": "Scaling of surface area to volume with size is not in the current guide, although B.1.14 gives the area dependence of radiation."
+},
+"schmitt_trigger": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.95,
+"old_home": "Option (Digital electronics/Analogue electronics, op-amps)",
+"reason": "Op-amp circuits are not in the current guide."
+},
+"schrodinger_model": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Topic 13 Quantum physics (Schrödinger model of hydrogen)",
+"reason": "The Schrödinger model is not in the current guide; only the Bohr model is covered (E.1.10, E.1.11)."
+},
+"schwarzschild_radius": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Option (Relativity): general relativity and black holes",
+"reason": "General relativity and black holes are not in the current guide; A.5 covers only special relativity."
+},
+"scotopic_photopic_vision": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Option: Human vision/Medical physics",
+"reason": "Eye physiology and the Rayleigh criterion are not in the current guide."
+},
+"scotopic_vision": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Option: Human Hearing/Vision (the eye and vision)",
+"reason": "Eye physiology and spectral response of retinal cells are absent from the current guide."
+},
+"short_sightedness": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.8,
+"old_home": "Option: Optics / the eye and lenses",
+"reason": "Eye defects and the lensmaker's equation are not in the guide."
+},
+"si_base_units": {
+"coverage": "skill",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Topic 1 Measurement - SI units",
+"reason": "Fundamental SI units are a general skill and belong to no theme A-E."
+},
+"si_prefixes": {
+"coverage": "skill",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Topic 1: units",
+"reason": "SI unit prefixes are a general skill."
+},
+"signal_to_noise_ratio": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Option: Communications (fibre optics, SNR, dB attenuation)",
+"reason": "Signal-to-noise ratio and dB attenuation in fibres are absent from the current guide."
+},
+"significant_figures": {
+"coverage": "skill",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Topic 1 Measurement and uncertainties",
+"reason": "Significant figures are a general skill."
+},
+"significant_figures_decimal_places": {
+"coverage": "skill",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Topic 1 data analysis",
+"reason": "Significant figures, error bars, percentage uncertainty and best-fit lines are general skills."
+},
+"solar_energy": {
+"coverage": "partial",
+"codes": [
+"A.3.11",
+"B.2.5"
+],
+"confidence": 0.5,
+"old_home": "Energy sources (renewable energy)",
+"reason": "Energy density and the solar constant are covered, but advantages and disadvantages of renewables are not explicitly listed."
+},
+"solar_energy_conversion": {
+"coverage": "partial",
+"codes": [
+"B.5.2"
+],
+"confidence": 0.5,
+"old_home": "Topic 8 Energy production (photovoltaic cells and solar heating panels)",
+"reason": "Solar cells as an energy source are named, but solar heating panels are not."
+},
+"solar_energy_power_density": {
+"coverage": "partial",
+"codes": [
+"B.2.5",
+"B.5.2"
+],
+"confidence": 0.5,
+"old_home": "Option/Topic 8 Energy production (solar power)",
+"reason": "Solar constant and solar cells as energy source are covered, but the comparison of renewable energy source disadvantages is not."
+},
+"solar_energy_sources": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.6,
+"old_home": "Topic 8 Energy production: energy sources",
+"reason": "Identifying which energy sources derive from solar energy (wind etc.) is not in the current guide."
+},
+"solar_panel_area_estimate": {
+"coverage": "partial",
+"codes": [
+"A.3.9",
+"A.3.10",
+"B.2.5"
+],
+"confidence": 0.6,
+"old_home": "Topic 8 energy sources",
+"reason": "Power, efficiency and the solar constant allow the estimate, but photovoltaic application is not itself listed."
+},
+"solar_system_planets": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Option: Astrophysics (Solar system, 1999/2009 option)",
+"reason": "Ordering planets by distance, mass or size is not in the current guide."
+},
+"solar_system_structure": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Option: Astrophysics (Solar system, comets, asteroid belt)",
+"reason": "Solar system facts are not in the guide."
+},
+"solar_system_vs_galaxy": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.8,
+"old_home": "Option D Astrophysics",
+"reason": "Descriptive distinctions between solar system, galaxy, planet and comet are not listed."
+},
+"solenoid_field": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.75,
+"old_home": "Topic 6/Option electromagnetic effects (field of a solenoid)",
+"reason": "The current guide covers fields of charges and forces on wires (D.2.10, D.3.5) but not the field inside a solenoid or its dependence on turns and length."
+},
+"sound_intensity": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.7,
+"old_home": "Topic 4 Waves / Option Ear and hearing",
+"reason": "Sound intensity, its amplitude dependence and the threshold of hearing are not in the current guide; C.2.3 covers only the nature of sound."
+},
+"sound_intensity_amplitude": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.75,
+"old_home": "Option: Biomedical physics / hearing and the decibel scale",
+"reason": "Sound intensity levels in dB and hearing thresholds are not in the guide."
+},
+"sound_intensity_level": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Option: The Ear and Hearing (Biomedical physics)",
+"reason": "Decibel intensity level and hearing are not in the current guide."
+},
+"spacetime": {
+"coverage": "partial",
+"codes": [
+"A.5.8",
+"A.5.13"
+],
+"confidence": 0.5,
+"old_home": "Option H General relativity",
+"reason": "Space-time diagrams and intervals are covered, but curved spacetime, gravity and black holes (Schwarzschild radius) are not."
+},
+"spacetime_curvature": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.8,
+"old_home": "Option: General relativity",
+"reason": "General relativity and spacetime warping are not in the current guide; A.5 covers only special relativity."
+},
+"specific_heat_capacity": {
+"coverage": "partial",
+"codes": [
+"B.1.9"
+],
+"confidence": 0.55,
+"old_home": "Topic 8 Energy production (surface heat capacity of a planet)",
+"reason": "Specific heat capacity is covered, but surface heat capacity per unit area is not defined in the guide."
+},
+"speed_of_light": {
+"coverage": "skill",
+"codes": [
+"C.2.4"
+],
+"confidence": 0.5,
+"old_home": "Topic 1: orders of magnitude",
+"reason": "This is an order-of-magnitude estimate using the speed of light, which is a general skill built on EM waves."
+},
+"speed_of_sound_in_gas": {
+"coverage": "skill",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Core 1 Physics and measurement / graphs",
+"reason": "Linearising a formula for graphing is a general skill."
+},
+"spherical_aberration": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.93,
+"old_home": "Option: Optics/imaging (lens aberrations)",
+"reason": "Lens aberrations are not in the current guide, which has no imaging or lens optics."
+},
+"spherical_mirror": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Option: Imaging / Astrophysics telescopes",
+"reason": "Spherical mirrors, aberration and telescope design are not in the current guide; only reflection of waves is covered."
+},
+"standard_candle": {
+"coverage": "partial",
+"codes": [
+"B.1.16",
+"B.1.15"
+],
+"confidence": 0.7,
+"old_home": "Option: Astrophysics (distance measurement)",
+"reason": "Only apparent brightness and luminosity, b=L/4πd², are covered; standard candles, Cepheids and magnitudes are not."
+},
+"standard_model": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Option (2009) Particle physics",
+"reason": "Standard model, quarks, leptons and deep inelastic scattering are not in the current guide (neutrinos only appear in E.3.9)."
+},
+"standing_waves_on_string": {
+"coverage": "partial",
+"codes": [
+"C.4.3",
+"C.2.2"
+],
+"confidence": 0.6,
+"old_home": "Topic 4 standing waves / data analysis",
+"reason": "Standing waves on strings are covered, but the tension-wave speed relation (μ) is not; the rest is a data analysis skill."
+},
+"star_trails": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.75,
+"old_home": "Option: Astronomy / observation of the night sky",
+"reason": "Celestial sphere and star trails are not in the guide."
+},
+"stellar_cluster": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.8,
+"old_home": "Option D Astrophysics (stellar clusters, galaxies)",
+"reason": "Clusters, constellations and galaxy spacing are not in the current guide, which only covers stars, HR diagram and parallax."
+},
+"stellar_parallax": {
+"coverage": "partial",
+"codes": [
+"E.5.6"
+],
+"confidence": 0.7,
+"old_home": "Option D Astrophysics",
+"reason": "E.5.6 covers parallax and d=1/p, but Hubble's law and cosmology are not in the guide."
+},
+"step_index_fibre": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Option: Fibre optics / communications",
+"reason": "Cladding/core design, dispersion and dB/km attenuation are not in the current guide beyond basic TIR."
+},
+"step_up_transformer": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.8,
+"old_home": "Topic 12 Electromagnetic induction (AC, transformers, power transmission)",
+"reason": "Transformers and power transmission are not in the current guide."
+},
+"strangeness": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.92,
+"old_home": "Option/Topic Particle physics (quarks, strangeness)",
+"reason": "The Standard Model, quarks and strangeness are not in the current guide."
+},
+"strangeness_conservation": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Option: Particle physics",
+"reason": "Strangeness, hadron classification and wire chambers are not in the current guide."
+},
+"stress": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Option Biomedical/Engineering physics: scaling, stress",
+"reason": "Stress and scaling with linear dimensions are not in the current guide."
+},
+"stress_definition": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.75,
+"old_home": "Option: Engineering physics / scaling and stress",
+"reason": "Stress and scaling arguments are not in the current guide."
+},
+"string_theory": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.93,
+"old_home": "Option (2009) Particle physics, option J HL",
+"reason": "String theory is not in the current guide."
+},
+"strong_interaction": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.75,
+"old_home": "Topic 7/Core: Particle physics (quarks, exchange particles, conservation laws)",
+"reason": "Quarks, exchange particles and lepton-number conservation are not in the guide; only the strong nuclear force between nucleons (E.3.5) and neutrinos are mentioned."
+},
+"superconductivity_critical_temperature": {
+"coverage": "skill",
+"codes": [],
+"confidence": 0.7,
+"old_home": "Topic 1/Paper 3 data analysis (superconductivity)",
+"reason": "The task is graph plotting, best-fit lines, uncertainty and extrapolation, which are general skills; superconductivity itself is not in the guide."
+},
+"surface_heat_capacity": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.7,
+"old_home": "Topic 8 Energy/climate (surface heat capacity)",
+"reason": "Surface heat capacity is not in the current guide, which has specific heat capacity only."
+},
+"synchrotron": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.8,
+"old_home": "Option: Particle physics (accelerators, 2009 Option)",
+"reason": "Synchrotrons, available collision energy and quark confinement are not in the current guide (only circular motion in B fields D.3.2)."
+},
+"systematic_error": {
+"coverage": "skill",
+"codes": [],
+"confidence": 0.95,
+"old_home": "Measurements and uncertainties",
+"reason": "Accuracy, precision and systematic error are general skills."
+},
+"terminal_velocity": {
+"coverage": "skill",
+"codes": [
+"A.1.9"
+],
+"confidence": 0.7,
+"old_home": "Data analysis",
+"reason": "The tasks are mainly uncertainty propagation and graphing; terminal speed is only qualitative in A.1.9."
+},
+"thermal_energy_temperature": {
+"coverage": "partial",
+"codes": [
+"B.1.5",
+"E.5.3"
+],
+"confidence": 0.6,
+"old_home": "Option D Astrophysics (early universe, cosmology)",
+"reason": "Converting average energy to temperature uses Ek=3/2 kT, but early-universe nucleosynthesis is not covered; only fusion conditions in stars are."
+},
+"thermal_expansion": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.75,
+"old_home": "Core/Option: Thermal physics, climate change (thermal expansion)",
+"reason": "Thermal expansion is not in the current guide."
+},
+"thermal_expansion_of_hole": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Thermal physics (thermal expansion)",
+"reason": "Thermal expansion of solids is not in the current guide."
+},
+"thermionic_emission": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.8,
+"old_home": "Atomic/nuclear physics or Option (X-ray/electron tubes)",
+"reason": "Emission of electrons from a hot object is not in the current guide; only the photoelectric effect (E.2) is covered."
+},
+"thin_film_interference": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.8,
+"old_home": "Topic 9 Wave phenomena - thin film interference",
+"reason": "The guide covers double-slit interference and superposition (C.3.7-C.3.11), but not thin films, wedges, or reflection phase changes."
+},
+"thin_lens_equation": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.88,
+"old_home": "Option: Imaging / Geometrical optics",
+"reason": "Lenses, ray diagrams, aberrations and telescopes are not in the current guide; C.3 covers only refraction and Snell's law."
+},
+"thomson_e_over_m": {
+"coverage": "partial",
+"codes": [
+"D.3.2",
+"D.3.3"
+],
+"confidence": 0.6,
+"old_home": "Option/Topic 13 atomic physics (Thomson experiment)",
+"reason": "Motion of charges in perpendicular E and B fields is covered, but the Thomson apparatus and electron discovery are not named."
+},
+"thomson_experiment": {
+"coverage": "partial",
+"codes": [
+"D.3.3",
+"D.3.4"
+],
+"confidence": 0.7,
+"old_home": "Atomic physics history (Thomson e/m)",
+"reason": "Motion of a charged particle in crossed E and B fields (the velocity selector) is covered, but the Thomson experiment itself is not named."
+},
+"threshold_energy_pair_production": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Option: Particle physics (accelerators and detectors)",
+"reason": "Accelerators, particle production thresholds and wire chambers are not in the current guide."
+},
+"time_division_multiplexing": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.92,
+"old_home": "Option (2009) communications, fibre optics",
+"reason": "Multiplexing and fibre attenuation in dB/km are not in the current guide."
+},
+"torque": {
+"coverage": "partial",
+"codes": [
+"A.3.4",
+"A.4.1"
+],
+"confidence": 0.6,
+"old_home": "Mechanics: work and rotation",
+"reason": "Work by a tangential force over one revolution is W=Fs, which is covered by A.3.4, but the net work for opposing forces on a wheel is not explicit."
+},
+"torsion_balance": {
+"coverage": "partial",
+"codes": [
+"D.2.2"
+],
+"confidence": 0.7,
+"old_home": "Electrostatics history (Coulomb)",
+"reason": "Coulomb's law is covered, but the torsion balance experiment and charge-sharing method are not."
+},
+"torsional_oscillation": {
+"coverage": "partial",
+"codes": [
+"A.4.6",
+"C.1.3"
+],
+"confidence": 0.5,
+"old_home": "Paper 3 data analysis / oscillations",
+"reason": "Analysis of the oscillation relates to moment of inertia and periodic motion; the graphing and error bar work is a skill."
+},
+"total_internal_reflection": {
+"coverage": "partial",
+"codes": [
+"C.3.5",
+"C.3.6"
+],
+"confidence": 0.7,
+"old_home": "Option: Communications (optic fibres)",
+"reason": "Snell's law, critical angle and TIR are covered, but fibre cladding, dispersion, attenuation and amplifiers are not."
+},
+"transformer": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.8,
+"old_home": "Topic 12 electromagnetic induction (HL) / ac power transmission",
+"reason": "Transformers and ac power transmission are not listed in the current guide objectives."
+},
+"transformer_efficiency": {
+"coverage": "partial",
+"codes": [
+"A.3.10",
+"B.5.12"
+],
+"confidence": 0.6,
+"old_home": "Topic 11 Electromagnetic induction (transformers)",
+"reason": "Efficiency and power calculations are covered, but transformers are not."
+},
+"transformer_energy_losses": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.8,
+"old_home": "Topic 11 / 12 electromagnetic induction (transformers)",
+"reason": "Transformers and core losses are not in the current guide; only induction (D.4) is covered."
+},
+"transformer_turns_ratio": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Topic 12 / 11 Electromagnetic induction (transformers, AC)",
+"reason": "Transformers are not listed; D.4 covers induction and Faraday's law but not transformer turns ratios."
+},
+"type_ia_supernova": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.8,
+"old_home": "Option astrophysics (supernovae and standard candles)",
+"reason": "E.5.4 covers stellar evolution only in outline; Type Ia supernovae, standard candles and dark energy are not listed."
+},
+"ultrasound_a_scan": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Option C Medical imaging",
+"reason": "A-scans and MRI RF signals are not in the guide."
+},
+"ultrasound_attenuation": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Option: Medical physics / Biomedical (ultrasound)",
+"reason": "Ultrasound imaging, absorption law and acoustic impedance reflection are not in the guide."
+},
+"ultrasound_b_scan": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Option C Medical imaging",
+"reason": "B-scans and X-ray attenuation with half-value thickness are not in the guide."
+},
+"ultrasound_generation": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Option Medical physics (ultrasound imaging)",
+"reason": "Ultrasound generation, acoustic impedance and A/B-scans are not in the current guide."
+},
+"ultrasound_imaging": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Option Medical physics: ultrasound and X-ray imaging",
+"reason": "Medical imaging is not in the current guide."
+},
+"ultrasound_production": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Option C Medical imaging",
+"reason": "Ultrasound production and A/B scans are not in the guide."
+},
+"ultrasound_production_piezoelectric": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Option: Medical physics / Biomedical (ultrasound)",
+"reason": "Ultrasound production, acoustic impedance and A/B scans are not in the guide."
+},
+"ultrasound_scanning": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.8,
+"old_home": "Option: Medical physics / imaging",
+"reason": "Ultrasound imaging is not in the guide."
+},
+"uncertainty_principle": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.8,
+"old_home": "Topic 12 / Option quantum physics (Heisenberg uncertainty principle)",
+"reason": "The Heisenberg uncertainty principle does not appear in the current guide's objectives."
+},
+"uncertainty_propagation": {
+"coverage": "skill",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Topic 1 Uncertainties and errors",
+"reason": "Propagating uncertainties, linearising graphs and data analysis are general skills."
+},
+"uncertainty_representation": {
+"coverage": "skill",
+"codes": [],
+"confidence": 0.95,
+"old_home": "Uncertainties and errors",
+"reason": "Quoting a value with its uncertainty and the right number of significant figures is a general skill."
+},
+"unified_atomic_mass_unit": {
+"coverage": "partial",
+"codes": [
+"E.3.2",
+"E.3.4"
+],
+"confidence": 0.5,
+"old_home": "Topic 7 Atomic and nuclear physics",
+"reason": "The mass defect uses atomic mass units, but the definition of the unit itself is not an objective."
+},
+"unit_analysis": {
+"coverage": "skill",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Topic 1 Measurement (SI units)",
+"reason": "Reducing derived units to base SI units is a general skill, though the context was Topic 8 surface heat capacity."
+},
+"unit_conversion": {
+"coverage": "skill",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Topic 1 units and measurement",
+"reason": "Unit conversion and SI prefixes are a general skill."
+},
+"unit_derivation": {
+"coverage": "skill",
+"codes": [],
+"confidence": 0.8,
+"old_home": "Topic 1 units/measurement",
+"reason": "Deriving equivalent SI units is a general skill (units) not tied to a theme A-E."
+},
+"units_of_constant": {
+"coverage": "skill",
+"codes": [],
+"confidence": 0.5,
+"old_home": "Topic 1 measurement/units",
+"reason": "Stem not visible; a units/dimensional question is a general skill."
+},
+"vector_addition": {
+"coverage": "partial",
+"codes": [
+"A.2.4",
+"A.1.8"
+],
+"confidence": 0.5,
+"old_home": "Topic 1 vectors and scalars",
+"reason": "Vector addition is used in resultant forces and component resolution but is not stated as its own objective; it is mainly a general skill."
+},
+"vector_components": {
+"coverage": "full",
+"codes": [
+"A.1.8"
+],
+"confidence": 0.6,
+"old_home": "Topic 1 Physics and measurement (vectors)",
+"reason": "Resolving vectors into components is used in the projectile objective A.1.8."
+},
+"vector_resolution": {
+"coverage": "full",
+"codes": [
+"A.1.8"
+],
+"confidence": 0.6,
+"old_home": "Topic 1 Physics and measurement (vectors)",
+"reason": "Resolving vectors into perpendicular components is used in A.1.8 but is not a stand-alone objective."
+},
+"vector_subtraction": {
+"coverage": "skill",
+"codes": [
+"A.2.4"
+],
+"confidence": 0.55,
+"old_home": "Topic 1 Measurement and uncertainties: vectors and scalars",
+"reason": "Vector subtraction is a general mathematical skill, used in resultant forces and in changes of velocity or momentum."
+},
+"virtual_image": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Option geometric optics / imaging",
+"reason": "Mirrors and image formation are not in the current guide."
+},
+"virtual_particles": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Topic 13 Quantum and nuclear / particle physics: exchange particles, Feynman dia",
+"reason": "The current guide has no exchange particles, Feynman diagrams or Higgs."
+},
+"volume_expansion": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.7,
+"old_home": "Topic 8 Energy production / climate (volume expansivity, sea-level rise)",
+"reason": "Volume expansivity of liquids is not in the current guide."
+},
+"wave_dispersion_relation": {
+"coverage": "skill",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Core 1 Physics and measurement / graphs",
+"reason": "Choosing axes to linearise a given relation is a graphing skill."
+},
+"wave_energy": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.8,
+"old_home": "Topic 8 Energy production (wave energy converters)",
+"reason": "Renewable energy resources such as wave energy are not in the current guide."
+},
+"wave_function": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.7,
+"old_home": "Topic 12 Quantum physics (Schrödinger model, HL)",
+"reason": "The wave function and probability density are not in the current guide, which includes only de Broglie wavelength and wave-particle duality."
+},
+"wave_function_probability": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Topic 13 Quantum physics (Schrödinger model)",
+"reason": "The wave function and probability density are not in the current guide; only the Bohr model is."
+},
+"wave_intensity": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.6,
+"old_home": "Topic 4 / 11 Waves (intensity and amplitude)",
+"reason": "Wave intensity proportional to amplitude squared is not listed, though intensity patterns appear in diffraction."
+},
+"wave_particle_duality": {
+"coverage": "full",
+"codes": [
+"E.2.4",
+"E.2.5"
+],
+"confidence": 0.9,
+"old_home": "Topic 12 Quantum physics",
+"reason": "Electron diffraction as evidence of the wave nature of matter is covered by E.2.4."
+},
+"wave_power_proportional_to_amplitude_squared": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.7,
+"old_home": "Option wave energy / energy sources",
+"reason": "Wave power and oscillating water columns are not in the current guide."
+},
+"wave_power_scaling": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.8,
+"old_home": "Option: Energy sources, wave power (P ∝ A²v)",
+"reason": "The wave power formula is not in the current guide."
+},
+"wavefunction": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.8,
+"old_home": "Topic 13 Quantum physics (wavefunction, electron in a box)",
+"reason": "The wavefunction and electron in a box are not in the current guide."
+},
+"wavefunction_probability": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.8,
+"old_home": "Option/Topic 12 quantum physics (Schrödinger model)",
+"reason": "Schrödinger model and probability density are not in the guide; only Bohr model and de Broglie are."
+},
+"wedge_fringes": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.75,
+"old_home": "Option/Topic 11: Thin-film and wedge interference",
+"reason": "Thin-film and wedge interference are not in the current guide, which has only double-slit and diffraction interference."
+},
+"wien_displacement_law": {
+"coverage": "partial",
+"codes": [
+"B.1.17",
+"B.1.14",
+"B.1.16"
+],
+"confidence": 0.7,
+"old_home": "Option D Astrophysics (stellar properties)",
+"reason": "Wien and Stefan-Boltzmann are covered, but the HR diagram placement is only partly covered (E.5.5, E.5.4); the mass-luminosity relation and Chandrasekhar limit are missing."
+},
+"wind_power": {
+"coverage": "partial",
+"codes": [
+"A.3.9",
+"A.3.10"
+],
+"confidence": 0.5,
+"old_home": "Core: Energy sources / Option",
+"reason": "Power, efficiency and kinetic energy are covered but the wind power formula ρAv³/2 and the renewable-source discussion are not."
+},
+"wind_power_scaling": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.65,
+"old_home": "Topic 8 Energy production, wind power",
+"reason": "Wind turbine power (P ∝ Av³) is not in the current guide."
+},
+"wing_shape_aspect_ratio": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.95,
+"old_home": "Option: Biophysics/Engineering (flight, aerodynamics)",
+"reason": "Wing shape and aspect ratio are not in the guide."
+},
+"world_energy_consumption": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.8,
+"old_home": "Topic 8 Energy production: world energy sources",
+"reason": "Relative world energy use by source is not in the current guide."
+},
+"world_energy_sources": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.7,
+"old_home": "Topic 8 energy production",
+"reason": "World energy source shares were dropped; only energy density (A.3.11) and fission remain."
+},
+"x_ray_attenuation": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Option C medical physics / Option: Medical imaging",
+"reason": "X-ray imaging, attenuation coefficients and CT scanning are not in the current guide."
+},
+"x_ray_diffraction": {
+"coverage": "partial",
+"codes": [
+"C.3.14",
+"E.2.4"
+],
+"confidence": 0.5,
+"old_home": "Option (2009) / Topic 'Wave phenomena' HL, X-ray crystallography",
+"reason": "Diffraction maxima via nλ = d sinθ (C.3.14) and matter diffraction are covered, but X-ray crystal scattering and minimum X-ray wavelength from the tube voltage are not."
+},
+"x_ray_imaging": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Option: Medical physics (imaging, 2009/1999 option)",
+"reason": "X-ray, ultrasound, NMR imaging, half-value thickness and acoustic impedance are not in the current guide."
+},
+"x_ray_interaction": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Option: Medical physics (X-ray imaging)",
+"reason": "X-ray interaction processes and half-value thickness are not in the guide."
+},
+"x_ray_production": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Option: Medical physics / Atomic physics - X-ray tube, Bragg",
+"reason": "X-ray tubes and spectra and Bragg scattering are not in the guide; E.1 covers atomic spectra only."
+},
+"x_ray_spectra": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.75,
+"old_home": "Option/Topic 13 X-rays (Bremsstrahlung and characteristic lines)",
+"reason": "X-ray production spectra are not in the guide, though E.1.4 and E.1.5 touch on photon energies."
+},
+"x_ray_spectrum": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.85,
+"old_home": "Option: X-ray production and Bragg diffraction (old HL/Option)",
+"reason": "X-ray spectra, minimum wavelength and Bragg scattering are absent from the current guide."
+},
+"xray_quality": {
+"coverage": "none",
+"codes": [],
+"confidence": 0.9,
+"old_home": "Option: Medical physics (X-ray imaging)",
+"reason": "X-ray attenuation and half-value thickness are not in the guide."
+},
+"xray_tube": {
+"coverage": "partial",
+"codes": [
+"E.1.3",
+"E.1.5",
+"E.2.1"
+],
+"confidence": 0.5,
+"old_home": "Option: X-rays / atomic physics",
+"reason": "Photon energy and discrete atomic energy levels are covered, but the X-ray tube and characteristic spectra are not."
+},
+"zero_error": {
+"coverage": "skill",
+"codes": [],
+"confidence": 0.95,
+"old_home": "Measurement and uncertainties",
+"reason": "Systematic error and accuracy is a general skill."
+}
+}

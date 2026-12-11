@@ -1,0 +1,176 @@
+# Concept-level re-check of 'not covered by the current guide'
+
+618 concepts / 1670 questions were unmapped. Cost US$0.93.
+
+| decision | concepts | questions |
+|---|---|---|
+| full | 24 | 42 |
+| partial | 107 | 185 |
+| none | 417 | 1247 |
+| skill | 70 | 196 |
+
+## Newly covered (largest first)
+
+- `photoelectric_effect` (12 q) -> E.2.1, E.2.2, E.2.3 (full, 0.85): E.2 covers the photoelectric effect, threshold frequency and Emax=hf−Φ (HL); the CCD-pixel part is not covered.
+- `cosmological_redshift` (9 q) -> C.5.3, C.5.4 (partial, 0.70): Doppler redshift of spectral lines is covered, but cosmological expansion, scale factor, Hubble law, age of universe, dark matter and rotation curves are not in the guide.
+- `conservation_laws` (7 q) -> A.2.7, D.2.3, E.3.8 (partial, 0.60): Momentum, charge and energy conservation are covered, but lepton and baryon number and strangeness are not in the guide.
+- `scalar_vector_quantities` (6 q) -> A.1.4, A.2.3 (partial, 0.50): Distance versus displacement and forces as vectors are covered, but no objective states scalar versus vector classification generally.
+- `fundamental_forces` (4 q) -> A.2.6, E.3.5 (partial, 0.60): Gravitational, electric, magnetic and strong forces appear, but the relative strengths and the exchange particles (photons, gluons, W and Z) are not covered.
+- `photovoltaic_cell` (4 q) -> B.5.2 (partial, 0.60): Solar cells are mentioned as an energy source in circuits, but their semiconductor operation and solar heating panels are not covered.
+- `unified_atomic_mass_unit` (4 q) -> E.3.2, E.3.4 (partial, 0.50): The mass defect uses atomic mass units, but the definition of the unit itself is not an objective.
+- `magnetic_field_of_long_straight_wire` (4 q) -> D.2.10, D.3.6 (partial, 0.55): Magnetic field lines and force between wires are covered, but the field direction around a straight current (right-hand rule) is not explicitly listed.
+- `de_broglie_wavelength` (4 q) -> E.2.6, E.2.5 (full, 0.85): λ=h/p is covered; the accelerated-charge version needs only energy and momentum relations. The electron microscope resolving-power context is minor.
+- `quality_factor` (4 q) -> C.4.5, C.4.6 (partial, 0.60): Damping effects on oscillations are covered, but the Q factor itself is not named, and the radiation quality factor (dose equivalent) is not in the guide.
+- `cyclotron` (4 q) -> D.3.2, D.3.1 (partial, 0.55): Motion of charges in electric and magnetic fields is covered, but cyclotron/synchrotron design and relativistic energies are not.
+- `spacetime` (4 q) -> A.5.8, A.5.13 (partial, 0.50): Space-time diagrams and intervals are covered, but curved spacetime, gravity and black holes (Schwarzschild radius) are not.
+- `apparent_magnitude` (4 q) -> B.1.15, B.1.16, E.5.5 (partial, 0.70): Apparent brightness, luminosity, HR diagram and parallax are covered, but the magnitude scales are not.
+- `michelson_morley_experiment` (4 q) -> A.5.1, A.5.5 (partial, 0.55): Reference frames and the postulates of special relativity are covered, but the experiment and the ether are not named.
+- `antiparticle` (4 q) -> E.3.8, E.3.9 (partial, 0.60): Only β+ and antineutrinos appear; Feynman diagrams, exchange particles and strangeness are absent.
+- `orbital_energy` (3 q) -> D.1.7, D.1.14, D.1.6 (full, 0.80): Gravitational potential energy -GMm/r and orbital speed give kinetic and total orbital energy, though total energy is not stated explicitly.
+- `wind_power` (3 q) -> A.3.9, A.3.10 (partial, 0.50): Power, efficiency and kinetic energy are covered but the wind power formula ρAv³/2 and the renewable-source discussion are not.
+- `nuclear_radius` (3 q) -> E.1.7 (partial, 0.55): R=R0A^(1/3) at HL gives nuclear size, but orders of magnitude for a proton are not stated explicitly.
+- `big_bang_model` (3 q) -> C.5.4, E.5.4 (partial, 0.55): Redshift as information about motion of galaxies is covered by C.5.4, but the Big Bang model, CMB and Hubble's law are not listed.
+- `dispersion` (3 q) -> C.3.6, C.3.2 (partial, 0.60): Refraction with refractive index (Snell's law) is covered, but dispersion itself, fibre dispersion and noise are not named; EM wave production by an oscillating charge is only loosely in C.2.4.
+- `rest_mass_energy` (3 q) -> E.3.4, A.5.5 (partial, 0.50): E=mc² in nuclear reactions is covered, but relativistic total energy, rest energy and accelerating potential to 0.98c are not.
+- `kirchhoff_voltage_law` (2 q) -> B.5.13, B.5.14, B.5.5 (partial, 0.60): Series/parallel circuits, emf and potential difference are covered, but Kirchhoff's laws are not named explicitly.
+- `relative_velocity` (2 q) -> A.1.1, A.5.4 (partial, 0.50): Vector motion is in A.1, and Galilean velocity addition is in A.5.4 (HL), but SL relative-velocity problems are not explicit.
+- `charge_to_mass_ratio` (2 q) -> E.1.2, D.2.6 (partial, 0.50): Nuclear notation and charge are covered, but the specific particle charge and mass comparison is only implicit.
+- `energy_transfer` (2 q) -> A.3.1, A.3.2, A.3.3 (full, 0.80): Energy conservation and transfers between forms are covered.
+- `magnetic_field_of_current` (2 q) -> D.3.6, D.2.10 (partial, 0.60): Magnetic field lines and force between parallel wires are covered, but the field direction and magnitude due to a current in a coil or wire are not explicitly stated.
+- `inverse_square_law` (2 q) -> B.1.16, D.1.4, D.2.2 (partial, 0.55): The inverse square law appears for brightness, gravity and Coulomb force, but not wave intensity or amplitude with distance in general.
+- `vector_addition` (2 q) -> A.2.4, A.1.8 (partial, 0.50): Vector addition is used in resultant forces and component resolution but is not stated as its own objective; it is mainly a general skill.
+- `apparent_depth` (2 q) -> C.3.5, C.3.6 (partial, 0.60): Snell's law and refraction are covered, but apparent depth and travelling microscope methods are not explicit; uncertainty is a skill.
+- `standing_waves_on_string` (2 q) -> C.4.3, C.2.2 (partial, 0.60): Standing waves on strings are covered, but the tension-wave speed relation (μ) is not; the rest is a data analysis skill.
+- `total_internal_reflection` (2 q) -> C.3.5, C.3.6 (partial, 0.70): Snell's law, critical angle and TIR are covered, but fibre cladding, dispersion, attenuation and amplifiers are not.
+- `wien_displacement_law` (2 q) -> B.1.17, B.1.14, B.1.16 (partial, 0.70): Wien and Stefan-Boltzmann are covered, but the HR diagram placement is only partly covered (E.5.5, E.5.4); the mass-luminosity relation and Chandrasekhar limit are missing.
+- `fluid_pressure_depth` (2 q) -> B.3.1, A.2.5 (partial, 0.60): Only basic pressure and viscous drag are covered; hydrostatic pressure in blood, Bernoulli and the Reynolds number are not.
+- `physical_half_life` (2 q) -> E.3.11, E.3.12 (partial, 0.60): Half-life and fraction of activity remaining are covered, but the biological half-life, effective half-life and tracer/medical-imaging context are not in the guide.
+- `biological_half_life` (2 q) -> E.3.11, E.3.12 (partial, 0.55): Only the physical half-life calculation is covered; biological and effective half-life and tracer use are not in the guide.
+- `x_ray_diffraction` (2 q) -> C.3.14, E.2.4 (partial, 0.50): Diffraction maxima via nλ = d sinθ (C.3.14) and matter diffraction are covered, but X-ray crystal scattering and minimum X-ray wavelength from the tube voltage are not.
+- `standard_candle` (2 q) -> B.1.16, B.1.15 (partial, 0.70): Only apparent brightness and luminosity, b=L/4πd², are covered; standard candles, Cepheids and magnitudes are not.
+- `double_slit_interference` (2 q) -> C.3.11, C.3.8, C.3.9 (full, 0.93): Coherence, path difference conditions and s=λD/d cover these questions.
+- `mechanical_advantage` (2 q) -> A.4.1, A.4.2 (partial, 0.60): Torque equilibrium (HL) underlies the lever explanation, but mechanical advantage and muscle-bone systems are not named.
+- `kepler_laws` (2 q) -> D.1.1, D.1.2 (partial, 0.70): Kepler's laws and Newton's gravitation are covered, but the Copernican model and Tycho Brahe history are not.
+- `newton_cooling` (2 q) -> B.1.7, B.1.10 (partial, 0.60): Thermal transfer by convection and conduction is covered, but Newton's law of cooling is not named; the graph analysis and error bars belong to the skills.
+- `metabolic_rate` (2 q) -> A.3.9, A.3.10 (partial, 0.55): Power and efficiency are covered, but metabolic rate and oxygen-intake context are not.
+- `permittivity_permeability_speed_of_light` (1 q) -> D.2.2, D.3.6, C.2.4 (partial, 0.60): The constants ε0 and μ0 appear in Coulomb's law and the force between wires, and the unit analysis is a skill, but c=1/√(μ0ε0) is not an objective.
+- `compton_scattering` (1 q) -> E.2.7, E.2.8, E.2.9 (full, 0.95): The Compton wavelength shift formula and the increase in wavelength are directly covered by these HL objectives.
+- `nuclear_energy_levels` (1 q) -> E.3.17, E.3.18 (full, 0.90): E.3.17 says alpha and gamma spectra give evidence for discrete nuclear levels, while the continuous beta spectrum is evidence for the neutrino.
+- `scalar_vector_distinction` (1 q) -> A.1.4, A.3.6 (partial, 0.55): Distance and displacement are covered, but the general scalar/vector classification is not stated as an objective.
+- `transformer_efficiency` (1 q) -> A.3.10, B.5.12 (partial, 0.60): Efficiency and power calculations are covered, but transformers are not.
+- `wave_particle_duality` (1 q) -> E.2.4, E.2.5 (full, 0.90): Electron diffraction as evidence of the wave nature of matter is covered by E.2.4.
+- `photon_momentum` (1 q) -> E.2.6, E.2.7 (partial, 0.50): Photon momentum is only implicit in de Broglie λ=h/p and Compton scattering, at HL.
+- `photon_energy` (1 q) -> E.1.5, E.2.6 (full, 0.70): E=hf with c=fλ and p=h/λ are covered at HL.
+- `binding_energy` (1 q) -> E.3.2, E.3.5 (full, 0.80): Mass defect and binding energy are covered, with the strong force as the source.
+- `charge_conservation` (1 q) -> E.3.8, E.3.9 (partial, 0.50): Charge and nucleon number conservation in decay equations is covered, but lepton and baryon number rules and the particle reactions are not.
+- `fossil_fuel_depletion` (1 q) -> A.3.11, B.2.7, B.2.10 (partial, 0.50): Energy density of fuels and the enhanced greenhouse effect are covered, but finite resources and economic issues of energy sources are not.
+- `power_transmission_losses` (1 q) -> B.5.12 (partial, 0.50): I²R heating is covered but ac high-voltage transmission and transformers are not.
+- `inverse_square_law_intensity` (1 q) -> B.1.16 (partial, 0.60): Inverse-square relation is covered via apparent brightness b=L/(4πd²), but intensity proportional to amplitude squared is not explicit.
+- `solar_energy_power_density` (1 q) -> B.2.5, B.5.2 (partial, 0.50): Solar constant and solar cells as energy source are covered, but the comparison of renewable energy source disadvantages is not.
+- `energy_density_of_fuel` (1 q) -> A.3.11, A.3.10 (partial, 0.50): Energy density and efficiency are covered, but the CO2 emissions and gas versus oil turbine comparison is not.
+- `electric_potential_energy_change` (1 q) -> B.5.5, D.2.16 (full, 0.80): Work done moving a charge through a potential difference, W=qΔV, is covered.
+- `light_dependent_resistor` (1 q) -> B.5.15, B.5.13 (partial, 0.60): Variable resistance (B.5.15) and series resistor circuits are covered, but the LDR's specific light dependence is not named, though it follows from variable resistance.
+- `heat_capacity` (1 q) -> B.1.9 (full, 0.60): Heat capacity via Q=mcΔT is covered, so unit analysis is possible, although surface heat capacity was an old-guide term.
+- `carbon_fixation` (1 q) -> B.2.7, B.2.3, B.2.10 (partial, 0.50): Albedo, greenhouse gases and the enhanced greenhouse effect are covered, but carbon fixation by forests is not explicitly listed.
+- `ideal_ammeter` (1 q) -> B.5.3, B.5.8 (partial, 0.50): Circuit measurements are implied, but ideal meter resistances are not explicitly listed in the guide.
+- `enhanced_greenhouse_effect` (1 q) -> B.2.10, B.2.7, B.2.4 (full, 0.70): Causes of enhanced global warming and greenhouse gases are covered by these objectives.
+- `evaporation` (1 q) -> B.1.8, B.1.1 (partial, 0.50): Phase change and molecular theory are covered, but evaporation rate factors are not explicit.
+- `resolution_of_microscope` (1 q) -> C.3.3, C.3.12 (partial, 0.45): Diffraction and θ=λ/b underlie it, but resolution and the Rayleigh criterion are not explicit.
+- `quantized_energy_levels` (1 q) -> E.1.3, E.1.10 (partial, 0.50): Discrete atomic energy levels are covered (Bohr model for hydrogen at HL), but the electron-in-a-box model is not.
+- `specific_heat_capacity` (1 q) -> B.1.9 (partial, 0.55): Specific heat capacity is covered, but surface heat capacity per unit area is not defined in the guide.
+- `solar_energy_conversion` (1 q) -> B.5.2 (partial, 0.50): Solar cells as an energy source are named, but solar heating panels are not.
+- `non_renewable_fuels` (1 q) -> A.3.11 (partial, 0.50): Only the energy density of fuels is covered; the definition of non-renewable resources is not.
+- `energy_degradation` (1 q) -> A.3.1, A.3.10 (partial, 0.50): Conservation of energy and efficiency are covered, but the term 'degraded energy' and its link to useful work is not explicit.
+- `vector_resolution` (1 q) -> A.1.8 (full, 0.60): Resolving vectors into perpendicular components is used in A.1.8 but is not a stand-alone objective.
+- `hydrogen_atom_model` (1 q) -> E.1.11, D.2.2, A.2.15 (full, 0.60): The Bohr-model electron orbit is held by the electrostatic force acting as the centripetal force.
+- `electron_diffraction` (1 q) -> E.2.4, E.2.5 (full, 0.90): Diffraction of particles as evidence of the wave nature of matter covers the Davisson-Germer experiment.
+- `fuel_enrichment` (1 q) -> E.4.1, E.4.3 (partial, 0.60): Fission and reactors are covered, but fuel enrichment is not explicitly listed.
+- `vector_components` (1 q) -> A.1.8 (full, 0.60): Resolving vectors into components is used in the projectile objective A.1.8.
+- `heat_pump_energy_transfer` (1 q) -> B.4.11, B.4.12 (partial, 0.45): Heat engine cycles and energy flows are covered, but heat pumps and refrigerators are not mentioned.
+- `heat_pump` (1 q) -> B.4.11, B.4.12 (partial, 0.45): Heat engine cycles and energy flows are covered, but heat pumps and refrigerators are not mentioned.
+- `artificial_transmutation` (1 q) -> E.3.8, E.3.4 (full, 0.60): Balancing nuclear reaction equations is covered, though the term artificial transmutation is not used.
+- `nuclear_mass_estimation` (1 q) -> E.1.2, E.3.1 (partial, 0.50): Nuclear notation and nucleon number are covered, but the order-of-magnitude estimate of atomic mass is only a general skill and no objective states nucleon mass.
+- `free_fall` (1 q) -> A.1.6, A.1.7 (full, 0.90): Uniformly accelerated motion under gravity with no air resistance is covered by the equations of motion.
+
+## Confirmed not covered (largest first)
+
+- `polarization` (28 q), old: Wave phenomena (Topic 4/9) - polarization, Malus's law: No objective in the current guide covers polarization, polarizers or Malus's law; C.2.1 only distinguishes transverse and longitudinal waves.
+- `feynman_diagram` (26 q), old: Topic 7 / Option: particle physics, Feynman diagrams: Particle physics, quarks and exchange particles are absent from the current guide.
+- `thin_film_interference` (26 q), old: Topic 9 Wave phenomena - thin film interference: The guide covers double-slit interference and superposition (C.3.7-C.3.11), but not thin films, wedges, or reflection phase changes.
+- `x_ray_attenuation` (26 q), old: Option C medical physics / Option: Medical imaging: X-ray imaging, attenuation coefficients and CT scanning are not in the current guide.
+- `equivalence_principle` (26 q), old: Option H General relativity: General relativity and the equivalence principle are not in the guide, and A.5 covers special relativity only.
+- `thin_lens_equation` (25 q), old: Option: Imaging / Geometrical optics: Lenses, ray diagrams, aberrations and telescopes are not in the current guide; C.3 covers only refraction and Snell's law.
+- `amplitude_modulation` (18 q), old: Option: Communications (AM/FM): Modulation and communications are not in the current guide.
+- `heisenberg_uncertainty_principle` (15 q), old: Topic 12 / Option: quantum physics, uncertainty principle: The Heisenberg uncertainty principle is not listed; E.2 covers wave-particle duality only.
+- `compound_microscope` (14 q), old: Option: Imaging / Optical instruments: Optical instruments, microscopes, telescopes and aberrations are not in the guide.
+- `x_ray_production` (13 q), old: Option: Medical physics / Atomic physics - X-ray tube, Bragg: X-ray tubes and spectra and Bragg scattering are not in the guide; E.1 covers atomic spectra only.
+- `gravitational_redshift` (13 q), old: Option H General relativity: Gravitational frequency shift and black holes are general relativity, which is not in the guide; C.5 covers only the Doppler effect.
+- `relativistic_total_energy` (13 q), old: Option/HL relativity & particle physics (E=γmc², E²=p²c²+m²c⁴): The current guide has no relativistic energy or momentum (A.5 covers kinematics only); E.3.4 gives only E=mc² for nuclear reactions.
+- `x_ray_spectrum` (13 q), old: Option: X-ray production and Bragg diffraction (old HL/Option): X-ray spectra, minimum wavelength and Bragg scattering are absent from the current guide.
+- `capacitance` (12 q), old: Old HL/Option capacitors and CCDs (Topic 11/ Option): Capacitance and CCDs are not in the current guide; B.5 covers only resistive circuits.
+- `binary_numbers` (12 q), old: Option digital technology: Binary representation and digital storage are not in the current guide.
+- `rayleigh_criterion` (12 q), old: Option/HL wave phenomena: resolution: The Rayleigh criterion and resolution are not listed; C.3.12 only covers single-slit diffraction, not circular apertures or resolution.
+- `exchange_particles` (12 q), old: Particle physics (Topic 7 / Option): Feynman diagrams, exchange particles and virtual particles are not in the current guide; only E.3.5 mentions the strong force.
+- `hubble_law` (12 q), old: Astrophysics option: cosmology: Hubble's law and the age of the universe are not listed; C.5.4 only covers spectral shifts as evidence of motion.
+- `cellular_network` (12 q), old: Option communications: Mobile phone cell systems are not in the current guide.
+- `olbers_paradox` (12 q), old: Astrophysics option cosmology: Olbers' paradox and Big Bang cosmology are not in the current guide.
+- `relativistic_kinetic_energy` (10 q), old: Option/HL relativity and particle physics: Relativistic kinetic energy, momentum and accelerating potentials are beyond A.5, and annihilation is also absent.
+- `scaling_surface_area_to_volume` (10 q), old: Old 1999 core/option scaling (thermal energy loss): Scaling of surface area to volume with size is not in the current guide, although B.1.14 gives the area dependence of radiation.
+- `malus_law` (9 q), old: Wave phenomena: polarization (Topic 4/9/Option): Polarization and Malus's law are not in the current guide.
+- `capacitor_discharge` (9 q), old: HL Topic 12 electromagnetic induction: capacitance, RC: Capacitor discharge and time constants are not in the current guide.
+- `relativistic_momentum` (9 q), old: Option A Relativity / Topic 13 Quantum and nuclear physics (HL): Relativistic momentum and energy of particles accelerated through a potential difference are not listed in A.5; only Lorentz transformations, time dilation and length contraction are.
+- `critical_density` (9 q), old: Option D Astrophysics (cosmology): Critical density, fate of the universe and dark matter are not in the current guide.
+- `non_inverting_amplifier` (9 q), old: Option C Communications / Analogue electronics (op-amps): Op-amp circuits are not in the current guide.
+- `sound_intensity_level` (9 q), old: Option: The Ear and Hearing (Biomedical physics): Decibel intensity level and hearing are not in the current guide.
+- `astronomical_telescope` (9 q), old: Option Astrophysics / Optical instruments: Telescope ray diagrams and lens optics are not in the current guide.
+- `absorbed_dose` (9 q), old: Option Medical physics / Radiation dosimetry: Absorbed dose, dose equivalent and quality factor are not in the current guide.
+- `capacitors_in_series` (8 q), old: Topic 11/12 Electromagnetic induction / Capacitance (HL): Capacitors and their combinations are not in the current guide.
+- `sound_intensity` (8 q), old: Topic 4 Waves / Option Ear and hearing: Sound intensity, its amplitude dependence and the threshold of hearing are not in the current guide; C.2.3 covers only the nature of sound.
+- `analogue_to_digital_conversion` (8 q), old: Option Digital technology / Communications: ADC, bit rate and fibre attenuation are not in the current guide.
+- `frequency_modulation` (8 q), old: Option Communications (AM/FM): Modulation and radio communication are not in the current guide.
+- `ideal_op_amp` (8 q), old: Option Analogue electronics (op-amps): Op-amps are not in the current guide.
+- `caloric_theory` (8 q), old: 1999 Option on the history of physics (thermal): The history of heat theories (caloric, Rumford, Joule) is not in the current guide.
+- `ptolemaic_model` (8 q), old: 1999 Option Historical physics / Astronomy: Ptolemaic and Aristotelian models are not in the current guide; D.1.1 covers only Kepler's laws.
+- `pair_production` (7 q), old: Topic 7/12 Atomic, nuclear and particle physics: Pair production and annihilation are not listed in the current guide.
+- `polarization_of_light` (7 q), old: Waves / Option (polarization, Malus's law): Polarizers and Malus's law do not appear in the current guide; only the transverse nature of waves is listed (C.2.1).
+- `nuclear_magnetic_resonance_imaging` (7 q), old: Option: Medical physics / Imaging: NMR imaging is not in the current guide.
+- `cosmic_microwave_background` (7 q), old: Option: Astrophysics / Cosmology: The CMB and cosmology are not in the current guide; only stellar topics and Doppler shifts of spectral lines (C.5.4) are listed.
+- `relativistic_energy_momentum_relation` (7 q), old: Option: Relativity / Particle physics: The guide has no E²=p²c²+m²c⁴ and no relativistic energy or momentum; A.5 covers only kinematics, and E=mc² appears only in E.3.4 for nuclear reactions.
+- `sampling_frequency` (7 q), old: Option: Communications / Digital technology: Digital sampling, bits and multiplexing are not in the current guide.
+- `half_value_thickness` (7 q), old: Option: Medical physics (X-ray attenuation): X-ray attenuation and half-value thickness are not in the guide; the half-life exponential decay in E.3 is only analogous.
+- `elementary_particle` (7 q), old: Topic 7 / Option: Particle physics: Quarks, leptons, exchange bosons and Feynman diagrams are not in the current guide.
+- `quantum_tunnelling` (6 q), old: Topic 12 / Option: Quantum physics (alpha decay tunnelling): Tunnelling is not listed in the current guide; E.3.7 covers alpha decay only as a change in the nucleus.
+- `quantum_efficiency` (6 q), old: Option: Imaging (CCD): CCDs and quantum efficiency are not in the guide.
+- `bernoulli_equation` (6 q), old: Option B Engineering physics (fluids): Bernoulli equation, laminar/turbulent flow and Reynolds number are not in the current guide; A.1.9 and A.2.5 mention only viscous drag and fluid resistance qualitatively.
+- `concave_mirror_ray_diagram` (6 q), old: Option (Imaging) / geometric optics: Mirrors, ray-diagram image formation and aberrations are not in the current guide; C.3 covers only refraction, diffraction and interference.
+- `converging_lens` (6 q), old: Option (Imaging) / Option A Optics: Thin-lens image formation, the lens equation and aberrations are not in the current guide; only Snell's law and refraction appear.
+- `angular_magnification` (6 q), old: Option (Imaging): optical instruments: Magnifiers, microscopes, telescopes and radio arrays are not in the current guide.
+- `rayleigh_scattering` (6 q), old: Option (Astrophysics/Light and optics): scattering: Rayleigh scattering of light by the atmosphere is not in any current objective.
+- `schwarzschild_radius` (6 q), old: Option (Relativity): general relativity and black holes: General relativity and black holes are not in the current guide; A.5 covers only special relativity.
+- `operational_amplifier` (6 q), old: Option (Electronics / Engineering physics): Op-amps and Schmitt triggers are not in the current guide.
+- `attenuation_coefficient` (6 q), old: Option (Medical physics): imaging: X-ray attenuation and medical imaging are not in the current guide.
+- `acoustic_impedance` (6 q), old: Option (Medical physics): ultrasound: Acoustic impedance and ultrasound imaging are not in the current guide.
+- `deep_inelastic_scattering` (6 q), old: Option (Particle physics) / Topic 7: Quarks, gluons, colour and asymptotic freedom are not in the current guide.
+- `scaling_laws` (6 q), old: Option (Biophysics) / scaling: Area-to-volume scaling in biology is not a current objective; only density and pressure basics appear.
+- `conservation_laws_particle_physics` (5 q), old: Topic 7 / Option (Particle physics): standard model: Particle-reaction conservation laws, Feynman diagrams and quarks are not in the current guide.
+- `electronvolt` (5 q), old: Core: atomic and nuclear physics / units: The eV unit is not named in any listed objective, though it is used implicitly in E.1.10 and E.3.2.
+- `ideal_transformer` (5 q), old: Core: Topic 12 Electromagnetic induction (AC): Transformers and AC rms are not in the current guide; D.4 covers only induction and a rotating coil.
+- `cmb_radiation` (5 q), old: Option (Astrophysics): cosmology: The CMB and Big Bang cosmology are not in the current guide; only Wien's law and Doppler shift of spectral lines appear.
+- `quark_content` (5 q), old: Option/Topic 13 Particle physics (quarks, hadrons, conservation laws): Quark structure, strangeness, baryon octet and exchange particles are not in the current guide's objectives.
+- `effective_half_life` (5 q), old: Option C/Medical physics: radiation in medicine: Biological and effective half-life is not in the guide; only physical half-life (E.3.11, E.3.12) is covered, which does not cover the question.
+- `inverting_amplifier` (5 q), old: Option: Electronics/Engineering physics, op-amps: Operational amplifiers are not in the current guide.
+- `hearing_threshold` (5 q), old: Option: Human hearing (Biomedical physics): Hearing thresholds, dB intensity level and hearing defects are not in the current guide.
+- `ray_diagram_lenses` (5 q), old: Option: Optical instruments (Imaging): Lens ray diagrams, microscopes and telescopes are not in the current guide; only refraction in general (C.3.5, C.3.6) is covered.
+- `primary_energy_sources` (4 q), old: Topic 8 Energy production: Classifying primary energy sources is not in the guide; only energy density of fuels (A.3.11) is.
+- `renewable_energy_sources` (4 q), old: Topic 8 Energy production: Classifying energy sources as renewable or non-renewable is not in the guide.
+- `ideal_transformer_turns_ratio` (4 q), old: Topic 12 Electromagnetic induction: transformers: Transformers and AC power transmission are not in the guide; D.4 covers only induction and the rotating coil.
+- `diode_bridge_rectifier` (4 q), old: Topic 12 Electromagnetic induction: rectification: Diodes and rectification circuits are not in the current guide.
+- `transformer_turns_ratio` (4 q), old: Topic 12 / 11 Electromagnetic induction (transformers, AC): Transformers are not listed; D.4 covers induction and Faraday's law but not transformer turns ratios.
+- `quark_composition` (4 q), old: Topic 7/13 Particle physics (quarks, hadrons, standard model): Quarks, baryons, strangeness and exchange particles do not appear in the current guide.
+- `rms_current` (4 q), old: Topic 5/12 Alternating current (rms values): AC and rms values are not in the current guide; only DC circuits are covered.
+- `magnification` (4 q), old: Option: Imaging / Medical physics (lenses, CCD): Lens magnification and CCD imaging are not in the current guide.
+- `binary_number_conversion` (4 q), old: Option: Digital technology / Imaging: Binary and decimal conversion for digital data is not in the current guide.
+- `wave_intensity` (4 q), old: Topic 4 / 11 Waves (intensity and amplitude): Wave intensity proportional to amplitude squared is not listed, though intensity patterns appear in diffraction.
+- `cathode_rays` (4 q), old: Option: Particle physics / Atomic physics history: The discovery of cathode rays and the electron is not in the current guide.
+- `quark_structure` (4 q), old: Topic 7/13 Particle physics (quarks, Feynman diagrams, colour): Quark structure, Feynman diagrams and deep inelastic scattering are not in the current guide.
+- `ccd` (4 q), old: Option: Imaging (CCD) / Digital technology: CCDs are not in the current guide.
