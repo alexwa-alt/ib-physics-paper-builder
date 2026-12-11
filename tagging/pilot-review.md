@@ -4,7 +4,7 @@ Read each tag next to its question (images are in `site/`). Things to judge: are
 size, are the links to the current guide sensible, would the currency rating (see `derive_tags.py`) be
 right, and are the part marks correct?
 
-## physics-p1a (5290 questions)
+## physics-p1a (5306 questions)
 
 ### p1a-327 - 2025 nov hl
 Image: `site/images/p1a/327.png` | difficulty 2 | **current** (1.0): covered by the current guide
@@ -23781,14 +23781,6 @@ Image: `site/images/p1a/4765.png` | difficulty 2 | **current** (1.0): covered by
 - guide2025: D.4.2 (full, 0.9), D.4.4 (partial, 0.4)
 - guide2016: 11.1 (full, 0.8)
 
-### p1a-4766 - 2007 may hl
-Image: `site/images/p1a/4766.png` | difficulty 2 | **current** (1.0): covered by the current guide
-- Summary: A resistor is connected in series with a sinusoidal supply with peak emf V0. The question asks for the best estimate of the average power dissipated over one cycle. The answer is V0²/(2R), using the rms voltage.
-- Concepts: alternating_current_rms, average_power_in_resistor
-- Context: - | maths: algebra | formulas: P = V_rms^2/R; V_rms = V0/√2
-- guide2025: D.4.5 (partial, 0.4), B.5.12 (full, 0.7)
-- guide2016: 5.2 (full, 0.7)
-
 ### p1a-3671 - 2000 nov hl
 Image: `site/images/p1a/3671.png` | difficulty 1 | **current** (1.0): covered by the current guide
 - Summary: Asks which wave phenomenon explains light being guided along a curved optical fibre. The answer is total internal reflection.
@@ -44610,6 +44602,147 @@ Image: `site/images/p1a/5355.png` | difficulty 1 | **current** (1.0): covered by
 - guide2025: C.3.5 (full, 0.8)
 - guide2016: 4.4 (partial, 0.5)
 - Notes: Older exam paper (1999). Angle of incidence exceeds the critical angle, so total internal reflection occurs.
+
+### p1a-5149 - 2022 nov sl
+Image: `site/images/p1a/5149.png` | difficulty 1 | **current** (1.0): covered by the current guide
+- Summary: A cube of mass m slides up a frictionless vertical wall while a force F acts at angle θ to the vertical. Find the magnitude of its acceleration, choosing from four expressions. [A cube against a vertical wall, with force F applied from below at angle θ to the vertical.]
+- Concepts: resolving_forces, resultant_force, newtons_second_law, free_body_diagram
+- Context: - | maths: trigonometry, algebra | formulas: F_net = ma; F cosθ - mg = ma
+- guide2025: A.2.3 (full, 0.8), A.2.4 (full, 0.8), A.2.1 (partial, 0.6)
+- guide2016: 2.2 (full, 0.6)
+- Notes: Only the vertical component of F is relevant because the wall is frictionless and supplies only a horizontal normal force. The upward component F cosθ minus weight mg gives the net vertical force.
+
+### p1a-3722 - 2001 may hl
+Image: `site/images/p1a/3722.png` | difficulty 1 | **current** (1.0): covered by the current guide
+- Summary: A book pinned against a ceiling is pushed up by a 25 N hand force while its 20 N weight acts down. Find the ceiling-book and book-hand contact forces.
+- Concepts: force_equilibrium, normal_force, newtons_third_law
+- Context: pushing a book against a ceiling | maths: arithmetic | formulas: sum of forces = 0
+- guide2025: A.2.4 (full, 0.8), A.2.5 (full, 0.7)
+- guide2016: 2.2 (full, 0.7)
+
+### p1a-3723 - 2001 may hl
+Image: `site/images/p1a/3723.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: A cart is pulled by a constant-tension rope over a fixed pulley. Decide how its acceleration changes as the rope angle changes while the cart moves right.
+- Concepts: tension_component, newtons_second_law, resultant_force
+- Context: cart pulled by rope over pulley | maths: trigonometry | formulas: F_horizontal = T cos θ; a = F/m
+- guide2025: A.2.4 (full, 0.7), A.2.1 (partial, 0.5)
+- guide2016: 2.2 (full, 0.6)
+
+### p1a-3724 - 2001 may sl
+Image: `site/images/p1a/3724.png` | difficulty 1 | **current** (1.0): covered by the current guide
+- Summary: For a fixed amount of ideal gas at constant temperature, identify which plot of P, V or their reciprocals gives a straight line.
+- Concepts: boyles_law, ideal_gas_law, linearising_graphs
+- Context: - | maths: graph_gradient_or_area | formulas: PV = constant at constant T
+- guide2025: B.3.4 (full, 0.8), B.3.5 (partial, 0.5)
+- guide2016: 3.2 (partial, 0.4)
+
+### p1a-3725 - 2001 may sl
+Image: `site/images/p1a/3725.png` | difficulty 1 | **current** (1.0): covered by the current guide
+- Summary: State the SI units of gravitational field strength from its definition as force per unit mass.
+- Concepts: gravitational_field_strength, units
+- Context: - | maths: - | formulas: g = F/m
+- guide2025: D.1.4 (full, 0.9)
+- guide2016: 6.1 (full, 0.7)
+
+### p1a-3726 - 2001 may sl
+Image: `site/images/p1a/3726.png` | difficulty 1 | **current** (1.0): covered by the current guide
+- Summary: For a projectile launched horizontally from a tower with no air resistance, choose the graph of vertical velocity against time.
+- Concepts: projectile_motion, free_fall, independent_components_of_motion
+- Context: projectile launched from tower | maths: graph_gradient_or_area | formulas: v = u + at; u_vertical = 0
+- guide2025: A.1.8 (full, 0.9)
+- guide2016: 2.1 (partial, 0.5)
+- Notes: Vertical velocity starts at zero and becomes linearly more negative under constant g.
+
+### p1a-4766 - 2007 may hl
+Image: `site/images/p1a/4766.png` | difficulty 2 | **legacy** (0.0): not covered by the current guide
+- Summary: Find the average power dissipated in a resistor connected to a sinusoidal supply of peak emf V0.
+- Concepts: rms_value, average_power_ac
+- Context: - | maths: arithmetic | formulas: V_rms = V0/√2; P = V_rms²/R
+- guide2025: B.5.12 (partial, 0.4)
+- guide2016: 5.2 (partial, 0.3)
+- Notes: The current guide does not explicitly cover AC rms values.
+
+### p1a-5147 - 2022 nov sl
+Image: `site/images/p1a/5147.png` | difficulty 1 | **current** (1.0): covered by the current guide
+- Summary: Identify the correct definition of instantaneous velocity from the options.
+- Concepts: instantaneous_velocity, rate_of_change_of_position
+- Context: - | maths: - | formulas: v = dx/dt
+- guide2025: A.1.5 (full, 0.8), A.1.2 (full, 0.7)
+- guide2016: 2.1 (full, 0.6)
+
+### p1a-5148 - 2022 nov sl
+Image: `site/images/p1a/5148.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: Given a linear acceleration-time graph starting from rest, find the speed at t = 8.0 s by finding the area under the graph.
+- Concepts: area_under_acceleration_time_graph, uniform_acceleration_change_in_velocity
+- Context: - | maths: graph_gradient_or_area, arithmetic | formulas: Δv = area under a-t graph; a = kt, v = kt²/2
+- guide2025: A.1.7 (full, 0.7), A.1.5 (partial, 0.5)
+- guide2016: 2.1 (full, 0.6)
+
+### p1a-3257 - 2014 may sl
+Image: `site/images/p1a/3257.png` | difficulty 1 | **current** (1.0): covered by the current guide
+- Summary: A 4.0 kg cart accelerates at 3.0 m s^-2 under a pull. Find the net force on it. Apply F = ma.
+- Concepts: newtons_second_law, net_force
+- Context: - | maths: arithmetic | formulas: F = ma
+- guide2025: A.2.1 (full, 0.9)
+- guide2016: 2.2 (full, 0.8)
+
+### p1a-3258 - 2014 may sl
+Image: `site/images/p1a/3258.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: A car's maximum speed round a turn of radius R is v. Find the maximum speed on a turn of radius 2R under the same conditions. Friction supplies the centripetal force, so v is proportional to the square root of R.
+- Concepts: centripetal_force, friction_limit_circular_motion
+- Context: car cornering | maths: algebra | formulas: F = mv^2/r; f_max = μN
+- guide2025: A.2.14 (full, 0.8), A.2.15 (partial, 0.5)
+- guide2016: 6.1 (full, 0.8)
+
+### p1a-3259 - 2014 may sl
+Image: `site/images/p1a/3259.png` | difficulty 1 | **current** (1.0): covered by the current guide
+- Summary: Gas X and gas Y have different temperatures. Find the ratio of average molecular kinetic energies, which depends only on the Kelvin temperature. Volumes and masses are distractors.
+- Concepts: kinetic_temperature_relation, average_kinetic_energy
+- Context: - | maths: arithmetic | formulas: E_k = 3/2 k_B T
+- guide2025: B.1.5 (full, 0.9)
+- guide2016: 3.2 (full, 0.7)
+
+### p1a-3262 - 2014 may sl
+Image: `site/images/p1a/3262.png` | difficulty 2 | **partly** (0.5): only partly covered by the current guide
+- Summary: A wave of period 5.0 ms has amplitude 2 cm, read from a displacement-distance graph. Find the average speed of a point in the medium over one full oscillation.
+- Concepts: average_speed_oscillation, wave_amplitude_period
+- Context: - | maths: arithmetic, graph_gradient_or_area | formulas: distance per period = 4A; average speed = 4A/T
+- guide2025: C.2.2 (partial, 0.5), C.1.3 (partial, 0.5)
+- guide2016: 4.1 (partial, 0.5)
+
+### p1a-3263 - 2014 may sl
+Image: `site/images/p1a/3263.png` | difficulty 2 | **partly** (0.5): only partly covered by the current guide
+- Summary: A body undergoes simple harmonic motion. Choose the graph of velocity against displacement. Since v² = ω²(A² − x²), the graph is an ellipse.
+- Concepts: shm_velocity_displacement, energy_exchange_shm
+- Context: - | maths: graph_gradient_or_area, algebra | formulas: v = ±ω√(x0² − x²)
+- guide2025: C.1.9 (partial, 0.5), C.1.2 (partial, 0.4)
+- guide2016: 4.1 (none, 0.3)
+- Notes: Older guide places SHM under waves/oscillations; code is approximate.
+
+### p1a-3647 - 2000 may sl
+Image: `site/images/p1a/3647.png` | difficulty 1 | **partly** (0.5): only partly covered by the current guide
+- Summary: Interference of light is shown experimentally. Identify what this shows: light has wave characteristics.
+- Concepts: interference_evidence_wave_nature, wave_particle_nature_of_light
+- Context: - | maths: - | formulas: -
+- guide2025: C.3.8 (partial, 0.5)
+- guide2016: 4.2 (partial, 0.4)
+
+### p1a-3648 - 2000 may sl
+Image: `site/images/p1a/3648.png` | difficulty 1 | **legacy** (0.0): not covered by the current guide
+- Summary: Several pairs of tuning forks are sounded. Find the pair giving the largest beat frequency, which is the difference between the two frequencies.
+- Concepts: beats, superposition_of_waves
+- Context: - | maths: arithmetic | formulas: f_beat = |f1 − f2|
+- guide2025: C.3.7 (partial, 0.4)
+- guide2016: 4.2 (partial, 0.4)
+- Notes: Beats are not explicitly named in the current guide.
+
+### p1a-3649 - 2000 may sl
+Image: `site/images/p1a/3649.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: Charges +2 nC and −1 nC are fixed on a line. Find which regions allow a third +1 nC charge to sit where its net electrostatic force is zero. Only outside the −1 nC charge on the far side can the forces balance in magnitude.
+- Concepts: coulomb_force, electrostatic_equilibrium
+- Context: - | maths: algebra | formulas: F = k q1 q2 / r^2
+- guide2025: D.2.2 (full, 0.9)
+- guide2016: 5.1 (partial, 0.4)
 
 ## physics-p1b (634 questions)
 
