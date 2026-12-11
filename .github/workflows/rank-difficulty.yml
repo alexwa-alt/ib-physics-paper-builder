@@ -1,0 +1,53 @@
+name: 9. Difficulty ranking trial (text only, a few dollars)
+
+# Ranks questions by difficulty within their topic from the saved question text (no images) and writes
+# tagging/difficulty-trial.md and difficulty-trial.json. Changes nothing on the site. See scripts/rank_difficulty.py.
+on:
+  workflow_dispatch:
+    inputs:
+      bank:
+        description: "Only this bank: p1a, p1b or p2 (blank = all)"
+        default: ""
+      dry_run:
+        description: "Only show the size and estimated cost"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: difficulty-trial
+  cancel-in-progress: false
+
+jobs:
+  rank:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    environment: claude
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt "anthropic>=2.15,<3"
+      - name: Rank
+        env:
+          CLAUDE_API_KEY: ${{ secrets.CLAUDE_API_KEY }}
+          BANK: ${{ inputs.bank }}
+          DRY: ${{ inputs.dry_run }}
+        shell: bash
+        run: |
+          extra=""; [ -n "$BANK" ] && extra="$extra --bank $BANK"; [ "$DRY" = true ] && extra="$extra --dry-run"
+          python scripts/rank_difficulty.py $extra 2>&1 | tee log.txt
+          { echo '```'; cat log.txt; echo '```'; [ -f tagging/difficulty-trial.md ] && cat tagging/difficulty-trial.md; } >> "$GITHUB_STEP_SUMMARY"
+      - name: Commit results
+        if: ${{ !inputs.dry_run }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add tagging/difficulty-trial.json tagging/difficulty-trial.md
+          if git diff --staged --quiet; then echo "Nothing new"; exit 0; fi
+          git commit -m "Difficulty ranking trial (text only)"
+          bash scripts/push_retry.sh
