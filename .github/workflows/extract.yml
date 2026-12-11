@@ -28,7 +28,7 @@ on:
         type: string
         default: ""
       from_year:
-        description: "Skip papers older than this year (papers before 2016 use an older layout that is not read reliably yet; empty = every year)"
+        description: "Skip papers older than this year (2016 = the current papers; 2009 also reads the older layouts (scripts/ingest_ib_old.py); empty = every year)"
         type: string
         default: "2016"
       dry_run:
@@ -82,9 +82,16 @@ jobs:
           pdfs=$(ls input/ib_physics_compiled_part*.pdf)
           failed=0
           for b in $banks; do
-            script=scripts/ingest_ib.py; { [ "$b" = physics-p1a ] || [ "$b" = physics-p1 ]; } && script=scripts/ingest_ib_mcq.py
+            script=scripts/ingest_ib.py; extra=""
+            { [ "$b" = physics-p1a ] || [ "$b" = physics-p1 ]; } && script=scripts/ingest_ib_mcq.py
+            if [ -n "$FROM" ] && [ "$FROM" -lt 2016 ]; then        # asking for years before 2016
+              case "$b" in
+                physics-p1a|physics-p1b) echo "$b has no papers before 2016" > "log-$b.txt"; continue ;;
+                physics-p2|physics-p3) script=scripts/ingest_ib_old.py; extra="--to-year 2015" ;;   # the older layouts; 2016+ are already in
+              esac
+            fi
             echo "::group::$b"
-            if python "$script" --bank "$b" --pdf $pdfs $opts 2>&1 | tee "log-$b.txt"; then :; else failed=1; fi
+            if python "$script" --bank "$b" --pdf $pdfs $opts $extra 2>&1 | tee "log-$b.txt"; then :; else failed=1; fi
             echo "::endgroup::"
           done
           {

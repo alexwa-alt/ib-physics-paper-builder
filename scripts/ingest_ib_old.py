@@ -34,8 +34,12 @@ def label_key(label):
     return (label[0], int(label[1:]))
 
 
-def starts(page, y_min, y_max):
-    """[(label, y)] for each bold label at the left margin, top to bottom."""
+NUM_RE = re.compile(r"(\d{1,2})\.")          # the newer layout (Nov 2013 to 2015): a bold "4." at the left margin
+
+
+def starts(page, y_min, y_max, numeric=False):
+    """[(label, y)] for each bold label at the left margin, top to bottom. In numeric mode a plain number comes back as
+    "#4" (its letter is the option heading above it, see label_events)."""
     out = []
     for b in page.get_text("dict")["blocks"]:
         for line in b.get("lines", []):
@@ -44,9 +48,9 @@ def starts(page, y_min, y_max):
                 continue
             t = spans[0]["text"].strip()
             x0, y0 = line["bbox"][:2]
-            m = LABEL_RE.fullmatch(t)
+            m = (NUM_RE if numeric else LABEL_RE).fullmatch(t)
             if m and x0 < LABEL_X and y_min - 8 <= y0 <= y_max and "Bold" in spans[0]["font"]:
-                out.append((m[1] + m[2], y0))
+                out.append(("#" + m[1] if numeric else m[1] + m[2], y0))
     return sorted(out, key=lambda s: s[1])
 
 
@@ -67,28 +71,45 @@ def head_lines(page):
     return sorted(out, key=lambda h: h[0])
 
 
-def split_old(doc, first, last, warnings, label, names):
+def label_events(page, y_min, y_max, numeric, letter):
+    """([(y, label or None, option info)], letter): labels and headings on one page, top to bottom. In numeric mode
+    a label gets the letter of the last 'Option X' heading ('Q' when there is none: Paper 2 numbers straight through)."""
+    items = [(y, "lab", lab) for lab, y in starts(page, y_min, y_max, numeric)]
+    items += [(y, kind, info) for y, kind, info in head_lines(page)]
+    out = []
+    for y, kind, val in sorted(items, key=lambda i: i[0]):
+        if kind == "lab":
+            out.append((y - 4, letter + val[1:] if val.startswith("#") else val, None))
+        else:
+            if kind == "option":
+                letter = val[0]
+            out.append((y - 4, None, val))
+    return out, letter
+
+
+def split_old(doc, first, last, warnings, label, names, numeric=False):
     """{label: [(page, y0, y1)]}. names is filled with {option letter: option name}."""
-    regions, current, last_n = {}, None, {}
+    regions, current, last_n, letter = {}, None, {}, "Q"
     for pno in range(first, last + 1):
         page = doc[pno]
         if is_blank(page):
             continue
         events = []
-        for lab, y in starts(page, HEADER_Y, FOOTER_Y):
-            letter, n = lab[0], int(lab[1:])
-            if n == last_n.get(letter, 0) + 1 or (n == 1 and letter not in last_n):
-                last_n[letter] = n
-                events.append((y - 4, lab, None))
-            elif n > last_n.get(letter, 0) + 1:
-                warnings.append(f"{label}: page {pno + 1} has {lab}. but {letter}{last_n.get(letter, 0) + 1} was expected")
-                last_n[letter] = n
-                events.append((y - 4, lab, None))
-        for y, kind, info in head_lines(page):
-            if kind == "option":
-                names[info[0]] = info[1]
-            events.append((y - 4, None, info))
-        events.sort(key=lambda e: e[0])
+        found, letter = label_events(page, HEADER_Y, FOOTER_Y, numeric, letter)
+        for y, lab, info in found:
+            if lab is None:
+                if isinstance(info, tuple):
+                    names[info[0]] = info[1]
+                events.append((y, None, info))
+                continue
+            ltr, n = ("*" if numeric else lab[0]), int(lab[1:])     # numeric: one count for the whole paper
+            if n == last_n.get(ltr, 0) + 1 or (n == 1 and ltr not in last_n):
+                last_n[ltr] = n
+                events.append((y, lab, None))
+            elif n > last_n.get(ltr, 0) + 1:
+                warnings.append(f"{label}: page {pno + 1} has {lab}. but number {last_n.get(ltr, 0) + 1} was expected")
+                last_n[ltr] = n
+                events.append((y, lab, None))
         edges = [(HEADER_Y, current)]
         for y, lab, head in events:
             edges.append((y, lab))
@@ -142,16 +163,17 @@ def region_marks_old(page, y0, y1):
     return sum(int(m) for m in MARK_RE.findall(page.get_text(clip=clip)))
 
 
-def ms_old(doc, first, last, warn):
+def ms_old(doc, first, last, warn, numeric=False):
     """{label: [(page, Rect, marks)]} from a prose markscheme: a row block starts at a bold label and runs to the next."""
-    out, cur = {}, None
+    out, cur, letter, started = {}, None, "Q", not numeric
     for pno in range(first, last + 1):
         page = doc[pno]
-        marks_words = page.get_text("words")
-        sts = starts(page, MS_HEADER_Y, MS_FOOTER_Y)
-        cuts = [(y - 4, lab) for lab, y in sts]
-        heads = [(y - 4, None) for y, _, _ in head_lines(page)]
-        edges = sorted(cuts + heads, key=lambda e: e[0])
+        if not started:                                # the numbered marking instructions come before the first heading
+            started = bool(head_lines(page))
+            if not started:
+                continue
+        found, letter = label_events(page, MS_HEADER_Y, MS_FOOTER_Y, numeric, letter)
+        edges = [(y, lab) for y, lab, _ in found]
         edges = [(MS_HEADER_Y + 8, cur)] + edges + [(MS_FOOTER_Y, None)]
         for (y0, q), (y1, nxt) in zip(edges, edges[1:]):
             if q is None or y1 - y0 < 6:
@@ -211,12 +233,15 @@ def main():
         ms_id = qp_id.replace("_qp_", "_ms_")
         names = {}
         regions = split_old(doc, *files[qp_id], warnings, qp_id, names)
+        numeric = not regions                          # Nov 2013 to 2015: plain numbers, options restart at 1
+        if numeric:
+            regions = split_old(doc, *files[qp_id], warnings, qp_id, names, numeric=True)
         check_cover(doc, *files[qp_id], meta, warnings, qp_id)
         check_level(doc, *files[qp_id], meta, warnings, qp_id)
         if not regions:
             warnings.append(f"{qp_id}: no labelled questions found (file has {files[qp_id][1] - files[qp_id][0] + 1} pages; "
                             f"probably an incomplete file in Drive)")
-        segs = ms_old(doc, *files[ms_id], warnings) if ms_id in files else {}
+        segs = ms_old(doc, *files[ms_id], warnings, numeric) if ms_id in files else {}
         if ms_id not in files:
             warnings.append(f"{qp_id}: no markscheme in the PDF")
         print(f"  {qp_id}: {len(regions)} questions, markscheme blocks for {len(segs)}")
@@ -255,7 +280,7 @@ def main():
             added.append({
                 "id": f'{bank.get("id_prefix", "p2-")}{sn}', "pages": qimgs, "ms": mimgs, "ms_status": status,
                 "total": total, "chapter": None, "section": None, "levels": [meta["level"]], "answer": None, "option": opt,
-                "refs": [{"sn": sn, "q": q, "paper": qp_id, "session": meta["session"], "year": meta["year"],
+                "refs": [{"sn": sn, "q": int(q[1:]) if q[0] == "Q" else q, "paper": qp_id, "session": meta["session"], "year": meta["year"],
                           "component": meta["component"], "level": meta["level"], "tz": meta["tz"]}]})
     print(f"\nAdded {len(added)} questions, {len(warnings)} warnings")
     for w in warnings:
