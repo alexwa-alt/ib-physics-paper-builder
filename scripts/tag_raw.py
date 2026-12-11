@@ -554,6 +554,8 @@ def apply(args):
                 r = item.result
                 if r.type != "succeeded":
                     counts["failed_requests"] += len(qs)
+                    err = getattr(r, "error", None)
+                    print(f"  request {item.custom_id[:60]} {r.type}: {str(getattr(err, 'error', err))[:300]}")
                     continue
                 usage = usage_dict(r.message.usage)
                 if not counted:
