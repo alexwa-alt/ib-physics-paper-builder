@@ -29,8 +29,23 @@ compiling again, run **1. Extract questions** (its "only" box takes one paper id
 Extracted for 2016-2024 (1,720 questions, no warnings). The SL paper of November 2024 is not in the release. SL and HL
 repeats are few by pixel match (about 50 groups); merge the rest with the text-based mode after tagging.
 
-## Not read yet
-- Papers before 2016 use another layout (questions numbered A1, B2 per option). Workflow 1 skips them (from_year = 2016).
+## Papers before 2016 (read December 2026)
+Workflow 1 with from_year 2000 reads 2000-2015 (about 3,000 multiple-choice and 2,440 structured questions); 1999 is scanned
+images and has NOT been read (needs OCR). Paper 2/3 before 2016 are read by `scripts/ingest_ib_old.py`, Paper 1 by `ingest_ib_mcq.py`.
+- **Marks**: about 20% of old Paper 2 and 14% of Paper 3 questions have a mark-scheme total that disagrees with the paper's own
+  [n] total (2000-2002 schemes are counted about double). Only the marks shown are affected.
+- **Missing answer letters** (old Paper 1, the key could not be read): 2001 Nov HL Q35, 2001 Nov SL Q28, 2002 May SL Q10,
+  2003 May HL Q7/37/39, 2003 May SL Q13/29, 2007 Nov HL Q25, 2009 May HL TZ2 Q31.
+- **Syllabus**: 2009-2015 questions were set under the 2009 guide and 2000-2008 under the 1999 guide. Neither guide has been
+  read, so tags link to the 2025 guide and the 2016 topic list only. `tagging/mapping/eras.yaml` still marks the era dates
+  "verify". Currency (current / partly / legacy) for these years is approximate.
+- **Untagged**: 74 old questions still have no tags after two attempts (the AI answer failed the checks).
+- Option letters before 2016 run A-J and 2016-2024 run A-D; one filter covers both, so the letters mean different things by era.
+
+## Difficulty (five bands)
+`tagging/difficulty.json` ({question id: band 1-5}) comes from `scripts/rank_difficulty.py` (workflow 9): questions are ranked
+within a topic from their saved text only, so diagrams and graphs are invisible to it. `derive_tags.py` copies the band to
+`tag.band` and sets `tag.difficulty` (1-3, used by the paper builders) from it. Re-run workflow 9 after new questions are tagged.
 
 ## Raw tagging leftovers (December 2026)
 - 19 questions failed the AI checks twice (18 in Paper 3 with no parts or an empty part label, 1 in old Paper 1). In

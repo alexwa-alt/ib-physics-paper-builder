@@ -56,3 +56,12 @@ Run on May 2003, May 2008 and May 2013 (TZ1), plus a dry run of Papers 2 and 3 o
   paper's `[n]` total. 2000-2002 schemes are counted about double (layout difference). These only affect the marks shown.
 - **Image size**: about 465 MB in total, not 300 MB. Run `compress_images.py` after import.
 - 1999 papers are scans: skipped.
+
+
+## Outcome (December 2026)
+- 2000-2015 imported (1999 not: scans). Tagged with Claude from the page images (Haiku for multiple choice, Sonnet for
+  structured): about US$9.7 for 2009-2015 and US$9.7 for 2000-2008, plus about US$0.5 for a second try on the leftovers.
+- The banks were merged into 1A, 1B and 2 while this ran (PR 6); `scripts/remap_raw.py` and `decode_groups` in
+  `scripts/tag_raw.py` translate ids from before the merge through `site/data/id_map.json`.
+- Concepts were merged again afterwards (workflow 2f) and difficulty re-ranked (workflow 9).
+- Still open: 1999 scans, the 1999 and 2009 syllabus guides, the 74 untagged questions, the missing answer letters.
