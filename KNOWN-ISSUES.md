@@ -55,3 +55,21 @@ within a topic from their saved text only, so diagrams and graphs are invisible 
   marked unreadable and stays untagged. Fix the crop in Drive or the extraction, then delete its line in
   `tagging/raw/physics-p1a.jsonl` and tag it again.
 - Concept names are open vocabulary (about 3,300 distinct). `scripts/concepts.py --ai` merges near-duplicates for a few cents.
+
+## 1999 papers and the full-text sidecar
+
+- **1999 papers are scans** (no text layer). `scripts/scan_read.py` (workflow 10) reads each page with Claude vision and saves the raw
+  answer in `tagging/scan/<file id>.json` (US$4.21 for all 338 pages); `scripts/ingest_ib_scan.py` turns that into questions with no
+  AI: question crops, separate figure crops, mark-scheme crops, and the full text. Re-running skips questions already in a bank.
+  Imported: 140 multiple choice (1A) and 112 structured/option questions (Bank 2). Paper 3 of 1999 has options A-H (HL D-H) only.
+- **Two-level labels:** 1999 Paper 2 section B prints "B1. 1." and "B1. 2." (two questions under one label). They are stored as
+  `B1.1`, `B1.2`.
+- **Known rough edges:** some crops include the "SECTION B" banner or the "(This question continues...)" line; the model's mark-scheme
+  mark lists are unreliable (question totals come from the paper); HL May 1999 Paper 2 B2.1 has no mark scheme found; five mark-scheme
+  items had no position and were cropped as the whole page; figure descriptions are approximate (shapes right, positions rough).
+  Not de-duplicated: questions shared by SL and HL papers appear twice.
+- **Full-text sidecar** `tagging/fulltext/<bank>.json` ({question id: text, ms_text, figures, source}) covers every question in
+  every bank. 1999: `source: "vision"` (clean text, LaTeX equations, figure descriptions). 2000-2026: `source: "text-layer"`
+  (free, from the PDF, by `scripts/build_fulltext.py`); equations and graphs come out as scattered fragments, so retagging from it
+  is reliable for wording but not for diagrams. Mark-scheme text is as the PDF gives it. The site does not load these files.
+- 1999 questions are tagged (raw tags, concept names) but have **no difficulty band yet**.

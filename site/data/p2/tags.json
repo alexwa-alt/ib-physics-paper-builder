@@ -141001,5 +141001,4564 @@
   "model": "claude-sonnet-5-5",
   "updated": "",
   "option": "H"
+ },
+ "p2-3502": {
+  "status": "done",
+  "subpoints": [
+   "1.1.2",
+   "1.1.5"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "From a photograph of flashing wing-light images and two fixed lights 30 m apart, find the scale of the film, the average velocities between spots, and the average acceleration of the aeroplane.",
+  "types": [
+   "calculation"
+  ],
+  "marks": 8,
+  "era": "guide1999",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "scale_conversion",
+   "average_velocity",
+   "average_acceleration",
+   "uniform_acceleration"
+  ],
+  "keywords": [
+   "aeroplane",
+   "runway",
+   "photograph",
+   "scale",
+   "average velocity",
+   "acceleration"
+  ],
+  "old_topics": [
+   "1.2",
+   "2.1"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p2-3503": {
+  "status": "done",
+  "subpoints": [
+   "3.2.2",
+   "3.2.1",
+   "1.1.5"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "From a graph of a transverse wave on a spring at two times, determine direction, wavelength, amplitude, speed and frequency. Then analyse the motion of particle P: direction, average speed and period.",
+  "types": [
+   "calculation",
+   "data"
+  ],
+  "marks": 9,
+  "era": "guide1999",
+  "currency": "partly",
+  "currency_share": 0.89,
+  "currency_why": "only partly covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "transverse_waves",
+   "wave_speed",
+   "wavelength_amplitude",
+   "particle_oscillation",
+   "wave_graph_reading"
+  ],
+  "keywords": [
+   "transverse wave",
+   "spring",
+   "wavelength",
+   "amplitude",
+   "frequency",
+   "wave speed"
+  ],
+  "old_topics": [
+   "2.1",
+   "4.2",
+   "4.3"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p2-3504": {
+  "status": "done",
+  "subpoints": [
+   "5.3.8",
+   "5.3.12",
+   "5.3.6"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Write the beta-minus decay equation for carbon-14. Explain why activity falls despite a constant decay probability, and calculate the age of a bowl from its count rate relative to new wood.",
+  "types": [
+   "explanation",
+   "calculation"
+  ],
+  "marks": 8,
+  "era": "guide1999",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "beta_minus_decay",
+   "radioactive_decay_randomness",
+   "half_life",
+   "carbon_dating",
+   "activity_count_rate"
+  ],
+  "keywords": [
+   "carbon-14",
+   "half-life",
+   "beta decay",
+   "radiocarbon dating",
+   "count rate"
+  ],
+  "old_topics": [
+   "7.1"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p2-3505": {
+  "status": "done",
+  "subpoints": [
+   "1.2.11",
+   "1.2.1",
+   "1.3.5"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "A van hits a stationary braked car and the two skid 15 m together. Find the van's speed before impact using momentum conservation and friction work, then explain whether a seat belt and a headrest protect the driver.",
+  "types": [
+   "calculation",
+   "explanation"
+  ],
+  "marks": 18,
+  "era": "guide1999",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "momentum_conservation",
+   "inelastic_collision",
+   "work_energy_friction",
+   "stopping_distance",
+   "seat_belt_inertia",
+   "headrest_whiplash"
+  ],
+  "keywords": [
+   "traffic accident",
+   "skid marks",
+   "momentum",
+   "friction",
+   "headrest",
+   "seat belt"
+  ],
+  "old_topics": [
+   "2.2",
+   "2.3"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p2-3506": {
+  "status": "done",
+  "subpoints": [
+   "1.1.8",
+   "1.3.7"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "A body slides from rest down a smooth ramp and leaves horizontally from height h2 above the floor. Sketch its path and show the landing distance is d = 2√(h1h2).",
+  "types": [
+   "data",
+   "explanation"
+  ],
+  "marks": 7,
+  "era": "guide1999",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "projectile_motion",
+   "energy_conservation",
+   "horizontal_projectile_motion"
+  ],
+  "keywords": [
+   "projectile",
+   "ramp",
+   "range",
+   "energy conservation"
+  ],
+  "old_topics": [
+   "2.1",
+   "2.3"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p2-3507": {
+  "status": "done",
+  "subpoints": [
+   "2.5.11",
+   "2.5.12",
+   "2.5.7"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Four 3 Ω bulbs on a 15 V battery in a series-parallel circuit: compare brightness, find equivalent resistance and bulb D's I, V, P. Then discuss non-ohmic filaments, resistance changes, meter connection and a burnt-out bulb.",
+  "types": [
+   "calculation",
+   "explanation",
+   "data"
+  ],
+  "marks": 25,
+  "era": "guide1999",
+  "currency": "current",
+  "currency_share": 0.9,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "ohmic_behaviour",
+   "series_parallel_resistors",
+   "electrical_power",
+   "metallic_conduction_model",
+   "ammeter_voltmeter_connection",
+   "non_ohmic_filament"
+  ],
+  "keywords": [
+   "bulbs",
+   "equivalent resistance",
+   "ohmic",
+   "voltmeter",
+   "filament",
+   "power"
+  ],
+  "old_topics": [
+   "5.1",
+   "5.2"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p2-3508": {
+  "status": "done",
+  "subpoints": [
+   "2.1.8",
+   "2.1.9"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "A student mixes ice at -12 °C with warm water in an insulated jug and measures the final temperature. Students set up the energy balance for the latent heat of fusion, explain each term, state an assumption, and explain the constant temperature during melting at molecular level.",
+  "types": [
+   "explanation",
+   "recall"
+  ],
+  "marks": 15,
+  "era": "guide1999",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "specific_latent_heat_fusion",
+   "specific_heat_capacity",
+   "calorimetry_energy_balance",
+   "thermal_equilibrium",
+   "phase_change_molecular_model"
+  ],
+  "keywords": [
+   "latent heat",
+   "ice",
+   "calorimetry",
+   "specific heat capacity",
+   "melting",
+   "thermal equilibrium"
+  ],
+  "old_topics": [
+   "3.2"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p2-3509": {
+  "status": "done",
+  "subpoints": [
+   "2.1.12"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "A cottage wall has two layers of equal thickness, board with half the conductivity of wood, in steady state with surface temperatures 25 °C and -5 °C. Students compare the energy transfer rates, compare the temperature differences, and calculate the interface temperature.",
+  "types": [
+   "explanation",
+   "calculation"
+  ],
+  "marks": 10,
+  "era": "guide1999",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "thermal_conduction",
+   "thermal_conductivity",
+   "steady_state_heat_flow",
+   "temperature_gradient",
+   "composite_wall"
+  ],
+  "keywords": [
+   "conduction",
+   "thermal conductivity",
+   "insulation",
+   "steady state",
+   "composite wall",
+   "interface temperature"
+  ],
+  "old_topics": [
+   "3.2"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p2-3510": {
+  "status": "done",
+  "subpoints": [
+   "1.2.3",
+   "1.2.4",
+   "1.2.5"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "A 4.0 N block on an incline is just about to slip at 30°. Students draw the forces, show the coefficient of friction is 0.60, and calculate the initial acceleration at 60°.",
+  "types": [
+   "data",
+   "explanation",
+   "calculation"
+  ],
+  "marks": 9,
+  "era": "guide1999",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "static_friction",
+   "inclined_plane",
+   "free_body_diagram",
+   "newtons_second_law",
+   "coefficient_of_friction"
+  ],
+  "keywords": [
+   "friction",
+   "incline",
+   "free-body diagram",
+   "coefficient of friction",
+   "acceleration"
+  ],
+  "old_topics": [
+   "2.2"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "A"
+ },
+ "p2-3511": {
+  "status": "done",
+  "subpoints": [
+   "4.1.10",
+   "4.1.13",
+   "4.1.8"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Using a graph of gravitational potential against distance from a planet's centre, find the potential at the surface, the energy to move 1 kg to a higher point, the kind of energy it then has, the energy to reach infinity, and the escape velocity.",
+  "types": [
+   "recall",
+   "calculation"
+  ],
+  "marks": 7,
+  "era": "guide1999",
+  "currency": "current",
+  "currency_share": 0.93,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "gravitational_potential",
+   "potential_difference_energy",
+   "escape_speed",
+   "potential_graph_reading"
+  ],
+  "keywords": [
+   "gravitational potential",
+   "escape velocity",
+   "potential graph",
+   "planet",
+   "energy per kg"
+  ],
+  "old_topics": [
+   "10.1"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "A"
+ },
+ "p2-3512": {
+  "status": "done",
+  "subpoints": [
+   "1.2.14",
+   "1.2.15"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 1,
+  "text": "A car travels at constant speed round a circular bend. Calculate its acceleration, give its direction and identify the origin of the force causing it.",
+  "types": [
+   "calculation",
+   "recall"
+  ],
+  "marks": 4,
+  "era": "guide1999",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "centripetal_acceleration",
+   "centripetal_force",
+   "friction"
+  ],
+  "keywords": [
+   "circular motion",
+   "centripetal acceleration",
+   "car on bend",
+   "friction"
+  ],
+  "old_topics": [
+   "6.1"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "A"
+ },
+ "p2-3513": {
+  "status": "done",
+  "subpoints": [
+   "5.3.8",
+   "1.2.11"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Questions on the neutron: why it was postulated, the evidence from Chadwick's experiment that the radiation was neutral, the principles behind measuring its mass, and the equation for free neutron decay.",
+  "types": [
+   "recall"
+  ],
+  "marks": 7,
+  "era": "guide1999",
+  "currency": "partly",
+  "currency_share": 0.43,
+  "currency_why": "parts (a), (b)(i) are not in the current guide",
+  "level_now": null,
+  "concepts": [
+   "neutron_discovery",
+   "chadwick_neutron_discovery",
+   "beta_decay",
+   "neutron_decay"
+  ],
+  "keywords": [
+   "neutron",
+   "Chadwick",
+   "beta decay",
+   "antineutrino",
+   "conservation of momentum"
+  ],
+  "old_topics": [
+   "2.4",
+   "7.1"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "B"
+ },
+ "p2-3514": {
+  "status": "done",
+  "subpoints": [
+   "5.3.4",
+   "5.5.2"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "For the fusion reaction 2H + 2H -> 3He + n with mass change 0.0035 u, calculate the energy released and say what form it takes. Then show that the deuterium in 1 kg of water could power a 4 kW household for nearly 60 hours.",
+  "types": [
+   "calculation",
+   "recall",
+   "explanation"
+  ],
+  "marks": 8,
+  "era": "guide1999",
+  "currency": "partly",
+  "currency_share": 0.62,
+  "currency_why": "only partly covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "mass_energy_equivalence",
+   "nuclear_fusion",
+   "deuterium_abundance",
+   "energy_released_in_reaction",
+   "power_and_energy"
+  ],
+  "keywords": [
+   "fusion",
+   "deuterium",
+   "mass defect",
+   "E=mc^2",
+   "water fuel",
+   "kinetic energy"
+  ],
+  "old_topics": [
+   "7.3",
+   "8.1"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "B"
+ },
+ "p2-3516": {
+  "status": "done",
+  "subpoints": [
+   "1.3.9"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 1,
+  "text": "Give a renewable and a non-renewable energy source and explain the classification. Show that 35 000 MWh per year from ten turbines is about 400 kW per turbine, and state two disadvantages of wind power.",
+  "types": [
+   "explanation",
+   "recall"
+  ],
+  "marks": 9,
+  "era": "guide1999",
+  "currency": "legacy",
+  "currency_share": 0.17,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "renewable_energy",
+   "non_renewable_energy",
+   "wind_power",
+   "power_and_energy",
+   "wind_energy_disadvantages"
+  ],
+  "keywords": [
+   "renewable",
+   "non-renewable",
+   "wind farm",
+   "turbine",
+   "average power",
+   "MWh"
+  ],
+  "old_topics": [
+   "2.2",
+   "8.1",
+   "8.3"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "C"
+ },
+ "p2-3517": {
+  "status": "done",
+  "subpoints": [
+   "2.4.13",
+   "2.4.12",
+   "2.4.6"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "A heat engine operates between reservoirs at 1327 °C and 527 °C. The question asks why it cannot be 100% efficient, for the Carnot efficiency, for the energy rejected in one hour at 20% efficiency, and how an isothermal expansion is consistent with the Kelvin statement.",
+  "types": [
+   "explanation",
+   "calculation"
+  ],
+  "marks": 11,
+  "era": "guide1999",
+  "currency": "partly",
+  "currency_share": 0.86,
+  "currency_why": "only partly covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "second_law_thermodynamics",
+   "carnot_efficiency",
+   "heat_engine",
+   "kelvin_statement",
+   "isothermal_expansion",
+   "efficiency"
+  ],
+  "keywords": [
+   "heat engine",
+   "Carnot",
+   "efficiency",
+   "second law",
+   "Kelvin statement",
+   "isothermal"
+  ],
+  "old_topics": [
+   "B.4"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "C"
+ },
+ "p2-3518": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 3,
+  "text": "Blood flow question: explain how blood pressure depends on body posture, compare mean velocity and flow resistance of two arteries of different diameter, and explain artery changes during exercise.",
+  "types": [
+   "explanation",
+   "calculation"
+  ],
+  "marks": 9,
+  "era": "guide1999",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "fluid_pressure_depth",
+   "poiseuille_flow",
+   "fluid_resistance",
+   "blood_flow",
+   "vasodilation"
+  ],
+  "keywords": [
+   "blood pressure",
+   "artery",
+   "viscous flow",
+   "Poiseuille",
+   "resistance",
+   "exercise"
+  ],
+  "old_topics": [
+   "3.2"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "D"
+ },
+ "p2-3519": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Scaling in mammals: explain with estimates why a baby is more at risk from cold than an adult, and state one assumption made.",
+  "types": [
+   "explanation",
+   "recall"
+  ],
+  "marks": 5,
+  "era": "guide1999",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "surface_area_to_volume_ratio",
+   "heat_loss_to_surroundings",
+   "estimation"
+  ],
+  "keywords": [
+   "scaling",
+   "surface area to volume",
+   "baby",
+   "heat loss",
+   "estimate",
+   "assumption"
+  ],
+  "old_topics": [
+   "3.2"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "D"
+ },
+ "p2-3520": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Questions on human hearing: explain conductive hearing loss, why a hearing-aid user gains little from a Hi-Fi system, and estimate the least detectable intensity given a 40 dB loss at 1000 Hz.",
+  "types": [
+   "explanation",
+   "calculation"
+  ],
+  "marks": 6,
+  "era": "guide1999",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "conductive_hearing_loss",
+   "intensity_level_decibel",
+   "threshold_of_hearing",
+   "hearing_aid"
+  ],
+  "keywords": [
+   "hearing loss",
+   "decibel",
+   "intensity",
+   "Hi-Fi",
+   "threshold of hearing"
+  ],
+  "old_topics": [],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "D"
+ },
+ "p2-3521": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Questions on models of the solar system: why planets are 'wanderers', how Copernicus differed from Ptolemy, and how the Copernican model explains Mars' apparent wandering using a diagram.",
+  "types": [
+   "explanation"
+  ],
+  "marks": 9,
+  "era": "guide1999",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "geocentric_model",
+   "heliocentric_model",
+   "retrograde_motion",
+   "planetary_motion"
+  ],
+  "keywords": [
+   "Copernicus",
+   "Ptolemy",
+   "planets",
+   "retrograde motion",
+   "Mars"
+  ],
+  "old_topics": [],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "E"
+ },
+ "p2-3522": {
+  "status": "done",
+  "subpoints": [
+   "1.2.1",
+   "1.2.7"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Questions on Newton: why the Principia was in Latin, the modern term for 'quantity of matter', and why rockets can work in space using Newton's laws.",
+  "types": [
+   "application",
+   "recall",
+   "explanation"
+  ],
+  "marks": 5,
+  "era": "guide1999",
+  "currency": "partly",
+  "currency_share": 0.6,
+  "currency_why": "parts (a), (b) are not in the current guide",
+  "level_now": null,
+  "concepts": [
+   "newtons_third_law",
+   "rocket_propulsion",
+   "momentum_conservation",
+   "mass"
+  ],
+  "keywords": [
+   "Newton",
+   "Principia",
+   "rocket",
+   "space",
+   "third law"
+  ],
+  "old_topics": [
+   "2.2"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "E"
+ },
+ "p2-3523": {
+  "status": "done",
+  "subpoints": [
+   "5.2.6",
+   "5.2.4"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Derive photon momentum p = h/λ and relate it to the de Broglie hypothesis. Then show, using the momentum of electrons accelerated through 1000 V, why a crystal was needed to measure their wavelength.",
+  "types": [
+   "explanation"
+  ],
+  "marks": 6,
+  "era": "guide1999",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "photon_momentum",
+   "de_broglie_wavelength",
+   "electron_diffraction",
+   "davisson_germer_experiment",
+   "electron_accelerated_through_pd"
+  ],
+  "keywords": [
+   "de Broglie",
+   "Davisson Germer",
+   "photon momentum",
+   "electron diffraction",
+   "crystal"
+  ],
+  "old_topics": [
+   "12.1"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "E"
+ },
+ "p2-3524": {
+  "status": "done",
+  "subpoints": [
+   "3.5.4",
+   "5.1.6"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "State three pieces of information obtainable from a star's spectrum. Then, for a spectrum whose lines split into pairs and recombine over time, describe the system producing it and explain with diagrams.",
+  "types": [
+   "recall",
+   "explanation"
+  ],
+  "marks": 12,
+  "era": "guide1999",
+  "currency": "partly",
+  "currency_share": 0.75,
+  "currency_why": "only partly covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "stellar_spectra",
+   "spectroscopic_binary",
+   "doppler_effect",
+   "planetary_motion"
+  ],
+  "keywords": [
+   "stellar spectrum",
+   "spectroscopic binary",
+   "Doppler shift",
+   "Capella"
+  ],
+  "old_topics": [
+   "D.2"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "F"
+ },
+ "p2-3525": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Show that an infinite, static universe with uniformly distributed stars predicts a uniformly bright sky (Olbers' paradox). Then suggest alternative postulates that explain the dark night sky.",
+  "types": [
+   "explanation",
+   "recall"
+  ],
+  "marks": 8,
+  "era": "guide1999",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "olbers_paradox",
+   "inverse_square_law_brightness",
+   "expanding_universe",
+   "cosmological_models"
+  ],
+  "keywords": [
+   "Olbers paradox",
+   "dark night sky",
+   "infinite static universe",
+   "finite age"
+  ],
+  "old_topics": [
+   "D.4"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "F"
+ },
+ "p2-3526": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "A swimmer crosses a river with a current; calculate the times for the across-current and up-and-down-current routes and their ratio. Then relate the analogy to the Michelson-Morley experiment (ether, assumption, null result).",
+  "types": [
+   "calculation",
+   "recall"
+  ],
+  "marks": 9,
+  "era": "guide1999",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "michelson_morley_experiment",
+   "relative_velocity",
+   "ether",
+   "galilean_velocity_addition",
+   "null_result"
+  ],
+  "keywords": [
+   "Michelson-Morley",
+   "ether",
+   "relative velocity",
+   "swimmer analogy",
+   "null result"
+  ],
+  "old_topics": [
+   "A.1",
+   "A.2"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "G"
+ },
+ "p2-3527": {
+  "status": "done",
+  "subpoints": [
+   "1.5.10",
+   "1.5.12"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Use time dilation to find the relative speed of two observers from their measured time intervals. Then explain the relativity of simultaneity.",
+  "types": [
+   "calculation",
+   "explanation"
+  ],
+  "marks": 6,
+  "era": "guide1999",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "time_dilation",
+   "proper_time",
+   "relativity_of_simultaneity",
+   "spacetime_diagram"
+  ],
+  "keywords": [
+   "time dilation",
+   "simultaneity",
+   "proper time",
+   "relative velocity"
+  ],
+  "old_topics": [
+   "A.2"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "G"
+ },
+ "p2-3528": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 1,
+  "text": "Explain Einstein's account of gravity as spacetime curvature. Explain gravitational redshift.",
+  "types": [
+   "explanation"
+  ],
+  "marks": 5,
+  "era": "guide1999",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "general_relativity",
+   "spacetime_curvature",
+   "gravitational_redshift",
+   "equivalence_principle"
+  ],
+  "keywords": [
+   "general relativity",
+   "curved spacetime",
+   "gravitational redshift"
+  ],
+  "old_topics": [
+   "A.4"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "G"
+ },
+ "p2-3529": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Explain how a virtual image in a plane mirror can be seen. Then discuss convex mirrors for shop security, and find the position, size and nature of the image of a 1.8 m customer 2.5 m from a convex mirror of radius 1.0 m.",
+  "types": [
+   "explanation",
+   "recall",
+   "calculation"
+  ],
+  "marks": 10,
+  "era": "guide1999",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "virtual_image",
+   "plane_mirror",
+   "convex_mirror",
+   "mirror_equation",
+   "magnification"
+  ],
+  "keywords": [
+   "virtual image",
+   "convex mirror",
+   "mirror formula",
+   "ray diagram",
+   "magnification"
+  ],
+  "old_topics": [
+   "C.1"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "H"
+ },
+ "p2-3530": {
+  "status": "done",
+  "subpoints": [
+   "3.3.13",
+   "3.3.11"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Sketch the intensity pattern for double-slit interference when the slits are narrow compared with their separation, and when the slit width is comparable to their separation. Explain why the two patterns differ.",
+  "types": [
+   "data",
+   "explanation"
+  ],
+  "marks": 6,
+  "era": "guide1999",
+  "currency": "partly",
+  "currency_share": 0.83,
+  "currency_why": "only partly covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "double_slit_interference",
+   "single_slit_diffraction_envelope",
+   "intensity_distribution"
+  ],
+  "keywords": [
+   "double slit",
+   "intensity pattern",
+   "diffraction envelope",
+   "coherent source"
+  ],
+  "old_topics": [
+   "4.4",
+   "9.3"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "H"
+ },
+ "p2-3531": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Explain why Polaroid sunglasses give a clearer view of the pond bottom than ordinary sunglasses. Find the angle to the normal at which the person should look, given n = 1.3.",
+  "types": [
+   "explanation",
+   "calculation"
+  ],
+  "marks": 4,
+  "era": "guide1999",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "polarization_by_reflection",
+   "brewster_angle",
+   "polarizing_filter"
+  ],
+  "keywords": [
+   "polarisation",
+   "Polaroid",
+   "Brewster angle",
+   "glare"
+  ],
+  "old_topics": [
+   "4.4",
+   "9.4"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "H"
+ },
+ "p2-3532": {
+  "status": "done",
+  "subpoints": [
+   "1.1.6"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Distance against time squared graph for an object rolling down an incline. Asks what the gradient represents, systematic error, proportionality, acceleration, and drawing error-bar gradient lines.",
+  "types": [
+   "explanation",
+   "calculation"
+  ],
+  "marks": 10,
+  "era": "guide1999",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "parts (a)(ii), (a)(iii) are not in the current guide",
+  "level_now": null,
+  "concepts": [
+   "s_t_squared_graph",
+   "systematic_error",
+   "error_bars",
+   "uniform_acceleration",
+   "graph_gradient"
+  ],
+  "keywords": [
+   "gradient",
+   "systematic error",
+   "intercept",
+   "error bars",
+   "acceleration",
+   "inclined plane"
+  ],
+  "old_topics": [
+   "1.2",
+   "2.1"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p2-3533": {
+  "status": "done",
+  "subpoints": [
+   "1.3.1",
+   "1.3.9",
+   "2.1.9"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Water falls 75 m at 6.0 m^3/s. Outline the energy changes, estimate the available power with an assumption, and calculate the water's temperature rise given 70% conversion to internal energy.",
+  "types": [
+   "explanation",
+   "calculation"
+  ],
+  "marks": 9,
+  "era": "guide1999",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "gravitational_potential_energy",
+   "power_from_flow_rate",
+   "specific_heat_capacity",
+   "energy_conversion",
+   "efficiency"
+  ],
+  "keywords": [
+   "waterfall",
+   "power",
+   "specific heat capacity",
+   "temperature rise",
+   "turbine"
+  ],
+  "old_topics": [
+   "2.3",
+   "3.2"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p2-3534": {
+  "status": "done",
+  "subpoints": [
+   "5.3.12",
+   "5.3.10",
+   "5.3.11"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Ionisation chamber with radon (alpha emitter) at 400 V gives a small current. Describe how the current arises, why it diminishes, and plot current against time for a 60 s half-life from 80 pA.",
+  "types": [
+   "explanation",
+   "data"
+  ],
+  "marks": 6,
+  "era": "guide1999",
+  "currency": "partly",
+  "currency_share": 0.67,
+  "currency_why": "only partly covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "ionisation_chamber",
+   "alpha_ionisation",
+   "half_life",
+   "exponential_decay_graph",
+   "electric_current_as_charge_flow"
+  ],
+  "keywords": [
+   "ionisation",
+   "radon",
+   "half-life",
+   "alpha particle",
+   "picoammeter",
+   "decay graph"
+  ],
+  "old_topics": [
+   "5.1",
+   "7.1"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p2-3535": {
+  "status": "done",
+  "subpoints": [
+   "3.4.3",
+   "3.3.11",
+   "3.3.9"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Standing waves on a violin string: sketch modes, calculate wavelength, frequency and finger position. Also explain beats and describe Young's double slit experiment and its pattern.",
+  "types": [
+   "data",
+   "calculation",
+   "explanation"
+  ],
+  "marks": 25,
+  "era": "guide1999",
+  "currency": "partly",
+  "currency_share": 0.88,
+  "currency_why": "only partly covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "standing_waves_on_string",
+   "harmonics",
+   "beats",
+   "double_slit_interference",
+   "interference_fringes",
+   "superposition"
+  ],
+  "keywords": [
+   "violin string",
+   "fundamental",
+   "harmonic",
+   "beats",
+   "Young's double slit",
+   "interference",
+   "standing wave"
+  ],
+  "old_topics": [
+   "4.4",
+   "4.5"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p2-3536": {
+  "status": "done",
+  "subpoints": [
+   "1.3.10",
+   "2.5.12",
+   "1.3.9"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "A d.c. motor: forces, poles, commutator, measuring and efficiency of a motor lifting a mass. Then transformer principles, turns ratio and efficiency.",
+  "types": [
+   "calculation",
+   "explanation"
+  ],
+  "marks": 25,
+  "era": "guide1999",
+  "currency": "partly",
+  "currency_share": 0.82,
+  "currency_why": "only partly covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "dc_motor",
+   "commutator",
+   "transformers",
+   "motor_efficiency",
+   "electrical_power",
+   "force_on_conductor"
+  ],
+  "keywords": [
+   "motor",
+   "commutator",
+   "transformer",
+   "efficiency",
+   "turns ratio",
+   "left-hand rule"
+  ],
+  "old_topics": [
+   "11.2",
+   "2.3",
+   "5.2",
+   "5.4"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p2-3537": {
+  "status": "done",
+  "subpoints": [
+   "1.1.6",
+   "1.1.5",
+   "1.1.7"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "A ball dropped from 20 m bounces elastically; find fall time and speed, sketch displacement and velocity graphs, analyse collision forces, acceleration and whether motion is SHM.",
+  "types": [
+   "explanation",
+   "data",
+   "recall",
+   "calculation"
+  ],
+  "marks": 25,
+  "era": "guide1999",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "free_fall",
+   "bouncing_ball_graphs",
+   "newtons_third_law",
+   "average_acceleration",
+   "shm_conditions",
+   "impulse_momentum_theorem"
+  ],
+  "keywords": [
+   "bouncing ball",
+   "free fall",
+   "displacement-time graph",
+   "velocity-time graph",
+   "Newton's third law",
+   "SHM"
+  ],
+  "old_topics": [
+   "2.1",
+   "2.2",
+   "4.1"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p2-3538": {
+  "status": "done",
+  "subpoints": [
+   "1.1.6",
+   "1.2.5",
+   "1.3.6"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "A bungee jumper falls 45 m with a 25 m unstretched cord. Students complete an energy-change table, estimate the speed at A, find the resultant force at the lowest point, and find the final extension.",
+  "types": [
+   "calculation"
+  ],
+  "marks": 13,
+  "era": "guide1999",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "energy_transformations",
+   "free_fall",
+   "hooke_law",
+   "resultant_force",
+   "elastic_potential_energy"
+  ],
+  "keywords": [
+   "bungee jump",
+   "elastic cord",
+   "energy changes",
+   "resultant force",
+   "equilibrium extension",
+   "Hooke's law"
+  ],
+  "old_topics": [
+   "2.1",
+   "2.2",
+   "2.3"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "A"
+ },
+ "p2-3539": {
+  "status": "done",
+  "subpoints": [
+   "1.1.8",
+   "4.1.4",
+   "1.2.14"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Projectiles are launched horizontally from a mountain on the Moon. Students show g_m = 1.62 m s^-2, find the minimum launch speed to clear the mountain, and find the speed for a circular orbit.",
+  "types": [
+   "explanation",
+   "calculation"
+  ],
+  "marks": 7,
+  "era": "guide1999",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "gravitational_field_strength",
+   "projectile_motion",
+   "orbital_speed",
+   "newtons_law_of_gravitation"
+  ],
+  "keywords": [
+   "Moon",
+   "projectile",
+   "circular orbit",
+   "gravitational field",
+   "mountain",
+   "horizontal launch"
+  ],
+  "old_topics": [
+   "2.1",
+   "6.1",
+   "6.2"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "A"
+ },
+ "p2-3540": {
+  "status": "done",
+  "subpoints": [
+   "5.3.2",
+   "5.3.3",
+   "5.3.15"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Questions on nuclear stability, binding energy and the binding energy per nucleon curve. Students explain why both fusion and fission can occur naturally.",
+  "types": [
+   "explanation",
+   "recall",
+   "data"
+  ],
+  "marks": 10,
+  "era": "guide1999",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "stability_of_nuclei",
+   "binding_energy",
+   "binding_energy_per_nucleon",
+   "fusion_and_fission",
+   "strong_nuclear_force"
+  ],
+  "keywords": [
+   "binding energy",
+   "strong force",
+   "fusion",
+   "fission",
+   "neutrons",
+   "stability"
+  ],
+  "old_topics": [
+   "7.1",
+   "7.3"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "B"
+ },
+ "p2-3541": {
+  "status": "done",
+  "subpoints": [
+   "4.3.3",
+   "5.1.10"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Describe how He+ and He++ ions can be separated before injection into an accelerator, and how a high-speed He++ beam could be obtained in the early 1930s. Explain why the Bohr model works for He+ ionisation but not for neutral He.",
+  "types": [
+   "explanation",
+   "application"
+  ],
+  "marks": 10,
+  "era": "guide1999",
+  "currency": "partly",
+  "currency_share": 0.7,
+  "currency_why": "parts (b) are not in the current guide",
+  "level_now": null,
+  "concepts": [
+   "mass_spectrometer_velocity_selector",
+   "charged_particle_in_magnetic_field",
+   "alpha_particle_source",
+   "bohr_model_limitations",
+   "hydrogen_like_ion"
+  ],
+  "keywords": [
+   "ion separation",
+   "magnetic field",
+   "velocity selector",
+   "alpha particles",
+   "Bohr model",
+   "helium"
+  ],
+  "old_topics": [
+   "12.1",
+   "5.4",
+   "7.1"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "B"
+ },
+ "p2-3542": {
+  "status": "done",
+  "subpoints": [
+   "2.4.1",
+   "2.4.6"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Heat pump question: label the diagram, state the first law relationship, and explain the second law 'other change'. Then calculate the COP of an ideal heat pump and the work input needed for a 1.5 kW house heat loss, and say how a real pump differs.",
+  "types": [
+   "recall",
+   "explanation",
+   "calculation",
+   "application"
+  ],
+  "marks": 11,
+  "era": "guide1999",
+  "currency": "legacy",
+  "currency_share": 0.36,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "heat_pump",
+   "coefficient_of_performance",
+   "first_law_thermodynamics",
+   "second_law_thermodynamics"
+  ],
+  "keywords": [
+   "heat pump",
+   "COP",
+   "second law",
+   "first law",
+   "reservoir"
+  ],
+  "old_topics": [],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "C"
+ },
+ "p2-3544": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 1,
+  "text": "Complete an energy conversion matrix by naming processes or devices for the empty boxes (electrical to thermal, mechanical to electrical, mechanical to mechanical, thermal to mechanical, thermal to thermal).",
+  "types": [],
+  "marks": 4,
+  "era": "guide1999",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "energy_conversion",
+   "energy_transformation_devices",
+   "energy_conservation"
+  ],
+  "keywords": [
+   "energy conversion",
+   "generator",
+   "heater",
+   "heat engine",
+   "thermoelectricity"
+  ],
+  "old_topics": [
+   "8.1"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "C"
+ },
+ "p2-3545": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Explain, using scaling of quantities, why a child 70% as tall as her father loses body heat at about half his rate. Then explain why she still cannot survive cold exposure for as long as he can.",
+  "types": [
+   "explanation"
+  ],
+  "marks": 6,
+  "era": "guide1999",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "surface_area_to_volume_ratio",
+   "heat_loss_to_surroundings",
+   "thermal_energy_capacity",
+   "biological_scaling"
+  ],
+  "keywords": [
+   "scaling",
+   "surface area",
+   "volume",
+   "heat loss",
+   "biomedical physics"
+  ],
+  "old_topics": [
+   "3.2"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "D"
+ },
+ "p2-3546": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "State two assumptions needed for Poiseuille's equation to apply to blood flow. Explain, using the equation, how thickened and hardened arteries affect flow rate, blood pressure and control of flow.",
+  "types": [
+   "recall",
+   "explanation"
+  ],
+  "marks": 7,
+  "era": "guide1999",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "poiseuille_equation",
+   "viscous_flow",
+   "laminar_flow",
+   "blood_flow_radius_dependence"
+  ],
+  "keywords": [
+   "Poiseuille",
+   "blood flow",
+   "arteriosclerosis",
+   "laminar flow",
+   "viscosity"
+  ],
+  "old_topics": [],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "D"
+ },
+ "p2-3547": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Three air-conduction audiograms are shown. Students describe how audiogram data are obtained and identify which patient fits presbycusis and which fits otosclerosis, with reasons.",
+  "types": [
+   "explanation"
+  ],
+  "marks": 7,
+  "era": "guide1999",
+  "currency": "partly",
+  "currency_share": 0.43,
+  "currency_why": "parts (b)(i), (b)(ii) are not in the current guide",
+  "level_now": null,
+  "concepts": [
+   "audiogram",
+   "hearing_loss",
+   "presbycusis",
+   "conductive_hearing_loss",
+   "threshold_of_hearing"
+  ],
+  "keywords": [
+   "audiogram",
+   "hearing loss",
+   "presbycusis",
+   "otosclerosis",
+   "threshold of hearing",
+   "frequency"
+  ],
+  "old_topics": [
+   "4.1"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "D"
+ },
+ "p2-3548": {
+  "status": "done",
+  "subpoints": [
+   "4.1.4",
+   "4.1.2"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Newton's work on gravitation: his mathematical method, meaning of universal, central force and inverse square law. Then calculate the Moon's orbital acceleration from g, Earth's radius and Earth-Moon distance.",
+  "types": [
+   "recall",
+   "explanation",
+   "calculation"
+  ],
+  "marks": 8,
+  "era": "guide1999",
+  "currency": "partly",
+  "currency_share": 0.62,
+  "currency_why": "parts (a) are not in the current guide",
+  "level_now": null,
+  "concepts": [
+   "newtons_law_of_gravitation",
+   "inverse_square_law",
+   "central_force",
+   "moon_orbit_acceleration"
+  ],
+  "keywords": [
+   "Newton",
+   "Principia",
+   "inverse square law",
+   "central force",
+   "Moon",
+   "gravity"
+  ],
+  "old_topics": [
+   "6.2"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "E"
+ },
+ "p2-3549": {
+  "status": "done",
+  "subpoints": [
+   "1.3.1",
+   "2.1.9"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Mayer equated the PE lost by 1 kg falling 365 m to heating 1 kg water by 1 °C; find the percentage error. Then state Joule's principle and sketch apparatus for the mechanical equivalent of heat.",
+  "types": [
+   "calculation",
+   "recall",
+   "data"
+  ],
+  "marks": 6,
+  "era": "guide1999",
+  "currency": "partly",
+  "currency_share": 0.83,
+  "currency_why": "only partly covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "mechanical_equivalent_of_heat",
+   "specific_heat_capacity",
+   "energy_conservation",
+   "gravitational_potential_energy"
+  ],
+  "keywords": [
+   "Mayer",
+   "Joule",
+   "mechanical equivalent of heat",
+   "percentage error",
+   "specific heat capacity"
+  ],
+  "old_topics": [
+   "2.3",
+   "3.2"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "E"
+ },
+ "p2-3550": {
+  "status": "done",
+  "subpoints": [
+   "5.2.1",
+   "5.2.2",
+   "5.2.3"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Asks for Einstein's explanation of the photoelectric effect and why it was controversial. Also asks for one feature the wave model failed to explain, with the explanation from the photon model.",
+  "types": [
+   "explanation"
+  ],
+  "marks": 6,
+  "era": "guide1999",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "photoelectric_effect",
+   "photon_model",
+   "threshold_frequency",
+   "wave_particle_duality"
+  ],
+  "keywords": [
+   "photoelectric effect",
+   "Einstein",
+   "photon",
+   "threshold frequency",
+   "quantum"
+  ],
+  "old_topics": [
+   "12.1"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "E"
+ },
+ "p2-3551": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 1,
+  "text": "Rank five astronomical objects (red giant, Jupiter, solar system, galaxy, neutron star) by increasing size.",
+  "types": [],
+  "marks": 3,
+  "era": "guide1999",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "astronomical_scales",
+   "stellar_objects"
+  ],
+  "keywords": [
+   "size order",
+   "red giant",
+   "neutron star",
+   "galaxy",
+   "solar system"
+  ],
+  "old_topics": [
+   "D.1"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "F"
+ },
+ "p2-3552": {
+  "status": "done",
+  "subpoints": [
+   "3.5.4",
+   "5.1.6",
+   "5.5.5"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "About stellar spectra: what absorption lines reveal, why they are shifted, features of a spectroscopic binary's light, and how a red-giant Sun's light would differ.",
+  "types": [
+   "explanation"
+  ],
+  "marks": 8,
+  "era": "guide1999",
+  "currency": "partly",
+  "currency_share": 0.88,
+  "currency_why": "only partly covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "absorption_spectra",
+   "doppler_effect",
+   "spectroscopic_binary",
+   "red_giant",
+   "wien_law"
+  ],
+  "keywords": [
+   "absorption lines",
+   "redshift",
+   "spectroscopic binary",
+   "red giant",
+   "stellar spectra"
+  ],
+  "old_topics": [
+   "D.1",
+   "D.2",
+   "D.3"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "F"
+ },
+ "p2-3553": {
+  "status": "done",
+  "subpoints": [
+   "2.1.17"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 1,
+  "text": "Questions on the 3 K cosmic microwave background: find the peak wavelength with Wien's law, name its spectral region and telescope, explain its importance, why several wavelengths were measured, and how it changes in an open universe.",
+  "types": [
+   "calculation",
+   "recall",
+   "explanation"
+  ],
+  "marks": 9,
+  "era": "guide1999",
+  "currency": "partly",
+  "currency_share": 0.44,
+  "currency_why": "parts (b), (c), (d) are not in the current guide",
+  "level_now": null,
+  "concepts": [
+   "wien_displacement_law",
+   "cosmic_microwave_background",
+   "big_bang_evidence",
+   "black_body_spectrum",
+   "open_universe"
+  ],
+  "keywords": [
+   "3 K background",
+   "Wien's law",
+   "microwave",
+   "radio telescope",
+   "big bang",
+   "open universe"
+  ],
+  "old_topics": [
+   "D.2",
+   "D.4"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "F"
+ },
+ "p2-3554": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Explain light deflection near the Sun using general relativity, and describe Eddington's 1919 eclipse experiment.",
+  "types": [
+   "explanation"
+  ],
+  "marks": 6,
+  "era": "guide1999",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "parts (a) are not in the current guide",
+  "level_now": null,
+  "concepts": [
+   "gravitational_light_deflection",
+   "general_relativity",
+   "spacetime_curvature",
+   "eddington_eclipse_experiment"
+  ],
+  "keywords": [
+   "general relativity",
+   "light bending",
+   "Eddington",
+   "eclipse",
+   "spacetime curvature"
+  ],
+  "old_topics": [
+   "A.4"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "G"
+ },
+ "p2-3555": {
+  "status": "done",
+  "subpoints": [
+   "1.5.10",
+   "1.5.13",
+   "1.5.2"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 3,
+  "text": "A melon dropped in a moving rail car is viewed by three observers: sketch trajectories at low speeds, find the time for B at relativistic speeds, sketch spacetime paths, and give the measured mass.",
+  "types": [
+   "data",
+   "calculation",
+   "recall"
+  ],
+  "marks": 14,
+  "era": "guide1999",
+  "currency": "partly",
+  "currency_share": 0.79,
+  "currency_why": "parts (d) are not in the current guide",
+  "level_now": null,
+  "concepts": [
+   "galilean_relativity",
+   "time_dilation",
+   "velocity_addition",
+   "spacetime_diagram",
+   "rest_mass_invariance",
+   "projectile_motion"
+  ],
+  "keywords": [
+   "reference frames",
+   "time dilation",
+   "world lines",
+   "relativistic velocity",
+   "Galilean transformation",
+   "rest mass"
+  ],
+  "old_topics": [
+   "A.1",
+   "A.2"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "G"
+ },
+ "p2-3556": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "A concave mirror (f = 10.0 cm) has an object 30.0 cm away. Students draw rays to locate the image, extend a given ray, calculate the image distance and state the image type. They then say where to put a candle to make a beam and name the shape of a torch reflector.",
+  "types": [
+   "data",
+   "calculation",
+   "recall"
+  ],
+  "marks": 10,
+  "era": "guide1999",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "concave_mirror_ray_diagram",
+   "mirror_equation",
+   "real_image",
+   "focal_point_beam",
+   "parabolic_reflector"
+  ],
+  "keywords": [
+   "concave mirror",
+   "ray diagram",
+   "image distance",
+   "real inverted image",
+   "parabolic reflector",
+   "focal point"
+  ],
+  "old_topics": [
+   "4.4"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "H"
+ },
+ "p2-3557": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Thin-film interference in an air wedge between two glass plates. Students sketch the bands, explain how they form, show how the wedge thickness t is found, say what changes with white light, and name the light model that fits.",
+  "types": [
+   "data",
+   "explanation",
+   "recall"
+  ],
+  "marks": 10,
+  "era": "guide1999",
+  "currency": "legacy",
+  "currency_share": 0.2,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "thin_film_interference",
+   "air_wedge",
+   "phase_change_on_reflection",
+   "path_difference",
+   "wave_model_of_light"
+  ],
+  "keywords": [
+   "air wedge",
+   "thin film",
+   "interference fringes",
+   "white light",
+   "path difference",
+   "wave model"
+  ],
+  "old_topics": [
+   "4.4",
+   "9.3"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "H"
+ },
+ "p2-3558": {
+  "status": "done",
+  "subpoints": [
+   "1.1.5",
+   "1.2.4"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "A multiflash photograph of a jet accelerating on a runway, with two fixed lights 30 m apart as a scale. Students find the scale, average velocities, and average acceleration from measurements, then explain why constant thrust gives constant speed in the climb.",
+  "types": [
+   "calculation",
+   "explanation"
+  ],
+  "marks": 11,
+  "era": "guide1999",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "average_velocity",
+   "average_acceleration",
+   "scale_from_image",
+   "forces_on_inclined_climb",
+   "uniform_acceleration"
+  ],
+  "keywords": [
+   "multiflash photograph",
+   "scale",
+   "average velocity",
+   "acceleration",
+   "takeoff",
+   "thrust"
+  ],
+  "old_topics": [
+   "2.1",
+   "2.2"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p2-3559": {
+  "status": "done",
+  "subpoints": [
+   "3.2.1",
+   "3.2.2",
+   "1.1.5"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "A snapshot of a transverse wave on a spring at t=0 and t=0.1 s is given. Find direction, wavelength, amplitude, speed and frequency, then the motion, average speed and period of particle P.",
+  "types": [
+   "calculation",
+   "data"
+  ],
+  "marks": 9,
+  "era": "guide1999",
+  "currency": "partly",
+  "currency_share": 0.89,
+  "currency_why": "only partly covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "transverse_waves",
+   "wave_speed",
+   "wavelength_frequency",
+   "particle_oscillation",
+   "wave_graph_reading"
+  ],
+  "keywords": [
+   "transverse wave",
+   "wave speed",
+   "amplitude",
+   "period",
+   "displacement-distance graph"
+  ],
+  "old_topics": [
+   "2.1",
+   "4.2"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p2-3560": {
+  "status": "done",
+  "subpoints": [
+   "4.3.6",
+   "1.2.4"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Two parallel wires 5 mm apart carry current; wire B lifts off when the magnetic force balances its weight. Find the current direction, minimum current, and explain the subsequent acceleration.",
+  "types": [
+   "recall",
+   "calculation",
+   "explanation"
+  ],
+  "marks": 8,
+  "era": "guide1999",
+  "currency": "partly",
+  "currency_share": 0.88,
+  "currency_why": "only partly covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "force_between_parallel_currents",
+   "magnetic_force_on_current",
+   "weight_balance",
+   "non_uniform_acceleration"
+  ],
+  "keywords": [
+   "parallel wires",
+   "current",
+   "magnetic force",
+   "lift off",
+   "attraction"
+  ],
+  "old_topics": [
+   "2.2",
+   "5.4"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p2-3561": {
+  "status": "done",
+  "subpoints": [
+   "4.2.7",
+   "4.3.3"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Electrons accelerated through V1 enter parallel plates with p.d. V2. Draw field lines, give the direction of a magnetic field that balances the electric force, and derive B in terms of V1, V2, d, e, m.",
+  "types": [
+   "data",
+   "explanation"
+  ],
+  "marks": 7,
+  "era": "guide1999",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "velocity_selector",
+   "electron_acceleration",
+   "uniform_electric_field",
+   "magnetic_force_on_moving_charge"
+  ],
+  "keywords": [
+   "electron beam",
+   "crossed fields",
+   "velocity selector",
+   "parallel plates",
+   "undeflected"
+  ],
+  "old_topics": [
+   "5.1",
+   "5.4"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p2-3562": {
+  "status": "done",
+  "subpoints": [
+   "1.2.11",
+   "1.2.1",
+   "1.2.5"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "A van hits a stationary braked car and the two skid 15 m to rest. Find the van's speed before impact using momentum conservation and friction work, then explain whether a seat belt and a headrest would protect the driver.",
+  "types": [
+   "calculation",
+   "explanation"
+  ],
+  "marks": 18,
+  "era": "guide1999",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "momentum_conservation",
+   "inelastic_collision",
+   "kinetic_friction",
+   "work_energy_theorem",
+   "inertia_in_collisions"
+  ],
+  "keywords": [
+   "traffic accident",
+   "skid marks",
+   "coefficient of friction",
+   "momentum",
+   "seat belt",
+   "headrest"
+  ],
+  "old_topics": [
+   "2.2",
+   "2.3"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p2-3563": {
+  "status": "done",
+  "subpoints": [
+   "1.1.8",
+   "1.3.7"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "A body slides down a smooth ramp and leaves horizontally. Sketch the path, then show the landing distance d = 2√(h1h2) and the landing angle tanθ = √(h2/h1).",
+  "types": [
+   "data",
+   "explanation"
+  ],
+  "marks": 12,
+  "era": "guide1999",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "projectile_motion",
+   "energy_conservation",
+   "horizontal_projectile_motion",
+   "impact_angle"
+  ],
+  "keywords": [
+   "projectile",
+   "ramp",
+   "range",
+   "energy conservation",
+   "impact angle"
+  ],
+  "old_topics": [
+   "2.1",
+   "2.3"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p2-3564": {
+  "status": "done",
+  "subpoints": [
+   "2.5.10",
+   "2.5.12",
+   "2.5.13"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "A circuit has four identical 3 Ω bulbs on a 15 V battery. Compare brightness, calculate current, p.d. and power for bulb D, and explain filament heating, non-ohmic effects, meter connection and a burnt-out bulb.",
+  "types": [
+   "explanation",
+   "calculation",
+   "data"
+  ],
+  "marks": 20,
+  "era": "guide1999",
+  "currency": "current",
+  "currency_share": 0.95,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "ohmic_behaviour",
+   "series_parallel_resistors",
+   "electrical_power",
+   "resistive_heating_microscopic",
+   "voltmeter_ammeter_connection",
+   "non_ohmic_filament"
+  ],
+  "keywords": [
+   "ohmic",
+   "bulb brightness",
+   "series parallel",
+   "power",
+   "ammeter",
+   "voltmeter"
+  ],
+  "old_topics": [
+   "5.1",
+   "5.2"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p2-3565": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "A heartbeat trace on a CRO with given vertical sensitivity and time-base settings is analysed for amplitude and pulse rate. Students sketch the trace for a doubled pulse rate and choose settings to examine the small signal A.",
+  "types": [
+   "calculation",
+   "data",
+   "explanation"
+  ],
+  "marks": 10,
+  "era": "guide1999",
+  "currency": "partly",
+  "currency_share": 0.8,
+  "currency_why": "parts (c) are not in the current guide",
+  "level_now": null,
+  "concepts": [
+   "cro_trace_reading",
+   "vertical_sensitivity",
+   "time_base",
+   "pulse_rate_from_period",
+   "period_frequency_relation"
+  ],
+  "keywords": [
+   "oscilloscope",
+   "CRO",
+   "heartbeat",
+   "time base",
+   "sensitivity",
+   "pulse rate"
+  ],
+  "old_topics": [
+   "1.2",
+   "4.2"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p2-3566": {
+  "status": "done",
+  "subpoints": [
+   "2.1.8",
+   "2.1.9",
+   "2.1.6"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "A student finds the latent heat of fusion of ice by mixing ice with warm water. Students set up the energy balance equation, explain its terms, state an assumption and explain at molecular level why temperature stays constant during melting.",
+  "types": [
+   "explanation",
+   "recall"
+  ],
+  "marks": 14,
+  "era": "guide1999",
+  "currency": "current",
+  "currency_share": 0.96,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "specific_latent_heat",
+   "specific_heat_capacity",
+   "calorimetry_energy_balance",
+   "phase_change_molecular_model",
+   "internal_energy"
+  ],
+  "keywords": [
+   "latent heat",
+   "fusion",
+   "ice",
+   "calorimetry",
+   "thermal equilibrium",
+   "melting"
+  ],
+  "old_topics": [
+   "3.2"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p2-3567": {
+  "status": "done",
+  "subpoints": [
+   "2.1.12"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "A cottage wall has two layers of equal thickness, board with half the thermal conductivity of wood. Students compare the energy transfer rates and calculate the interface temperature in steady state.",
+  "types": [
+   "explanation",
+   "calculation"
+  ],
+  "marks": 7,
+  "era": "guide1999",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "thermal_conduction",
+   "steady_state_conduction",
+   "thermal_conductivity",
+   "temperature_gradient"
+  ],
+  "keywords": [
+   "conductivity",
+   "two-layer wall",
+   "steady state",
+   "interface temperature",
+   "insulation"
+  ],
+  "old_topics": [
+   "3.1"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p2-3568": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Sketch the interatomic potential energy curve, use its asymmetry and atomic vibrations to explain thermal expansion, and show that an iron rod expands by about 0.1% for a 100 °C rise.",
+  "types": [
+   "data",
+   "explanation"
+  ],
+  "marks": 9,
+  "era": "guide1999",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "interatomic_potential_energy",
+   "thermal_expansion",
+   "asymmetric_potential_well",
+   "linear_expansion_coefficient"
+  ],
+  "keywords": [
+   "thermal expansion",
+   "potential energy graph",
+   "interatomic forces",
+   "coefficient of linear expansion"
+  ],
+  "old_topics": [
+   "3.1"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p2-3569": {
+  "status": "done",
+  "subpoints": [
+   "5.4.2",
+   "2.1.9",
+   "5.3.12"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Uranium-235 fission: neutrons, chain reaction, mass-energy, power station calculations (reaction rate, water cooling, fuel mass), Sr-90 decay and comparison with fossil-fuel stations.",
+  "types": [
+   "explanation",
+   "calculation",
+   "recall"
+  ],
+  "marks": 30,
+  "era": "guide1999",
+  "currency": "partly",
+  "currency_share": 0.62,
+  "currency_why": "parts (b)(iii), (d)(i), (d)(ii) are not in the current guide",
+  "level_now": null,
+  "concepts": [
+   "nuclear_fission",
+   "chain_reaction",
+   "mass_defect",
+   "half_life",
+   "power_station_efficiency",
+   "specific_heat_capacity"
+  ],
+  "keywords": [
+   "fission",
+   "uranium-235",
+   "half-life",
+   "power station",
+   "strontium-90",
+   "fossil fuel"
+  ],
+  "old_topics": [
+   "3.2",
+   "7.1",
+   "7.3",
+   "8.1",
+   "8.2"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p2-3570": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Blood flow: explain how posture affects blood pressure, compare mean velocity and flow resistance in two arteries of different diameter, and explain artery changes during exercise.",
+  "types": [
+   "explanation",
+   "calculation"
+  ],
+  "marks": 9,
+  "era": "guide1999",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "hydrostatic_pressure",
+   "poiseuille_flow",
+   "fluid_resistance",
+   "blood_flow"
+  ],
+  "keywords": [
+   "blood pressure",
+   "Poiseuille",
+   "artery",
+   "fluid resistance",
+   "vasodilation"
+  ],
+  "old_topics": [
+   "3.1"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "D"
+ },
+ "p2-3571": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Explain, using estimates, why a baby is at greater risk of dying from cold than an adult (surface area to volume ratio). State one assumption made.",
+  "types": [
+   "explanation",
+   "recall"
+  ],
+  "marks": 5,
+  "era": "guide1999",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "surface_area_to_volume_ratio",
+   "rate_of_heat_loss",
+   "body_cooling"
+  ],
+  "keywords": [
+   "scaling",
+   "surface area to volume",
+   "heat loss",
+   "baby",
+   "mammals"
+  ],
+  "old_topics": [
+   "3.2"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "D"
+ },
+ "p2-3572": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Questions on human hearing: define conductive hearing loss, why Hi-Fi is of little use to such a person, and estimate the least detectable intensity given a 40 dB hearing loss.",
+  "types": [
+   "explanation",
+   "calculation"
+  ],
+  "marks": 6,
+  "era": "guide1999",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "conductive_hearing_loss",
+   "intensity_level_decibel",
+   "threshold_of_hearing"
+  ],
+  "keywords": [
+   "hearing",
+   "decibel",
+   "conductive loss",
+   "hearing aid",
+   "threshold intensity"
+  ],
+  "old_topics": [
+   "4.3"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "D"
+ },
+ "p2-3573": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "X-ray attenuation: name two attenuation mechanisms, use an ln(I) versus x graph to find the linear attenuation coefficient and half-value thickness, and explain X-ray tissue damage.",
+  "types": [
+   "calculation",
+   "explanation"
+  ],
+  "marks": 10,
+  "era": "guide1999",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "x_ray_attenuation",
+   "linear_attenuation_coefficient",
+   "half_value_thickness",
+   "ionizing_radiation_damage"
+  ],
+  "keywords": [
+   "x-rays",
+   "attenuation",
+   "half-value thickness",
+   "ln graph",
+   "ionization"
+  ],
+  "old_topics": [
+   "12.2",
+   "7.1"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "D"
+ },
+ "p2-3574": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Asks why planets are called wanderers, how Copernicus' model differs from Ptolemy's, and how the Copernican model explains Mars' apparent wandering (retrograde motion), using an Earth-Mars orbit diagram.",
+  "types": [
+   "explanation"
+  ],
+  "marks": 9,
+  "era": "guide1999",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "retrograde_motion",
+   "heliocentric_model",
+   "geocentric_model",
+   "planetary_motion"
+  ],
+  "keywords": [
+   "Copernicus",
+   "Ptolemy",
+   "retrograde motion",
+   "wanderers",
+   "heliocentric",
+   "Mars"
+  ],
+  "old_topics": [
+   "D.1"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "E"
+ },
+ "p2-3575": {
+  "status": "done",
+  "subpoints": [
+   "1.2.1",
+   "1.2.7"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 1,
+  "text": "Questions about Newton's Principia: why Latin was used, the modern term for 'quantity of matter', and using Newton's laws to refute the claim that rockets cannot work in space.",
+  "types": [
+   "application",
+   "recall",
+   "explanation"
+  ],
+  "marks": 5,
+  "era": "guide1999",
+  "currency": "partly",
+  "currency_share": 0.6,
+  "currency_why": "parts (a), (b) are not in the current guide",
+  "level_now": null,
+  "concepts": [
+   "newtons_third_law",
+   "rocket_propulsion",
+   "mass",
+   "momentum_conservation"
+  ],
+  "keywords": [
+   "Newton's laws",
+   "rocket",
+   "mass",
+   "Principia",
+   "momentum"
+  ],
+  "old_topics": [
+   "2.2"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "E"
+ },
+ "p2-3576": {
+  "status": "done",
+  "subpoints": [
+   "5.2.4",
+   "5.2.6"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Derive photon momentum in terms of wavelength and relate it to the de Broglie hypothesis. Then show, using the momentum of electrons accelerated through 1000 V, why Davisson and Germer used a crystal.",
+  "types": [
+   "explanation"
+  ],
+  "marks": 6,
+  "era": "guide1999",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "photon_momentum",
+   "de_broglie_wavelength",
+   "electron_diffraction",
+   "electron_acceleration"
+  ],
+  "keywords": [
+   "de Broglie",
+   "Davisson Germer",
+   "photon momentum",
+   "electron diffraction",
+   "crystal"
+  ],
+  "old_topics": [
+   "12.1"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "E"
+ },
+ "p2-3577": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Asks how Kelvin's interpretation of entropy differed from Boltzmann's, and about Maxwell's demon: describe it, what it tries to show, and why it fails.",
+  "types": [
+   "explanation"
+  ],
+  "marks": 6,
+  "era": "guide1999",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "entropy",
+   "second_law_thermodynamics",
+   "maxwells_demon",
+   "statistical_entropy"
+  ],
+  "keywords": [
+   "entropy",
+   "Boltzmann",
+   "Kelvin",
+   "Maxwell's demon",
+   "second law"
+  ],
+  "old_topics": [],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "E"
+ },
+ "p2-3578": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 1,
+  "text": "Tick which quantities are always conserved in particle interactions, then explain why conservation laws are useful.",
+  "types": [
+   "recall",
+   "explanation"
+  ],
+  "marks": 4,
+  "era": "guide1999",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "parts (b) are not in the current guide",
+  "level_now": null,
+  "concepts": [
+   "conservation_laws",
+   "baryon_number",
+   "strangeness",
+   "charge_conservation"
+  ],
+  "keywords": [
+   "conservation laws",
+   "strangeness",
+   "baryon number",
+   "particle interactions"
+  ],
+  "old_topics": [
+   "7.3"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "E"
+ },
+ "p2-3579": {
+  "status": "done",
+  "subpoints": [
+   "3.5.4"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "State three pieces of information obtainable from a star's spectrum. Then identify the system that gives a spectrum whose lines split and then recombine, and explain it with diagrams.",
+  "types": [
+   "recall",
+   "explanation"
+  ],
+  "marks": 12,
+  "era": "guide1999",
+  "currency": "legacy",
+  "currency_share": 0.38,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "stellar_spectra",
+   "spectroscopic_binary",
+   "doppler_effect",
+   "planetary_motion"
+  ],
+  "keywords": [
+   "spectroscopic binary",
+   "Doppler effect",
+   "spectral lines",
+   "Capella"
+  ],
+  "old_topics": [
+   "D.2"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "F"
+ },
+ "p2-3580": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Show that an infinite, static universe with uniformly distributed stars predicts a uniformly bright sky (Olbers' paradox). Then suggest alternative postulates that explain a dark night sky.",
+  "types": [
+   "explanation"
+  ],
+  "marks": 8,
+  "era": "guide1999",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "olbers_paradox",
+   "inverse_square_law_brightness",
+   "expanding_universe",
+   "age_of_universe",
+   "cosmological_models"
+  ],
+  "keywords": [
+   "Olbers' paradox",
+   "dark night sky",
+   "infinite static universe",
+   "apparent brightness",
+   "big bang"
+  ],
+  "old_topics": [
+   "D.4"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "F"
+ },
+ "p2-3581": {
+  "status": "done",
+  "subpoints": [
+   "5.5.4"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 1,
+  "text": "About the supernova SN1987A: identify the type of progenitor star and its mass relative to the Sun, what may happen to the matter not ejected, and what property determines the final fate.",
+  "types": [
+   "recall",
+   "explanation"
+  ],
+  "marks": 5,
+  "era": "guide1999",
+  "currency": "partly",
+  "currency_share": 0.7,
+  "currency_why": "only partly covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "supernova",
+   "stellar_evolution",
+   "neutron_star",
+   "black_hole",
+   "stellar_mass"
+  ],
+  "keywords": [
+   "supernova",
+   "SN1987A",
+   "neutron star",
+   "black hole",
+   "red supergiant"
+  ],
+  "old_topics": [
+   "D.3"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "F"
+ },
+ "p2-3582": {
+  "status": "done",
+  "subpoints": [
+   "3.5.3"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Use Hubble's law to show a star 1.65×10^6 light years away recedes at about 25 km/s. Then calculate the observed wavelength of 5.00×10^-9 m light emitted by it.",
+  "types": [
+   "explanation",
+   "calculation"
+  ],
+  "marks": 5,
+  "era": "guide1999",
+  "currency": "partly",
+  "currency_share": 0.6,
+  "currency_why": "parts (a) are not in the current guide",
+  "level_now": null,
+  "concepts": [
+   "hubble_law",
+   "doppler_redshift",
+   "recession_velocity",
+   "parsec_light_year_conversion"
+  ],
+  "keywords": [
+   "Hubble's law",
+   "redshift",
+   "recession speed",
+   "light year",
+   "parsec"
+  ],
+  "old_topics": [
+   "D.4"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "F"
+ },
+ "p2-3583": {
+  "status": "done",
+  "subpoints": [
+   "1.5.10",
+   "1.5.12"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Use time dilation to find the relative speed of two observers from two measured time intervals. Then explain the relativity of simultaneity for events at different places, and whether true simultaneity can be determined.",
+  "types": [
+   "calculation",
+   "explanation"
+  ],
+  "marks": 8,
+  "era": "guide1999",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "time_dilation",
+   "proper_time",
+   "relativity_of_simultaneity",
+   "inertial_frame"
+  ],
+  "keywords": [
+   "time dilation",
+   "simultaneity",
+   "special relativity",
+   "proper time",
+   "relative velocity"
+  ],
+  "old_topics": [
+   "A.1",
+   "A.2"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "G"
+ },
+ "p2-3584": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Questions on Einstein's explanation of gravity, gravitational redshift and its evidence. Calculate the frequency shift for light over 90 m height and comment.",
+  "types": [
+   "explanation",
+   "calculation"
+  ],
+  "marks": 10,
+  "era": "guide1999",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "general_relativity",
+   "gravitational_redshift",
+   "spacetime_curvature",
+   "pound_rebka"
+  ],
+  "keywords": [
+   "general relativity",
+   "gravitational redshift",
+   "curved spacetime",
+   "Pound-Rebka",
+   "frequency shift"
+  ],
+  "old_topics": [
+   "A.3"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "G"
+ },
+ "p2-3585": {
+  "status": "done",
+  "subpoints": [
+   "1.5.7"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 3,
+  "text": "Electrons accelerated through 1.8×10^5 V: find relativistic mass, velocity, total energy and momentum. Then find the relative velocity of two oppositely directed beams.",
+  "types": [
+   "calculation"
+  ],
+  "marks": 12,
+  "era": "guide1999",
+  "currency": "legacy",
+  "currency_share": 0.17,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "relativistic_total_energy",
+   "relativistic_momentum",
+   "relativistic_velocity_addition",
+   "electron_acceleration"
+  ],
+  "keywords": [
+   "relativistic mass",
+   "total energy",
+   "momentum",
+   "velocity addition",
+   "electron"
+  ],
+  "old_topics": [
+   "A.2"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "G"
+ },
+ "p2-3586": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Explain how a virtual image in a plane mirror can be seen, with diagrams. Then give the advantage and disadvantage of convex mirrors in shops, and find the position, size and nature of the image of a 1.8 m customer 2.5 m from a convex mirror of radius 1.0 m.",
+  "types": [
+   "explanation",
+   "recall",
+   "calculation"
+  ],
+  "marks": 10,
+  "era": "guide1999",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "virtual_image",
+   "plane_mirror",
+   "convex_mirror",
+   "mirror_equation",
+   "magnification",
+   "ray_diagram"
+  ],
+  "keywords": [
+   "virtual image",
+   "convex mirror",
+   "mirror formula",
+   "ray diagram",
+   "magnification",
+   "plane mirror"
+  ],
+  "old_topics": [
+   "4.4",
+   "C.1"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "H"
+ },
+ "p2-3587": {
+  "status": "done",
+  "subpoints": [
+   "3.3.13",
+   "3.3.11"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Sketch the double-slit intensity patterns for narrow slits and for slits whose width is comparable to their separation. Explain why the patterns differ.",
+  "types": [
+   "data",
+   "explanation"
+  ],
+  "marks": 6,
+  "era": "guide1999",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "double_slit_interference",
+   "single_slit_diffraction",
+   "intensity_pattern",
+   "single_slit_diffraction_envelope"
+  ],
+  "keywords": [
+   "double slit",
+   "intensity distribution",
+   "diffraction envelope",
+   "slit width",
+   "coherent"
+  ],
+  "old_topics": [
+   "9.3"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "H"
+ },
+ "p2-3588": {
+  "status": "done",
+  "subpoints": [
+   "3.3.12"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Explain why a car's two headlights are first seen as one source and later as two, then estimate the distance at which they are resolved using sensible estimates of the headlight separation and pupil size.",
+  "types": [
+   "explanation",
+   "calculation"
+  ],
+  "marks": 10,
+  "era": "guide1999",
+  "currency": "legacy",
+  "currency_share": 0.2,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "rayleigh_criterion",
+   "optical_resolution",
+   "single_aperture_diffraction",
+   "estimation"
+  ],
+  "keywords": [
+   "resolution",
+   "Rayleigh criterion",
+   "headlights",
+   "pupil diffraction",
+   "angular separation",
+   "estimate"
+  ],
+  "old_topics": [
+   "9.4"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "H"
+ },
+ "p2-3589": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Explain why Polaroid sunglasses give a clearer view of a pond bottom by reducing reflected glare, and find the angle of viewing for the clearest view (Brewster angle, n=1.3).",
+  "types": [
+   "explanation",
+   "calculation"
+  ],
+  "marks": 4,
+  "era": "guide1999",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "polarization_by_reflection",
+   "brewster_angle",
+   "polarising_filter"
+  ],
+  "keywords": [
+   "Polaroid",
+   "glare",
+   "Brewster angle",
+   "polarisation",
+   "reflection"
+  ],
+  "old_topics": [
+   "4.4",
+   "9.4"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "H"
+ },
+ "p2-3590": {
+  "status": "done",
+  "subpoints": [
+   "5.2.2",
+   "5.2.3",
+   "5.2.1"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Analyse photoelectric stopping-potential data for lithium: find the threshold frequency, add error bars, find Planck's constant from the gradient, and sketch photocurrent-voltage graphs at two intensities.",
+  "types": [
+   "application",
+   "calculation",
+   "data"
+  ],
+  "marks": 14,
+  "era": "guide1999",
+  "currency": "partly",
+  "currency_share": 0.79,
+  "currency_why": "only partly covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "photoelectric_effect",
+   "stopping_potential",
+   "threshold_frequency",
+   "planck_constant_from_graph",
+   "error_bars",
+   "photocurrent_intensity"
+  ],
+  "keywords": [
+   "photoelectric effect",
+   "stopping potential",
+   "error bars",
+   "Planck constant",
+   "threshold frequency",
+   "intensity"
+  ],
+  "old_topics": [
+   "1.2",
+   "12.1"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p2-3591": {
+  "status": "done",
+  "subpoints": [
+   "1.2.3",
+   "1.2.4",
+   "1.2.15"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Draw labelled force arrows on a parachute mass, a car and a conical pendulum bob, then discuss how the forces give constant speed in each case.",
+  "types": [
+   "data",
+   "explanation"
+  ],
+  "marks": 10,
+  "era": "guide1999",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "free_body_diagram",
+   "terminal_velocity",
+   "balanced_forces",
+   "centripetal_force",
+   "conical_pendulum"
+  ],
+  "keywords": [
+   "free body diagram",
+   "constant velocity",
+   "parachute",
+   "conical pendulum",
+   "centripetal force"
+  ],
+  "old_topics": [
+   "2.2",
+   "6.1"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p2-3592": {
+  "status": "done",
+  "subpoints": [
+   "2.4.6",
+   "2.4.9",
+   "2.4.13"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "A refrigerator is modelled as a reversed gas cycle of two adiabatic and two isobaric processes. Sketch the cycle on a P-V diagram, identify the heat-in and heat-out stages, explain the second law, and calculate the maximum heat extraction rate for a 150 W motor between 0 °C and 25 °C.",
+  "types": [
+   "data",
+   "recall",
+   "explanation",
+   "calculation"
+  ],
+  "marks": 11,
+  "era": "guide1999",
+  "currency": "current",
+  "currency_share": 0.91,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "pv_diagram_cycle",
+   "adiabatic_process",
+   "isobaric_process",
+   "second_law_thermodynamics",
+   "carnot_coefficient_of_performance",
+   "refrigerator"
+  ],
+  "keywords": [
+   "refrigerator",
+   "heat engine",
+   "adiabatic",
+   "coefficient of performance",
+   "second law",
+   "pV diagram"
+  ],
+  "old_topics": [
+   "3.2"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p2-3593": {
+  "status": "done",
+  "subpoints": [
+   "5.3.2",
+   "5.3.17",
+   "5.3.21"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 3,
+  "text": "An ionisation chamber with a thorium-230 alpha source: describe how the current arises, estimate ionisations per second from 50 pA, and find alpha energy. Then explain discrete nuclear energy levels, decay constant and mass of the source, and mass defect.",
+  "types": [
+   "explanation",
+   "calculation"
+  ],
+  "marks": 30,
+  "era": "guide1999",
+  "currency": "partly",
+  "currency_share": 0.75,
+  "currency_why": "parts (c)(i), (c)(ii) are not in the current guide",
+  "level_now": null,
+  "concepts": [
+   "ionisation_chamber",
+   "alpha_decay",
+   "nuclear_energy_levels",
+   "decay_constant",
+   "half_life",
+   "mass_defect"
+  ],
+  "keywords": [
+   "ionisation chamber",
+   "thorium-230",
+   "alpha particle",
+   "decay constant",
+   "mass defect",
+   "half-life"
+  ],
+  "old_topics": [
+   "12.2",
+   "5.1",
+   "7.1",
+   "7.3"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p2-3594": {
+  "status": "done",
+  "subpoints": [
+   "3.4.3",
+   "3.3.11",
+   "3.3.9"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Standing waves on a violin string: sketch modes, compute wavelength, harmonic frequency, tension and shortened length. Then explain beats and Young's double-slit experiment with monochromatic and white light.",
+  "types": [
+   "data",
+   "calculation",
+   "explanation"
+  ],
+  "marks": 30,
+  "era": "guide1999",
+  "currency": "partly",
+  "currency_share": 0.8,
+  "currency_why": "parts (d) are not in the current guide",
+  "level_now": null,
+  "concepts": [
+   "standing_waves_on_string",
+   "harmonics",
+   "wave_speed_on_string",
+   "beats",
+   "double_slit_interference",
+   "wave_interference"
+  ],
+  "keywords": [
+   "violin string",
+   "fundamental",
+   "harmonic",
+   "tension",
+   "beats",
+   "Young's double slit"
+  ],
+  "old_topics": [
+   "4.4",
+   "4.5"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p2-3595": {
+  "status": "done",
+  "subpoints": [
+   "1.1.6",
+   "1.2.11",
+   "1.4.10"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Ball dropped from 20 m bounces elastically: kinematics, velocity-time graph, momentum conservation and SHM justification. Then a bullet embedded in a block with friction, and a turntable with a mass dropped on it (angular momentum).",
+  "types": [
+   "explanation",
+   "data",
+   "calculation"
+  ],
+  "marks": 30,
+  "era": "guide1999",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "free_fall_kinematics",
+   "velocity_time_graph",
+   "inelastic_collision",
+   "work_energy_friction",
+   "angular_momentum_conservation",
+   "shm_conditions"
+  ],
+  "keywords": [
+   "bouncing ball",
+   "bullet block",
+   "turntable",
+   "angular momentum",
+   "friction",
+   "SHM"
+  ],
+  "old_topics": [
+   "10.1",
+   "2.1",
+   "2.3",
+   "2.4",
+   "4.1"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p2-3596": {
+  "status": "done",
+  "subpoints": [
+   "1.3.10",
+   "1.3.9",
+   "2.5.12"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "DC motor structure, commutator, efficiency of a motor lifting a mass, transformer, and converting to an AC generator with output graph.",
+  "types": [
+   "calculation",
+   "explanation"
+  ],
+  "marks": 30,
+  "era": "guide1999",
+  "currency": "partly",
+  "currency_share": 0.77,
+  "currency_why": "parts (a)(ii), (c)(ii) are not in the current guide",
+  "level_now": null,
+  "concepts": [
+   "dc_motor",
+   "commutator",
+   "motor_efficiency",
+   "transformers",
+   "ac_generator",
+   "rms_voltage"
+  ],
+  "keywords": [
+   "motor",
+   "commutator",
+   "transformer",
+   "generator",
+   "efficiency",
+   "rms"
+  ],
+  "old_topics": [
+   "11.2",
+   "11.3",
+   "2.3",
+   "5.2",
+   "5.4"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p2-3597": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Explain by scaling why a child 70% as tall loses heat at about half her father's rate, and why she still cannot survive cold exposure as long.",
+  "types": [
+   "explanation"
+  ],
+  "marks": 6,
+  "era": "guide1999",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "surface_area_to_volume_ratio",
+   "rate_of_heat_loss",
+   "thermal_capacity_scaling"
+  ],
+  "keywords": [
+   "scaling",
+   "surface area to volume",
+   "heat loss",
+   "body size"
+  ],
+  "old_topics": [
+   "3.1",
+   "3.2"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "D"
+ },
+ "p2-3598": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Asks for two assumptions needed to apply Poiseuille's equation to blood flow. Then asks how arterial thickening and hardening affect flow rate, blood pressure and flow control.",
+  "types": [
+   "recall",
+   "explanation"
+  ],
+  "marks": 7,
+  "era": "guide1999",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "poiseuille_equation",
+   "viscous_flow",
+   "laminar_flow",
+   "blood_flow_rate",
+   "blood_pressure"
+  ],
+  "keywords": [
+   "Poiseuille",
+   "blood flow",
+   "arteriosclerosis",
+   "viscosity",
+   "laminar flow",
+   "blood pressure"
+  ],
+  "old_topics": [
+   "B.3"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "D"
+ },
+ "p2-3599": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Three audiograms are shown. Asks to describe how audiogram data are obtained, then to match patients to presbycusis, otosclerosis and noise-induced hearing loss with reasons.",
+  "types": [
+   "explanation"
+  ],
+  "marks": 8,
+  "era": "guide1999",
+  "currency": "legacy",
+  "currency_share": 0.38,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "audiogram",
+   "hearing_loss",
+   "threshold_of_hearing",
+   "sound_intensity_level",
+   "frequency_response_of_ear"
+  ],
+  "keywords": [
+   "audiogram",
+   "hearing loss",
+   "presbycusis",
+   "otosclerosis",
+   "noise exposure",
+   "decibel"
+  ],
+  "old_topics": [
+   "4.1"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "D"
+ },
+ "p2-3600": {
+  "status": "done",
+  "subpoints": [
+   "5.3.12"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Radioactive tracers in medicine: explain what a tracer is, and choose the best nuclide for blood volume measurement from half-life and decay data. Then explain biological half-life and find the fraction remaining after 24 h given physical and biological half-lives.",
+  "types": [
+   "explanation",
+   "calculation"
+  ],
+  "marks": 9,
+  "era": "guide1999",
+  "currency": "partly",
+  "currency_share": 0.44,
+  "currency_why": "parts (a), (c)(i) are not in the current guide",
+  "level_now": null,
+  "concepts": [
+   "radioactive_tracer",
+   "half_life",
+   "biological_half_life",
+   "effective_half_life",
+   "decay_modes"
+  ],
+  "keywords": [
+   "radioactive tracer",
+   "half-life",
+   "biological half-life",
+   "gamma",
+   "blood volume",
+   "medical physics"
+  ],
+  "old_topics": [
+   "7.1"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "D"
+ },
+ "p2-3601": {
+  "status": "done",
+  "subpoints": [
+   "1.2.14",
+   "4.1.4",
+   "4.1.2"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Newton and gravitation: the mathematical form he used in the Principia, the meaning of a universal force, a central force and an inverse square law. Then use g, the Earth's radius and the Moon's orbit data to compare the inverse-square-law acceleration with the centripetal acceleration.",
+  "types": [
+   "recall",
+   "explanation",
+   "calculation"
+  ],
+  "marks": 11,
+  "era": "guide1999",
+  "currency": "partly",
+  "currency_share": 0.55,
+  "currency_why": "parts (a), (d)(iii) are not in the current guide",
+  "level_now": null,
+  "concepts": [
+   "newtons_law_of_gravitation",
+   "inverse_square_law",
+   "central_force",
+   "centripetal_acceleration",
+   "moon_orbit"
+  ],
+  "keywords": [
+   "Newton",
+   "Principia",
+   "Moon",
+   "centripetal acceleration",
+   "inverse square law",
+   "central force"
+  ],
+  "old_topics": [
+   "6.1",
+   "6.2"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "E"
+ },
+ "p2-3602": {
+  "status": "done",
+  "subpoints": [
+   "1.3.1",
+   "2.1.9"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Mayer's mechanical equivalent of heat: find the percentage error from the gravitational PE of 1 kg falling 365 m compared with the heat needed to warm 1 kg of water by 1 °C. Then state the principle Joule established, sketch his apparatus with the two quantities measured, and give two sources of uncertainty.",
+  "types": [
+   "calculation",
+   "recall",
+   "data",
+   "explanation"
+  ],
+  "marks": 11,
+  "era": "guide1999",
+  "currency": "partly",
+  "currency_share": 0.86,
+  "currency_why": "only partly covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "mechanical_equivalent_of_heat",
+   "energy_conservation",
+   "specific_heat_capacity",
+   "joule_paddle_wheel_experiment",
+   "percentage_error"
+  ],
+  "keywords": [
+   "Mayer",
+   "Joule",
+   "mechanical equivalent of heat",
+   "paddle wheel",
+   "percentage error",
+   "specific heat"
+  ],
+  "old_topics": [
+   "2.3",
+   "3.2"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "E"
+ },
+ "p2-3603": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Using tables of particle properties, give the quark content of a neutron. For neutron beta decay via a W particle, state the interaction, the W's charge, baryon number and lepton number, and the quark change.",
+  "types": [
+   "recall",
+   "calculation",
+   "explanation"
+  ],
+  "marks": 8,
+  "era": "guide1999",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "quark_model",
+   "neutron_beta_decay",
+   "weak_interaction",
+   "conservation_laws",
+   "w_boson"
+  ],
+  "keywords": [
+   "neutron decay",
+   "quarks",
+   "W boson",
+   "weak interaction",
+   "baryon number",
+   "lepton number"
+  ],
+  "old_topics": [
+   "7.3"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "E"
+ },
+ "p2-3604": {
+  "status": "done",
+  "subpoints": [
+   "5.5.4"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 1,
+  "text": "Order five astronomical objects by size, then state what determines a star's final fate. Describe the Sun's evolution after the red giant stage and say which remnant it forms.",
+  "types": [
+   "recall",
+   "explanation"
+  ],
+  "marks": 8,
+  "era": "guide1999",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "stellar_evolution",
+   "white_dwarf",
+   "red_giant",
+   "planetary_nebula",
+   "chandrasekhar_limit",
+   "astronomical_scale"
+  ],
+  "keywords": [
+   "red giant",
+   "white dwarf",
+   "neutron star",
+   "black hole",
+   "stellar mass",
+   "planetary nebula"
+  ],
+  "old_topics": [
+   "D.1",
+   "D.2"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "F"
+ },
+ "p2-3605": {
+  "status": "done",
+  "subpoints": [
+   "3.5.3",
+   "3.5.4",
+   "5.1.6"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Explain the origin of dark lines in stellar spectra and what they reveal. Explain the wavelength shift, deduce what a 3.0% increase implies, and describe a feature of light from a non-visual binary.",
+  "types": [
+   "explanation",
+   "calculation"
+  ],
+  "marks": 11,
+  "era": "guide1999",
+  "currency": "current",
+  "currency_share": 0.91,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "absorption_spectra",
+   "doppler_effect",
+   "redshift",
+   "spectroscopic_binary",
+   "stellar_composition"
+  ],
+  "keywords": [
+   "dark lines",
+   "absorption spectrum",
+   "redshift",
+   "Doppler",
+   "spectroscopic binary",
+   "Fraunhofer"
+  ],
+  "old_topics": [
+   "7.1",
+   "D.2",
+   "D.4"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "F"
+ },
+ "p2-3606": {
+  "status": "done",
+  "subpoints": [
+   "2.1.17"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Explain Wien's law and sketch black-body curves, then calculate the peak wavelength of the 3 K background radiation. Discuss why the radiation matters, why multi-wavelength measurements are needed, and what an open universe implies.",
+  "types": [
+   "explanation",
+   "calculation",
+   "application"
+  ],
+  "marks": 11,
+  "era": "guide1999",
+  "currency": "partly",
+  "currency_share": 0.55,
+  "currency_why": "parts (c), (d), (e) are not in the current guide",
+  "level_now": null,
+  "concepts": [
+   "wien_displacement_law",
+   "cosmic_microwave_background",
+   "black_body_spectrum",
+   "big_bang_evidence",
+   "open_universe"
+  ],
+  "keywords": [
+   "Wien",
+   "3 K background",
+   "microwave",
+   "black body",
+   "big bang",
+   "open universe"
+  ],
+  "old_topics": [
+   "D.2",
+   "D.4"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "F"
+ },
+ "p2-3607": {
+  "status": "done",
+  "subpoints": [
+   "1.5.10",
+   "1.5.7",
+   "1.5.13"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 3,
+  "text": "Three observers in relative motion watch a ball dropped in a carriage. Sketch trajectories for low speeds, then use relativistic velocity addition, time dilation and spacetime diagrams for 0.40c and 0.80c.",
+  "types": [
+   "data",
+   "calculation",
+   "explanation"
+  ],
+  "marks": 16,
+  "era": "guide1999",
+  "currency": "current",
+  "currency_share": 0.94,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "galilean_relativity",
+   "relativistic_velocity_addition",
+   "time_dilation",
+   "spacetime_diagram",
+   "reference_frames"
+  ],
+  "keywords": [
+   "Galilean transformation",
+   "relativistic velocity addition",
+   "time dilation",
+   "world line",
+   "reference frame"
+  ],
+  "old_topics": [
+   "A.2",
+   "A.3"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "G"
+ },
+ "p2-3608": {
+  "status": "done",
+  "subpoints": [
+   "5.3.4",
+   "1.5.6",
+   "5.3.8"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Show the energy released in carbon-14 beta decay from atomic masses. Then find the ratio of the beta's kinetic to rest energy if it takes half the energy, and its speed.",
+  "types": [
+   "explanation",
+   "calculation"
+  ],
+  "marks": 8,
+  "era": "guide1999",
+  "currency": "partly",
+  "currency_share": 0.56,
+  "currency_why": "parts (b)(i) are not in the current guide",
+  "level_now": null,
+  "concepts": [
+   "beta_decay_energy",
+   "mass_energy_equivalence",
+   "relativistic_kinetic_energy",
+   "relativistic_speed"
+  ],
+  "keywords": [
+   "carbon-14",
+   "beta decay",
+   "mass defect",
+   "relativistic kinetic energy",
+   "antineutrino"
+  ],
+  "old_topics": [
+   "7.1",
+   "A.4"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "G"
+ },
+ "p2-3609": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 1,
+  "text": "Explain light deflection near the Sun using general relativity, and describe Eddington's 1919 measurement.",
+  "types": [
+   "explanation"
+  ],
+  "marks": 6,
+  "era": "guide1999",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "parts (a) are not in the current guide",
+  "level_now": null,
+  "concepts": [
+   "general_relativity",
+   "gravitational_light_deflection",
+   "spacetime_curvature",
+   "eddington_eclipse_experiment"
+  ],
+  "keywords": [
+   "general relativity",
+   "light bending",
+   "eclipse",
+   "Eddington",
+   "curved spacetime"
+  ],
+  "old_topics": [
+   "A.5"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "G"
+ },
+ "p2-3610": {
+  "status": "done",
+  "subpoints": [
+   "3.3.5"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Explains total internal reflection at a boundary between two materials (n2>n1) with ray diagrams. Also asks why TIR beats mirror reflection, and why optic fibre cladding is used with only slightly lower index.",
+  "types": [
+   "explanation",
+   "recall"
+  ],
+  "marks": 7,
+  "era": "guide1999",
+  "currency": "partly",
+  "currency_share": 0.71,
+  "currency_why": "only partly covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "total_internal_reflection",
+   "critical_angle",
+   "optic_fibre_cladding",
+   "refraction"
+  ],
+  "keywords": [
+   "total internal reflection",
+   "critical angle",
+   "optic fibre",
+   "cladding",
+   "refractive index"
+  ],
+  "old_topics": [
+   "4.4",
+   "C.3"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "H"
+ },
+ "p2-3611": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 3,
+  "text": "Thin air-wedge interference between glass plates: draw fringes, explain their formation, find the sample thickness, effect of white light, and the model of light.",
+  "types": [
+   "data",
+   "explanation",
+   "recall"
+  ],
+  "marks": 10,
+  "era": "guide1999",
+  "currency": "legacy",
+  "currency_share": 0.2,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "thin_film_interference",
+   "air_wedge",
+   "path_difference",
+   "phase_change_on_reflection",
+   "wave_model_of_light"
+  ],
+  "keywords": [
+   "air wedge",
+   "interference",
+   "fringes",
+   "thin film",
+   "white light"
+  ],
+  "old_topics": [
+   "9.3"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "H"
+ },
+ "p2-3612": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Simple camera with fixed thin lens at 35 mm from the film: explain with a diagram why a smaller aperture sharpens the image, give the focal length, and calculate lens movement for an object 1.20 m away.",
+  "types": [
+   "explanation",
+   "recall",
+   "calculation"
+  ],
+  "marks": 7,
+  "era": "guide1999",
+  "currency": "legacy",
+  "currency_share": 0.14,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "thin_lens_equation",
+   "camera_aperture",
+   "spherical_aberration",
+   "focal_length"
+  ],
+  "keywords": [
+   "camera",
+   "aperture",
+   "thin lens",
+   "focal length",
+   "image distance"
+  ],
+  "old_topics": [],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "H"
+ },
+ "p2-3613": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Explain why no light is seen through two Polaroid sheets (crossed polarisers), then sketch intensity against rotation angle of sheet B through 360°.",
+  "types": [
+   "explanation",
+   "data"
+  ],
+  "marks": 6,
+  "era": "guide1999",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "polarization",
+   "polaroid",
+   "crossed_polarisers",
+   "malus_law",
+   "unpolarised_light"
+  ],
+  "keywords": [
+   "polarisation",
+   "Polaroid",
+   "Malus's law",
+   "crossed polarisers",
+   "intensity graph"
+  ],
+  "old_topics": [
+   "4.4",
+   "9.4"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "H"
  }
 }
