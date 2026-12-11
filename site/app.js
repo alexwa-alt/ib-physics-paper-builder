@@ -598,8 +598,8 @@
     if (f.sessions.size && !q.sessions.some((s) => f.sessions.has(s))) return false;
     if (!q.years.some((y) => y >= f.yearFrom && y <= f.yearTo)) return false;
     if (f.types.size && !q.kinds.some((k) => f.types.has(k))) return false;
-    if (!statusOK(q, f.status)) return false;
-    if (q.tag?.no_ms && !f.showNoMs) return false;      // no mark scheme / answer found: hidden unless the box is ticked
+    if (q.tag?.no_ms && !f.showNoMs) return false;
+    if (!statusOK(q, f.status) && !(q.tag?.no_ms && f.showNoMs)) return false;  // no-mark-scheme questions are listed (flagged) whatever their syllabus status
     if (f.option.size && !f.option.has(q.tag?.option || "")) return false;
     if (f.diffs.size && !(q.tag && f.diffs.has(diffKey(q)))) return false;
     if (f.subpoint && !(q.tag && q.tag.subpoints.includes(f.subpoint))) return false;
