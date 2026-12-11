@@ -104,10 +104,13 @@ def static_head(mapping, syllabus, lean=False):
     return head
 
 
+MAX_SIDE = 7000
+
+
 def image_part(path, edge, dry):
     """(content blocks, tokens). In a dry run the image is only measured, not read and encoded."""
     if not dry:
-        block, size = image_block(path, edge)
+        block, size = image_block(path, edge or MAX_SIDE)      # the API refuses anything over 8,000 px a side
         return [block], image_tokens(*size)
     from PIL import Image
     with Image.open(path) as im:
