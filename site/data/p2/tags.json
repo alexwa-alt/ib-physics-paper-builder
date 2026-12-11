@@ -53922,6 +53922,40 @@
   "updated": "",
   "option": "F"
  },
+ "p2-1350": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 1,
+  "text": "Explain why the daytime sky on Earth is blue but the Moon's daytime sky is black. This needs Rayleigh scattering of sunlight by atmospheric molecules, which the Moon lacks.",
+  "types": [
+   "explanation"
+  ],
+  "marks": 3,
+  "era": "guide2009",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "rayleigh_scattering",
+   "scattering_of_light",
+   "atmosphere_and_sky_colour"
+  ],
+  "keywords": [
+   "blue sky",
+   "Rayleigh scattering",
+   "atmosphere",
+   "Moon",
+   "wavelength"
+  ],
+  "old_topics": [],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "G"
+ },
  "p2-1351": {
   "status": "done",
   "subpoints": [
@@ -53998,6 +54032,43 @@
   ],
   "old_topics": [
    "C.2"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "G"
+ },
+ "p2-1353": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Deduce the colour of a 260 nm thick soap film section seen in reflected white light, with n=1.33. This needs the thin-film interference condition including a phase change at the first surface.",
+  "types": [
+   "calculation"
+  ],
+  "marks": 4,
+  "era": "guide2009",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "thin_film_interference",
+   "phase_change_on_reflection",
+   "optical_path_difference",
+   "constructive_interference"
+  ],
+  "keywords": [
+   "soap film",
+   "thin film",
+   "interference",
+   "reflected light",
+   "refractive index"
+  ],
+  "old_topics": [
+   "9.3"
   ],
   "check": [],
   "model": "claude-sonnet-5-5",
@@ -54757,6 +54828,46 @@
   "model": "claude-sonnet-5-5",
   "updated": "",
   "option": "C"
+ },
+ "p2-1372": {
+  "status": "done",
+  "subpoints": [
+   "1.5.12",
+   "1.5.9"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Explain, using proper time, why light pulses that arrive simultaneously at Hermann also arrive simultaneously for Albert. The arrival is a single event at one place, so it is simultaneous in all frames.",
+  "types": [
+   "explanation"
+  ],
+  "marks": 3,
+  "era": "guide2009",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "simultaneity",
+   "proper_time",
+   "relativity_of_simultaneity",
+   "events_same_location"
+  ],
+  "keywords": [
+   "simultaneity",
+   "proper time",
+   "Albert",
+   "Hermann",
+   "carriage"
+  ],
+  "old_topics": [
+   "A.2"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "D"
  },
  "p2-1373": {
   "status": "done",
@@ -71884,6 +71995,41 @@
   "updated": "",
   "option": "J"
  },
+ "p2-1852": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Suggest features of string theory that make it more fundamental than the standard model. [Old option J, particle physics, HL.]",
+  "types": [
+   "application"
+  ],
+  "marks": 2,
+  "era": "guide2009",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "string_theory",
+   "standard_model",
+   "unification_of_forces",
+   "extra_dimensions"
+  ],
+  "keywords": [
+   "string theory",
+   "standard model",
+   "unification",
+   "gravity",
+   "extra dimensions"
+  ],
+  "old_topics": [],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "J"
+ },
  "p2-1853": {
   "status": "done",
   "subpoints": [
@@ -72206,6 +72352,43 @@
   "old_topics": [
    "5.2",
    "B.1"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "F"
+ },
+ "p2-1861": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Explain the function of base stations and the cellular exchange during a mobile phone call. [Old option F, Communications.]",
+  "types": [
+   "explanation"
+  ],
+  "marks": 3,
+  "era": "guide2009",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "mobile_phone_system",
+   "base_station",
+   "cellular_exchange",
+   "cell_handover"
+  ],
+  "keywords": [
+   "mobile phone",
+   "base station",
+   "cellular exchange",
+   "handover",
+   "cells"
+  ],
+  "old_topics": [
+   "F.5"
   ],
   "check": [],
   "model": "claude-sonnet-5-5",
@@ -73009,6 +73192,43 @@
   "updated": "",
   "option": "A"
  },
+ "p2-1882": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Outline how polarization is used in stress analysis. [Old option A.]",
+  "types": [
+   "explanation"
+  ],
+  "marks": 3,
+  "era": "guide2009",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "polarization",
+   "stress_analysis",
+   "photoelasticity",
+   "optical_activity"
+  ],
+  "keywords": [
+   "polarization",
+   "stress analysis",
+   "photoelasticity",
+   "polarizer",
+   "fringes"
+  ],
+  "old_topics": [
+   "4.4"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "A"
+ },
  "p2-1883": {
   "status": "done",
   "subpoints": [
@@ -73135,6 +73355,41 @@
   ],
   "old_topics": [
    "5.2"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "C"
+ },
+ "p2-1886": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 1,
+  "text": "State two environmental issues arising from increased mobile phone use.",
+  "types": [
+   "recall"
+  ],
+  "marks": 2,
+  "era": "guide2009",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "mobile_phone_environmental_impact",
+   "electronic_waste"
+  ],
+  "keywords": [
+   "mobile phones",
+   "environment",
+   "e-waste",
+   "energy consumption",
+   "base stations"
+  ],
+  "old_topics": [
+   "C.4"
   ],
   "check": [],
   "model": "claude-sonnet-5-5",
@@ -74717,6 +74972,42 @@
   "updated": "",
   "option": "H"
  },
+ "p2-1935": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 1,
+  "text": "Outline how laser light can be used to measure the percentage of oxygen in blood.",
+  "types": [
+   "explanation"
+  ],
+  "marks": 3,
+  "era": "guide2009",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "pulse_oximetry",
+   "absorption_of_light_by_haemoglobin",
+   "laser_medical_use"
+  ],
+  "keywords": [
+   "laser",
+   "oximetry",
+   "blood oxygen",
+   "absorption",
+   "wavelength"
+  ],
+  "old_topics": [
+   "C.5"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "H"
+ },
  "p2-1936": {
   "status": "done",
   "subpoints": [],
@@ -75743,6 +76034,43 @@
   "updated": "",
   "option": "E"
  },
+ "p2-1961": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Explain quantitatively, using Newton's assumptions of an infinite, uniform, static universe, how Olbers' paradox arises using spherical shells.",
+  "types": [
+   "explanation"
+  ],
+  "marks": 4,
+  "era": "guide2009",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "olbers_paradox",
+   "inverse_square_law_brightness",
+   "infinite_static_universe",
+   "shell_model"
+  ],
+  "keywords": [
+   "Olbers' paradox",
+   "shells",
+   "apparent brightness",
+   "infinite universe",
+   "uniform stars"
+  ],
+  "old_topics": [
+   "D.4"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "E"
+ },
  "p2-1962": {
   "status": "done",
   "subpoints": [],
@@ -76136,6 +76464,43 @@
    "spaceship"
   ],
   "old_topics": [],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "H"
+ },
+ "p2-1972": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "A proton is accelerated from rest through 2.5 GV. Determine its momentum after acceleration.",
+  "types": [
+   "calculation"
+  ],
+  "marks": 4,
+  "era": "guide2009",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "relativistic_momentum",
+   "relativistic_energy",
+   "work_done_by_potential_difference",
+   "rest_energy"
+  ],
+  "keywords": [
+   "proton",
+   "relativistic momentum",
+   "2.5 GV",
+   "total energy",
+   "rest energy"
+  ],
+  "old_topics": [
+   "A.3"
+  ],
   "check": [],
   "model": "claude-sonnet-5-5",
   "updated": "",
@@ -87882,6 +88247,45 @@
   "updated": "",
   "option": "C"
  },
+ "p2-2271": {
+  "status": "done",
+  "subpoints": [
+   "1.3.1"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 1,
+  "text": "Asks how an 'energy crisis' can exist if energy is conserved, and why 'using up' resources matters, illustrated with one example. The answer relies on energy degrading into less useful forms, such as dissipated thermal energy.",
+  "types": [
+   "explanation"
+  ],
+  "marks": 4,
+  "era": "guide1999",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "energy_conservation",
+   "energy_degradation",
+   "non_renewable_resources",
+   "fossil_fuels"
+  ],
+  "keywords": [
+   "energy crisis",
+   "conservation of energy",
+   "degradation of energy",
+   "fossil fuels",
+   "resources"
+  ],
+  "old_topics": [
+   "8.1"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "C"
+ },
  "p2-2272": {
   "status": "done",
   "subpoints": [
@@ -89141,6 +89545,43 @@
   "updated": "",
   "option": "G"
  },
+ "p2-2301": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 1,
+  "text": "Asks what measurements Eddington made during the 1919 solar eclipse and how they supported general relativity. The answer covers the apparent shift in star positions near the Sun due to light bending.",
+  "types": [
+   "explanation"
+  ],
+  "marks": 4,
+  "era": "guide1999",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "gravitational_light_bending",
+   "eddington_eclipse_experiment",
+   "general_relativity_evidence",
+   "spacetime_curvature"
+  ],
+  "keywords": [
+   "Eddington",
+   "1919 eclipse",
+   "light bending",
+   "general relativity",
+   "star positions"
+  ],
+  "old_topics": [
+   "A.5"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "G"
+ },
  "p2-2302": {
   "status": "done",
   "subpoints": [
@@ -90301,6 +90742,43 @@
   "old_topics": [
    "A.2",
    "A.4"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "G"
+ },
+ "p2-2329": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 1,
+  "text": "Asks what measurements Eddington made during the 1919 solar eclipse and how they supported general relativity. The answer covers the apparent shift in star positions near the Sun due to light bending.",
+  "types": [
+   "explanation"
+  ],
+  "marks": 4,
+  "era": "guide1999",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "gravitational_light_bending",
+   "eddington_eclipse_experiment",
+   "general_relativity_evidence",
+   "spacetime_curvature"
+  ],
+  "keywords": [
+   "Eddington",
+   "1919 eclipse",
+   "light bending",
+   "general relativity",
+   "star positions"
+  ],
+  "old_topics": [
+   "A.5"
   ],
   "check": [],
   "model": "claude-sonnet-5-5",
@@ -91806,6 +92284,46 @@
   "updated": "",
   "option": "C"
  },
+ "p2-2367": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Blood pressure given in mm of mercury: explain systolic and diastolic, convert 80 mmHg to kPa, explain why the upper arm is used, and estimate the ankle reading when standing. State one assumption.",
+  "types": [
+   "explanation",
+   "calculation"
+  ],
+  "marks": 10,
+  "era": "guide1999",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "fluid_pressure_rho_g_h",
+   "blood_pressure",
+   "systolic_diastolic",
+   "pressure_units_conversion",
+   "hydrostatic_pressure_in_body"
+  ],
+  "keywords": [
+   "blood pressure",
+   "mmHg",
+   "systolic",
+   "diastolic",
+   "hydrostatic pressure",
+   "sphygmomanometer"
+  ],
+  "old_topics": [
+   "3.2"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "D"
+ },
  "p2-2368": {
   "status": "done",
   "subpoints": [],
@@ -92057,6 +92575,44 @@
   "old_topics": [
    "A.1",
    "A.2"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "G"
+ },
+ "p2-2374": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Explain how a hammer and feather landing together on the Moon shows gravitational and inertial mass are equivalent.",
+  "types": [
+   "explanation"
+  ],
+  "marks": 4,
+  "era": "guide1999",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "gravitational_vs_inertial_mass",
+   "equivalence_principle",
+   "gravitational_acceleration",
+   "general_relativity"
+  ],
+  "keywords": [
+   "equivalence principle",
+   "inertial mass",
+   "gravitational mass",
+   "hammer feather",
+   "Moon",
+   "free fall"
+  ],
+  "old_topics": [
+   "A.5"
   ],
   "check": [],
   "model": "claude-sonnet-5-5",
@@ -93060,6 +93616,41 @@
    "A.2",
    "A.3"
   ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "G"
+ },
+ "p2-2398": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Explain gravitational redshift and outline an experiment demonstrating it.",
+  "types": [
+   "explanation"
+  ],
+  "marks": 5,
+  "era": "guide1999",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "gravitational_redshift",
+   "general_relativity",
+   "pound_rebka_experiment",
+   "photon_energy_in_gravitational_field"
+  ],
+  "keywords": [
+   "gravitational redshift",
+   "general relativity",
+   "Pound-Rebka",
+   "photon",
+   "gravitational potential"
+  ],
+  "old_topics": [],
   "check": [],
   "model": "claude-sonnet-5-5",
   "updated": "",
@@ -94181,6 +94772,43 @@
   "updated": "",
   "option": "G"
  },
+ "p2-2425": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Explain what gravitational redshift is (a prediction of general relativity) and outline an experiment that demonstrates it.",
+  "types": [
+   "explanation"
+  ],
+  "marks": 5,
+  "era": "guide1999",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "gravitational_redshift",
+   "general_relativity",
+   "pound_rebka_experiment",
+   "equivalence_principle"
+  ],
+  "keywords": [
+   "gravitational redshift",
+   "general relativity",
+   "Pound-Rebka",
+   "photon frequency",
+   "gravitational field"
+  ],
+  "old_topics": [
+   "A.4"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "G"
+ },
  "p2-2426": {
   "status": "done",
   "subpoints": [],
@@ -94828,6 +95456,45 @@
    "3.1",
    "8.1",
    "B.4"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "E"
+ },
+ "p2-2441": {
+  "status": "done",
+  "subpoints": [
+   "5.2.2"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Explain, using the photon model, why the photoelectric effect has a cut-off frequency and no measurable time delay.",
+  "types": [
+   "explanation"
+  ],
+  "marks": 4,
+  "era": "guide1999",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "photoelectric_effect",
+   "photon_model",
+   "threshold_frequency",
+   "work_function"
+  ],
+  "keywords": [
+   "photoelectric effect",
+   "cut-off frequency",
+   "photon",
+   "work function",
+   "wave model"
+  ],
+  "old_topics": [
+   "12.1"
   ],
   "check": [],
   "model": "claude-sonnet-5-5",
@@ -96161,6 +96828,44 @@
   ],
   "old_topics": [
    "3.2"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "E"
+ },
+ "p2-2473": {
+  "status": "done",
+  "subpoints": [
+   "5.2.2"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 1,
+  "text": "Explain, using the photon model, why a cut-off frequency exists in the photoelectric effect.",
+  "types": [
+   "explanation"
+  ],
+  "marks": 3,
+  "era": "guide1999",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "photoelectric_effect",
+   "photon_model",
+   "threshold_frequency",
+   "work_function"
+  ],
+  "keywords": [
+   "photoelectric effect",
+   "cut-off frequency",
+   "photon",
+   "work function"
+  ],
+  "old_topics": [
+   "12.1"
   ],
   "check": [],
   "model": "claude-sonnet-5-5",
@@ -117428,6 +118133,78 @@
   "updated": "",
   "option": "D"
  },
+ "p2-2975": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 1,
+  "text": "State and explain why muscle-bone lever systems in the body have a mechanical advantage much less than one. The answer rests on the muscle attaching close to the joint, so the load arm is much longer than the effort arm.",
+  "types": [
+   "explanation"
+  ],
+  "marks": 4,
+  "era": "guide1999",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "lever_mechanical_advantage",
+   "torque_moments",
+   "muscle_bone_levers"
+  ],
+  "keywords": [
+   "lever",
+   "mechanical advantage",
+   "muscle",
+   "joint",
+   "moment"
+  ],
+  "old_topics": [
+   "2.2"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "D"
+ },
+ "p2-2976": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Describe and explain how the interaction of ionizing radiation with cells accounts for effects appearing either soon after exposure or many years later.",
+  "types": [
+   "explanation"
+  ],
+  "marks": 6,
+  "era": "guide1999",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "ionizing_radiation_cell_damage",
+   "somatic_effects",
+   "dna_mutation_cancer"
+  ],
+  "keywords": [
+   "ionizing radiation",
+   "cell damage",
+   "DNA",
+   "cancer",
+   "delayed effects"
+  ],
+  "old_topics": [
+   "7.1"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "D"
+ },
  "p2-2977": {
   "status": "done",
   "subpoints": [],
@@ -118536,6 +119313,42 @@
   "check": [],
   "model": "claude-sonnet-5-5",
   "updated": ""
+ },
+ "p2-3003": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "A cylindrical bone of length L and area A breaks under maximum weight W. Determine the maximum weight when all linear dimensions are doubled.",
+  "types": [
+   "calculation"
+  ],
+  "marks": 4,
+  "era": "guide1999",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "stress",
+   "breaking_stress",
+   "scaling_area"
+  ],
+  "keywords": [
+   "stress",
+   "bone",
+   "scaling",
+   "cross-sectional area",
+   "breaking"
+  ],
+  "old_topics": [
+   "2.2"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "D"
  },
  "p2-3004": {
   "status": "done",
@@ -125804,6 +126617,44 @@
   "model": "claude-sonnet-5-5",
   "updated": ""
  },
+ "p2-3186": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Questions on human hearing: the audible frequency range, the role of the middle ear, how the cochlea distinguishes frequencies, and how changes in cochlear function affect speech discrimination. It also asks for the hearing loss in dB for a minimum audible intensity of 6.0×10^-9 W m^-2 at 3 kHz.",
+  "types": [
+   "recall",
+   "explanation",
+   "calculation"
+  ],
+  "marks": 9,
+  "era": "guide1999",
+  "currency": "legacy",
+  "currency_share": 0.11,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "human_ear",
+   "cochlea_frequency_discrimination",
+   "hearing_loss_decibel",
+   "sound_intensity_level"
+  ],
+  "keywords": [
+   "ear",
+   "cochlea",
+   "hearing loss",
+   "dB",
+   "middle ear",
+   "speech"
+  ],
+  "old_topics": [],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "D"
+ },
  "p2-3187": {
   "status": "done",
   "subpoints": [],
@@ -128313,6 +129164,42 @@
   "updated": "",
   "option": "C"
  },
+ "p2-3248": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Determine the ratio of rate of energy loss per unit mass for a 20 kg dog to that of a 35 kg dog. This needs the surface-area/volume scaling argument for heat loss.",
+  "types": [
+   "calculation"
+  ],
+  "marks": 4,
+  "era": "guide1999",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "surface_area_to_volume_ratio",
+   "scaling_heat_loss",
+   "body_mass_scaling"
+  ],
+  "keywords": [
+   "energy loss",
+   "scaling",
+   "surface area",
+   "mass ratio",
+   "dogs"
+  ],
+  "old_topics": [
+   "3.2"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "D"
+ },
  "p2-3249": {
   "status": "done",
   "subpoints": [],
@@ -128462,6 +129349,45 @@
   ],
   "old_topics": [
    "6.2"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "E"
+ },
+ "p2-3253": {
+  "status": "done",
+  "subpoints": [
+   "4.3.3"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Outline how Thomson measured the speed of electrons passing through the electric field in his charge-to-mass experiment.",
+  "types": [
+   "explanation"
+  ],
+  "marks": 4,
+  "era": "guide1999",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "thomson_experiment",
+   "crossed_fields",
+   "velocity_selector",
+   "electron_charge_mass_ratio"
+  ],
+  "keywords": [
+   "Thomson",
+   "e/m",
+   "cathode ray",
+   "velocity selector",
+   "crossed fields"
+  ],
+  "old_topics": [
+   "5.4"
   ],
   "check": [],
   "model": "claude-sonnet-5-5",
@@ -128672,6 +129598,44 @@
    "electron",
    "potential difference",
    "Lorentz factor"
+  ],
+  "old_topics": [
+   "A.2"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "G"
+ },
+ "p2-3259": {
+  "status": "done",
+  "subpoints": [
+   "1.5.12"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Discuss whether observer B beside the track sees lights switched on at the two ends of a moving carriage as simultaneous, given A sees them simultaneously.",
+  "types": [
+   "explanation"
+  ],
+  "marks": 4,
+  "era": "guide1999",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "relativity_of_simultaneity",
+   "light_speed_invariance",
+   "reference_frame"
+  ],
+  "keywords": [
+   "simultaneity",
+   "train",
+   "reference frame",
+   "special relativity",
+   "events"
   ],
   "old_topics": [
    "A.2"
@@ -129760,6 +130724,44 @@
   "model": "claude-sonnet-5-5",
   "updated": "",
   "option": "F"
+ },
+ "p2-3285": {
+  "status": "done",
+  "subpoints": [
+   "1.5.12"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Lucinda sees two birds land simultaneously at the ends of a moving carriage. State and explain whether Simon, at the carriage midpoint, observes the landings as simultaneous.",
+  "types": [
+   "explanation"
+  ],
+  "marks": 4,
+  "era": "guide1999",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "relativity_of_simultaneity",
+   "inertial_frame",
+   "finite_speed_of_light"
+  ],
+  "keywords": [
+   "simultaneity",
+   "reference frames",
+   "railway carriage",
+   "light signals",
+   "relativity"
+  ],
+  "old_topics": [
+   "A.2"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "G"
  },
  "p2-3286": {
   "status": "done",
@@ -131116,6 +132118,44 @@
   "updated": "",
   "option": "F"
  },
+ "p2-3318": {
+  "status": "done",
+  "subpoints": [
+   "1.5.12"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Lucinda sees two birds land simultaneously at the ends of a moving carriage. State and explain whether Simon, at the carriage midpoint, observes the landings as simultaneous.",
+  "types": [
+   "explanation"
+  ],
+  "marks": 4,
+  "era": "guide1999",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "relativity_of_simultaneity",
+   "inertial_frame",
+   "finite_speed_of_light"
+  ],
+  "keywords": [
+   "simultaneity",
+   "reference frames",
+   "railway carriage",
+   "light signals",
+   "relativity"
+  ],
+  "old_topics": [
+   "A.2"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "G"
+ },
  "p2-3319": {
   "status": "done",
   "subpoints": [
@@ -132383,6 +133423,41 @@
   ],
   "old_topics": [
    "A.2"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "G"
+ },
+ "p2-3349": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "A particle X of rest mass 3520 MeV c^-2 decays at rest into two identical particles Y, each with momentum 1490 MeV c^-1. Determine the rest energy of Y.",
+  "types": [
+   "calculation"
+  ],
+  "marks": 4,
+  "era": "guide1999",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "relativistic_energy_momentum",
+   "energy_conservation",
+   "particle_decay"
+  ],
+  "keywords": [
+   "relativistic decay",
+   "rest energy",
+   "momentum",
+   "E^2=p^2c^2+m^2c^4"
+  ],
+  "old_topics": [
+   "A.3"
   ],
   "check": [],
   "model": "claude-sonnet-5-5",

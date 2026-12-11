@@ -69891,6 +69891,263 @@
   "model": "claude-haiku-5-5",
   "updated": ""
  },
+ "p1a-2456": {
+  "status": "done",
+  "subpoints": [
+   "4.2.16"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 1,
+  "text": "An alpha particle is accelerated through a potential difference of 10 kV. Its gain in kinetic energy is\nA. 10 eV.\nB. 20 eV.\nC. 10 keV.\nD. 20 keV.",
+  "type": "calculation",
+  "era": "guide2009",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "electric_potential_energy_change",
+   "charge_of_alpha_particle",
+   "electronvolt_energy_unit"
+  ],
+  "keywords": [
+   "alpha particle",
+   "potential difference",
+   "kinetic energy gain",
+   "electronvolt",
+   "accelerated"
+  ],
+  "old_topics": [],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-2457": {
+  "status": "done",
+  "subpoints": [
+   "2.5.9"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 1,
+  "text": "A copper wire, of electric resistance R, has a length L and a cross-section area S. Another copper wire has a length 2L and a cross-section area of S/2. Which of the following is the resistance of this wire?\nA. R/4\nB. R/2\nC. 2R\nD. 4R",
+  "type": "calculation",
+  "era": "guide2009",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "resistivity",
+   "resistance_dependence_on_length_and_area"
+  ],
+  "keywords": [
+   "resistance",
+   "resistivity",
+   "wire length",
+   "cross-section area",
+   "copper wire"
+  ],
+  "old_topics": [],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-2458": {
+  "status": "done",
+  "subpoints": [
+   "2.5.15",
+   "2.5.13"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "The circuit shows a light-dependent resistor (LDR) in series with a resistor and a cell. The emf of the cell is ε. The internal resistance of the cell is negligible.\nWhen light shines on the LDR, the potential difference across the resistor will\nA. stay the same.\nB. decrease.\nC. increase but always be less than ε.\nD. increase and exceed ε.",
+  "type": "conceptual",
+  "era": "guide2009",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "light_dependent_resistor",
+   "series_circuit_potential_division",
+   "emf_conservation_in_circuit"
+  ],
+  "keywords": [
+   "LDR",
+   "series circuit",
+   "potential difference",
+   "emf",
+   "light intensity"
+  ],
+  "old_topics": [],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-2459": {
+  "status": "done",
+  "subpoints": [
+   "4.2.6"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "The radius of a charged spherical conductor is R. Which of the following graphs best shows how the magnitude of the electrical field strength E varies with distance r from the centre of the sphere?\nA. [Graph: E decreasing smoothly from the centre, falling as 1/r² curve from r=0]\nB. [Graph: E rising linearly from 0 to a peak at r=R, then falling]\nC. [Graph: E constant from r=0 to r=R, then falling]\nD. [Graph: E zero inside r<R, then jumping to a peak at R and falling]",
+  "type": "graph_or_diagram",
+  "era": "guide2009",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "electric_field_of_charged_conductor",
+   "electric_field_inside_conductor_zero",
+   "inverse_square_field"
+  ],
+  "keywords": [
+   "charged sphere",
+   "conductor",
+   "electric field strength",
+   "inverse square",
+   "field graph"
+  ],
+  "old_topics": [],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-2460": {
+  "status": "done",
+  "subpoints": [
+   "4.3.1"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 1,
+  "text": "Which of the following gives the acceleration of an electron of electric charge e and mass m in a uniform electric field of strength E?\nA. E\nB. Ee\nC. Ee/m\nD. m/(Ee)",
+  "type": "calculation",
+  "era": "guide2009",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "electric_force_on_charge",
+   "newtons_second_law"
+  ],
+  "keywords": [
+   "electron",
+   "uniform electric field",
+   "acceleration",
+   "electric force",
+   "Newton's second law"
+  ],
+  "old_topics": [],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-2461": {
+  "status": "done",
+  "subpoints": [
+   "4.3.2",
+   "4.3.4"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 1,
+  "text": "A particle, of mass m and charge q, moves with velocity v perpendicularly to a magnetic field. The magnitude of the magnetic force acting on the particle at a particular point is F. Which of the following gives the magnitude of the magnetic field strength at that point?\nA. F/q\nB. F/m\nC. F/v\nD. F/(qv)",
+  "type": "calculation",
+  "era": "guide2009",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "magnetic_force_on_moving_charge",
+   "magnetic_field_strength_definition"
+  ],
+  "keywords": [
+   "magnetic force",
+   "moving charge",
+   "magnetic field strength",
+   "perpendicular velocity",
+   "rearrangement"
+  ],
+  "old_topics": [],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-2462": {
+  "status": "done",
+  "subpoints": [
+   "5.3.8",
+   "5.3.7"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 1,
+  "text": "Which of the following decay sequences would result in the daughter nucleus having the same proton number as the parent nucleus?\nA. Alpha followed by gamma\nB. Beta (β⁻) followed by gamma\nC. Alpha followed by beta (β⁻) followed by beta (β⁻)\nD. Beta (β⁻) followed by gamma followed by gamma",
+  "type": "conceptual",
+  "era": "guide2009",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "alpha_decay_changes",
+   "beta_minus_decay_changes",
+   "proton_number_conservation_in_decay"
+  ],
+  "keywords": [
+   "radioactive decay",
+   "alpha decay",
+   "beta minus decay",
+   "proton number",
+   "decay sequence"
+  ],
+  "old_topics": [],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-2463": {
+  "status": "done",
+  "subpoints": [
+   "5.3.2",
+   "5.3.4"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "The difference between the mass of a ¹²₆C nucleus and the sum of the masses of the individual nucleons is 0.1 u. Which of the following is approximately the binding energy of the nucleus?\nA. 90 MeV\nB. 90 MeV c⁻²\nC. 8 MeV\nD. 8 MeV c⁻²",
+  "type": "calculation",
+  "era": "guide2009",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "mass_defect",
+   "binding_energy",
+   "mass_energy_equivalence"
+  ],
+  "keywords": [
+   "binding energy",
+   "mass defect",
+   "carbon-12",
+   "unified atomic mass unit",
+   "MeV"
+  ],
+  "old_topics": [],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
  "p1a-2464": {
   "status": "done",
   "subpoints": [
@@ -86522,6 +86779,107 @@
   "model": "claude-haiku-5-5",
   "updated": ""
  },
+ "p1a-2984": {
+  "status": "done",
+  "subpoints": [
+   "4.1.7"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "A satellite is moved from a low orbit to a higher orbit. Which of the following accurately describes the energy of the satellite?\n[Table: columns Total energy, Gravitational potential energy, Kinetic energy]\nA. stays the same, decreases, increases\nB. stays the same, increases, decreases\nC. increases, decreases, increases\nD. increases, increases, decreases",
+  "type": "conceptual",
+  "era": "guide2009",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "orbital_energy",
+   "gravitational_potential_energy",
+   "kinetic_energy_in_orbit"
+  ],
+  "keywords": [
+   "satellite orbit",
+   "orbital energy",
+   "gravitational potential energy",
+   "kinetic energy",
+   "orbit raising"
+  ],
+  "old_topics": [
+   "6.2"
+  ],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-2985": {
+  "status": "done",
+  "subpoints": [
+   "4.4.2",
+   "4.4.4"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "A uniform magnetic field directed into the page occupies a region of width L. A conducting coil of width L moves at constant speed v, from left to right, through the field.\n[Diagram: square coil moving right through shaded field region of width L, field marked into the page]\nFrom the instant that the coil enters the field until the instant that the coil leaves the field, which of the following best describes the direction of the current induced in the coil?\nA. Anti-clockwise\nB. Clockwise\nC. Anti-clockwise then clockwise\nD. Clockwise then anti-clockwise",
+  "type": "conceptual",
+  "era": "guide2009",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "electromagnetic_induction",
+   "lenz_law",
+   "magnetic_flux_change"
+  ],
+  "keywords": [
+   "induced current",
+   "Lenz's law",
+   "moving coil",
+   "magnetic field",
+   "flux change direction"
+  ],
+  "old_topics": [
+   "11.1"
+  ],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-2986": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 1,
+  "text": "An ideal transformer has 200 turns of wire on the primary coil and 600 turns on the secondary coil. There is an alternating potential difference of frequency f and of peak value V across the primary coil. Which of the following best describes the emf across the secondary coil?\n[Table: columns Peak emf, Frequency; rows A-D]\nA. less than V, less than f\nB. less than V, equal to f\nC. greater than V, greater than f\nD. greater than V, equal to f",
+  "type": "conceptual",
+  "era": "guide2009",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "ideal_transformer",
+   "transformer_turns_ratio",
+   "frequency_conservation_in_ac"
+  ],
+  "keywords": [
+   "transformer",
+   "turns ratio",
+   "secondary emf",
+   "AC frequency",
+   "step-up transformer"
+  ],
+  "old_topics": [
+   "11.2"
+  ],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
  "p1a-2987": {
   "status": "done",
   "subpoints": [
@@ -86550,6 +86908,138 @@
    "independent of conditions"
   ],
   "old_topics": [],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-2988": {
+  "status": "done",
+  "subpoints": [
+   "5.3.8"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 1,
+  "text": "The reaction 14/7 N + 4/2 alpha -> 17/8 O + 1/1 p is an example of\nA. alpha decay.\nB. artificial transmutation.\nC. nuclear fusion.\nD. proton decay.",
+  "type": "conceptual",
+  "era": "guide2009",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "nuclear_transmutation",
+   "nuclear_reaction_conservation",
+   "alpha_particle_bombardment"
+  ],
+  "keywords": [
+   "artificial transmutation",
+   "nuclear reaction",
+   "alpha bombardment",
+   "nucleon number conservation",
+   "proton emission"
+  ],
+  "old_topics": [
+   "12.3"
+  ],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-2989": {
+  "status": "done",
+  "subpoints": [
+   "5.2.6"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "An electron accelerated from rest through a potential difference V has de Broglie wavelength λ. What is the wavelength of an electron accelerated from rest through a potential difference of 2V?\nA. 2λ\nB. λ/2\nC. sqrt(2λ)\nD. λ/sqrt(2)",
+  "type": "calculation",
+  "era": "guide2009",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "de_broglie_wavelength",
+   "electron_acceleration_energy",
+   "kinetic_energy_momentum_relation"
+  ],
+  "keywords": [
+   "de Broglie wavelength",
+   "electron acceleration",
+   "potential difference",
+   "wave-particle duality",
+   "momentum"
+  ],
+  "old_topics": [
+   "12.2"
+  ],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-2990": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 1,
+  "text": "Which of the following correctly shows the energy levels associated with the \"electron in a box\" model?\n[Four energy-level diagrams labelled A-D, each with energy axis and zero marked. A: three levels evenly spaced well above zero. B: three levels, lowest just above zero, gaps increasing upward. C: single level at zero. D: single level just below zero.]\nA. Diagram A\nB. Diagram B\nC. Diagram C\nD. Diagram D",
+  "type": "graph_or_diagram",
+  "era": "guide2009",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "quantized_energy_levels",
+   "electron_in_a_box",
+   "zero_point_energy"
+  ],
+  "keywords": [
+   "electron in a box",
+   "energy levels",
+   "quantization",
+   "zero point energy",
+   "discrete energy"
+  ],
+  "old_topics": [
+   "12.2"
+  ],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-2991": {
+  "status": "done",
+  "subpoints": [
+   "5.3.1"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 1,
+  "text": "The Bainbridge mass spectrometer provides evidence for the existence of\nA. atomic energy levels.\nB. nuclear energy levels.\nC. isotopes.\nD. the nucleus.",
+  "type": "conceptual",
+  "era": "guide2009",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "mass_spectrometry",
+   "isotopes"
+  ],
+  "keywords": [
+   "Bainbridge mass spectrometer",
+   "isotopes",
+   "mass to charge ratio",
+   "ion separation"
+  ],
+  "old_topics": [
+   "7.1"
+  ],
   "check": [],
   "model": "claude-haiku-5-5",
   "updated": ""
@@ -94740,6 +95230,40 @@
   ],
   "old_topics": [
    "2.1"
+  ],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-3256": {
+  "status": "done",
+  "subpoints": [
+   "1.2.8",
+   "1.2.9"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 1,
+  "text": "A constant force of 12 N is applied for 3.0 s to a body initially at rest. The final velocity of the body is 6.0 m s^-1. What is the mass of the body?\nA. 1.5 kg\nB. 6.0 kg\nC. 24 kg\nD. 36 kg",
+  "type": "calculation",
+  "era": "guide2009",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "impulse_momentum_theorem",
+   "newtons_second_law"
+  ],
+  "keywords": [
+   "impulse",
+   "momentum change",
+   "constant force",
+   "mass calculation",
+   "rest to final velocity"
+  ],
+  "old_topics": [
+   "2.3"
   ],
   "check": [],
   "model": "claude-haiku-5-5",
@@ -107198,6 +107722,169 @@
   "model": "claude-haiku-5-5",
   "updated": ""
  },
+ "p1a-3650": {
+  "status": "done",
+  "subpoints": [
+   "2.4.10"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "When an ideal gas in a thermally insulated chamber is compressed the volume V and pressure P are related by PV^γ = constant, where γ is a constant. Which one of the following plots would produce a straight-line graph?\nA. P against 1/V\nB. log P against log V\nC. P against log V\nD. log P against V",
+  "type": "graph_or_diagram",
+  "era": "guide1999",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "adiabatic_process",
+   "log_linearisation_of_power_law"
+  ],
+  "keywords": [
+   "adiabatic",
+   "PV^gamma",
+   "straight line graph",
+   "log plot",
+   "ideal gas"
+  ],
+  "old_topics": [
+   "3.3"
+  ],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-3651": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "The power P dissipated in a resistor of resistance R in which there is a current I is given by P = I²R. The uncertainty in the resistance is ±10% and the uncertainty in the current is ±3%. The best estimate for the uncertainty of the power dissipated is\nA. ±6%.\nB. ±9%.\nC. ±16%.\nD. ±19%.",
+  "type": "calculation",
+  "era": "guide1999",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "percentage_uncertainty",
+   "uncertainty_propagation_powers"
+  ],
+  "keywords": [
+   "uncertainty",
+   "percentage uncertainty",
+   "I squared R",
+   "power dissipated",
+   "propagation"
+  ],
+  "old_topics": [
+   "1.2"
+  ],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-3652": {
+  "status": "done",
+  "subpoints": [
+   "1.3.9"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 1,
+  "text": "When a car is moving at a speed v in a straight line the total force opposing its motion is F. The product Fv is a measure of the\nA. power developed by the car.\nB. rate of change of momentum of the car.\nC. work done by the car against the frictional forces.\nD. rate of change of kinetic energy of the car.",
+  "type": "conceptual",
+  "era": "guide1999",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "power_as_force_times_velocity"
+  ],
+  "keywords": [
+   "power",
+   "Fv",
+   "opposing force",
+   "work rate",
+   "car"
+  ],
+  "old_topics": [
+   "2.3"
+  ],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-3653": {
+  "status": "done",
+  "subpoints": [
+   "1.2.5"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "[Diagram: wooden block on inclined plane at angle θ with normal reaction N, friction Ff, and weight W.] Angle θ is the maximum angle before the block starts to slide. The coefficient of static friction is μ. Which one of the following relationships between W and N is correct?\nA. W = μN\nB. W cos θ = μN\nC. W sin θ = μN\nD. W sin θ = N",
+  "type": "conceptual",
+  "era": "guide1999",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "inclined_plane_friction",
+   "static_friction_limit"
+  ],
+  "keywords": [
+   "inclined plane",
+   "static friction",
+   "normal reaction",
+   "limiting angle",
+   "resolving forces"
+  ],
+  "old_topics": [
+   "2.2"
+  ],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-3654": {
+  "status": "done",
+  "subpoints": [
+   "1.1.2",
+   "1.2.11"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 1,
+  "text": "[Diagram: glider on friction-free air track between two elastic buffers.] Which one of the following graphs best represents the variation of velocity with time as the glider bounces back and forth between the elastic buffers?\nA. [sawtooth velocity graph]\nB. [square-wave velocity graph: constant positive and negative velocity plateaus with instant reversals]\nC. [trapezoidal graph with velocity never negative]\nD. [sinusoidal-like graph with trapezoidal segments]",
+  "type": "graph_or_diagram",
+  "era": "guide1999",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "elastic_collision_reversal",
+   "constant_speed_motion"
+  ],
+  "keywords": [
+   "elastic buffer",
+   "air track",
+   "velocity time graph",
+   "bouncing glider",
+   "reversal"
+  ],
+  "old_topics": [
+   "2.2"
+  ],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
  "p1a-3655": {
   "status": "done",
   "subpoints": [
@@ -109385,6 +110072,106 @@
   ],
   "old_topics": [
    "7.3"
+  ],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-3719": {
+  "status": "done",
+  "subpoints": [
+   "5.3.8"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 1,
+  "text": "The nuclide 214 82 Pb is radioactive and decays to a nuclide X by emitting a negative beta particle. Which one of the following gives the atomic number and mass number of the nuclide X?\nMass number / Atomic number\nA. 214 / 83\nB. 210 / 80\nC. 213 / 83\nD. 214 / 81",
+  "type": "conceptual",
+  "era": "guide1999",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "beta_minus_decay",
+   "nuclear_notation_conservation"
+  ],
+  "keywords": [
+   "beta decay",
+   "nucleon number",
+   "proton number",
+   "lead 214",
+   "daughter nuclide"
+  ],
+  "old_topics": [
+   "7.2"
+  ],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-3720": {
+  "status": "done",
+  "subpoints": [
+   "1.1.8"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 1,
+  "text": "A projectile is launched horizontally from a high tower. Which one of the following graphs best represents the vertical component of the projectile's velocity from the time it is launched to the time it hits the ground? Assume negligible air resistance.\nA. [arch-shaped curve, rising then falling to zero]\nB. [triangle, rising then falling to zero]\nC. [straight line from zero decreasing linearly (downward), then vertical drop at landing]\nD. [curve starting positive and decreasing to zero]",
+  "type": "graph_or_diagram",
+  "era": "guide1999",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "projectile_motion",
+   "independence_of_components",
+   "uniform_acceleration_vertical"
+  ],
+  "keywords": [
+   "horizontal projectile",
+   "vertical velocity",
+   "free fall",
+   "tower",
+   "velocity time graph"
+  ],
+  "old_topics": [
+   "2.1"
+  ],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-3721": {
+  "status": "done",
+  "subpoints": [
+   "1.1.6"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 1,
+  "text": "An astronaut drops an apple on the surface of the Moon where the acceleration due to gravity is 1/6 of that on Earth. The time it takes for the apple to fall to the ground compared with an apple dropped from the same height on Earth is\nA. the same.\nB. √6 times as long.\nC. 6 times as long.\nD. 36 times as long.",
+  "type": "calculation",
+  "era": "guide1999",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "free_fall",
+   "uniform_acceleration"
+  ],
+  "keywords": [
+   "free fall",
+   "Moon gravity",
+   "fall time",
+   "h = gt^2/2",
+   "comparison"
+  ],
+  "old_topics": [
+   "2.1"
   ],
   "check": [],
   "model": "claude-haiku-5-5",
@@ -157412,6 +158199,2425 @@
    "remaining mass"
   ],
   "old_topics": [],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-5150": {
+  "status": "done",
+  "subpoints": [
+   "1.2.5"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "A sphere of density ρ and radius R rests on the bottom of a tank of water. The buoyancy force on the sphere is F1. A sphere of density 2ρ and radius R/2 is at the bottom of the same tank. The buoyancy force on the second sphere is F2. What is F1/F2?\nA. 2\nB. 4\nC. 8\nD. 16",
+  "type": "calculation",
+  "era": "guide2016",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "buoyancy_archimedes_principle",
+   "volume_scaling_with_radius"
+  ],
+  "keywords": [
+   "buoyancy",
+   "Archimedes principle",
+   "sphere volume",
+   "fully submerged",
+   "density"
+  ],
+  "old_topics": [],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-5151": {
+  "status": "done",
+  "subpoints": [
+   "1.3.8",
+   "1.3.9"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 1,
+  "text": "A spring obeys Hooke's law and has a spring constant k. The spring is extended horizontally. The extension of the spring is x. When released, the spring returns to its original length in time Δt. What is the average power developed by the spring as it returns to its original length?\nA. kx/(2Δt)\nB. kx/Δt\nC. kx²/(2Δt)\nD. kx²/Δt",
+  "type": "calculation",
+  "era": "guide2016",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "elastic_potential_energy",
+   "average_power"
+  ],
+  "keywords": [
+   "Hooke's law",
+   "spring",
+   "elastic potential energy",
+   "average power",
+   "energy per time"
+  ],
+  "old_topics": [],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-5152": {
+  "status": "done",
+  "subpoints": [
+   "1.2.9",
+   "1.3.8"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 1,
+  "text": "An object of mass 5.0 kg is initially at rest. An impulse of 2.0 N s acts on the object. What is the final kinetic energy of the object?\nA. 0.40 J\nB. 10 J\nC. 20 J\nD. 40 J",
+  "type": "calculation",
+  "era": "guide2016",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "impulse_momentum_theorem",
+   "kinetic_energy_momentum_relation"
+  ],
+  "keywords": [
+   "impulse",
+   "momentum",
+   "kinetic energy",
+   "rest",
+   "final kinetic energy"
+  ],
+  "old_topics": [],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-5153": {
+  "status": "done",
+  "subpoints": [
+   "2.1.9",
+   "2.1.8"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "A block of ice of mass M is at its melting point. A smaller mass m of water at a temperature of T °C is placed on the top surface of the ice and remains there. The specific latent heat of fusion of ice is L and the specific heat capacity of water is c. What mass of ice melts?\nA. mcT/L\nB. mLT/c\nC. McT/L\nD. MLT/c",
+  "type": "calculation",
+  "era": "guide2016",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "latent_heat_of_fusion",
+   "specific_heat_capacity_cooling",
+   "energy_conservation_in_phase_change"
+  ],
+  "keywords": [
+   "ice melting",
+   "latent heat",
+   "specific heat capacity",
+   "water cooling",
+   "energy balance"
+  ],
+  "old_topics": [],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-5154": {
+  "status": "done",
+  "subpoints": [
+   "2.2.10",
+   "2.2.7"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 1,
+  "text": "What is a primary cause of the enhanced greenhouse effect?\nA. Melting of ice at Earth's poles\nB. Increases in volcanic activity\nC. Deforestation of rain forests\nD. Burning of fossil fuels",
+  "type": "conceptual",
+  "era": "guide2016",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "enhanced_greenhouse_effect",
+   "fossil_fuel_combustion_co2"
+  ],
+  "keywords": [
+   "enhanced greenhouse effect",
+   "fossil fuels",
+   "carbon dioxide",
+   "human activity",
+   "climate"
+  ],
+  "old_topics": [],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-5155": {
+  "status": "done",
+  "subpoints": [
+   "2.1.5",
+   "2.3.6"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "An ideal gas is held in a cylinder by a piston. The piston compresses the gas rapidly. The average speed of the gas molecules increases because the gas molecules...\nA. have a smaller volume available in which they can move.\nB. receive thermal energy transferred from outside the cylinder.\nC. receive energy from the piston as they collide with it.\nD. make more collisions every second with each other.",
+  "type": "conceptual",
+  "era": "guide2016",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "gas_temperature_and_kinetic_energy",
+   "work_done_by_gas",
+   "molecular_collisions_with_piston"
+  ],
+  "keywords": [
+   "ideal gas",
+   "piston",
+   "compression",
+   "average speed",
+   "kinetic theory"
+  ],
+  "old_topics": [],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-5156": {
+  "status": "done",
+  "subpoints": [
+   "2.5.13"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Three combinations of resistors are shown. The resistors are identical. P: two resistors in series followed by two resistors in parallel branches (one branch single resistor, the other single resistor) in parallel. Q: one resistor in series with three identical resistors in parallel. R: one resistor in series with a parallel arrangement of one resistor and a branch of two resistors in series. What is the total resistance of each combination in order of increasing resistance?\nA. P Q R\nB. Q P R\nC. P R Q\nD. Q R P",
+  "type": "calculation",
+  "era": "guide2016",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "series_resistors",
+   "parallel_resistance",
+   "combined_resistor_networks"
+  ],
+  "keywords": [
+   "resistors",
+   "series",
+   "parallel",
+   "total resistance",
+   "circuit combination"
+  ],
+  "old_topics": [
+   "5.2"
+  ],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-5157": {
+  "status": "done",
+  "subpoints": [
+   "2.5.4"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "A continuous belt of width 0.60 m travels at a constant speed of 2.5 m s^-1. The belt has a uniform distribution of charge of 5.0 mC m^-2 on its surface. As the belt passes a point all the charge is removed and is carried as a current in a wire. What is the current in the wire?\nA. 1.2 mA\nB. 7.5 mA\nC. 19 mA\nD. 21 mA",
+  "type": "calculation",
+  "era": "guide2016",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "surface_charge_density",
+   "current_as_charge_flow_rate"
+  ],
+  "keywords": [
+   "current",
+   "charge density",
+   "moving belt",
+   "van de Graaff",
+   "charge per second"
+  ],
+  "old_topics": [
+   "5.1"
+  ],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-5158": {
+  "status": "done",
+  "subpoints": [
+   "1.3.10",
+   "2.5.2"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 1,
+  "text": "A solar panel has a surface area of 0.20 m². The efficiency of the solar panel is 30%. At one instant the radiation intensity at normal incidence to the panel is 0.15 kJ m^-2 s^-1. What is the power output of the panel?\nA. 9.0 mW\nB. 30 mW\nC. 9.0 W\nD. 30 W",
+  "type": "calculation",
+  "era": "guide2016",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "solar_panel_efficiency",
+   "irradiance_power_input"
+  ],
+  "keywords": [
+   "solar panel",
+   "efficiency",
+   "irradiance",
+   "power output"
+  ],
+  "old_topics": [],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-5159": {
+  "status": "done",
+  "subpoints": [
+   "3.1.5",
+   "1.2.5"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "A mass-spring system oscillates with time period T1. [diagram: single spring with mass] Another identical spring is connected in parallel with the first spring as shown. The mass is unchanged. [diagram: two springs in parallel supporting mass] The time period of the oscillation for the two-spring system is T2. What is T2/T1?\nA. 1/2\nB. 1/√2\nC. √2\nD. 2",
+  "type": "calculation",
+  "era": "guide2016",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "mass_spring_period",
+   "springs_in_parallel"
+  ],
+  "keywords": [
+   "mass-spring",
+   "time period",
+   "springs in parallel",
+   "spring constant"
+  ],
+  "old_topics": [],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-5160": {
+  "status": "done",
+  "subpoints": [
+   "3.2.2",
+   "3.1.3"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 1,
+  "text": "A wave is travelling through a medium. The variation with time t of the displacement d of a particle in the medium is shown. [graph: sinusoidal d/nm from +5.0 to -5.0 against t/ms 0 to 5.0, peak at 4.0 ms, trough at 2.0 ms]. What is the frequency and the amplitude of the wave?\nA. 4.0×10^-3 Hz, 5.0 nm\nB. 250 Hz, 5.0 nm\nC. 4.0×10^-3 Hz, 10.0 nm\nD. 250 Hz, 10.0 nm",
+  "type": "graph_or_diagram",
+  "era": "guide2016",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "period",
+   "amplitude"
+  ],
+  "keywords": [
+   "displacement-time graph",
+   "frequency",
+   "amplitude",
+   "period"
+  ],
+  "old_topics": [],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-5161": {
+  "status": "done",
+  "subpoints": [
+   "3.3.6"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Light passes through two parallel layers as shown. The refractive indices for light travelling between air and the media are n1 and n2. [diagram: n2 = 4/3 upper layer, n1 = 5/3 lower layer, ray refracts at boundaries, 50° marked at bottom, θ marked in upper layer] What is θ?\nA. 31°\nB. 38°\nC. 53°\nD. 73°",
+  "type": "calculation",
+  "era": "guide2016",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "snells_law",
+   "refractive_index"
+  ],
+  "keywords": [
+   "refraction",
+   "Snell's law",
+   "refractive index",
+   "layers"
+  ],
+  "old_topics": [],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-5162": {
+  "status": "done",
+  "subpoints": [
+   "3.5.1",
+   "3.5.5"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "A source emitting a sound of frequency f0 is approaching an observer. At time t=0 the source begins to decelerate and comes to rest when t=T. The source does not pass the observer. The speed of the source is always much less than the speed of sound. What is the variation with t of the relative change of frequency Δf/f0 of the observed sound? [four graphs of Δf/f0 against t]\nA. [straight line decreasing from positive value to zero at T]\nB. [straight line increasing from negative value to zero at T]\nC. [line decreasing from positive value, not reaching zero at T]\nD. [line increasing from negative value, not reaching zero at T]",
+  "type": "graph_or_diagram",
+  "era": "guide2016",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "doppler_effect_moving_source",
+   "linear_deceleration"
+  ],
+  "keywords": [
+   "Doppler effect",
+   "moving source",
+   "decelerating source",
+   "relative frequency change"
+  ],
+  "old_topics": [],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-5163": {
+  "status": "done",
+  "subpoints": [
+   "4.1.4"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "A planet P has a diameter one-third that of the Earth. The mass of Earth is 18 times that of P. The gravitational field strength at the surface of the Earth is g. What is the gravitational field strength at the surface of P?\nA. g/6\nB. g/2\nC. 2g\nD. 6g",
+  "type": "calculation",
+  "era": "guide2016",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "gravitational_field_strength_surface",
+   "scaling_of_gravity"
+  ],
+  "keywords": [
+   "gravitational field strength",
+   "planet",
+   "surface gravity",
+   "mass and radius"
+  ],
+  "old_topics": [],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-5164": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "The unit of μ0 × ε0 expressed in fundamental SI units is...\nA. m^-2 s^2\nB. T C N^-1 m^-1 s\nC. m^2 s^-2\nD. T C^2 A^-1 N^-1 m^-1",
+  "type": "conceptual",
+  "era": "guide2016",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "permittivity_permeability_product",
+   "speed_of_light_relation"
+  ],
+  "keywords": [
+   "units",
+   "permittivity",
+   "permeability",
+   "SI base units"
+  ],
+  "old_topics": [],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-5165": {
+  "status": "done",
+  "subpoints": [
+   "4.3.5"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 1,
+  "text": "Charge is moving in a wire that is at right angles to a uniform magnetic field. The length of the wire is 0.32 m. When the current in the wire is increased by 5.0 A, the force acting on the wire increases by 4.0 mN. What is the strength of the magnetic field?\nA. 2.5 mT\nB. 25 mT\nC. 40 T\nD. 40 kT",
+  "type": "calculation",
+  "era": "guide2016",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "magnetic_force_on_current",
+   "magnetic_flux_density"
+  ],
+  "keywords": [
+   "magnetic force",
+   "current-carrying wire",
+   "magnetic field strength",
+   "F = BIL"
+  ],
+  "old_topics": [],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-5166": {
+  "status": "done",
+  "subpoints": [
+   "4.3.4"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Negative charge carriers travel counter-clockwise in a circular coil that lies in the plane of the page. The coil is in a uniform magnetic field directed into the page. [diagram: circular coil with field marked by crosses]\nWhat is the magnetic effect on the coil?\nA. The coil will rotate clockwise in the plane of the paper.\nB. The coil will rotate counter-clockwise in the plane of the paper.\nC. The diameter of the coil will tend to increase.\nD. The diameter of the coil will tend to decrease.",
+  "type": "conceptual",
+  "era": "guide2016",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "magnetic_force_on_moving_charge",
+   "lorentz_force_direction",
+   "current_direction_convention"
+  ],
+  "keywords": [
+   "magnetic force",
+   "negative charge",
+   "circular coil",
+   "Fleming's left hand",
+   "diameter change"
+  ],
+  "old_topics": [
+   "5.3"
+  ],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-5167": {
+  "status": "done",
+  "subpoints": [
+   "5.1.3",
+   "5.1.5"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "In this question, all diagrams are drawn to scale. Part of the emission spectrum of an atom is shown. [spectrum: four vertical lines along an arrow labelled increasing wavelength]\nWhich set of energy levels can give rise to this part of the emission spectrum?\nA. [energy diagram: ground state, then 1 level, then 2 closer levels, then 1 higher level]\nB. [energy diagram: ground state, then 3 closely spaced levels above]\nC. [energy diagram: ground state, then 1 level, then 3 closely spaced levels, then 1 higher level]\nD. [energy diagram: ground state with 5 further levels stacked above]",
+  "type": "graph_or_diagram",
+  "era": "guide2016",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "emission_spectrum",
+   "discrete_energy_levels",
+   "photon_emission_transitions"
+  ],
+  "keywords": [
+   "emission spectrum",
+   "energy levels",
+   "transitions",
+   "wavelength",
+   "atomic spectra"
+  ],
+  "old_topics": [
+   "7.2"
+  ],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-5168": {
+  "status": "done",
+  "subpoints": [
+   "5.1.2"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 1,
+  "text": "An ion X contains the following particles:\n- 53 protons\n- 89 neutrons\n- 54 electrons.\nWhat is the nuclear notation for X?\nA. 142/53 X\nB. 89/53 X\nC. 143/54 X\nD. 107/54 X",
+  "type": "calculation",
+  "era": "guide2016",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "nuclear_notation",
+   "nucleon_number",
+   "proton_number"
+  ],
+  "keywords": [
+   "nuclear notation",
+   "nucleon number",
+   "proton number",
+   "ion",
+   "neutrons"
+  ],
+  "old_topics": [
+   "7.1"
+  ],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-5169": {
+  "status": "done",
+  "subpoints": [
+   "5.4.3"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 1,
+  "text": "A suitable material for use as a moderator in a nuclear reactor is...\nA. cadmium.\nB. concrete.\nC. uranium-238.\nD. water.",
+  "type": "conceptual",
+  "era": "guide2016",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "neutron_moderation"
+  ],
+  "keywords": [
+   "moderator",
+   "nuclear reactor",
+   "neutrons",
+   "water",
+   "fission"
+  ],
+  "old_topics": [
+   "8.2"
+  ],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-5170": {
+  "status": "done",
+  "subpoints": [
+   "5.4.2"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "In a simple model of a nuclear reactor, four neutrons are emitted per fission on average. The average number of neutrons absorbed by the control rods is Nc per fission. The average number of neutrons that are lost through the walls of the reactor is N1 per fission. Any remaining neutrons induce further fissions.\nWhat are possible values for Nc and N1 for the reactor to maintain a steady reaction?\nA. Nc = 1, N1 = 1\nB. Nc = 1, N1 = 3\nC. Nc = 2, N1 = 1\nD. Nc = 2, N1 = 2",
+  "type": "calculation",
+  "era": "guide2016",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "chain_reaction",
+   "neutron_balance",
+   "steady_reactor_criticality"
+  ],
+  "keywords": [
+   "chain reaction",
+   "control rods",
+   "neutron loss",
+   "steady reaction",
+   "criticality"
+  ],
+  "old_topics": [
+   "8.2"
+  ],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-5171": {
+  "status": "done",
+  "subpoints": [
+   "5.5.6"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 1,
+  "text": "A star has a parallax angle of 1 × 10^-2 arc-second at the orbit of the Earth.\nWhat is the distance from the Sun to the star?\nA. 0.01 pc\nB. 0.02 pc\nC. 50 pc\nD. 100 pc",
+  "type": "calculation",
+  "era": "guide2016",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "stellar_parallax",
+   "parsec_distance"
+  ],
+  "keywords": [
+   "parallax",
+   "parsec",
+   "star distance",
+   "arcsecond",
+   "astronomical distance"
+  ],
+  "old_topics": [
+   "D.1"
+  ],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-5172": {
+  "status": "done",
+  "subpoints": [
+   "1.1.6",
+   "1.1.8"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "A ball is initially 50 m above the ground. The ball is thrown vertically upwards and takes 5.0 s to reach the ground. Air resistance is negligible.\nWhat is the initial speed of the ball?\nA. 10 m s^-1\nB. 15 m s^-1\nC. 25 m s^-1\nD. 35 m s^-1",
+  "type": "calculation",
+  "era": "guide2016",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "vertical_projectile_motion",
+   "uniform_acceleration",
+   "gravitational_acceleration"
+  ],
+  "keywords": [
+   "projectile",
+   "vertical motion",
+   "initial speed",
+   "free fall",
+   "uniform acceleration"
+  ],
+  "old_topics": [
+   "2.1"
+  ],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-5173": {
+  "status": "done",
+  "subpoints": [
+   "1.1.6",
+   "1.2.4"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "An object is sliding from rest down a frictionless inclined plane. The vertical displacement of the object is 1.5 m during the first second. [diagram: block sliding down an inclined plane at successive positions]\nWhat is the vertical displacement during the next second?\nA. 1.5 m\nB. 3.0 m\nC. 4.5 m\nD. 5.0 m",
+  "type": "calculation",
+  "era": "guide2016",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "uniform_acceleration_from_rest",
+   "inclined_plane",
+   "displacement_ratio_odd_numbers"
+  ],
+  "keywords": [
+   "inclined plane",
+   "frictionless",
+   "from rest",
+   "displacement",
+   "constant acceleration"
+  ],
+  "old_topics": [
+   "2.1",
+   "2.2"
+  ],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-5174": {
+  "status": "done",
+  "subpoints": [
+   "1.1.9",
+   "1.1.8"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "The diagram shows the path of a ball in the absence of air resistance. Q is the highest point of the ball's trajectory and a is the vertical acceleration at Q. At impact the velocity makes an angle θ to the horizontal. [Parabolic path from launch point to impact point, peak Q with downward arrow a, impact velocity arrow at angle θ below horizontal.]\nThree statements about the actual motion of the ball when there is air resistance are:\nI. Q is lower.\nII. a remains the same.\nIII. θ increases.\nWhich statements are correct?\nA. I and II only\nB. I and III only\nC. II and III only\nD. I, II and III",
+  "type": "conceptual",
+  "era": "guide2016",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "projectile_motion_with_drag",
+   "fluid_resistance_effects",
+   "vertical_acceleration_at_apex"
+  ],
+  "keywords": [
+   "projectile",
+   "air resistance",
+   "trajectory",
+   "angle of impact",
+   "vertical acceleration",
+   "drag"
+  ],
+  "old_topics": [
+   "2.3"
+  ],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-5175": {
+  "status": "done",
+  "subpoints": [
+   "1.2.3",
+   "1.2.5",
+   "1.2.15"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "A car of weight W is travelling at maximum speed in a circular path along a horizontal banked road. The surface exerts a normal force N and a friction force Ff. [Sketch of car on banked slope.]\nWhat is the correct free-body diagram for the car?\nA. [Diagram: W downward, N up and to the right, Ff to the left horizontally]\nB. [Diagram: W downward, Ff to the left horizontally, N down and to the right]\nC. [Diagram: W downward, N up and to the right, Ff up and to the left along slope]\nD. [Diagram: W downward, N up and to the left, Ff down and to the right along slope]",
+  "type": "graph_or_diagram",
+  "era": "guide2016",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "free_body_diagram",
+   "banked_curve_friction",
+   "centripetal_force_source"
+  ],
+  "keywords": [
+   "free body diagram",
+   "banked road",
+   "normal force",
+   "friction",
+   "circular path",
+   "car"
+  ],
+  "old_topics": [
+   "6.2"
+  ],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-5176": {
+  "status": "done",
+  "subpoints": [
+   "1.2.5",
+   "1.1.9"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Sphere X falls through a fluid with terminal velocity v. Sphere Y is made of the same material and falls through the same fluid. The radius of sphere Y is double that of sphere X.\nWhat is the terminal velocity of sphere Y?\nA. v/2\nB. v\nC. 2v\nD. 4v",
+  "type": "calculation",
+  "era": "guide2016",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "terminal_velocity",
+   "viscous_drag_on_sphere",
+   "proportionality_scaling"
+  ],
+  "keywords": [
+   "terminal velocity",
+   "sphere",
+   "viscous drag",
+   "radius",
+   "fluid",
+   "scaling"
+  ],
+  "old_topics": [
+   "2.2"
+  ],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-5177": {
+  "status": "done",
+  "subpoints": [
+   "2.1.14"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "X and Y are two spherical black-body radiators. X has a radius R and emits half the total power of Y. The absolute temperature of X is double that of Y.\nWhat is the radius of Y?\nA. 2√2R\nB. 4R\nC. 4√2R\nD. 16R",
+  "type": "calculation",
+  "era": "guide2016",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "stefan_boltzmann_law",
+   "black_body_radiation",
+   "power_scaling"
+  ],
+  "keywords": [
+   "black body",
+   "Stefan-Boltzmann",
+   "radiated power",
+   "radius",
+   "temperature",
+   "luminosity"
+  ],
+  "old_topics": [
+   "3.4"
+  ],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-5178": {
+  "status": "done",
+  "subpoints": [
+   "2.2.3"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 1,
+  "text": "The albedo of the atmosphere above a small region on the Earth's surface is 0.25. The solar constant is S.\nWhat is the incoming intensity of solar radiation incident on this region when the Sun is directly overhead?\nA. 3S/16\nB. S/4\nC. 3S/4\nD. S",
+  "type": "calculation",
+  "era": "guide2016",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "albedo",
+   "solar_constant",
+   "incident_solar_intensity"
+  ],
+  "keywords": [
+   "albedo",
+   "solar constant",
+   "incoming intensity",
+   "Sun overhead",
+   "atmosphere"
+  ],
+  "old_topics": [
+   "8.1"
+  ],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-5179": {
+  "status": "done",
+  "subpoints": [
+   "2.3.5",
+   "2.1.2",
+   "2.3.6"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "A gas is held in a container. An identical container holds the same number of more massive molecules of another gas at the same temperature.\nWhat is true about the density and pressure in both containers?\n[Table with columns: Density in both containers; Pressure in both containers]\nA. same; same\nB. same; different\nC. different; same\nD. different; different",
+  "type": "conceptual",
+  "era": "guide2016",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "ideal_gas_pressure",
+   "gas_density_and_molecular_mass",
+   "kinetic_theory"
+  ],
+  "keywords": [
+   "ideal gas",
+   "density",
+   "pressure",
+   "molecular mass",
+   "same temperature",
+   "container"
+  ],
+  "old_topics": [
+   "3.2"
+  ],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-5180": {
+  "status": "done",
+  "subpoints": [
+   "2.5.9",
+   "2.5.12",
+   "2.5.8"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "A wire of length L is used in an electric heater. When the potential difference across the wire is 200 V, the power transferred in the wire is 500 W. A second wire is made from the same metal and has the same cross-sectional area. When a potential difference of 400 V is applied across the second wire, the power transferred is 2000 W.\nWhat is the length of the second wire?\nA. L/4\nB. L/2\nC. L\nD. 2L",
+  "type": "calculation",
+  "era": "guide2016",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "electrical_resistance_and_length",
+   "electrical_power",
+   "resistivity_relation"
+  ],
+  "keywords": [
+   "resistance",
+   "power",
+   "potential difference",
+   "wire length",
+   "resistivity",
+   "heater"
+  ],
+  "old_topics": [
+   "5.2"
+  ],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-5181": {
+  "status": "done",
+  "subpoints": [
+   "2.5.13"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Four identical resistors are connected as shown. [Circuit: resistor X in top branch; bottom branch has a resistor in series with a parallel pair of resistors labelled Y.]\nWhat is (current in X)/(current in Y)?\nA. 1/2\nB. 2/3\nC. 3/2\nD. 3",
+  "type": "calculation",
+  "era": "guide2016",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "series_parallel_resistors",
+   "current_division",
+   "kirchhoff_current_law"
+  ],
+  "keywords": [
+   "resistor network",
+   "series",
+   "parallel",
+   "current ratio",
+   "identical resistors",
+   "circuit"
+  ],
+  "old_topics": [
+   "5.2"
+  ],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-5182": {
+  "status": "done",
+  "subpoints": [
+   "3.1.6",
+   "3.1.4"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 1,
+  "text": "A pendulum of length L oscillates with an angular frequency ω. The mass of the pendulum is doubled and its length is changed to L/4. What is the new angular frequency of the pendulum?\nA. ω/2\nB. ω\nC. 2ω\nD. 2√2 ω",
+  "type": "calculation",
+  "era": "guide2016",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "simple_pendulum_period",
+   "angular_frequency",
+   "independence_of_mass"
+  ],
+  "keywords": [
+   "simple pendulum",
+   "angular frequency",
+   "period",
+   "length change"
+  ],
+  "old_topics": [
+   "4.1"
+  ],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-5183": {
+  "status": "done",
+  "subpoints": [
+   "3.2.1",
+   "3.2.2"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "A transverse wave of period 20 ms travels through a medium. [Graph of displacement (cm, -5 to 5) against distance (cm, 0 to 25): a sinusoid with displacement 4.0 at 0, zero at 5, minimum -4.0 at 10, zero at 15, maximum 4.0 at 20.] What is the average speed of the particle motion and the direction of particle motion relative to the direction of the wave travel during one cycle?\nA. 8 m s^-1, parallel\nB. 8 m s^-1, perpendicular\nC. 10 m s^-1, parallel\nD. 10 m s^-1, perpendicular",
+  "type": "graph_or_diagram",
+  "era": "guide2016",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "transverse_waves",
+   "particle_speed_average_over_cycle",
+   "wavelength_from_graph"
+  ],
+  "keywords": [
+   "transverse wave",
+   "particle speed",
+   "wavelength",
+   "displacement graph",
+   "period"
+  ],
+  "old_topics": [
+   "4.2"
+  ],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-5184": {
+  "status": "done",
+  "subpoints": [
+   "3.2.4",
+   "3.2.5"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 1,
+  "text": "An ultraviolet wave is travelling in a vacuum. What is the frequency and the nature of the wave?\nA. 10^15 Hz, transverse\nB. 10^15 Hz, longitudinal\nC. 10^-7 Hz, transverse\nD. 10^-7 Hz, longitudinal",
+  "type": "conceptual",
+  "era": "guide2016",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "electromagnetic_wave_nature",
+   "transverse_waves",
+   "electromagnetic_spectrum"
+  ],
+  "keywords": [
+   "ultraviolet",
+   "electromagnetic wave",
+   "transverse",
+   "frequency",
+   "vacuum"
+  ],
+  "old_topics": [
+   "4.2"
+  ],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-5185": {
+  "status": "done",
+  "subpoints": [
+   "3.4.3"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 1,
+  "text": "A pipe of length 0.75 m is closed at one end. The speed of sound of the air in the pipe is 330 m s^-1. What are the frequencies of the first two harmonics in the pipe?\nA. 110 Hz and 220 Hz\nB. 110 Hz and 330 Hz\nC. 220 Hz and 440 Hz\nD. 220 Hz and 660 Hz",
+  "type": "calculation",
+  "era": "guide2016",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "standing_waves_closed_pipe",
+   "harmonic_frequency"
+  ],
+  "keywords": [
+   "closed pipe",
+   "harmonics",
+   "standing wave",
+   "sound",
+   "resonance"
+  ],
+  "old_topics": [
+   "4.5"
+  ],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-5186": {
+  "status": "done",
+  "subpoints": [
+   "3.4.6",
+   "3.4.5"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 1,
+  "text": "For a lightly damped oscillation...\nA. the amplitude goes to zero within one period of oscillation.\nB. the oscillation frequency does not change with time.\nC. energy is transferred from the oscillation as quickly as possible.\nD. the oscillation frequency equals the undamped oscillation frequency.",
+  "type": "conceptual",
+  "era": "guide2016",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "light_damping",
+   "damped_oscillation_frequency"
+  ],
+  "keywords": [
+   "damping",
+   "lightly damped",
+   "amplitude decay",
+   "oscillation"
+  ],
+  "old_topics": [
+   "4.1"
+  ],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-5187": {
+  "status": "done",
+  "subpoints": [
+   "4.1.4",
+   "4.1.2"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Two point masses X and Y are released from rest at different positions in the gravitational field of a planet. Y is further from the planet's surface than X. The masses of X and Y are much smaller than that of the planet. [Diagram: radial field lines pointing into a planet; X is above the planet, Y is to the left further away.] Both masses eventually collide with the planet. Which is the correct comparison of the initial and final accelerations of X and Y?\nA. Initial different, final same\nB. Initial different, final different\nC. Initial same, final same\nD. Initial same, final different",
+  "type": "conceptual",
+  "era": "guide2016",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "gravitational_field_strength",
+   "inverse_square_law",
+   "free_fall_towards_planet"
+  ],
+  "keywords": [
+   "gravitational field",
+   "acceleration",
+   "inverse square",
+   "released from rest",
+   "planet"
+  ],
+  "old_topics": [
+   "6.3"
+  ],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-5188": {
+  "status": "done",
+  "subpoints": [
+   "4.2.6",
+   "4.2.2"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "A charge +Q and a charge +2Q are a distance 3x apart. Point P is on the line joining the charges, at a distance x from one of the charges as shown. [Diagram: +Q at left, P at distance x to the right of +Q, +2Q at right, separated from P by 2x.] What is the electric field strength E at P?\nA. kQ/(2x^2), left\nB. kQ/(2x^2), right\nC. kQ/x^2, left\nD. kQ/x^2, right",
+  "type": "calculation",
+  "era": "guide2016",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "electric_field_superposition",
+   "coulomb_law"
+  ],
+  "keywords": [
+   "electric field",
+   "point charges",
+   "superposition",
+   "direction",
+   "field at a point"
+  ],
+  "old_topics": [
+   "10.1"
+  ],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-5189": {
+  "status": "done",
+  "subpoints": [
+   "4.3.5"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "A circuit is created with a cell, two parallel conducting wires and a moveable metal rod of length L. When a uniform magnetic field B is directed out of the page through the circuit, the metal rod moves to the right with velocity v. The initial current in the circuit is I. [Diagram: cell on the left, parallel rails, rod perpendicular to rails, B out of page, L marked along rod, v to the right.] What is the direction of the current through the circuit and the initial force on the metal rod?\nA. anti-clockwise, BIL sin(90°)\nB. clockwise, BIL sin(90°)\nC. anti-clockwise, BIL sin(0°)\nD. clockwise, BIL sin(0°)",
+  "type": "graph_or_diagram",
+  "era": "guide2016",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "magnetic_force_on_current",
+   "circuit_current_direction",
+   "right_hand_rule"
+  ],
+  "keywords": [
+   "magnetic force",
+   "current-carrying conductor",
+   "rod",
+   "circuit",
+   "right hand rule"
+  ],
+  "old_topics": [
+   "10.2"
+  ],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-5190": {
+  "status": "done",
+  "subpoints": [
+   "4.3.6"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Two parallel wires X and Y carry the same current. There is a repulsive force per unit length F on each wire. The direction of the current in each wire is reversed. The current in X is doubled and the current in Y stays the same. The separation of X and Y is also doubled.\nWhat is the magnitude and direction of the force per unit length on each wire?\nA. F, repulsive\nB. F, attractive\nC. F/2, repulsive\nD. F/2, attractive",
+  "type": "calculation",
+  "era": "guide2016",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "force_between_parallel_wires",
+   "inverse_distance_dependence"
+  ],
+  "keywords": [
+   "parallel wires",
+   "magnetic force per unit length",
+   "repulsive force",
+   "current reversal"
+  ],
+  "old_topics": [
+   "5.5"
+  ],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-5191": {
+  "status": "done",
+  "subpoints": [
+   "2.3.2"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 1,
+  "text": "Gases in the atmosphere are compounds of 12C, 1H, 16O and 14N.\nFour of these gases are CO2, N2O, CH4 and H2O. A pure sample of each gas is produced. Each sample has the same volume, pressure, and temperature.\nWhich sample has the smallest mass?\nA. CH4\nB. N2O\nC. CO2\nD. H2O",
+  "type": "conceptual",
+  "era": "guide2016",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "ideal_gas_same_moles",
+   "molar_mass"
+  ],
+  "keywords": [
+   "molar mass",
+   "Avogadro",
+   "ideal gas",
+   "relative atomic mass"
+  ],
+  "old_topics": [
+   "3.2"
+  ],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-5192": {
+  "status": "done",
+  "subpoints": [
+   "5.1.5"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 1,
+  "text": "Some transitions between the energy states of an atom are shown in [a diagram with energy levels n=1, 2, 3, 4 and transitions E1, E2, E3, E4].\nWhich transition will emit a photon with the longest wavelength?\nA. E1\nB. E2\nC. E3\nD. E4",
+  "type": "graph_or_diagram",
+  "era": "guide2016",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "atomic_energy_levels",
+   "photon_emission_wavelength"
+  ],
+  "keywords": [
+   "energy level diagram",
+   "photon wavelength",
+   "atomic transition",
+   "hydrogen"
+  ],
+  "old_topics": [
+   "7.1"
+  ],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-5193": {
+  "status": "done",
+  "subpoints": [
+   "5.3.4",
+   "5.4.1"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "A fusion reaction of one nucleus of hydrogen-2 and one nucleus of hydrogen-3 converts a mass of 0.024 u into energy. A fission reaction of one nucleus of uranium-235 converts a mass of 0.48 u into energy.\nWhat is (energy released per unit mass of hydrogen) / (energy released per unit mass of uranium)?\nA. 0.050\nB. 0.426\nC. 2.35\nD. 20.0",
+  "type": "calculation",
+  "era": "guide2016",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "mass_energy_equivalence",
+   "nuclear_fusion_energy",
+   "nuclear_fission_energy"
+  ],
+  "keywords": [
+   "fusion",
+   "fission",
+   "mass defect",
+   "energy per unit mass",
+   "uranium-235"
+  ],
+  "old_topics": [
+   "7.3",
+   "8.1"
+  ],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-5194": {
+  "status": "done",
+  "subpoints": [
+   "5.3.10"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 1,
+  "text": "Three statements about gamma radiation are:\nI. It travels faster than beta radiation in a vacuum.\nII. It has a greater penetration ability than beta radiation.\nIII. It has a greater ionizing ability than beta radiation.\nWhich statements are correct?\nA. I and II only\nB. I and III only\nC. II and III only\nD. I, II and III",
+  "type": "conceptual",
+  "era": "guide2016",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "ionising_radiation_types",
+   "penetration_ability"
+  ],
+  "keywords": [
+   "gamma radiation",
+   "beta radiation",
+   "penetration",
+   "ionising ability"
+  ],
+  "old_topics": [
+   "7.3"
+  ],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-5195": {
+  "status": "done",
+  "subpoints": [
+   "5.4.3"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 1,
+  "text": "The moderator in a nuclear power station...\nA. increases the proportion of U-235 in the fuel source.\nB. transfers internal energy from the reactor to the turbines.\nC. allows operators to regulate the rate of power production.\nD. decreases the kinetic energy of neutrons in the reactor.",
+  "type": "conceptual",
+  "era": "guide2016",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "moderator_function",
+   "neutron_kinetic_energy"
+  ],
+  "keywords": [
+   "moderator",
+   "nuclear reactor",
+   "neutron",
+   "fission"
+  ],
+  "old_topics": [
+   "8.1"
+  ],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-5196": {
+  "status": "done",
+  "subpoints": [
+   "2.1.16",
+   "2.1.14"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Stars X and Y have the same surface temperature. Star X has a radius R and is a distance d from Earth. The distance of star Y from Earth is d/2. The apparent brightness of Y is double that of X.\nWhat is the radius of star Y?\nA. R/2\nB. (√2/2)R\nC. R\nD. 2R",
+  "type": "calculation",
+  "era": "guide2016",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "apparent_brightness",
+   "luminosity_stefan_boltzmann",
+   "inverse_square_law"
+  ],
+  "keywords": [
+   "apparent brightness",
+   "luminosity",
+   "stars",
+   "Stefan-Boltzmann"
+  ],
+  "old_topics": [
+   "8.1",
+   "D.1"
+  ],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-5197": {
+  "status": "done",
+  "subpoints": [
+   "1.1.6"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "A car decelerates uniformly to rest. From an initial velocity v to a velocity v/2, it covers a distance d. How much further does it travel before coming to rest?\nA. d/4\nB. d/3\nC. d/2\nD. d",
+  "type": "calculation",
+  "era": "guide2016",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "uniform_deceleration",
+   "suvat_equations"
+  ],
+  "keywords": [
+   "uniform deceleration",
+   "stopping distance",
+   "equations of motion",
+   "v² = u² + 2as"
+  ],
+  "old_topics": [
+   "2.1"
+  ],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-5198": {
+  "status": "done",
+  "subpoints": [
+   "1.1.8",
+   "1.3.7"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Two balls, P and Q, are projected from the edge of a cliff. P is projected horizontally at speed v and Q is projected vertically upwards at the same speed. The time taken for P to reach the ground is tP and the speed at impact with the ground is vP. Air resistance is negligible. What is the time taken to reach the ground and the speed at impact with the ground for Q?\nA. time tP, speed vP\nB. time tP, speed greater than vP\nC. time greater than tP, speed vP\nD. time greater than tP, speed greater than vP",
+  "type": "conceptual",
+  "era": "guide2016",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "projectile_motion",
+   "vertical_projectile_motion",
+   "energy_conservation"
+  ],
+  "keywords": [
+   "projectile",
+   "cliff",
+   "time of flight",
+   "impact speed",
+   "vertical throw"
+  ],
+  "old_topics": [
+   "2.1"
+  ],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-5199": {
+  "status": "done",
+  "subpoints": [
+   "1.2.1",
+   "1.2.5"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Two identical blocks, X and Y, each of mass 2.0 kg are connected by a string. They move on the same surface. A force F accelerates the blocks at 0.5 m s^-2. The frictional force on block X is 4.0 N. [Diagram: F pulls block X to the left, connected by a string to block Y.] What is the tension in the string?\nA. 1 N\nB. 2 N\nC. 5 N\nD. 10 N",
+  "type": "calculation",
+  "era": "guide2016",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "newtons_second_law",
+   "friction",
+   "tension"
+  ],
+  "keywords": [
+   "tension",
+   "connected blocks",
+   "friction",
+   "Newton's second law",
+   "string"
+  ],
+  "old_topics": [
+   "2.2"
+  ],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-5200": {
+  "status": "done",
+  "subpoints": [
+   "1.1.9",
+   "1.2.5"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "A raindrop falls from rest through air with velocity v and acceleration a. Which graph best represents the variation of a with v?\nA. [Graph: a constant with v]\nB. [Graph: a increasing linearly with v]\nC. [Graph: a rising from origin then levelling off]\nD. [Graph: a decreasing linearly from a positive value at v=0 to zero]",
+  "type": "graph_or_diagram",
+  "era": "guide2016",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "terminal_velocity",
+   "viscous_drag",
+   "acceleration_velocity_graph"
+  ],
+  "keywords": [
+   "raindrop",
+   "terminal velocity",
+   "air resistance",
+   "acceleration graph",
+   "drag"
+  ],
+  "old_topics": [
+   "2.2"
+  ],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-5201": {
+  "status": "done",
+  "subpoints": [
+   "1.2.11",
+   "1.2.13"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "A ball of mass m collides with a stationary ball of mass 3m. After colliding, the two balls move together. What is the percentage loss in kinetic energy of the system?\nA. 0%\nB. 25%\nC. 50%\nD. 75%",
+  "type": "calculation",
+  "era": "guide2016",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "inelastic_collision",
+   "conservation_of_momentum",
+   "kinetic_energy_loss"
+  ],
+  "keywords": [
+   "perfectly inelastic collision",
+   "kinetic energy loss",
+   "momentum",
+   "coupled balls"
+  ],
+  "old_topics": [
+   "2.4"
+  ],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-5202": {
+  "status": "done",
+  "subpoints": [
+   "1.2.14",
+   "1.2.15"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "A ball of mass 0.4 kg is attached to a string of length 0.8 m. The ball is rotated in a vertical circle such that the speed at the lowest position is 6.0 m s^-1. What is the tension in the string when the ball is at the lowest position?\nA. 4.0 N\nB. 14 N\nC. 18 N\nD. 22 N",
+  "type": "calculation",
+  "era": "guide2016",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "centripetal_force",
+   "vertical_circular_motion",
+   "tension"
+  ],
+  "keywords": [
+   "vertical circle",
+   "tension",
+   "centripetal force",
+   "lowest point",
+   "string"
+  ],
+  "old_topics": [
+   "6.1"
+  ],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-5203": {
+  "status": "done",
+  "subpoints": [
+   "2.1.9"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 3,
+  "text": "A liquid is heated at a constant rate in an open container. The temperature of the liquid rises by 0.50 °C per second until it boils. In a period of 10 minutes after reaching boiling point, half the mass of the liquid has vaporized. What is (specific heat capacity of the liquid) / (specific latent heat of vaporization of the liquid)?\nA. 1/600\nB. 1/300\nC. 1/10\nD. 1/5",
+  "type": "calculation",
+  "era": "guide2016",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "specific_heat_capacity",
+   "specific_latent_heat",
+   "power_energy_transfer"
+  ],
+  "keywords": [
+   "specific heat capacity",
+   "specific latent heat",
+   "vaporization",
+   "constant power heating",
+   "ratio"
+  ],
+  "old_topics": [
+   "3.1"
+  ],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-5204": {
+  "status": "done",
+  "subpoints": [
+   "2.1.14",
+   "5.5.7"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Star X has a surface temperature T, luminosity L and radius R. The luminosity of star Y is 4L and the surface temperature is 2T. What is the radius of star Y?\nA. R/2\nB. R/√2\nC. 2R\nD. 4R",
+  "type": "calculation",
+  "era": "guide2016",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "stefan_boltzmann_law",
+   "luminosity",
+   "stellar_radius"
+  ],
+  "keywords": [
+   "luminosity",
+   "surface temperature",
+   "stellar radius",
+   "Stefan-Boltzmann",
+   "star comparison"
+  ],
+  "old_topics": [
+   "D.1"
+  ],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-5205": {
+  "status": "done",
+  "subpoints": [
+   "2.2.3",
+   "2.2.4"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 1,
+  "text": "A student makes three statements about Earth's albedo.\nI. It varies daily.\nII. It depends on latitude.\nIII. It depends on cloud formation.\nWhich of the statements are correct?\nA. I and II only\nB. I and III only\nC. II and III only\nD. I, II and III",
+  "type": "conceptual",
+  "era": "guide2016",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "albedo",
+   "cloud_cover_effect",
+   "latitude_dependence"
+  ],
+  "keywords": [
+   "albedo",
+   "Earth",
+   "clouds",
+   "latitude",
+   "daily variation"
+  ],
+  "old_topics": [
+   "8.1"
+  ],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-5206": {
+  "status": "done",
+  "subpoints": [
+   "2.3.7",
+   "2.3.5"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 1,
+  "text": "The graph shows the variation of the internal energy U with temperature T for a sample of an ideal monatomic gas. R is the gas constant.\n[Graph: U/J against T/°C; U = 4500 J at T = 27 °C; straight line with positive intercept at T = 0 °C.]\nHow many moles of the gas are in the sample?\nA. 500/(3R)\nB. 15/R\nC. 1000/(9R)\nD. 10/R",
+  "type": "calculation",
+  "era": "guide2016",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "internal_energy_monatomic_gas",
+   "kelvin_conversion",
+   "amount_of_substance"
+  ],
+  "keywords": [
+   "internal energy",
+   "ideal gas",
+   "moles",
+   "monatomic gas",
+   "kelvin"
+  ],
+  "old_topics": [
+   "3.2"
+  ],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-5207": {
+  "status": "done",
+  "subpoints": [
+   "2.5.13",
+   "2.5.12",
+   "2.5.14"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Three identical resistors, R1, R2 and R3, each of resistance 2 Ω, are connected to a cell of negligible internal resistance as shown. When switch S is open, the power dissipated by R1 is 18 W.\n[Circuit: cell at top; R1 and R3 in parallel branches joined at left node via S (S is in the R3 branch) and a middle node; R2 in series from the middle node to the cell.]\nWhat is the power dissipated by R1 when S is closed?\nA. 8 W\nB. 16 W\nC. 18 W\nD. 36 W",
+  "type": "calculation",
+  "era": "guide2016",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "series_parallel_resistors",
+   "electrical_power_dissipation",
+   "emf_from_power"
+  ],
+  "keywords": [
+   "resistor network",
+   "power dissipated",
+   "switch closed",
+   "series parallel",
+   "cell emf"
+  ],
+  "old_topics": [
+   "5.3"
+  ],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-5208": {
+  "status": "done",
+  "subpoints": [
+   "2.5.13"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Three identical resistors of 6 Ω are arranged as shown.\n[Diagram: X connected to a node; three 6 Ω resistors in a row to Y; a top wire joins the node at X to the node between the second and third resistors; a bottom wire joins the node between the first and second resistors to the node at Y.]\nWhat is the resistance between X and Y?\nA. 2 Ω\nB. 4 Ω\nC. 9 Ω\nD. 18 Ω",
+  "type": "calculation",
+  "era": "guide2016",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "series_parallel_resistors",
+   "node_equivalence_in_circuits"
+  ],
+  "keywords": [
+   "equivalent resistance",
+   "shorting wires",
+   "parallel resistors",
+   "circuit simplification"
+  ],
+  "old_topics": [
+   "5.3"
+  ],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-5209": {
+  "status": "done",
+  "subpoints": [
+   "3.1.6"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 1,
+  "text": "A simple pendulum oscillates with period T on Earth. The mass of the pendulum is doubled and oscillates on the Moon where the acceleration due to gravity is 1/6 that of Earth. The length of the pendulum stays the same.\nWhat is the period of the pendulum on the Moon?\nA. √12 T\nB. √6 T\nC. √3 T\nD. √2 T",
+  "type": "calculation",
+  "era": "guide2016",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "simple_pendulum_period",
+   "mass_independence_of_pendulum"
+  ],
+  "keywords": [
+   "simple pendulum",
+   "period",
+   "gravitational field strength",
+   "Moon",
+   "length"
+  ],
+  "old_topics": [
+   "4.1"
+  ],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-5210": {
+  "status": "done",
+  "subpoints": [
+   "3.2.1",
+   "3.2.2"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "The diagram below shows a snapshot of a transverse wave on a rope. Points P and Q are two points on the rope at a position shown in the diagram. The subsequent motion of P is upwards.\n[Diagram: sinusoidal wave snapshot; P on the equilibrium line on a rising section; Q on a rising section just before a trough, below the equilibrium line.]\nWhat is the direction of motion of Q and the direction of travel of the wave?\nA. Upwards; left to right\nB. Downwards; left to right\nC. Upwards; right to left\nD. Downwards; right to left",
+  "type": "conceptual",
+  "era": "guide2016",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "transverse_wave_direction",
+   "particle_velocity_in_wave"
+  ],
+  "keywords": [
+   "transverse wave",
+   "wave direction",
+   "particle motion",
+   "rope wave",
+   "wave snapshot"
+  ],
+  "old_topics": [
+   "4.2"
+  ],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-5211": {
+  "status": "done",
+  "subpoints": [
+   "3.3.6",
+   "3.3.1"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "The diagram shows wavefronts of light incident on an air–glass boundary. The angle between the incident wavefront and the normal, N, is θ.\n[Diagram: normal N; plane wavefronts angled to the boundary; air above, glass below.]\nWhich of the following gives the correct expression for the refractive index of the glass, where r is the angle of refraction?\nA. sinθ / sin r\nB. sin(90 − θ) / sin r\nC. sin r / sinθ\nD. sin r / sin(90 − θ)",
+  "type": "conceptual",
+  "era": "guide2016",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "refractive_index",
+   "snells_law",
+   "wavefront_ray_relation"
+  ],
+  "keywords": [
+   "refractive index",
+   "wavefronts",
+   "angle of incidence",
+   "refraction",
+   "air glass boundary"
+  ],
+  "old_topics": [
+   "4.4"
+  ],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-5212": {
+  "status": "done",
+  "subpoints": [
+   "3.3.8",
+   "3.3.10",
+   "3.3.7"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "S1 and S2 are two coherent sound sources with no phase difference. The wavelength of both waves is 0.20 m. P is a point 6.0 m away from S1 and 6.5 m away from S2 respectively. At P the amplitude of the wave from S1 is x0 and from S2 is 2x0.\nWhat is the resultant amplitude at P?\nA. 0\nB. x0\nC. 2x0\nD. 3x0",
+  "type": "calculation",
+  "era": "guide2016",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "superposition",
+   "destructive_interference",
+   "path_difference"
+  ],
+  "keywords": [
+   "interference",
+   "coherent sources",
+   "path difference",
+   "resultant amplitude",
+   "sound waves"
+  ],
+  "old_topics": [
+   "4.3"
+  ],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-5213": {
+  "status": "done",
+  "subpoints": [
+   "4.1.1"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 1,
+  "text": "The relationship between the period of a planet's orbit T and the distance to the Sun R can be expressed as T^n ∝ R^m where n and m are constants.\nWhat is a possible pair of values for n and m?\nA. n = 1.0, m = 3.0\nB. n = 1.0, m = 1.5\nC. n = 2.0, m = 1.5\nD. n = 2.0, m = 1.0",
+  "type": "conceptual",
+  "era": "guide2016",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "kepler_third_law",
+   "proportionality_exponents"
+  ],
+  "keywords": [
+   "Kepler third law",
+   "orbital period",
+   "orbital radius",
+   "proportionality",
+   "planet orbit"
+  ],
+  "old_topics": [
+   "6.2"
+  ],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-5214": {
+  "status": "done",
+  "subpoints": [
+   "4.1.4",
+   "4.1.2"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 1,
+  "text": "Point X is at a distance d from the centre of Earth. d is larger than the radius of Earth. The gravitational field strength at X is g_X. Point Y is at a distance 3d from the centre of Earth.\nWhat is the difference in the magnitude of gravitational field strengths between X and Y?\nA. 8g_X/9\nB. 3g_X/4\nC. g_X/4\nD. g_X/9",
+  "type": "calculation",
+  "era": "guide2016",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "gravitational_field_strength",
+   "inverse_square_law"
+  ],
+  "keywords": [
+   "gravitational field strength",
+   "inverse square law",
+   "Earth",
+   "field at distance"
+  ],
+  "old_topics": [
+   "10.1"
+  ],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-5215": {
+  "status": "done",
+  "subpoints": [
+   "4.2.2"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 1,
+  "text": "Two isolated identical point charges, Q1 and Q2, are separated by distance d. The electrostatic force on each charge is F. The charge of Q1 is halved.\nWhat is the electrostatic force on each charge?\nA. Force on Q1 = F; force on Q2 = F\nB. Force on Q1 = F; force on Q2 = F/2\nC. Force on Q1 = F/2; force on Q2 = F/2\nD. Force on Q1 = F/2; force on Q2 = F",
+  "type": "calculation",
+  "era": "guide2016",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "coulomb_law",
+   "newtons_third_law"
+  ],
+  "keywords": [
+   "Coulomb's law",
+   "point charges",
+   "electrostatic force",
+   "Newton's third law"
+  ],
+  "old_topics": [
+   "10.2"
+  ],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-5216": {
+  "status": "done",
+  "subpoints": [
+   "4.2.6"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Two isolated point charges, X of charge +Q and Y of charge +2Q, are separated by a distance 3d. P is a point d from X and 2d from Y. [Diagram: X, then P at distance d, then Y at distance 2d.]\nWhat is the net electric field strength at P?\nA. 0\nB. kQ/(2d^2)\nC. 3kQ/(4d^2)\nD. 3kQ/(2d^2)",
+  "type": "calculation",
+  "era": "guide2016",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "electric_field_superposition",
+   "inverse_square_law"
+  ],
+  "keywords": [
+   "electric field",
+   "superposition",
+   "point charges",
+   "net field"
+  ],
+  "old_topics": [
+   "10.2"
+  ],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-5217": {
+  "status": "done",
+  "subpoints": [
+   "5.1.3",
+   "5.1.5"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "The energy levels of an atom in which an electron transitions from E1 to E4 are shown. E1 is the ground state. [Diagram: energy level ladder E1 to E5, to scale.]\nHow many different wavelengths can be emitted when electrons return to the ground state from E4?\nA. 1\nB. 3\nC. 6\nD. 8",
+  "type": "graph_or_diagram",
+  "era": "guide2016",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "atomic_energy_levels",
+   "photon_emission",
+   "photon_energy_difference"
+  ],
+  "keywords": [
+   "energy levels",
+   "emission spectrum",
+   "wavelengths",
+   "transitions",
+   "ground state"
+  ],
+  "old_topics": [
+   "7.1"
+  ],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-5218": {
+  "status": "done",
+  "subpoints": [
+   "5.3.8",
+   "5.1.2"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 1,
+  "text": "Thorium-232 (232 90 Th) is an unstable nuclide. It decays by emitting an alpha particle followed by a beta minus (β-) particle.\nWhat is the number of protons and neutrons in the final nuclide?\nA. 87 protons, 139 neutrons\nB. 87 protons, 141 neutrons\nC. 89 protons, 139 neutrons\nD. 89 protons, 141 neutrons",
+  "type": "calculation",
+  "era": "guide2016",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "alpha_decay",
+   "beta_minus_decay",
+   "conservation_of_nucleon_number"
+  ],
+  "keywords": [
+   "alpha decay",
+   "beta minus decay",
+   "decay chain",
+   "nuclide",
+   "protons neutrons"
+  ],
+  "old_topics": [
+   "7.3"
+  ],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-5219": {
+  "status": "done",
+  "subpoints": [
+   "5.3.11",
+   "5.3.13"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "A pure sample of radon-222 decays into polonium with a half-life of 4 days. A measurement is made of its radioactivity. The initial count rate is 420 counts per second. The measured background count is 20 counts per second.\nWhat is the measured count rate after 8 days?\nA. 85\nB. 100\nC. 105\nD. 120",
+  "type": "calculation",
+  "era": "guide2016",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "half_life",
+   "background_radiation_correction"
+  ],
+  "keywords": [
+   "half-life",
+   "count rate",
+   "background count",
+   "radon-222",
+   "radioactive decay"
+  ],
+  "old_topics": [
+   "7.3"
+  ],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-5220": {
+  "status": "done",
+  "subpoints": [
+   "5.4.3"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 1,
+  "text": "Which component is responsible for slowing down neutrons in a nuclear reactor to increase the likelihood of nuclear fission?\nA. Moderator\nB. Control rods\nC. Fuel rods\nD. Heat exchanger",
+  "type": "conceptual",
+  "era": "guide2016",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "neutron_moderation",
+   "neutron_induced_fission"
+  ],
+  "keywords": [
+   "moderator",
+   "nuclear reactor",
+   "neutrons",
+   "fission",
+   "control rods"
+  ],
+  "old_topics": [
+   "8.1"
+  ],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-5221": {
+  "status": "done",
+  "subpoints": [
+   "5.5.5",
+   "5.5.7"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "The HR diagram shows two stars, X and Y. [Diagram: HR diagram, luminosity vertical, surface temperature horizontal; X near top-left of the curve, Y lower-right on the curve.]\nThree statements are made about star X and star Y.\nI. Star X is hotter than star Y.\nII. Star X has a larger radius than star Y.\nIII. Star X is more luminous than star Y.\nWhich of the statements are correct?\nA. I and II only\nB. I and III only\nC. II and III only\nD. I, II and III",
+  "type": "graph_or_diagram",
+  "era": "guide2016",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "hr_diagram",
+   "luminosity",
+   "stellar_radius"
+  ],
+  "keywords": [
+   "HR diagram",
+   "luminosity",
+   "surface temperature",
+   "stellar radius",
+   "main sequence"
+  ],
+  "old_topics": [
+   "D.2"
+  ],
   "check": [],
   "model": "claude-haiku-5-5",
   "updated": ""
