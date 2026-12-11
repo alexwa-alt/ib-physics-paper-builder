@@ -227,3 +227,16 @@ def test_from_year_skips_older_papers():
     assert not wanted_paper(bank, "ibphys_sl_2015may_qp_p2tz1", from_year=2016)
     assert wanted_paper(bank, "ibphys_sl_2016may_qp_p2tz1", from_year=2016)
     assert not wanted_paper(bank, "ibphys_sl_2016may_qp_p1atz1", from_year=2016)   # wrong paper number still refused
+
+
+def test_level_cover_beats_a_typo_in_the_heading():
+    doc = pymupdf.open()
+    divider(doc, "ibphys_sl_2025may_ms_p1btz2")
+    doc.new_page(width=842, height=595).insert_text((60, 100), "Markscheme\nStandard level\nPaper 1B", fontsize=10)
+    doc.new_page(width=842, height=595).insert_text((60, 100), "Subject Details: Physics HL Paper 1B Markscheme", fontsize=10)
+    first_last = I.find_files(doc)["ibphys_sl_2025may_ms_p1btz2"]
+    warn = []
+    I.check_level(doc, *first_last, I.parse_id("ibphys_sl_2025may_ms_p1btz2"), warn, "x")
+    assert warn == []
+    I.check_level(doc, *first_last, dict(I.parse_id("ibphys_sl_2025may_ms_p1btz2"), level="hl"), warn, "x")
+    assert len(warn) == 1          # a cover that says Standard level still flags an HL-filed file
