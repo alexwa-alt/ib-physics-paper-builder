@@ -6,8 +6,9 @@
   ],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 1,
   "text": "A student measures the volume and mass of a water sample. The question asks how to read the volume accurately, to calculate the density with its uncertainty, and to judge from a density-temperature graph whether the water is pure.",
+  "band": 2,
   "skills": [
    "precautions",
    "calculations",
@@ -51,8 +52,9 @@
   ],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 3,
   "text": "Students investigate refraction in a semicircular glass block. They read angles from a protractor, complete a table, find the gradient and maximum gradient of a sin-sin graph, and determine the refractive index with its uncertainty.",
+  "band": 5,
   "skills": [
    "precautions",
    "readings",
@@ -96,8 +98,9 @@
   "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 3,
+  "difficulty": 2,
   "text": "Students use two coils and a magnetic needle to find the horizontal component of the Earth's field. They choose the coil separation from field graphs, explain the east-west axis, and find B_H from a 24° deflection.",
+  "band": 3,
   "skills": [
    "graphs",
    "conclusions",
@@ -138,8 +141,9 @@
   ],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 3,
   "text": "A student measures a wire's length, diameter (six readings) and resistance, then finds the resistivity with uncertainties. Parts cover choosing instruments, mean and fractional uncertainties, and the final value to suitable significant figures.",
+  "band": 4,
   "skills": [
    "precautions",
    "planning",
@@ -186,6 +190,7 @@
   "suggested_section": null,
   "difficulty": 2,
   "text": "A student tests Boyle's law PV=K using P and V data, plotting P against 1/V. Parts cover plotting a point, best-fit line, judging the relationship, finding K and its unit, and the number of molecules.",
+  "band": 3,
   "skills": [
    "graphs",
    "conclusions",
@@ -226,8 +231,9 @@
   "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 3,
   "text": "Students use pressurized air to drive a nail into wood and measure the depth d against pressure P. Parts cover measurement technique, control variables, uncertainty, linearising d = k√P, plotting with error bars, units of k and method evaluation.",
+  "band": 4,
   "skills": [
    "precautions",
    "planning",
@@ -274,8 +280,9 @@
   ],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 3,
   "text": "In a double-slit experiment with variable slit separation d, the question asks how to reduce the absolute uncertainty in the fringe separation s (measure across many fringes and divide), how the fractional uncertainty in s changes with smaller d, which variable to plot against s for a straight line (1/d), and how to quote λ = 611.089 nm with ±5% uncertainty to appropriate significant figures.",
+  "band": 4,
   "skills": [
    "uncertainties",
    "planning",
@@ -323,6 +330,7 @@
   "suggested_section": null,
   "difficulty": 2,
   "text": "A sphere's diameter is measured with a digital caliper that has a zero error of -0.3 mm and a reading of 20.6 mm. The question asks for the corrected diameter, its percentage uncertainty, a way to improve the procedure, and the percentage and absolute uncertainty in density ρ = 6M/(πD³) given M = 54.0 ± 0.2 g.",
+  "band": 3,
   "skills": [
    "readings",
    "calculations",
@@ -368,8 +376,9 @@
   ],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 3,
   "text": "A pen oscillating at 6.3 Hz marks a trace on paper fixed to a cart accelerating from rest down an 8.0° ramp. Find the time from M to N, the cart's acceleration from the trace, and compare it with g sin8° and explain the difference.",
+  "band": 4,
   "skills": [
    "calculations",
    "readings",
@@ -411,8 +420,9 @@
   ],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 3,
   "text": "A student plots foam volume against time with error bars, draws a best-fit line and estimates the initial volume. They test whether the foam decay models radioactive decay (constant half-life) and predict the time when volume has fallen by 7/8.",
+  "band": 4,
   "skills": [
    "graphs",
    "readings",
@@ -459,6 +469,7 @@
   "suggested_section": null,
   "difficulty": 3,
   "text": "Students find a liquid's density from the apparent mass loss of a sphere (buoyancy) and its viscosity from terminal velocity using a Stokes-type equation. Questions cover precision, calculation, a best-fit line on a position-time graph, uncertainty propagation and a conclusion.",
+  "band": 4,
   "skills": [
    "readings",
    "calculations",
@@ -503,8 +514,9 @@
   ],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 3,
   "text": "A student tests the Stefan-Boltzmann law using stellar data, completing a table, using a log-log graph's gradient and intercept, then concluding and suggesting improvements.",
+  "band": 5,
   "skills": [
    "tables",
    "calculations",
@@ -548,8 +560,9 @@
   ],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 3,
   "text": "A foam's volume decays with time, shown on a V–t graph with error bars. Draw a best-fit line, estimate the initial volume, test whether it models radioactive decay (constant half-life), and predict the time for a 7/8 decrease.",
+  "band": 4,
   "skills": [
    "graphs",
    "readings",
@@ -594,6 +607,7 @@
   "suggested_section": null,
   "difficulty": 2,
   "text": "A rod oscillates and the largest displacement of each cycle is plotted against time with error bars. Students draw a best-fit line, find a percentage uncertainty, plot a point on an x against 1/t graph, and judge the range over which x = a/t holds.",
+  "band": 3,
   "skills": [
    "graphs",
    "uncertainties",
@@ -633,8 +647,9 @@
   "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 3,
   "text": "A travelling microscope is used to find the refractive index of a glass slide from three position readings. Students calculate n and its uncertainty, name and explain the effect of a zero error, and explain the effect of a thicker block.",
+  "band": 4,
   "skills": [
    "calculations",
    "uncertainties",
@@ -675,8 +690,9 @@
   ],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 3,
   "text": "A travelling microscope is used to find the refractive index of a glass slide from apparent depth positions. Students calculate the value and its uncertainty, name a systematic error and its effect, and discuss using a thicker block.",
+  "band": 4,
   "skills": [
    "calculations",
    "uncertainties",
@@ -720,6 +736,7 @@
   "suggested_section": null,
   "difficulty": 2,
   "text": "A student measures the refractive index of water from OX and OY lengths of refracted rays, with ±0.1 cm uncertainty. Parts cover percentage and fractional uncertainty, error bars, finding n from the graph gradient, and why the graph deviates at large OX.",
+  "band": 3,
   "skills": [
    "uncertainties",
    "calculations",
@@ -763,8 +780,9 @@
   ],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 1,
   "text": "A sealed jar of air is cooled then warmed, and pressure against temperature is plotted. Students give the SI unit of the gradient, then sketch and explain the graph for a different ideal gas.",
+  "band": 2,
   "skills": [
    "graphs",
    "calculations",
@@ -809,6 +827,7 @@
   "suggested_section": null,
   "difficulty": 1,
   "text": "A graph shows foam height decaying with time. Students read off the half and quarter times, then name another physics situation modelled the same way.",
+  "band": 2,
   "skills": [
    "graphs",
    "readings",
@@ -851,6 +870,7 @@
   "suggested_section": null,
   "difficulty": 2,
   "text": "Analyse student data for measuring the refractive index of water: percentage and fractional uncertainty, error bars, gradient of the graph, and why the graph deviates from a straight line.",
+  "band": 3,
   "skills": [
    "uncertainties",
    "calculations",
@@ -896,8 +916,9 @@
   ],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 3,
   "text": "A Boyle's law experiment with trapped air above oil: explain waiting for equilibrium, find the gradient b of a p vs 1/H graph with its unit, link to the ideal gas law, estimate moles, and explain why extrapolation is unreliable.",
+  "band": 4,
   "skills": [
    "precautions",
    "graphs",
@@ -943,6 +964,7 @@
   "suggested_section": null,
   "difficulty": 2,
   "text": "Calculate g from pendulum period and length with uncertainty to one significant figure, then read a T/T0 vs amplitude graph to find the maximum amplitude where the period is effectively independent of amplitude.",
+  "band": 3,
   "skills": [
    "uncertainties",
    "calculations",
@@ -982,8 +1004,9 @@
   "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 3,
   "text": "Data on the maximum distance d a radio wave travels inside a conductor versus wavelength is analysed. Students suggest why the relation is non-linear, find uncertainties in d and d², and use a fitted line d² = a + bλ to find units and the distance for very high frequency waves.",
+  "band": 4,
   "skills": [
    "graphs",
    "conclusions",
@@ -1030,6 +1053,7 @@
   "suggested_section": null,
   "difficulty": 2,
   "text": "A circuit measures the internal resistance of a cell: the student labels the ammeter and voltmeter, finds the internal resistance from a V–I graph, and explains zero error and its effect.",
+  "band": 3,
   "skills": [
    "readings",
    "graphs",
@@ -1070,8 +1094,9 @@
   "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 3,
   "text": "Data on the maximum distance d travelled by a radio wave inside a conductor against wavelength are given. Students explain non-linearity, compute uncertainties in d and d², and interpret a d² vs λ line of best fit with units and an intercept.",
+  "band": 4,
   "skills": [
    "graphs",
    "conclusions",
@@ -1118,6 +1143,7 @@
   "suggested_section": null,
   "difficulty": 2,
   "text": "Label ammeter and voltmeter in a circuit for measuring cell internal resistance, find r from a V-I graph, and explain the effect of a positive zero error on the ammeter.",
+  "band": 3,
   "skills": [
    "readings",
    "graphs",
@@ -1161,8 +1187,9 @@
   ],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 3,
   "text": "Draw a best-fit line for specific heat capacity of water vs temperature, find its gradient at 80 °C and state the unit. Then calculate the energy to heat 100 g of water from 75 to 85 °C and justify the significant figures using an uncertainty calculation.",
+  "band": 4,
   "skills": [
    "graphs",
    "calculations",
@@ -1208,6 +1235,7 @@
   "suggested_section": null,
   "difficulty": 2,
   "text": "For a cell with internal resistance r connected to a variable resistor R, show that the gradient of the 1/I against R graph is 1/e. Then state the R-axis intercept.",
+  "band": 3,
   "skills": [
    "graphs",
    "calculations"
@@ -1246,6 +1274,7 @@
   "suggested_section": null,
   "difficulty": 1,
   "text": "A student repeats a free-fall timing experiment to find g. She explains why repeating helps and judges whether the result 10.4±0.7 m/s² is accurate compared with 9.807±0.006 m/s².",
+  "band": 1,
   "skills": [
    "conclusions",
    "uncertainties"
@@ -1284,8 +1313,9 @@
   ],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 3,
   "text": "Draw a best-fit line for the specific heat capacity vs temperature data, find the gradient at 80°C and its unit, then calculate the energy to heat water and justify the significant figures using uncertainties.",
+  "band": 4,
   "skills": [
    "graphs",
    "calculations",
@@ -1326,8 +1356,9 @@
   ],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 1,
   "text": "For a cell with emf e and internal resistance r in series with a variable resistor, show that the gradient of 1/I against R is 1/e and state the R-axis intercept.",
+  "band": 2,
   "skills": [
    "graphs",
    "calculations"
@@ -1362,8 +1393,9 @@
   "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 3,
   "text": "Data analysis of a magnetized needle oscillating in field B: best-fit line, period with uncertainty, finding K in P=K/√B, linearising with P² vs 1/B, and unit of K.",
+  "band": 4,
   "skills": [
    "graphs",
    "readings",
@@ -1407,8 +1439,9 @@
   ],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 3,
   "text": "Design a circuit using a cell, ammeter and 10 ohm resistor to find the cell's internal resistance. Explain the effect of resistor heating and how a variable resistor improves accuracy.",
+  "band": 5,
   "skills": [
    "planning",
    "conclusions",
@@ -1446,8 +1479,9 @@
   "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 1,
   "text": "A sphere is dropped through a trapdoor and the fall time is measured. Find the distance fallen by its centre of mass with uncertainty, then g = 2s/t² with its absolute uncertainty.",
+  "band": 2,
   "skills": [
    "calculations",
    "uncertainties"
@@ -1486,6 +1520,7 @@
   "suggested_section": null,
   "difficulty": 3,
   "text": "A point source behind a spherical cover has I = P/4π(C+x)². Show K, read C and P from the 1/√I vs x graph, and explain the disadvantage of a graph of I vs 1/x².",
+  "band": 4,
   "skills": [
    "calculations",
    "graphs",
@@ -1522,8 +1557,9 @@
   "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 3,
   "text": "Data on the time for 10 oscillations of a magnetized needle against B, with error bars, is analysed. Tasks: best-fit line, period with uncertainty, finding K in P=K/√B, its unit, and a linearised graph.",
+  "band": 4,
   "skills": [
    "graphs",
    "readings",
@@ -1563,8 +1599,9 @@
   "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 1,
   "text": "A sphere is dropped through a measured distance to find g. Students find the distance fallen by the centre of mass with its uncertainty, then calculate g with its absolute uncertainty.",
+  "band": 2,
   "skills": [
    "calculations",
    "uncertainties"
@@ -1601,8 +1638,9 @@
   "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 3,
   "text": "A horizontal rod hung by two strings a distance d apart oscillates with T = c/(d√g). Students find the unit of c, justify timing 20 oscillations, draw a best-fit line on a T against 1/d graph, and determine g from the gradient.",
+  "band": 4,
   "skills": [
    "calculations",
    "uncertainties",
@@ -1648,6 +1686,7 @@
   "suggested_section": null,
   "difficulty": 2,
   "text": "In a specific latent heat of vaporization experiment using an electric heater, the student explains why V and I stay constant and whether L is over- or underestimated because of heat losses. They then explain why subtracting results from two heating rates improves accuracy.",
+  "band": 3,
   "skills": [
    "precautions",
    "conclusions"
@@ -1686,6 +1725,7 @@
   "suggested_section": null,
   "difficulty": 2,
   "text": "A rod suspended by two strings oscillates with T = c/(d√g). Students find the unit of c, explain why timing 20 oscillations is more precise, draw a best-fit line on a T against 1/d graph, and use the gradient with c = 1.67 to find g.",
+  "band": 3,
   "skills": [
    "calculations",
    "uncertainties",
@@ -1726,8 +1766,9 @@
   "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 3,
   "text": "A two-mass pulley experiment gives g from a = g(m1-m2)/(m1+m2). The question asks for the percentage and absolute uncertainty in g, and for the advantage and disadvantage of using nearly equal masses.",
+  "band": 4,
   "skills": [
    "uncertainties",
    "calculations",
@@ -1766,6 +1807,7 @@
   "suggested_section": null,
   "difficulty": 2,
   "text": "Data of H³ against D² for paper cylinders is plotted with error bars and a best-fit line. The student must say why it supports H = cD^(2/3), find c with a unit, and identify a factor that determines c.",
+  "band": 3,
   "skills": [
    "graphs",
    "conclusions",
@@ -1804,8 +1846,9 @@
   ],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 3,
   "text": "A student measures terminal pd V against current I for a cell and plots V against I with error bars on V only. Asks why there are no current error bars, how to find the emf with uncertainty from the graph, and how to get the internal resistance from the graph.",
+  "band": 4,
   "skills": [
    "uncertainties",
    "graphs",
@@ -1845,8 +1888,9 @@
   "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 1,
   "text": "Fundamental frequency of a vibrating wire is plotted against tension. Asks to draw a best-fit line, find the unit of k in f²=kT, choose quantities to plot to verify it, and describe the expected graph.",
+  "band": 2,
   "skills": [
    "graphs",
    "calculations",
@@ -1887,8 +1931,9 @@
   ],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 1,
   "text": "Young's double-slit experiment with given uncertainties in s and D. Asks for the percentage uncertainty in wavelength and how to obtain a more reliable value.",
+  "band": 1,
   "skills": [
    "uncertainties",
    "calculations",
@@ -1927,8 +1972,9 @@
   "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 3,
   "text": "A pendulum's period T is plotted against maximum bob speed v with error bars. Students judge linearity, find a fractional uncertainty, and determine the gradient b and the uncertainty in intercept a from a T vs v² graph.",
+  "band": 4,
   "skills": [
    "graphs",
    "conclusions",
@@ -1972,8 +2018,9 @@
   ],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 3,
   "text": "Resistance of a wire versus length is measured with a series fixed resistor. Students find resistivity from the gradient, explain the resistor's role via power dissipation, and sketch the graph for a thicker wire.",
+  "band": 4,
   "skills": [
    "calculations",
    "graphs",
@@ -2011,8 +2058,9 @@
   "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 3,
   "text": "Analyse graphs of pendulum period against maximum bob speed and against v²: comment on non-linearity, find fractional uncertainty, gradient b with its unit, and uncertainty in intercept a.",
+  "band": 4,
   "skills": [
    "graphs",
    "uncertainties",
@@ -2057,6 +2105,7 @@
   "suggested_section": null,
   "difficulty": 2,
   "text": "A graph of resistance against wire length is given for a wire of known diameter. Students estimate the resistivity from the gradient, explain the advantage of a series resistor for the power dissipated in the wire, and sketch the graph for a thicker wire.",
+  "band": 3,
   "skills": [
    "graphs",
    "calculations",
@@ -2096,8 +2145,9 @@
   "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 3,
   "text": "Analyse a graph of (Pi-Po) against 1/R for a soap bubble. Judge consistency with theory, find the gradient and γ with its units and uncertainty, and compare with the expected value.",
+  "band": 4,
   "skills": [
    "graphs",
    "conclusions",
@@ -2144,6 +2194,7 @@
   "suggested_section": null,
   "difficulty": 2,
   "text": "A student tests W = 4π²mr/T² using a rotating mass on a string through a tube, with a hanging weight supplying the centripetal force. Questions cover why W is varied, the effect of friction on the experimental mr, and the effect of repeats on random and systematic error.",
+  "band": 3,
   "skills": [
    "planning",
    "conclusions",
@@ -2183,8 +2234,9 @@
   "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 3,
   "text": "Soap bubble data plotted as (Pi-Po) against 1/R with error bars. Students judge consistency with theory, find the gradient and γ with its units and uncertainty, and compare with an expected value.",
+  "band": 4,
   "skills": [
    "graphs",
    "conclusions",
@@ -2226,8 +2278,9 @@
   "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 3,
   "text": "A standing-wave-on-a-wire experiment gives m = (μf²/g)λ². Deduce the unit of μ, draw a best-fit line, identify and explain a systematic error, find the gradient, then μ with percentage uncertainty.",
+  "band": 4,
   "skills": [
    "calculations",
    "graphs",
@@ -2270,8 +2323,9 @@
   ],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 3,
   "text": "A student measures the period T of a simple pendulum of length L to find g. Questions cover controlled variables, the main error in T, timing 20 oscillations, the linearising graph, and the uncertainty in g.",
+  "band": 4,
   "skills": [
    "planning",
    "uncertainties",
@@ -2312,8 +2366,9 @@
   "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 3,
   "text": "A student studies how the maximum rebound force of a ball varies with gauge pressure. Tasks include a controlled variable, testing proportionality, plotting F^3 against Δp with error bars, and justifying a new hypothesis.",
+  "band": 5,
   "skills": [
    "planning",
    "calculations",
@@ -2357,8 +2412,9 @@
   ],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 1,
   "text": "A hot metal cube is transferred into cooler water in an insulated vessel to find its specific heat capacity. Asks for another measurement, a way to reduce temperature uncertainty, and the effect of carried-over hot water.",
+  "band": 1,
   "skills": [
    "planning",
    "uncertainties",
@@ -2396,8 +2452,9 @@
   "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 3,
   "text": "A standing wave on a wire under tension from hanging weights is analysed with m = (μf²/g)λ². Deduce the unit of μ, draw a best-fit line, identify and explain a systematic error, find the gradient, and estimate μ with its uncertainty.",
+  "band": 4,
   "skills": [
    "calculations",
    "graphs",
@@ -2439,8 +2496,9 @@
   "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 3,
   "text": "A student investigates how the maximum rebound force of a ball depends on gauge pressure. Parts cover controlled variables, testing proportionality, plotting F^3 against pressure, and uncertainty bars.",
+  "band": 5,
   "skills": [
    "planning",
    "calculations",
@@ -2485,8 +2543,9 @@
   ],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 3,
   "text": "An aluminium block is heated electrically and its temperature-time graph with error bars is given. Students draw a best-fit line, explain why the temperature levels off, find the cooling rate from a second graph, then compute the specific heat capacity and its uncertainty.",
+  "band": 5,
   "skills": [
    "graphs",
    "conclusions",
@@ -2534,6 +2593,7 @@
   "suggested_section": null,
   "difficulty": 2,
   "text": "A graph shows the activity of a protactinium-234 sample decaying to a non-zero constant value. Suggest why, and estimate the half-life with explanation.",
+  "band": 3,
   "skills": [
    "conclusions",
    "graphs",
@@ -2573,6 +2633,7 @@
   "suggested_section": null,
   "difficulty": 2,
   "text": "Sound pulse echo times in closed tubes of different lengths are plotted against L with 9% uncertainty in t. Find the absolute uncertainty, draw an error bar and best fit, determine the speed of sound from the gradient, and compare with a student whose microphone is displaced 10 cm from the open end.",
+  "band": 3,
   "skills": [
    "uncertainties",
    "graphs",
@@ -2616,6 +2677,7 @@
   "suggested_section": null,
   "difficulty": 2,
   "text": "Specific heat capacity of water is found from mass, temperature change and energy, each with uncertainties. Calculate c, its absolute uncertainty and the value to appropriate significant figures, then outline a systematic error and its effect.",
+  "band": 3,
   "skills": [
    "calculations",
    "uncertainties",
@@ -2653,8 +2715,9 @@
   "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 3,
   "text": "A rod with two spheres oscillates in a horizontal plane (torsional pendulum). Students analyse T vs d with error bars, a hypothesis T²=Amd²+B, find A with units, and sketch T vs m.",
+  "band": 5,
   "skills": [
    "conclusions",
    "graphs",
@@ -2699,8 +2762,9 @@
   ],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 3,
   "text": "Calorimetry experiment with ice added to warm water to find latent heat of fusion. Parts cover uncertainties, showing L=3.2×10^5 J/kg, absolute uncertainty, and effect of ignoring container mass.",
+  "band": 4,
   "skills": [
    "uncertainties",
    "calculations",
@@ -2741,6 +2805,7 @@
   "suggested_section": null,
   "difficulty": 2,
   "text": "Students measure the resistance of a copper wire against temperature, with error bars. Draw the best-fit line for R = R0(1+αθ), find its gradient, and deduce α with a unit.",
+  "band": 3,
   "skills": [
    "graphs",
    "calculations"
@@ -2781,6 +2846,7 @@
   "suggested_section": null,
   "difficulty": 2,
   "text": "A multi-flash photograph of a ball falling from rest, with flashes every 0.050 s, is shown against a ruler. Students determine g, estimate its absolute uncertainty from a 5% uncertainty in t, and suggest a maximum flash duration.",
+  "band": 3,
   "skills": [
    "readings",
    "calculations",
@@ -2826,6 +2892,7 @@
   "suggested_section": null,
   "difficulty": 2,
   "text": "A multi-flash photograph of a ball falling beside a ruler, with flashes every 0.050 s, is used to find g. Students then estimate the uncertainty in g and suggest a maximum flash duration.",
+  "band": 3,
   "skills": [
    "readings",
    "calculations",
