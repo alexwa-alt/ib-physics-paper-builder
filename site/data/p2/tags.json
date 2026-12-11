@@ -56313,6 +56313,40 @@
   "updated": "",
   "option": "F"
  },
+ "p2-1400": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 1,
+  "text": "Explain why the daytime sky of the Earth is blue but the Moon's daytime sky is black. This requires Rayleigh scattering by the atmosphere.",
+  "types": [],
+  "marks": 3,
+  "era": "guide2009",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "rayleigh_scattering",
+   "atmosphere_scattering",
+   "wavelength_dependent_scattering"
+  ],
+  "keywords": [
+   "blue sky",
+   "scattering",
+   "atmosphere",
+   "Moon",
+   "Rayleigh"
+  ],
+  "old_topics": [
+   "4.4"
+  ],
+  "check": [],
+  "model": "salvaged from a rejected answer",
+  "updated": "",
+  "option": "G"
+ },
  "p2-1401": {
   "status": "done",
   "subpoints": [
@@ -58063,6 +58097,41 @@
   "updated": "",
   "option": "F"
  },
+ "p2-1446": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "State and explain the roles of the base stations and the cellular exchange as a car with a mobile phone moves from one cell to another.",
+  "types": [],
+  "marks": 5,
+  "era": "guide2009",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "cellular_network",
+   "base_station",
+   "handover",
+   "cellular_exchange"
+  ],
+  "keywords": [
+   "mobile phone",
+   "cell",
+   "base station",
+   "handover",
+   "cellular exchange"
+  ],
+  "old_topics": [
+   "C.1"
+  ],
+  "check": [],
+  "model": "salvaged from a rejected answer",
+  "updated": "",
+  "option": "F"
+ },
  "p2-1447": {
   "status": "done",
   "subpoints": [],
@@ -58509,6 +58578,44 @@
   ],
   "check": [],
   "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "I"
+ },
+ "p2-1458": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Outline the basic principles of nuclear magnetic resonance (NMR) imaging.",
+  "types": [],
+  "marks": 6,
+  "era": "guide2009",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "nuclear_magnetic_resonance",
+   "proton_spin_precession",
+   "larmor_frequency",
+   "magnetic_field_gradient",
+   "radio_frequency_pulse",
+   "mri_imaging"
+  ],
+  "keywords": [
+   "NMR",
+   "MRI",
+   "Larmor frequency",
+   "resonance",
+   "gradient field",
+   "RF pulse"
+  ],
+  "old_topics": [
+   "C.5"
+  ],
+  "check": [],
+  "model": "salvaged from a rejected answer",
   "updated": "",
   "option": "I"
  },
@@ -59004,6 +59111,40 @@
   "updated": "",
   "option": "F"
  },
+ "p2-1471": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 1,
+  "text": "Describe the functions of base stations and the cellular exchange in a mobile phone system.",
+  "types": [
+   "explanation"
+  ],
+  "marks": 4,
+  "era": "guide2009",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "cellular_network",
+   "base_station",
+   "cellular_exchange"
+  ],
+  "keywords": [
+   "mobile phone",
+   "cell",
+   "base station",
+   "cellular exchange",
+   "handover"
+  ],
+  "old_topics": [],
+  "check": [],
+  "model": "salvaged from a rejected answer",
+  "updated": "",
+  "option": "F"
+ },
  "p2-1472": {
   "status": "done",
   "subpoints": [
@@ -59350,6 +59491,43 @@
   "updated": "",
   "option": "H"
  },
+ "p2-1480": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "A stationary upsilon decays into a tau and antitau; given tau momentum and rest mass, find the upsilon rest mass.",
+  "types": [
+   "calculation"
+  ],
+  "marks": 3,
+  "era": "guide2009",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "relativistic_total_energy",
+   "relativistic_energy_momentum_relation",
+   "energy_conservation",
+   "particle_decay"
+  ],
+  "keywords": [
+   "upsilon",
+   "tau",
+   "relativistic energy",
+   "decay",
+   "rest mass"
+  ],
+  "old_topics": [
+   "A.3"
+  ],
+  "check": [],
+  "model": "salvaged from a rejected answer",
+  "updated": "",
+  "option": "H"
+ },
  "p2-1481": {
   "status": "done",
   "subpoints": [],
@@ -59675,6 +59853,44 @@
   "updated": "",
   "option": "J"
  },
+ "p2-1489": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Suggest why photons could not pass through hydrogen gas until about 3×10^5 years after the Big Bang.",
+  "types": [
+   "application"
+  ],
+  "marks": 3,
+  "era": "guide2009",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "recombination",
+   "early_universe",
+   "photon_matter_interaction",
+   "cmb_origin"
+  ],
+  "keywords": [
+   "Big Bang",
+   "recombination",
+   "hydrogen",
+   "photons",
+   "CMB",
+   "ionised"
+  ],
+  "old_topics": [
+   "D.5"
+  ],
+  "check": [],
+  "model": "salvaged from a rejected answer",
+  "updated": "",
+  "option": "J"
+ },
  "p2-1490": {
   "status": "done",
   "subpoints": [],
@@ -59838,6 +60054,45 @@
   "updated": "",
   "option": "B"
  },
+ "p2-1494": {
+  "status": "done",
+  "subpoints": [
+   "5.1.9",
+   "5.1.1"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "A 5.0 MeV alpha particle is fired at a gold nucleus (Z=79). Determine the distance of closest approach.",
+  "types": [],
+  "marks": 4,
+  "era": "guide2009",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "distance_of_closest_approach",
+   "rutherford_scattering",
+   "electric_potential_energy",
+   "energy_conservation"
+  ],
+  "keywords": [
+   "alpha scattering",
+   "closest approach",
+   "gold foil",
+   "Coulomb",
+   "MeV"
+  ],
+  "old_topics": [
+   "5.1",
+   "7.1"
+  ],
+  "check": [],
+  "model": "salvaged from a rejected answer",
+  "updated": "",
+  "option": "B"
+ },
  "p2-1495": {
   "status": "done",
   "subpoints": [
@@ -59960,6 +60215,41 @@
   ],
   "check": [],
   "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "C"
+ },
+ "p2-1498": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 1,
+  "text": "Describe the roles of base stations and the cellular exchange when a mobile phone is switched on and before a call is made.",
+  "types": [],
+  "marks": 5,
+  "era": "guide2009",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "mobile_phone_network",
+   "base_station",
+   "cellular_exchange",
+   "cell_handover"
+  ],
+  "keywords": [
+   "mobile phone",
+   "base station",
+   "cellular exchange",
+   "cell",
+   "signal strength"
+  ],
+  "old_topics": [
+   "C.4"
+  ],
+  "check": [],
+  "model": "salvaged from a rejected answer",
   "updated": "",
   "option": "C"
  },
@@ -61692,6 +61982,41 @@
   ],
   "check": [],
   "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "I"
+ },
+ "p2-1545": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 1,
+  "text": "Outline how lasers are used in pulse oximetry to measure the percentage of oxygen in blood.",
+  "types": [],
+  "marks": 3,
+  "era": "guide2009",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "pulse_oximetry",
+   "laser_medicine",
+   "absorption_of_light",
+   "oxygenated_haemoglobin"
+  ],
+  "keywords": [
+   "pulse oximetry",
+   "laser",
+   "blood oxygen",
+   "absorption",
+   "wavelength"
+  ],
+  "old_topics": [
+   "C.5"
+  ],
+  "check": [],
+  "model": "salvaged from a rejected answer",
   "updated": "",
   "option": "I"
  },
@@ -63828,6 +64153,41 @@
   "updated": "",
   "option": "F"
  },
+ "p2-1598": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 1,
+  "text": "Describe the role of the cellular exchange when a call is made from a mobile phone.",
+  "types": [
+   "explanation"
+  ],
+  "marks": 4,
+  "era": "guide2009",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "cellular_exchange",
+   "mobile_phone_network",
+   "base_station",
+   "call_routing"
+  ],
+  "keywords": [
+   "cellular exchange",
+   "mobile phone",
+   "base station",
+   "handover",
+   "network"
+  ],
+  "old_topics": [],
+  "check": [],
+  "model": "salvaged from a rejected answer",
+  "updated": "",
+  "option": "F"
+ },
  "p2-1599": {
   "status": "done",
   "subpoints": [],
@@ -64358,6 +64718,41 @@
   "updated": "",
   "option": "I"
  },
+ "p2-1612": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 1,
+  "text": "Outline the principles of producing an image using computed tomography (CT).",
+  "types": [
+   "explanation"
+  ],
+  "marks": 5,
+  "era": "guide2009",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "computed_tomography",
+   "x_ray_imaging",
+   "medical_imaging",
+   "image_reconstruction"
+  ],
+  "keywords": [
+   "CT scan",
+   "tomography",
+   "X-ray",
+   "slices",
+   "computer"
+  ],
+  "old_topics": [],
+  "check": [],
+  "model": "salvaged from a rejected answer",
+  "updated": "",
+  "option": "I"
+ },
  "p2-1613": {
   "status": "done",
   "subpoints": [],
@@ -64719,6 +65114,46 @@
   "model": "claude-sonnet-5-5",
   "updated": "",
   "option": "A"
+ },
+ "p2-1622": {
+  "status": "done",
+  "subpoints": [
+   "5.2.2",
+   "5.2.3"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 1,
+  "text": "Explain, using Einstein's photoelectric theory, why the photocurrent falls to zero when the light frequency is reduced to a certain value.",
+  "types": [
+   "explanation"
+  ],
+  "marks": 4,
+  "era": "guide2009",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "photoelectric_effect",
+   "threshold_frequency",
+   "work_function",
+   "photon_energy"
+  ],
+  "keywords": [
+   "photoelectric effect",
+   "threshold frequency",
+   "work function",
+   "photon",
+   "Einstein"
+  ],
+  "old_topics": [
+   "12.1"
+  ],
+  "check": [],
+  "model": "salvaged from a rejected answer",
+  "updated": "",
+  "option": "B"
  },
  "p2-1623": {
   "status": "done",
@@ -65470,6 +65905,40 @@
   ],
   "check": [],
   "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "C"
+ },
+ "p2-1648": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 1,
+  "text": "Describe the role of the cellular exchange when a call is made from a mobile phone.",
+  "types": [
+   "explanation"
+  ],
+  "marks": 4,
+  "era": "guide2009",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "cellular_exchange",
+   "mobile_phone_network",
+   "base_station_handover"
+  ],
+  "keywords": [
+   "cellular exchange",
+   "mobile phone",
+   "base station",
+   "handover",
+   "network"
+  ],
+  "old_topics": [],
+  "check": [],
+  "model": "salvaged from a rejected answer",
   "updated": "",
   "option": "C"
  },
@@ -68843,6 +69312,41 @@
   "updated": "",
   "option": "I"
  },
+ "p2-1737": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Explain the roles of the large uniform magnetic field and the weaker gradient field in NMR imaging.",
+  "types": [
+   "explanation"
+  ],
+  "marks": 4,
+  "era": "guide2009",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "nmr_imaging",
+   "larmor_frequency",
+   "gradient_field",
+   "resonance"
+  ],
+  "keywords": [
+   "NMR",
+   "MRI",
+   "gradient field",
+   "resonance",
+   "protons"
+  ],
+  "old_topics": [],
+  "check": [],
+  "model": "salvaged from a rejected answer",
+  "updated": "",
+  "option": "I"
+ },
  "p2-1738": {
   "status": "done",
   "subpoints": [],
@@ -70795,6 +71299,40 @@
   "updated": "",
   "option": "G"
  },
+ "p2-1791": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 1,
+  "text": "Explain, using light scattering, why the sky looks red at sunset.",
+  "types": [
+   "explanation"
+  ],
+  "marks": 3,
+  "era": "guide2009",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "rayleigh_scattering",
+   "atmospheric_scattering",
+   "wavelength_dependence"
+  ],
+  "keywords": [
+   "scattering",
+   "sunset",
+   "red sky",
+   "Rayleigh",
+   "wavelength"
+  ],
+  "old_topics": [],
+  "check": [],
+  "model": "salvaged from a rejected answer",
+  "updated": "",
+  "option": "G"
+ },
  "p2-1792": {
   "status": "done",
   "subpoints": [],
@@ -71404,6 +71942,47 @@
   ],
   "check": [],
   "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "A"
+ },
+ "p2-1807": {
+  "status": "done",
+  "subpoints": [
+   "3.3.12"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Explain, using a labelled sketch graph of intensity, why the two headlamps of a distant car appear as one point source. The answer relies on diffraction at the observer's pupil and the Rayleigh criterion.",
+  "types": [
+   "explanation"
+  ],
+  "marks": 4,
+  "era": "guide2009",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "rayleigh_criterion",
+   "resolution",
+   "single_slit_diffraction",
+   "diffraction_pattern_overlap",
+   "angular_separation"
+  ],
+  "keywords": [
+   "resolution",
+   "Rayleigh criterion",
+   "diffraction",
+   "headlamps",
+   "intensity graph",
+   "pupil"
+  ],
+  "old_topics": [
+   "9.4"
+  ],
+  "check": [],
+  "model": "salvaged from a rejected answer",
   "updated": "",
   "option": "A"
  },
@@ -72035,6 +72614,45 @@
   "updated": "",
   "option": "E"
  },
+ "p2-1829": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "For each of Newton's claims that the universe is infinite, uniform and static, outline one piece of current astronomical evidence that contradicts it.",
+  "types": [
+   "explanation"
+  ],
+  "marks": 3,
+  "era": "guide2009",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "newtonian_universe",
+   "hubble_expansion",
+   "cosmic_microwave_background",
+   "olbers_paradox",
+   "large_scale_structure"
+  ],
+  "keywords": [
+   "Newton model",
+   "expanding universe",
+   "redshift",
+   "CMB",
+   "Olbers paradox",
+   "galaxy clusters"
+  ],
+  "old_topics": [
+   "D.4"
+  ],
+  "check": [],
+  "model": "salvaged from a rejected answer",
+  "updated": "",
+  "option": "E"
+ },
  "p2-1830": {
   "status": "done",
   "subpoints": [],
@@ -72531,6 +73149,120 @@
   "updated": "",
   "option": "H"
  },
+ "p2-1842": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Explain the gravitational attraction between the Earth and the Sun in terms of the warping of spacetime.",
+  "types": [
+   "explanation"
+  ],
+  "marks": 3,
+  "era": "guide2009",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "spacetime_curvature",
+   "general_relativity",
+   "geodesic",
+   "equivalence_principle",
+   "gravity_as_curvature"
+  ],
+  "keywords": [
+   "spacetime",
+   "warping",
+   "geodesic",
+   "general relativity",
+   "Earth Sun",
+   "mass curvature"
+  ],
+  "old_topics": [
+   "A.5"
+  ],
+  "check": [],
+  "model": "salvaged from a rejected answer",
+  "updated": "",
+  "option": "H"
+ },
+ "p2-1843": {
+  "status": "done",
+  "subpoints": [
+   "1.5.5"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 1,
+  "text": "Outline what the Michelson-Morley experiment showed about how light propagates.",
+  "types": [
+   "explanation"
+  ],
+  "marks": 3,
+  "era": "guide2009",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "michelson_morley_experiment",
+   "ether",
+   "constancy_of_speed_of_light",
+   "null_result_interference_fringes"
+  ],
+  "keywords": [
+   "Michelson-Morley",
+   "ether",
+   "speed of light",
+   "interferometer",
+   "null result"
+  ],
+  "old_topics": [
+   "A.1"
+  ],
+  "check": [],
+  "model": "salvaged from a rejected answer",
+  "updated": "",
+  "option": "H"
+ },
+ "p2-1844": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Calculate the minimum density needed for Sirius B (mass 2.0e30 kg) to become a black hole, using the Schwarzschild radius.",
+  "types": [
+   "calculation"
+  ],
+  "marks": 2,
+  "era": "guide2009",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "schwarzschild_radius",
+   "black_hole_density",
+   "escape_speed"
+  ],
+  "keywords": [
+   "black hole",
+   "Schwarzschild radius",
+   "density",
+   "Sirius B"
+  ],
+  "old_topics": [
+   "A.3",
+   "D.2"
+  ],
+  "check": [],
+  "model": "salvaged from a rejected answer",
+  "updated": "",
+  "option": "H"
+ },
  "p2-1845": {
   "status": "done",
   "subpoints": [],
@@ -72773,6 +73505,43 @@
   ],
   "check": [],
   "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "J"
+ },
+ "p2-1851": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Determine the threshold temperature of the early universe below which electron-positron pair production becomes unlikely.",
+  "types": [
+   "calculation"
+  ],
+  "marks": 3,
+  "era": "guide2009",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "pair_production",
+   "early_universe_temperature",
+   "mass_energy_equivalence",
+   "thermal_energy_kt"
+  ],
+  "keywords": [
+   "early universe",
+   "pair production",
+   "threshold temperature",
+   "electron-positron"
+  ],
+  "old_topics": [
+   "3.2",
+   "D.4"
+  ],
+  "check": [],
+  "model": "salvaged from a rejected answer",
   "updated": "",
   "option": "J"
  },
@@ -74933,6 +75702,42 @@
   "updated": "",
   "option": "C"
  },
+ "p2-1908": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Explain the roles of base stations and the cellular exchange during a mobile phone call.",
+  "types": [
+   "explanation"
+  ],
+  "marks": 3,
+  "era": "guide2009",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "cellular_network",
+   "base_station",
+   "cellular_exchange"
+  ],
+  "keywords": [
+   "mobile phone",
+   "base station",
+   "cellular exchange",
+   "cell",
+   "handover"
+  ],
+  "old_topics": [
+   "C.4"
+  ],
+  "check": [],
+  "model": "salvaged from a rejected answer",
+  "updated": "",
+  "option": "C"
+ },
  "p2-1909": {
   "status": "done",
   "subpoints": [
@@ -75445,6 +76250,43 @@
   ],
   "check": [],
   "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "F"
+ },
+ "p2-1925": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Outline how a phone moving between cells keeps an unbroken call, referring to the cellular exchange and base stations.",
+  "types": [
+   "explanation"
+  ],
+  "marks": 3,
+  "era": "guide2009",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "cellular_network",
+   "handover",
+   "base_station",
+   "cellular_exchange"
+  ],
+  "keywords": [
+   "mobile phone",
+   "handover",
+   "cellular exchange",
+   "base station",
+   "cell"
+  ],
+  "old_topics": [
+   "C.4"
+  ],
+  "check": [],
+  "model": "salvaged from a rejected answer",
   "updated": "",
   "option": "F"
  },
@@ -78206,6 +79048,43 @@
   "updated": "",
   "option": "F"
  },
+ "p2-1993": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 1,
+  "text": "Outline the roles of base stations, the cellular exchange and the PSTN in a mobile call from a train in France to a friend in Canada.",
+  "types": [
+   "explanation"
+  ],
+  "marks": 4,
+  "era": "guide2009",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "mobile_phone_network",
+   "base_station",
+   "cellular_exchange",
+   "pstn",
+   "handover"
+  ],
+  "keywords": [
+   "mobile phone",
+   "base station",
+   "cellular exchange",
+   "PSTN",
+   "handover",
+   "cell"
+  ],
+  "old_topics": [],
+  "check": [],
+  "model": "salvaged from a rejected answer",
+  "updated": "",
+  "option": "F"
+ },
  "p2-1994": {
   "status": "done",
   "subpoints": [],
@@ -78909,6 +79788,41 @@
   "updated": "",
   "option": "A"
  },
+ "p2-2011": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 1,
+  "text": "Distinguish between photopic and scotopic vision.",
+  "types": [
+   "explanation"
+  ],
+  "marks": 3,
+  "era": "guide2009",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "photopic_vision",
+   "scotopic_vision",
+   "rods_and_cones"
+  ],
+  "keywords": [
+   "photopic",
+   "scotopic",
+   "rods",
+   "cones",
+   "eye",
+   "colour vision"
+  ],
+  "old_topics": [],
+  "check": [],
+  "model": "salvaged from a rejected answer",
+  "updated": "",
+  "option": "A"
+ },
  "p2-2012": {
   "status": "done",
   "subpoints": [
@@ -79337,6 +80251,43 @@
   ],
   "check": [],
   "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "E"
+ },
+ "p2-2022": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Using the diagram of thin spherical shells around Earth, explain quantitatively how Olbers' paradox arises from Newton's model of the universe.",
+  "types": [
+   "explanation"
+  ],
+  "marks": 4,
+  "era": "guide2009",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "olbers_paradox",
+   "newtonian_universe_model",
+   "inverse_square_law_brightness",
+   "spherical_shells"
+  ],
+  "keywords": [
+   "Olbers' paradox",
+   "infinite static universe",
+   "shells",
+   "apparent brightness",
+   "stars"
+  ],
+  "old_topics": [
+   "D.4"
+  ],
+  "check": [],
+  "model": "salvaged from a rejected answer",
   "updated": "",
   "option": "E"
  },
@@ -79915,6 +80866,43 @@
   ],
   "check": [],
   "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "C"
+ },
+ "p2-2037": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 1,
+  "text": "Outline the roles of base stations, the cellular exchange and the PSTN in a mobile call from a train in France to a friend in Canada.",
+  "types": [
+   "explanation"
+  ],
+  "marks": 4,
+  "era": "guide2009",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "mobile_phone_network",
+   "base_station",
+   "cellular_exchange",
+   "pstn"
+  ],
+  "keywords": [
+   "mobile phone",
+   "base station",
+   "cellular exchange",
+   "PSTN",
+   "handover"
+  ],
+  "old_topics": [
+   "C.4"
+  ],
+  "check": [],
+  "model": "salvaged from a rejected answer",
   "updated": "",
   "option": "C"
  },
@@ -82358,6 +83346,41 @@
   "updated": "",
   "option": "G"
  },
+ "p2-2097": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 1,
+  "text": "List Jupiter, Neptune, Saturn and Uranus in order of increasing mass.",
+  "types": [
+   "recall"
+  ],
+  "marks": 1,
+  "era": "guide2009",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "planet_masses",
+   "outer_planets"
+  ],
+  "keywords": [
+   "Jupiter",
+   "Saturn",
+   "Uranus",
+   "Neptune",
+   "planet mass"
+  ],
+  "old_topics": [
+   "D.1"
+  ],
+  "check": [],
+  "model": "salvaged from a rejected answer",
+  "updated": "",
+  "option": "E"
+ },
  "p2-2098": {
   "status": "done",
   "subpoints": [
@@ -82975,6 +83998,45 @@
   ],
   "check": [],
   "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "H"
+ },
+ "p2-2113": {
+  "status": "done",
+  "subpoints": [
+   "1.5.10"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Discuss the effects on a clock flown around the world (Hafele-Keating) compared with a clock on Earth, using special and general relativity.",
+  "types": [
+   "explanation"
+  ],
+  "marks": 4,
+  "era": "guide2009",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "hafele_keating_experiment",
+   "time_dilation",
+   "gravitational_time_dilation",
+   "general_relativity"
+  ],
+  "keywords": [
+   "Hafele-Keating",
+   "time dilation",
+   "gravitational redshift",
+   "atomic clock",
+   "general relativity"
+  ],
+  "old_topics": [
+   "A.5"
+  ],
+  "check": [],
+  "model": "salvaged from a rejected answer",
   "updated": "",
   "option": "H"
  },
@@ -87209,6 +88271,42 @@
   "updated": "",
   "option": "A"
  },
+ "p2-2218": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 1,
+  "text": "Outline an experiment to show that an LCD calculator display emits plane polarized light.",
+  "types": [],
+  "marks": 3,
+  "era": "guide2009",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "plane_polarization",
+   "polarizer_analyser",
+   "malus_law",
+   "lcd_display"
+  ],
+  "keywords": [
+   "polarization",
+   "LCD",
+   "polarizing filter",
+   "analyser",
+   "rotate"
+  ],
+  "old_topics": [
+   "4.4",
+   "A.5"
+  ],
+  "check": [],
+  "model": "salvaged from a rejected answer",
+  "updated": "",
+  "option": "A"
+ },
  "p2-2219": {
   "status": "done",
   "subpoints": [
@@ -87457,6 +88555,38 @@
   ],
   "check": [],
   "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "C"
+ },
+ "p2-2225": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 1,
+  "text": "Discuss environmental issues associated with the rapid growth in the number of mobile phones.",
+  "types": [],
+  "marks": 2,
+  "era": "guide2009",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "mobile_phone_environmental_impact",
+   "electronic_waste",
+   "energy_consumption"
+  ],
+  "keywords": [
+   "mobile phones",
+   "environment",
+   "e-waste",
+   "base stations",
+   "resources"
+  ],
+  "old_topics": [],
+  "check": [],
+  "model": "salvaged from a rejected answer",
   "updated": "",
   "option": "C"
  },
@@ -89390,6 +90520,41 @@
   ],
   "check": [],
   "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "C"
+ },
+ "p2-2270": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Explain how a photovoltaic device converts solar energy directly into electrical energy, covering the material, the processes, and how the potential difference and current arise.",
+  "types": [],
+  "marks": 5,
+  "era": "guide1999",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "photovoltaic_cell",
+   "semiconductor_pn_junction",
+   "solar_energy_conversion",
+   "electron_hole_pairs"
+  ],
+  "keywords": [
+   "photovoltaic",
+   "solar cell",
+   "p-n junction",
+   "semiconductor",
+   "depletion layer"
+  ],
+  "old_topics": [
+   "8.3"
+  ],
+  "check": [],
+  "model": "salvaged from a rejected answer",
   "updated": "",
   "option": "C"
  },
@@ -92769,6 +93934,42 @@
   "updated": "",
   "option": "G"
  },
+ "p2-2349": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Explain how a hammer and feather reaching the Moon's surface together shows gravitational mass equals inertial mass.",
+  "types": [],
+  "marks": 4,
+  "era": "guide1999",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "equivalence_principle",
+   "gravitational_mass",
+   "inertial_mass",
+   "free_fall_acceleration"
+  ],
+  "keywords": [
+   "equivalence principle",
+   "inertial mass",
+   "gravitational mass",
+   "free fall",
+   "Moon"
+  ],
+  "old_topics": [
+   "2.4",
+   "6.2"
+  ],
+  "check": [],
+  "model": "salvaged from a rejected answer",
+  "updated": "",
+  "option": "G"
+ },
  "p2-2350": {
   "status": "done",
   "subpoints": [
@@ -93429,6 +94630,77 @@
   ],
   "check": [],
   "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "C"
+ },
+ "p2-2365": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 1,
+  "text": "Construct an energy-flow diagram showing solar energy transformed to wave energy and then electrical energy.",
+  "types": [],
+  "marks": 4,
+  "era": "guide1999",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "energy_transformations",
+   "wave_energy",
+   "solar_energy",
+   "energy_flow_diagram"
+  ],
+  "keywords": [
+   "energy flow diagram",
+   "wave power",
+   "solar energy",
+   "wind"
+  ],
+  "old_topics": [
+   "8.1",
+   "8.4"
+  ],
+  "check": [],
+  "model": "salvaged from a rejected answer",
+  "updated": "",
+  "option": "C"
+ },
+ "p2-2366": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 1,
+  "text": "Questions on photovoltaic devices: the material class, why a threshold frequency is needed, and how to use the energy at night.",
+  "types": [],
+  "marks": 5,
+  "era": "guide1999",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "photovoltaic_cell",
+   "semiconductors",
+   "threshold_frequency",
+   "energy_storage"
+  ],
+  "keywords": [
+   "photovoltaic",
+   "semiconductor",
+   "threshold frequency",
+   "photon energy",
+   "storage"
+  ],
+  "old_topics": [
+   "12.1",
+   "8.1"
+  ],
+  "check": [],
+  "model": "salvaged from a rejected answer",
   "updated": "",
   "option": "C"
  },
@@ -99809,6 +101081,44 @@
   "updated": "",
   "option": "A"
  },
+ "p2-2515": {
+  "status": "done",
+  "subpoints": [
+   "3.1.2",
+   "3.1.3"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "A mass on a vertical spring oscillates in SHM between A (lowest) and B (highest) about E. On a given acceleration-time graph, mark the points corresponding to A, B and E.",
+  "types": [],
+  "marks": 3,
+  "era": "guide1999",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "simple_harmonic_motion",
+   "acceleration_displacement_relationship",
+   "equilibrium_position",
+   "acceleration_time_graph"
+  ],
+  "keywords": [
+   "SHM",
+   "spring",
+   "acceleration graph",
+   "equilibrium",
+   "amplitude"
+  ],
+  "old_topics": [
+   "4.1"
+  ],
+  "check": [],
+  "model": "salvaged from a rejected answer",
+  "updated": "",
+  "option": "A"
+ },
  "p2-2516": {
   "status": "done",
   "subpoints": [
@@ -103575,6 +104885,41 @@
   "updated": "",
   "option": "G"
  },
+ "p2-2603": {
+  "status": "done",
+  "subpoints": [
+   "1.5.6"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Calculate the speed of a particle whose total energy is three times its rest mass energy.",
+  "types": [],
+  "marks": 3,
+  "era": "guide1999",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "relativistic_total_energy",
+   "lorentz_factor",
+   "rest_mass_energy"
+  ],
+  "keywords": [
+   "gamma factor",
+   "total energy",
+   "rest energy",
+   "relativistic speed"
+  ],
+  "old_topics": [
+   "A.4"
+  ],
+  "check": [],
+  "model": "salvaged from a rejected answer",
+  "updated": "",
+  "option": "G"
+ },
  "p2-2604": {
   "status": "done",
   "subpoints": [
@@ -106954,6 +108299,45 @@
   "updated": "",
   "option": "G"
  },
+ "p2-2683": {
+  "status": "done",
+  "subpoints": [
+   "1.5.10",
+   "1.5.15"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Muons with half-life 3.1×10^-6 s in their rest frame move at 2.8×10^8 m/s relative to an observer. Determine the distance travelled, as measured by the observer, when half have decayed.",
+  "types": [],
+  "marks": 3,
+  "era": "guide1999",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "time_dilation",
+   "muon_decay",
+   "half_life",
+   "lorentz_factor",
+   "proper_time"
+  ],
+  "keywords": [
+   "muon",
+   "time dilation",
+   "half-life",
+   "relativity",
+   "gamma"
+  ],
+  "old_topics": [
+   "A.2"
+  ],
+  "check": [],
+  "model": "salvaged from a rejected answer",
+  "updated": "",
+  "option": "G"
+ },
  "p2-2684": {
   "status": "done",
   "subpoints": [],
@@ -109365,6 +110749,46 @@
   ],
   "check": [],
   "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "G"
+ },
+ "p2-2741": {
+  "status": "done",
+  "subpoints": [
+   "1.5.10",
+   "1.5.15"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Muons have a proper half-life of 3.1e-6 s and move at 2.8e8 m/s relative to an observer. Determine the distance the pulse travels, as measured by the observer, before half of the muons have decayed.",
+  "types": [
+   "calculation"
+  ],
+  "marks": 3,
+  "era": "guide1999",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "time_dilation",
+   "proper_time",
+   "muon_decay",
+   "lorentz_factor"
+  ],
+  "keywords": [
+   "muon",
+   "half-life",
+   "time dilation",
+   "gamma factor",
+   "relativity"
+  ],
+  "old_topics": [
+   "A.2"
+  ],
+  "check": [],
+  "model": "salvaged from a rejected answer",
   "updated": "",
   "option": "G"
  },
@@ -117304,6 +118728,43 @@
   "updated": "",
   "option": "G"
  },
+ "p2-2927": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "A proton is accelerated from rest through 2.0e9 V. Calculate its final momentum in MeV/c.",
+  "types": [
+   "calculation"
+  ],
+  "marks": 3,
+  "era": "guide1999",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "relativistic_momentum",
+   "relativistic_total_energy",
+   "accelerating_potential_difference",
+   "total_energy_momentum_relation"
+  ],
+  "keywords": [
+   "proton",
+   "relativistic momentum",
+   "MeV/c",
+   "potential difference",
+   "total energy"
+  ],
+  "old_topics": [
+   "A.4"
+  ],
+  "check": [],
+  "model": "salvaged from a rejected answer",
+  "updated": "",
+  "option": "G"
+ },
  "p2-2928": {
   "status": "done",
   "subpoints": [
@@ -118660,6 +120121,43 @@
   ],
   "check": [],
   "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "G"
+ },
+ "p2-2960": {
+  "status": "done",
+  "subpoints": [
+   "1.5.7"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 1,
+  "text": "Two electrons approach each other, each at 0.80c relative to an observer. Calculate their relative speed of approach in one electron's frame.",
+  "types": [
+   "calculation"
+  ],
+  "marks": 3,
+  "era": "guide1999",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "relativistic_velocity_addition",
+   "reference_frames"
+  ],
+  "keywords": [
+   "velocity addition",
+   "relativistic",
+   "electrons",
+   "0.80c",
+   "reference frame"
+  ],
+  "old_topics": [
+   "A.2"
+  ],
+  "check": [],
+  "model": "salvaged from a rejected answer",
   "updated": "",
   "option": "G"
  },
@@ -120698,6 +122196,43 @@
   "updated": "",
   "option": "E"
  },
+ "p2-3009": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Use Aristotle's theory of motion to explain the shape of a thrown ball's path: an oblique rise, a curved transition, then a vertical fall. [Diagram of the path.]",
+  "types": [
+   "explanation"
+  ],
+  "marks": 4,
+  "era": "guide1999",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "aristotle_natural_motion",
+   "natural_motion",
+   "violent_motion",
+   "history_of_mechanics"
+  ],
+  "keywords": [
+   "Aristotle",
+   "natural motion",
+   "violent motion",
+   "projectile path",
+   "impetus"
+  ],
+  "old_topics": [
+   "2.1"
+  ],
+  "check": [],
+  "model": "salvaged from a rejected answer",
+  "updated": "",
+  "option": "E"
+ },
  "p2-3010": {
   "status": "done",
   "subpoints": [],
@@ -121074,6 +122609,45 @@
   "updated": "",
   "option": "G"
  },
+ "p2-3019": {
+  "status": "done",
+  "subpoints": [
+   "1.5.12",
+   "1.5.5"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "A flashbulb at the centre of a moving carriage flashes. Clare sees the pulses reach both ends simultaneously; state and explain whether Nino, on the ground, sees them simultaneously.",
+  "types": [
+   "explanation"
+  ],
+  "marks": 3,
+  "era": "guide1999",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "relativity_of_simultaneity",
+   "constancy_of_speed_of_light",
+   "reference_frames"
+  ],
+  "keywords": [
+   "simultaneity",
+   "inertial frame",
+   "carriage",
+   "light pulses",
+   "special relativity"
+  ],
+  "old_topics": [
+   "A.2"
+  ],
+  "check": [],
+  "model": "salvaged from a rejected answer",
+  "updated": "",
+  "option": "G"
+ },
  "p2-3020": {
   "status": "done",
   "subpoints": [
@@ -121320,6 +122894,44 @@
   ],
   "check": [],
   "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "H"
+ },
+ "p2-3026": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Explain how one bright fringe arises in the circular interference pattern formed by a lens on a flat glass sheet (air wedge) in monochromatic light.",
+  "types": [
+   "explanation"
+  ],
+  "marks": 4,
+  "era": "guide1999",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "thin_film_interference",
+   "wedge_film",
+   "newtons_rings",
+   "path_difference",
+   "phase_change_on_reflection"
+  ],
+  "keywords": [
+   "Newton's rings",
+   "air wedge",
+   "interference",
+   "constructive",
+   "phase change"
+  ],
+  "old_topics": [
+   "9.3"
+  ],
+  "check": [],
+  "model": "salvaged from a rejected answer",
   "updated": "",
   "option": "H"
  },
@@ -123003,6 +124615,44 @@
   "updated": "",
   "option": "B"
  },
+ "p2-3066": {
+  "status": "done",
+  "subpoints": [
+   "5.1.5"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Calculate the wavelength of a photon emitted when an electron drops from 3.20e-15 J to 0.32e-15 J.",
+  "types": [
+   "calculation"
+  ],
+  "marks": 3,
+  "era": "guide1999",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "atomic_energy_levels",
+   "photon_emission",
+   "photon_energy",
+   "wavelength_from_energy"
+  ],
+  "keywords": [
+   "atomic spectra",
+   "photon",
+   "wavelength",
+   "energy level transition"
+  ],
+  "old_topics": [
+   "7.1"
+  ],
+  "check": [],
+  "model": "salvaged from a rejected answer",
+  "updated": "",
+  "option": "B"
+ },
  "p2-3067": {
   "status": "done",
   "subpoints": [
@@ -123331,6 +124981,40 @@
   "updated": "",
   "option": "E"
  },
+ "p2-3075": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Use the Aristotelian view of motion to explain the shape of the path of a thrown ball (straight up, curved top, vertical fall).",
+  "types": [
+   "explanation"
+  ],
+  "marks": 4,
+  "era": "guide1999",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "aristotle_natural_motion",
+   "natural_motion",
+   "violent_motion",
+   "impetus"
+  ],
+  "keywords": [
+   "Aristotle",
+   "projectile motion",
+   "natural motion",
+   "violent motion"
+  ],
+  "old_topics": [],
+  "check": [],
+  "model": "salvaged from a rejected answer",
+  "updated": "",
+  "option": "E"
+ },
  "p2-3076": {
   "status": "done",
   "subpoints": [],
@@ -123577,6 +125261,43 @@
   ],
   "check": [],
   "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "G"
+ },
+ "p2-3082": {
+  "status": "done",
+  "subpoints": [
+   "1.5.12"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Clare sees light pulses hit the ends of a moving carriage simultaneously. State and explain whether Nino on the ground sees them simultaneously.",
+  "types": [
+   "explanation"
+  ],
+  "marks": 3,
+  "era": "guide1999",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "relativity_of_simultaneity",
+   "constancy_of_speed_of_light",
+   "reference_frames"
+  ],
+  "keywords": [
+   "simultaneity",
+   "special relativity",
+   "carriage",
+   "light pulses"
+  ],
+  "old_topics": [
+   "A.2"
+  ],
+  "check": [],
+  "model": "salvaged from a rejected answer",
   "updated": "",
   "option": "G"
  },
@@ -124479,6 +126200,45 @@
   "updated": "",
   "option": "E"
  },
+ "p2-3104": {
+  "status": "done",
+  "subpoints": [
+   "5.2.6"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Describe how the de Broglie hypothesis relates to the Heisenberg uncertainty principle for a particle with a precisely defined wavelength. A precise wavelength means a precise momentum, so the position is completely uncertain.",
+  "types": [
+   "explanation"
+  ],
+  "marks": 3,
+  "era": "guide1999",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "de_broglie_wavelength",
+   "heisenberg_uncertainty_principle",
+   "wave_particle_duality",
+   "momentum_position_uncertainty"
+  ],
+  "keywords": [
+   "de Broglie",
+   "uncertainty principle",
+   "wavelength",
+   "momentum",
+   "position"
+  ],
+  "old_topics": [
+   "12.1"
+  ],
+  "check": [],
+  "model": "salvaged from a rejected answer",
+  "updated": "",
+  "option": "E"
+ },
  "p2-3105": {
   "status": "done",
   "subpoints": [],
@@ -125099,6 +126859,45 @@
   ],
   "check": [],
   "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p2-3120": {
+  "status": "done",
+  "subpoints": [
+   "2.1.9",
+   "2.1.6"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 1,
+  "text": "Discuss whether two copper spheres of different radii that undergo the same temperature change have the same change in internal energy.",
+  "types": [
+   "explanation"
+  ],
+  "marks": 3,
+  "era": "guide1999",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "internal_energy",
+   "specific_heat_capacity",
+   "mass_dependence_of_thermal_energy"
+  ],
+  "keywords": [
+   "internal energy",
+   "temperature change",
+   "copper",
+   "mass",
+   "heat capacity"
+  ],
+  "old_topics": [
+   "3.1",
+   "3.2"
+  ],
+  "check": [],
+  "model": "salvaged from a rejected answer",
   "updated": ""
  },
  "p2-3121": {
@@ -126788,6 +128587,40 @@
   "updated": "",
   "option": "E"
  },
+ "p2-3160": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Compare the approaches of Priestley and Franklin with that of Coulomb in establishing the inverse-square law for electrostatic force.",
+  "types": [
+   "explanation"
+  ],
+  "marks": 3,
+  "era": "guide1999",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "coulombs_law_history",
+   "inverse_square_law",
+   "electrostatic_force_experiments"
+  ],
+  "keywords": [
+   "Priestley",
+   "Franklin",
+   "Coulomb",
+   "inverse square law",
+   "torsion balance"
+  ],
+  "old_topics": [],
+  "check": [],
+  "model": "salvaged from a rejected answer",
+  "updated": "",
+  "option": "E"
+ },
  "p2-3161": {
   "status": "done",
   "subpoints": [],
@@ -127068,6 +128901,45 @@
   ],
   "check": [],
   "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "F"
+ },
+ "p2-3168": {
+  "status": "done",
+  "subpoints": [
+   "3.5.3",
+   "3.5.4"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Use the redshift of the calcium K-line (393.3 nm to 401.8 nm) to find the galaxy's recession speed. Then use Hubble's law with H = 70 km/s/Mpc to find its distance.",
+  "types": [
+   "calculation"
+  ],
+  "marks": 4,
+  "era": "guide1999",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "doppler_redshift",
+   "hubble_law",
+   "galaxy_recession_speed"
+  ],
+  "keywords": [
+   "redshift",
+   "Hubble constant",
+   "Mpc",
+   "K-line",
+   "galaxy distance"
+  ],
+  "old_topics": [
+   "D.4"
+  ],
+  "check": [],
+  "model": "salvaged from a rejected answer",
   "updated": "",
   "option": "F"
  },
@@ -127770,6 +129642,42 @@
   "model": "claude-sonnet-5-5",
   "updated": ""
  },
+ "p2-3185": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Find the ratio of the rate of energy loss per unit mass for two dogs of mass 20 kg and 35 kg. This uses the scaling of surface area with mass.",
+  "types": [
+   "calculation"
+  ],
+  "marks": 4,
+  "era": "guide1999",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "surface_area_to_volume_scaling",
+   "rate_of_energy_loss",
+   "scaling_with_mass"
+  ],
+  "keywords": [
+   "scaling",
+   "surface area",
+   "mass",
+   "energy loss",
+   "dog"
+  ],
+  "old_topics": [
+   "3.2"
+  ],
+  "check": [],
+  "model": "salvaged from a rejected answer",
+  "updated": "",
+  "option": "D"
+ },
  "p2-3186": {
   "status": "done",
   "subpoints": [],
@@ -127846,6 +129754,41 @@
   ],
   "check": [],
   "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "D"
+ },
+ "p2-3188": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Discuss why a person's energy requirement to climb a mountain exceeds the gravitational potential energy supplied by a slice of bread. The answer involves metabolic efficiency and other energy uses.",
+  "types": [
+   "explanation"
+  ],
+  "marks": 4,
+  "era": "guide1999",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "metabolic_rate",
+   "muscle_efficiency",
+   "energy_dissipation",
+   "basal_metabolic_rate"
+  ],
+  "keywords": [
+   "metabolic rate",
+   "efficiency",
+   "body heat",
+   "bread energy",
+   "climbing"
+  ],
+  "old_topics": [],
+  "check": [],
+  "model": "salvaged from a rejected answer",
   "updated": "",
   "option": "D"
  },
@@ -127969,6 +129912,40 @@
   ],
   "check": [],
   "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "E"
+ },
+ "p2-3192": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Outline how Thomson measured the speed of electrons passing through an electric field. The method balances electric and magnetic forces in crossed fields.",
+  "types": [
+   "explanation"
+  ],
+  "marks": 4,
+  "era": "guide1999",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "thomson_experiment",
+   "crossed_electric_magnetic_fields",
+   "velocity_selector",
+   "charge_to_mass_ratio"
+  ],
+  "keywords": [
+   "Thomson",
+   "e/m",
+   "cathode ray",
+   "crossed fields"
+  ],
+  "old_topics": [],
+  "check": [],
+  "model": "salvaged from a rejected answer",
   "updated": "",
   "option": "E"
  },
@@ -129345,6 +131322,41 @@
   "old_topics": [],
   "check": [],
   "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "E"
+ },
+ "p2-3225": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Compare the approaches of Priestley and Franklin with Coulomb in establishing an inverse-square law for electrostatic force. Priestley and Franklin inferred it indirectly; Coulomb measured it directly.",
+  "types": [
+   "explanation"
+  ],
+  "marks": 3,
+  "era": "guide1999",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "inverse_square_law",
+   "coulomb_torsion_balance",
+   "priestley_franklin_experiment",
+   "electrostatic_force"
+  ],
+  "keywords": [
+   "Coulomb",
+   "Priestley",
+   "Franklin",
+   "inverse square",
+   "torsion balance"
+  ],
+  "old_topics": [],
+  "check": [],
+  "model": "salvaged from a rejected answer",
   "updated": "",
   "option": "E"
  },
@@ -135952,6 +137964,41 @@
   "updated": "",
   "option": "G"
  },
+ "p2-3381": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Determine the relativistic momentum of a proton accelerated from rest through 500 MV.",
+  "types": [],
+  "marks": 4,
+  "era": "guide1999",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "relativistic_momentum",
+   "relativistic_total_energy",
+   "work_done_potential_difference",
+   "total_energy_momentum_relation"
+  ],
+  "keywords": [
+   "relativistic momentum",
+   "proton",
+   "accelerated",
+   "potential difference",
+   "total energy"
+  ],
+  "old_topics": [
+   "A.4"
+  ],
+  "check": [],
+  "model": "salvaged from a rejected answer",
+  "updated": "",
+  "option": "G"
+ },
  "p2-3382": {
   "status": "done",
   "subpoints": [
@@ -136165,6 +138212,42 @@
   ],
   "check": [],
   "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "H"
+ },
+ "p2-3387": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Outline why coloured fringes are seen when white light reflects from an oil film.",
+  "types": [],
+  "marks": 3,
+  "era": "guide1999",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "thin_film_interference",
+   "path_difference",
+   "phase_change_on_reflection",
+   "coherent_reflections"
+  ],
+  "keywords": [
+   "thin film",
+   "oil film",
+   "interference",
+   "white light",
+   "fringes",
+   "path difference"
+  ],
+  "old_topics": [
+   "9.3"
+  ],
+  "check": [],
+  "model": "salvaged from a rejected answer",
   "updated": "",
   "option": "H"
  },
@@ -139210,6 +141293,41 @@
   "updated": "",
   "option": "D"
  },
+ "p2-3459": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Calculate the fraction of a radioisotope remaining in a patient after 30 days, given a physical half-life of 10 days and a biological half-life of 15 days.",
+  "types": [],
+  "marks": 4,
+  "era": "guide1999",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "effective_half_life",
+   "biological_half_life",
+   "radioactive_decay_law",
+   "exponential_decay"
+  ],
+  "keywords": [
+   "half-life",
+   "biological half-life",
+   "physical half-life",
+   "radioisotope",
+   "effective half-life"
+  ],
+  "old_topics": [
+   "7.1"
+  ],
+  "check": [],
+  "model": "salvaged from a rejected answer",
+  "updated": "",
+  "option": "D"
+ },
  "p2-3460": {
   "status": "done",
   "subpoints": [],
@@ -141567,6 +143685,47 @@
   "updated": "",
   "option": "B"
  },
+ "p2-3515": {
+  "status": "done",
+  "subpoints": [
+   "5.2.1",
+   "5.2.2"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Explain how two photoelectric effect observations (instantaneous emission at low intensity, and a threshold frequency) conflict with the wave theory and support the particle model.",
+  "types": [
+   "explanation"
+  ],
+  "marks": 5,
+  "era": "guide1999",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "photoelectric_effect",
+   "threshold_frequency",
+   "photon_model",
+   "wave_particle_duality"
+  ],
+  "keywords": [
+   "photoelectric effect",
+   "threshold frequency",
+   "photon",
+   "wave theory",
+   "instantaneous emission",
+   "work function"
+  ],
+  "old_topics": [
+   "12.1"
+  ],
+  "check": [],
+  "model": "salvaged from a rejected answer",
+  "updated": "",
+  "option": "B"
+ },
  "p2-3516": {
   "status": "done",
   "subpoints": [
@@ -142714,6 +144873,43 @@
   "old_topics": [],
   "check": [],
   "model": "claude-sonnet-5-5",
+  "updated": "",
+  "option": "C"
+ },
+ "p2-3543": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Estimate the solar panel area needed to supply 12 kWh per day when panels give 70 W/m^2 in bright sunlight, stating assumptions such as hours of sunlight and storage losses.",
+  "types": [
+   "calculation"
+  ],
+  "marks": 5,
+  "era": "guide1999",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "solar_panel_area_estimate",
+   "power_energy_conversion",
+   "efficiency"
+  ],
+  "keywords": [
+   "solar panels",
+   "estimate",
+   "kWh",
+   "assumptions",
+   "power"
+  ],
+  "old_topics": [
+   "8.1",
+   "8.2"
+  ],
+  "check": [],
+  "model": "salvaged from a rejected answer",
   "updated": "",
   "option": "C"
  },

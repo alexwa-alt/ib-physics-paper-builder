@@ -214,10 +214,27 @@ class RawTags(BaseModel):
         return v if v in MCQ_TYPES else None
 
 
+def repair_parts(item):
+    """Fix the two slips that cost whole answers: a part with a blank label gets "(a)", "(b)" ... by position, and a
+    structured question with no parts at all (a one-part question) gets a single part "(a)" carrying the question's
+    concepts. Nothing else about the answer is touched."""
+    item = dict(item)
+    parts = [dict(p) for p in (item.get("parts") or []) if isinstance(p, dict)]
+    for i, p in enumerate(parts):
+        if not str(p.get("label") or "").strip():
+            p["label"] = f"({chr(97 + i % 26)})"
+    if not parts:
+        parts = [{"label": "(a)", "concepts": item.get("concepts") or []}]
+    item["parts"] = parts
+    return item
+
+
 def validate_raw(item, kind):
     """(record, None) for a usable AI answer, or (None, reason). `kind` is the bank kind: mcq or structured."""
     if not isinstance(item, dict):
         return None, "answer is not an object"
+    if kind != "mcq":
+        item = repair_parts(item)
     try:
         rec = RawTags.model_validate(item)
     except ValidationError as e:
