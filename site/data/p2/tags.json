@@ -56318,8 +56318,9 @@
   "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 1,
+  "difficulty": 2,
   "text": "Explain why the daytime sky of the Earth is blue but the Moon's daytime sky is black. This requires Rayleigh scattering by the atmosphere.",
+  "band": 3,
   "types": [],
   "marks": 3,
   "era": "guide2009",
@@ -58104,6 +58105,7 @@
   "suggested_section": null,
   "difficulty": 2,
   "text": "State and explain the roles of the base stations and the cellular exchange as a car with a mobile phone moves from one cell to another.",
+  "band": 3,
   "types": [],
   "marks": 5,
   "era": "guide2009",
@@ -58588,6 +58590,7 @@
   "suggested_section": null,
   "difficulty": 2,
   "text": "Outline the basic principles of nuclear magnetic resonance (NMR) imaging.",
+  "band": 3,
   "types": [],
   "marks": 6,
   "era": "guide2009",
@@ -59118,6 +59121,7 @@
   "suggested_section": null,
   "difficulty": 1,
   "text": "Describe the functions of base stations and the cellular exchange in a mobile phone system.",
+  "band": 2,
   "types": [
    "explanation"
   ],
@@ -59496,8 +59500,9 @@
   "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 3,
   "text": "A stationary upsilon decays into a tau and antitau; given tau momentum and rest mass, find the upsilon rest mass.",
+  "band": 4,
   "types": [
    "calculation"
   ],
@@ -59860,6 +59865,7 @@
   "suggested_section": null,
   "difficulty": 2,
   "text": "Suggest why photons could not pass through hydrogen gas until about 3×10^5 years after the Big Bang.",
+  "band": 3,
   "types": [
    "application"
   ],
@@ -60062,8 +60068,9 @@
   ],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 1,
   "text": "A 5.0 MeV alpha particle is fired at a gold nucleus (Z=79). Determine the distance of closest approach.",
+  "band": 2,
   "types": [],
   "marks": 4,
   "era": "guide2009",
@@ -60223,8 +60230,9 @@
   "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 1,
+  "difficulty": 2,
   "text": "Describe the roles of base stations and the cellular exchange when a mobile phone is switched on and before a call is made.",
+  "band": 3,
   "types": [],
   "marks": 5,
   "era": "guide2009",
@@ -61990,8 +61998,9 @@
   "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 1,
+  "difficulty": 2,
   "text": "Outline how lasers are used in pulse oximetry to measure the percentage of oxygen in blood.",
+  "band": 3,
   "types": [],
   "marks": 3,
   "era": "guide2009",
@@ -64160,6 +64169,7 @@
   "suggested_section": null,
   "difficulty": 1,
   "text": "Describe the role of the cellular exchange when a call is made from a mobile phone.",
+  "band": 2,
   "types": [
    "explanation"
   ],
@@ -64723,8 +64733,9 @@
   "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 1,
+  "difficulty": 2,
   "text": "Outline the principles of producing an image using computed tomography (CT).",
+  "band": 3,
   "types": [
    "explanation"
   ],
@@ -65125,6 +65136,7 @@
   "suggested_section": null,
   "difficulty": 1,
   "text": "Explain, using Einstein's photoelectric theory, why the photocurrent falls to zero when the light frequency is reduced to a certain value.",
+  "band": 2,
   "types": [
    "explanation"
   ],
@@ -65915,6 +65927,7 @@
   "suggested_section": null,
   "difficulty": 1,
   "text": "Describe the role of the cellular exchange when a call is made from a mobile phone.",
+  "band": 2,
   "types": [
    "explanation"
   ],
@@ -69317,8 +69330,9 @@
   "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 3,
   "text": "Explain the roles of the large uniform magnetic field and the weaker gradient field in NMR imaging.",
+  "band": 4,
   "types": [
    "explanation"
   ],
@@ -71304,8 +71318,9 @@
   "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 1,
+  "difficulty": 2,
   "text": "Explain, using light scattering, why the sky looks red at sunset.",
+  "band": 3,
   "types": [
    "explanation"
   ],
@@ -71954,6 +71969,7 @@
   "suggested_section": null,
   "difficulty": 2,
   "text": "Explain, using a labelled sketch graph of intensity, why the two headlamps of a distant car appear as one point source. The answer relies on diffraction at the observer's pupil and the Rayleigh criterion.",
+  "band": 3,
   "types": [
    "explanation"
   ],
@@ -72619,8 +72635,9 @@
   "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 1,
   "text": "For each of Newton's claims that the universe is infinite, uniform and static, outline one piece of current astronomical evidence that contradicts it.",
+  "band": 2,
   "types": [
    "explanation"
   ],
@@ -73156,6 +73173,7 @@
   "suggested_section": null,
   "difficulty": 2,
   "text": "Explain the gravitational attraction between the Earth and the Sun in terms of the warping of spacetime.",
+  "band": 3,
   "types": [
    "explanation"
   ],
@@ -73197,6 +73215,7 @@
   "suggested_section": null,
   "difficulty": 1,
   "text": "Outline what the Michelson-Morley experiment showed about how light propagates.",
+  "band": 1,
   "types": [
    "explanation"
   ],
@@ -73232,8 +73251,9 @@
   "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 1,
   "text": "Calculate the minimum density needed for Sirius B (mass 2.0e30 kg) to become a black hole, using the Schwarzschild radius.",
+  "band": 2,
   "types": [
    "calculation"
   ],
@@ -73513,8 +73533,9 @@
   "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 3,
   "text": "Determine the threshold temperature of the early universe below which electron-positron pair production becomes unlikely.",
+  "band": 4,
   "types": [
    "calculation"
   ],
@@ -75707,8 +75728,9 @@
   "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 1,
   "text": "Explain the roles of base stations and the cellular exchange during a mobile phone call.",
+  "band": 2,
   "types": [
    "explanation"
   ],
@@ -76258,8 +76280,9 @@
   "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 1,
   "text": "Outline how a phone moving between cells keeps an unbroken call, referring to the cellular exchange and base stations.",
+  "band": 2,
   "types": [
    "explanation"
   ],
@@ -79053,8 +79076,9 @@
   "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 1,
+  "difficulty": 2,
   "text": "Outline the roles of base stations, the cellular exchange and the PSTN in a mobile call from a train in France to a friend in Canada.",
+  "band": 3,
   "types": [
    "explanation"
   ],
@@ -79795,6 +79819,7 @@
   "suggested_section": null,
   "difficulty": 1,
   "text": "Distinguish between photopic and scotopic vision.",
+  "band": 1,
   "types": [
    "explanation"
   ],
@@ -80259,8 +80284,9 @@
   "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 3,
   "text": "Using the diagram of thin spherical shells around Earth, explain quantitatively how Olbers' paradox arises from Newton's model of the universe.",
+  "band": 4,
   "types": [
    "explanation"
   ],
@@ -80874,8 +80900,9 @@
   "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 1,
+  "difficulty": 2,
   "text": "Outline the roles of base stations, the cellular exchange and the PSTN in a mobile call from a train in France to a friend in Canada.",
+  "band": 3,
   "types": [
    "explanation"
   ],
@@ -83353,6 +83380,7 @@
   "suggested_section": null,
   "difficulty": 1,
   "text": "List Jupiter, Neptune, Saturn and Uranus in order of increasing mass.",
+  "band": 1,
   "types": [
    "recall"
   ],
@@ -84008,8 +84036,9 @@
   ],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 3,
   "text": "Discuss the effects on a clock flown around the world (Hafele-Keating) compared with a clock on Earth, using special and general relativity.",
+  "band": 4,
   "types": [
    "explanation"
   ],
@@ -88276,8 +88305,9 @@
   "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 1,
+  "difficulty": 2,
   "text": "Outline an experiment to show that an LCD calculator display emits plane polarized light.",
+  "band": 3,
   "types": [],
   "marks": 3,
   "era": "guide2009",
@@ -88565,6 +88595,7 @@
   "suggested_section": null,
   "difficulty": 1,
   "text": "Discuss environmental issues associated with the rapid growth in the number of mobile phones.",
+  "band": 1,
   "types": [],
   "marks": 2,
   "era": "guide2009",
@@ -90530,6 +90561,7 @@
   "suggested_section": null,
   "difficulty": 2,
   "text": "Explain how a photovoltaic device converts solar energy directly into electrical energy, covering the material, the processes, and how the potential difference and current arise.",
+  "band": 3,
   "types": [],
   "marks": 5,
   "era": "guide1999",
@@ -93941,6 +93973,7 @@
   "suggested_section": null,
   "difficulty": 2,
   "text": "Explain how a hammer and feather reaching the Moon's surface together shows gravitational mass equals inertial mass.",
+  "band": 3,
   "types": [],
   "marks": 4,
   "era": "guide1999",
@@ -94640,6 +94673,7 @@
   "suggested_section": null,
   "difficulty": 1,
   "text": "Construct an energy-flow diagram showing solar energy transformed to wave energy and then electrical energy.",
+  "band": 2,
   "types": [],
   "marks": 4,
   "era": "guide1999",
@@ -94673,8 +94707,9 @@
   "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 1,
+  "difficulty": 2,
   "text": "Questions on photovoltaic devices: the material class, why a threshold frequency is needed, and how to use the energy at night.",
+  "band": 3,
   "types": [],
   "marks": 5,
   "era": "guide1999",
@@ -101089,8 +101124,9 @@
   ],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 1,
   "text": "A mass on a vertical spring oscillates in SHM between A (lowest) and B (highest) about E. On a given acceleration-time graph, mark the points corresponding to A, B and E.",
+  "band": 2,
   "types": [],
   "marks": 3,
   "era": "guide1999",
@@ -104892,8 +104928,9 @@
   ],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 1,
   "text": "Calculate the speed of a particle whose total energy is three times its rest mass energy.",
+  "band": 2,
   "types": [],
   "marks": 3,
   "era": "guide1999",
@@ -108309,6 +108346,7 @@
   "suggested_section": null,
   "difficulty": 2,
   "text": "Muons with half-life 3.1×10^-6 s in their rest frame move at 2.8×10^8 m/s relative to an observer. Determine the distance travelled, as measured by the observer, when half have decayed.",
+  "band": 3,
   "types": [],
   "marks": 3,
   "era": "guide1999",
@@ -110762,6 +110800,7 @@
   "suggested_section": null,
   "difficulty": 2,
   "text": "Muons have a proper half-life of 3.1e-6 s and move at 2.8e8 m/s relative to an observer. Determine the distance the pulse travels, as measured by the observer, before half of the muons have decayed.",
+  "band": 3,
   "types": [
    "calculation"
   ],
@@ -118733,8 +118772,9 @@
   "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 3,
   "text": "A proton is accelerated from rest through 2.0e9 V. Calculate its final momentum in MeV/c.",
+  "band": 4,
   "types": [
    "calculation"
   ],
@@ -120131,8 +120171,9 @@
   ],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 1,
+  "difficulty": 2,
   "text": "Two electrons approach each other, each at 0.80c relative to an observer. Calculate their relative speed of approach in one electron's frame.",
+  "band": 3,
   "types": [
    "calculation"
   ],
@@ -122201,8 +122242,9 @@
   "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 3,
   "text": "Use Aristotle's theory of motion to explain the shape of a thrown ball's path: an oblique rise, a curved transition, then a vertical fall. [Diagram of the path.]",
+  "band": 4,
   "types": [
    "explanation"
   ],
@@ -122619,6 +122661,7 @@
   "suggested_section": null,
   "difficulty": 2,
   "text": "A flashbulb at the centre of a moving carriage flashes. Clare sees the pulses reach both ends simultaneously; state and explain whether Nino, on the ground, sees them simultaneously.",
+  "band": 3,
   "types": [
    "explanation"
   ],
@@ -122902,8 +122945,9 @@
   "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 3,
   "text": "Explain how one bright fringe arises in the circular interference pattern formed by a lens on a flat glass sheet (air wedge) in monochromatic light.",
+  "band": 5,
   "types": [
    "explanation"
   ],
@@ -124622,8 +124666,9 @@
   ],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 1,
   "text": "Calculate the wavelength of a photon emitted when an electron drops from 3.20e-15 J to 0.32e-15 J.",
+  "band": 1,
   "types": [
    "calculation"
   ],
@@ -124986,8 +125031,9 @@
   "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 3,
   "text": "Use the Aristotelian view of motion to explain the shape of the path of a thrown ball (straight up, curved top, vertical fall).",
+  "band": 4,
   "types": [
    "explanation"
   ],
@@ -125273,6 +125319,7 @@
   "suggested_section": null,
   "difficulty": 2,
   "text": "Clare sees light pulses hit the ends of a moving carriage simultaneously. State and explain whether Nino on the ground sees them simultaneously.",
+  "band": 3,
   "types": [
    "explanation"
   ],
@@ -126207,8 +126254,9 @@
   ],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 3,
   "text": "Describe how the de Broglie hypothesis relates to the Heisenberg uncertainty principle for a particle with a precisely defined wavelength. A precise wavelength means a precise momentum, so the position is completely uncertain.",
+  "band": 4,
   "types": [
    "explanation"
   ],
@@ -126869,8 +126917,9 @@
   ],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 1,
+  "difficulty": 2,
   "text": "Discuss whether two copper spheres of different radii that undergo the same temperature change have the same change in internal energy.",
+  "band": 3,
   "types": [
    "explanation"
   ],
@@ -128592,8 +128641,9 @@
   "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 1,
   "text": "Compare the approaches of Priestley and Franklin with that of Coulomb in establishing the inverse-square law for electrostatic force.",
+  "band": 2,
   "types": [
    "explanation"
   ],
@@ -128912,8 +128962,9 @@
   ],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 1,
   "text": "Use the redshift of the calcium K-line (393.3 nm to 401.8 nm) to find the galaxy's recession speed. Then use Hubble's law with H = 70 km/s/Mpc to find its distance.",
+  "band": 2,
   "types": [
    "calculation"
   ],
@@ -129647,8 +129698,9 @@
   "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 3,
   "text": "Find the ratio of the rate of energy loss per unit mass for two dogs of mass 20 kg and 35 kg. This uses the scaling of surface area with mass.",
+  "band": 4,
   "types": [
    "calculation"
   ],
@@ -129764,6 +129816,7 @@
   "suggested_section": null,
   "difficulty": 2,
   "text": "Discuss why a person's energy requirement to climb a mountain exceeds the gravitational potential energy supplied by a slice of bread. The answer involves metabolic efficiency and other energy uses.",
+  "band": 3,
   "types": [
    "explanation"
   ],
@@ -129920,8 +129973,9 @@
   "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 1,
   "text": "Outline how Thomson measured the speed of electrons passing through an electric field. The method balances electric and magnetic forces in crossed fields.",
+  "band": 2,
   "types": [
    "explanation"
   ],
@@ -131330,8 +131384,9 @@
   "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 1,
   "text": "Compare the approaches of Priestley and Franklin with Coulomb in establishing an inverse-square law for electrostatic force. Priestley and Franklin inferred it indirectly; Coulomb measured it directly.",
+  "band": 2,
   "types": [
    "explanation"
   ],
@@ -137969,8 +138024,9 @@
   "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 3,
   "text": "Determine the relativistic momentum of a proton accelerated from rest through 500 MV.",
+  "band": 4,
   "types": [],
   "marks": 4,
   "era": "guide1999",
@@ -138222,6 +138278,7 @@
   "suggested_section": null,
   "difficulty": 2,
   "text": "Outline why coloured fringes are seen when white light reflects from an oil film.",
+  "band": 3,
   "types": [],
   "marks": 3,
   "era": "guide1999",
@@ -141300,6 +141357,7 @@
   "suggested_section": null,
   "difficulty": 2,
   "text": "Calculate the fraction of a radioisotope remaining in a patient after 30 days, given a physical half-life of 10 days and a biological half-life of 15 days.",
+  "band": 3,
   "types": [],
   "marks": 4,
   "era": "guide1999",
@@ -143695,6 +143753,7 @@
   "suggested_section": null,
   "difficulty": 2,
   "text": "Explain how two photoelectric effect observations (instantaneous emission at low intensity, and a threshold frequency) conflict with the wave theory and support the particle model.",
+  "band": 3,
   "types": [
    "explanation"
   ],
@@ -144881,8 +144940,9 @@
   "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 1,
   "text": "Estimate the solar panel area needed to supply 12 kWh per day when panels give 70 W/m^2 in bright sunlight, stating assumptions such as hours of sunlight and storage losses.",
+  "band": 2,
   "types": [
    "calculation"
   ],
