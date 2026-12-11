@@ -1,0 +1,1656 @@
+old_code,old_title,n_questions,level,new_code,new_title,questions,share
+1.1,Measurements in physics,62,topic,B.3,B.3 Gas laws,5,0.081
+1.1,Measurements in physics,62,topic,A.3,"A.3 Work, energy and power",5,0.081
+1.1,Measurements in physics,62,topic,B.1,B.1 Thermal energy transfers,4,0.065
+1.1,Measurements in physics,62,topic,C.4,C.4 Standing waves and resonance,4,0.065
+1.1,Measurements in physics,62,topic,A.2,A.2 Forces and momentum,4,0.065
+1.1,Measurements in physics,62,topic,C.2,C.2 Wave model,3,0.048
+1.1,Measurements in physics,62,topic,C.3,C.3 Wave phenomena,2,0.032
+1.1,Measurements in physics,62,topic,E.1,E.1 Structure of the atom,2,0.032
+1.1,Measurements in physics,62,topic,E.3,E.3 Radioactive decay,2,0.032
+1.1,Measurements in physics,62,topic,A.1,A.1 Kinematics,2,0.032
+1.1,Measurements in physics,62,topic,A.4,A.4 Rigid body mechanics (HL),1,0.016
+1.1,Measurements in physics,62,topic,C.1,C.1 Simple harmonic motion,1,0.016
+1.1,Measurements in physics,62,topic,B.2,B.2 Greenhouse effect,1,0.016
+1.1,Measurements in physics,62,topic,B.5,B.5 Current and circuits,1,0.016
+1.1,Measurements in physics,62,objective,B.3.5,"Equations governing ideal gas behaviour, PV = NkBT and PV = nRT",5,0.081
+1.1,Measurements in physics,62,objective,A.3.9,Power developed P is the rate of work done or energy transfer: P=ΔW/Δt=Fv.,4,0.065
+1.1,Measurements in physics,62,objective,C.2.2,"wavelength λ, frequency f, time period T, and wave speed v applied to wave motion as given by v = fλ",3,0.048
+1.1,Measurements in physics,62,objective,C.4.3,standing waves patterns in strings and pipes,2,0.032
+1.1,Measurements in physics,62,objective,E.1.3,that emission and absorption spectra provide evidence for discrete atomic energy levels,2,0.032
+1.1,Measurements in physics,62,objective,E.3.8,"the radioactive decay equations involving α, β−, β+, γ",2,0.032
+1.1,Measurements in physics,62,objective,A.1.6,"The equations of motion for solving problems with uniformly accelerated motion: s=(u+v)t/2, v=u+at, ",2,0.032
+1.1,Measurements in physics,62,objective,A.2.9,The applied external impulse equals the change in momentum of the system.,2,0.032
+1.1,Measurements in physics,62,objective,A.3.8,"If mechanical energy is conserved, work is the energy transformed between forms: Ek=mv²/2=p²/2m, ΔEp",2,0.032
+1.1,Measurements in physics,62,objective,B.1.10,"Conduction, convection and thermal radiation are the primary mechanisms for thermal energy transfer",2,0.032
+1.1,Measurements in physics,62,unmapped,,,39,0.629
+1.2,Uncertainties and errors,164,topic,B.1,B.1 Thermal energy transfers,14,0.085
+1.2,Uncertainties and errors,164,topic,A.2,A.2 Forces and momentum,9,0.055
+1.2,Uncertainties and errors,164,topic,A.1,A.1 Kinematics,8,0.049
+1.2,Uncertainties and errors,164,topic,C.3,C.3 Wave phenomena,7,0.043
+1.2,Uncertainties and errors,164,topic,B.5,B.5 Current and circuits,7,0.043
+1.2,Uncertainties and errors,164,topic,B.3,B.3 Gas laws,6,0.037
+1.2,Uncertainties and errors,164,topic,C.1,C.1 Simple harmonic motion,5,0.03
+1.2,Uncertainties and errors,164,topic,A.3,"A.3 Work, energy and power",5,0.03
+1.2,Uncertainties and errors,164,topic,C.4,C.4 Standing waves and resonance,4,0.024
+1.2,Uncertainties and errors,164,topic,D.2,D.2 Electric and magnetic fields,4,0.024
+1.2,Uncertainties and errors,164,topic,C.2,C.2 Wave model,4,0.024
+1.2,Uncertainties and errors,164,topic,D.1,D.1 Gravitational fields,2,0.012
+1.2,Uncertainties and errors,164,topic,E.3,E.3 Radioactive decay,2,0.012
+1.2,Uncertainties and errors,164,topic,E.2,E.2 Quantum physics (HL),2,0.012
+1.2,Uncertainties and errors,164,topic,A.4,A.4 Rigid body mechanics (HL),1,0.006
+1.2,Uncertainties and errors,164,topic,C.5,C.5 Doppler effect,1,0.006
+1.2,Uncertainties and errors,164,objective,B.1.9,Quantitative analysis of thermal energy transfers using specific heat capacity and specific latent h,7,0.043
+1.2,Uncertainties and errors,164,objective,C.3.6,"Snell's law as given by n1/n2 = sinθ2/sinθ1 = v2/v1, where n is the refractive index and θ is the an",5,0.03
+1.2,Uncertainties and errors,164,objective,A.1.6,"The equations of motion for solving problems with uniformly accelerated motion: s=(u+v)t/2, v=u+at, ",5,0.03
+1.2,Uncertainties and errors,164,objective,B.5.14,"Electric cells are characterized by emf ε and internal resistance r, ε = I(R + r)",4,0.024
+1.2,Uncertainties and errors,164,objective,D.2.2,"Coulomb's law, F = k q1q2/r², for charged bodies treated as point charges, where k = 1/(4πε0)",4,0.024
+1.2,Uncertainties and errors,164,objective,C.2.2,"wavelength λ, frequency f, time period T, and wave speed v applied to wave motion as given by v = fλ",4,0.024
+1.2,Uncertainties and errors,164,objective,B.1.10,"Conduction, convection and thermal radiation are the primary mechanisms for thermal energy transfer",4,0.024
+1.2,Uncertainties and errors,164,objective,B.3.5,"Equations governing ideal gas behaviour, PV = NkBT and PV = nRT",3,0.018
+1.2,Uncertainties and errors,164,objective,B.3.4,"The ideal gas law can be derived from the empirical gas laws for constant pressure, volume and tempe",3,0.018
+1.2,Uncertainties and errors,164,objective,C.1.6,the time period of a simple pendulum as given by T = 2π√(l/g),3,0.018
+1.2,Uncertainties and errors,164,unmapped,,,99,0.604
+1.3,Vectors and scalars,24,topic,A.2,A.2 Forces and momentum,4,0.167
+1.3,Vectors and scalars,24,topic,A.1,A.1 Kinematics,3,0.125
+1.3,Vectors and scalars,24,topic,C.3,C.3 Wave phenomena,1,0.042
+1.3,Vectors and scalars,24,topic,A.3,"A.3 Work, energy and power",1,0.042
+1.3,Vectors and scalars,24,topic,B.5,B.5 Current and circuits,1,0.042
+1.3,Vectors and scalars,24,objective,A.2.4,Free-body diagrams can be analysed to find the resultant force on a system.,3,0.125
+1.3,Vectors and scalars,24,objective,A.1.8,"The behaviour of projectiles without fluid resistance, and applying the equations of motion resolved",2,0.083
+1.3,Vectors and scalars,24,objective,C.3.11,"Young's double-slit interference as given by s = λD/d, where s is fringe separation, d is slit separ",1,0.042
+1.3,Vectors and scalars,24,objective,A.1.6,"The equations of motion for solving problems with uniformly accelerated motion: s=(u+v)t/2, v=u+at, ",1,0.042
+1.3,Vectors and scalars,24,objective,A.2.17,"Motion along a circular trajectory can be described by angular velocity ω, related to linear speed b",1,0.042
+1.3,Vectors and scalars,24,objective,A.2.3,Forces acting on a body can be represented in a free-body diagram.,1,0.042
+1.3,Vectors and scalars,24,objective,A.3.9,Power developed P is the rate of work done or energy transfer: P=ΔW/Δt=Fv.,1,0.042
+1.3,Vectors and scalars,24,objective,A.1.5,"The difference between instantaneous and average values of velocity, speed and acceleration, and how",1,0.042
+1.3,Vectors and scalars,24,objective,A.1.9,"The qualitative effect of fluid resistance on projectiles: time of flight, trajectory, velocity, acc",1,0.042
+1.3,Vectors and scalars,24,objective,A.2.1,Newton's three laws of motion.,1,0.042
+1.3,Vectors and scalars,24,unmapped,,,17,0.708
+1.5,,4,topic,A.3,"A.3 Work, energy and power",1,0.25
+1.5,,4,topic,C.1,C.1 Simple harmonic motion,1,0.25
+1.5,,4,objective,A.3.8,"If mechanical energy is conserved, work is the energy transformed between forms: Ek=mv²/2=p²/2m, ΔEp",1,0.25
+1.5,,4,objective,C.1.5,the time period of a mass–spring system as given by T = 2π√(m/k),1,0.25
+1.5,,4,unmapped,,,2,0.5
+2.1,Motion,340,topic,A.1,A.1 Kinematics,295,0.868
+2.1,Motion,340,topic,A.2,A.2 Forces and momentum,92,0.271
+2.1,Motion,340,topic,A.3,"A.3 Work, energy and power",45,0.132
+2.1,Motion,340,topic,D.1,D.1 Gravitational fields,10,0.029
+2.1,Motion,340,topic,E.3,E.3 Radioactive decay,8,0.024
+2.1,Motion,340,topic,A.5,A.5 Galilean and special relativity (HL),5,0.015
+2.1,Motion,340,topic,C.3,C.3 Wave phenomena,5,0.015
+2.1,Motion,340,topic,C.2,C.2 Wave model,5,0.015
+2.1,Motion,340,topic,B.5,B.5 Current and circuits,4,0.012
+2.1,Motion,340,topic,B.1,B.1 Thermal energy transfers,4,0.012
+2.1,Motion,340,topic,C.4,C.4 Standing waves and resonance,3,0.009
+2.1,Motion,340,topic,A.4,A.4 Rigid body mechanics (HL),3,0.009
+2.1,Motion,340,topic,E.2,E.2 Quantum physics (HL),3,0.009
+2.1,Motion,340,topic,D.2,D.2 Electric and magnetic fields,2,0.006
+2.1,Motion,340,topic,B.3,B.3 Gas laws,2,0.006
+2.1,Motion,340,topic,E.1,E.1 Structure of the atom,2,0.006
+2.1,Motion,340,topic,D.3,D.3 Motion in electromagnetic fields,2,0.006
+2.1,Motion,340,topic,D.4,D.4 Induction (HL),1,0.003
+2.1,Motion,340,topic,B.2,B.2 Greenhouse effect,1,0.003
+2.1,Motion,340,topic,E.4,E.4 Fission,1,0.003
+2.1,Motion,340,topic,B.4,B.4 Thermodynamics (HL),1,0.003
+2.1,Motion,340,topic,C.1,C.1 Simple harmonic motion,1,0.003
+2.1,Motion,340,objective,A.1.6,"The equations of motion for solving problems with uniformly accelerated motion: s=(u+v)t/2, v=u+at, ",97,0.285
+2.1,Motion,340,objective,A.1.8,"The behaviour of projectiles without fluid resistance, and applying the equations of motion resolved",84,0.247
+2.1,Motion,340,objective,A.1.2,"Velocity is the rate of change of position, and acceleration is the rate of change of velocity.",51,0.15
+2.1,Motion,340,objective,A.1.5,"The difference between instantaneous and average values of velocity, speed and acceleration, and how",47,0.138
+2.1,Motion,340,objective,A.1.7,Motion with uniform and non-uniform acceleration.,39,0.115
+2.1,Motion,340,objective,A.1.9,"The qualitative effect of fluid resistance on projectiles: time of flight, trajectory, velocity, acc",23,0.068
+2.1,Motion,340,objective,A.2.9,The applied external impulse equals the change in momentum of the system.,22,0.065
+2.1,Motion,340,objective,A.2.1,Newton's three laws of motion.,20,0.059
+2.1,Motion,340,objective,A.2.4,Free-body diagrams can be analysed to find the resultant force on a system.,20,0.059
+2.1,Motion,340,objective,A.2.3,Forces acting on a body can be represented in a free-body diagram.,18,0.053
+2.1,Motion,340,unmapped,,,8,0.024
+2.2,Forces,455,topic,A.2,A.2 Forces and momentum,383,0.842
+2.2,Forces,455,topic,A.1,A.1 Kinematics,100,0.22
+2.2,Forces,455,topic,A.3,"A.3 Work, energy and power",47,0.103
+2.2,Forces,455,topic,A.4,A.4 Rigid body mechanics (HL),23,0.051
+2.2,Forces,455,topic,D.2,D.2 Electric and magnetic fields,19,0.042
+2.2,Forces,455,topic,E.3,E.3 Radioactive decay,15,0.033
+2.2,Forces,455,topic,B.1,B.1 Thermal energy transfers,9,0.02
+2.2,Forces,455,topic,E.2,E.2 Quantum physics (HL),9,0.02
+2.2,Forces,455,topic,C.2,C.2 Wave model,8,0.018
+2.2,Forces,455,topic,D.1,D.1 Gravitational fields,7,0.015
+2.2,Forces,455,topic,C.1,C.1 Simple harmonic motion,6,0.013
+2.2,Forces,455,topic,B.3,B.3 Gas laws,6,0.013
+2.2,Forces,455,topic,D.3,D.3 Motion in electromagnetic fields,5,0.011
+2.2,Forces,455,topic,B.5,B.5 Current and circuits,5,0.011
+2.2,Forces,455,topic,B.4,B.4 Thermodynamics (HL),3,0.007
+2.2,Forces,455,topic,D.4,D.4 Induction (HL),3,0.007
+2.2,Forces,455,topic,E.1,E.1 Structure of the atom,3,0.007
+2.2,Forces,455,topic,B.2,B.2 Greenhouse effect,2,0.004
+2.2,Forces,455,topic,C.4,C.4 Standing waves and resonance,2,0.004
+2.2,Forces,455,topic,C.3,C.3 Wave phenomena,1,0.002
+2.2,Forces,455,topic,E.4,E.4 Fission,1,0.002
+2.2,Forces,455,topic,E.5,E.5 Fusion and stars,1,0.002
+2.2,Forces,455,objective,A.2.4,Free-body diagrams can be analysed to find the resultant force on a system.,127,0.279
+2.2,Forces,455,objective,A.2.5,"The nature and use of contact forces: normal force, surface friction, tension, elastic restoring for",107,0.235
+2.2,Forces,455,objective,A.2.1,Newton's three laws of motion.,105,0.231
+2.2,Forces,455,objective,A.2.3,Forces acting on a body can be represented in a free-body diagram.,79,0.174
+2.2,Forces,455,objective,A.1.6,"The equations of motion for solving problems with uniformly accelerated motion: s=(u+v)t/2, v=u+at, ",43,0.095
+2.2,Forces,455,objective,A.2.7,Linear momentum p=mv remains constant unless the system is acted upon by a resultant external force.,42,0.092
+2.2,Forces,455,objective,A.2.9,The applied external impulse equals the change in momentum of the system.,40,0.088
+2.2,Forces,455,objective,A.2.8,"A resultant external force applied to a system constitutes an impulse J=FΔt, where F is the average ",29,0.064
+2.2,Forces,455,objective,A.2.11,The elastic and inelastic collisions of two bodies.,28,0.062
+2.2,Forces,455,objective,A.1.9,"The qualitative effect of fluid resistance on projectiles: time of flight, trajectory, velocity, acc",25,0.055
+2.2,Forces,455,unmapped,,,14,0.031
+2.3,"Work, energy and power",326,topic,A.3,"A.3 Work, energy and power",205,0.629
+2.3,"Work, energy and power",326,topic,A.2,A.2 Forces and momentum,154,0.472
+2.3,"Work, energy and power",326,topic,A.1,A.1 Kinematics,58,0.178
+2.3,"Work, energy and power",326,topic,B.1,B.1 Thermal energy transfers,23,0.071
+2.3,"Work, energy and power",326,topic,E.3,E.3 Radioactive decay,13,0.04
+2.3,"Work, energy and power",326,topic,B.5,B.5 Current and circuits,11,0.034
+2.3,"Work, energy and power",326,topic,E.2,E.2 Quantum physics (HL),8,0.025
+2.3,"Work, energy and power",326,topic,C.4,C.4 Standing waves and resonance,7,0.021
+2.3,"Work, energy and power",326,topic,B.4,B.4 Thermodynamics (HL),7,0.021
+2.3,"Work, energy and power",326,topic,D.2,D.2 Electric and magnetic fields,6,0.018
+2.3,"Work, energy and power",326,topic,B.3,B.3 Gas laws,6,0.018
+2.3,"Work, energy and power",326,topic,C.2,C.2 Wave model,6,0.018
+2.3,"Work, energy and power",326,topic,A.4,A.4 Rigid body mechanics (HL),5,0.015
+2.3,"Work, energy and power",326,topic,D.1,D.1 Gravitational fields,5,0.015
+2.3,"Work, energy and power",326,topic,D.3,D.3 Motion in electromagnetic fields,3,0.009
+2.3,"Work, energy and power",326,topic,C.1,C.1 Simple harmonic motion,3,0.009
+2.3,"Work, energy and power",326,topic,C.3,C.3 Wave phenomena,3,0.009
+2.3,"Work, energy and power",326,topic,B.2,B.2 Greenhouse effect,2,0.006
+2.3,"Work, energy and power",326,topic,E.1,E.1 Structure of the atom,2,0.006
+2.3,"Work, energy and power",326,topic,E.4,E.4 Fission,2,0.006
+2.3,"Work, energy and power",326,topic,E.5,E.5 Fusion and stars,1,0.003
+2.3,"Work, energy and power",326,objective,A.3.8,"If mechanical energy is conserved, work is the energy transformed between forms: Ek=mv²/2=p²/2m, ΔEp",59,0.181
+2.3,"Work, energy and power",326,objective,A.3.9,Power developed P is the rate of work done or energy transfer: P=ΔW/Δt=Fv.,47,0.144
+2.3,"Work, energy and power",326,objective,A.2.7,Linear momentum p=mv remains constant unless the system is acted upon by a resultant external force.,39,0.12
+2.3,"Work, energy and power",326,objective,A.3.10,Efficiency η in terms of energy transfer or power: η=E_output/E_input=P_output/P_input.,39,0.12
+2.3,"Work, energy and power",326,objective,A.2.11,The elastic and inelastic collisions of two bodies.,35,0.107
+2.3,"Work, energy and power",326,objective,A.2.9,The applied external impulse equals the change in momentum of the system.,30,0.092
+2.3,"Work, energy and power",326,objective,A.3.7,"In the absence of frictional, resistive forces, the total mechanical energy of a system is conserved",30,0.092
+2.3,"Work, energy and power",326,objective,A.1.6,"The equations of motion for solving problems with uniformly accelerated motion: s=(u+v)t/2, v=u+at, ",29,0.089
+2.3,"Work, energy and power",326,objective,A.3.5,Work done by the resultant force on a system equals the change in the energy of the system.,27,0.083
+2.3,"Work, energy and power",326,objective,A.3.4,Work W done on a body by a constant force depends on the component of the force along the displaceme,26,0.08
+2.3,"Work, energy and power",326,unmapped,,,3,0.009
+2.4,Momentum and impulse,160,topic,A.2,A.2 Forces and momentum,108,0.675
+2.4,Momentum and impulse,160,topic,A.3,"A.3 Work, energy and power",44,0.275
+2.4,Momentum and impulse,160,topic,A.1,A.1 Kinematics,14,0.087
+2.4,Momentum and impulse,160,topic,E.3,E.3 Radioactive decay,9,0.056
+2.4,Momentum and impulse,160,topic,B.1,B.1 Thermal energy transfers,4,0.025
+2.4,Momentum and impulse,160,topic,A.4,A.4 Rigid body mechanics (HL),3,0.019
+2.4,Momentum and impulse,160,topic,B.5,B.5 Current and circuits,2,0.013
+2.4,Momentum and impulse,160,topic,B.3,B.3 Gas laws,2,0.013
+2.4,Momentum and impulse,160,topic,E.2,E.2 Quantum physics (HL),2,0.013
+2.4,Momentum and impulse,160,topic,C.1,C.1 Simple harmonic motion,1,0.006
+2.4,Momentum and impulse,160,topic,C.5,C.5 Doppler effect,1,0.006
+2.4,Momentum and impulse,160,topic,E.4,E.4 Fission,1,0.006
+2.4,Momentum and impulse,160,topic,A.5,A.5 Galilean and special relativity (HL),1,0.006
+2.4,Momentum and impulse,160,topic,C.2,C.2 Wave model,1,0.006
+2.4,Momentum and impulse,160,topic,D.1,D.1 Gravitational fields,1,0.006
+2.4,Momentum and impulse,160,objective,A.2.7,Linear momentum p=mv remains constant unless the system is acted upon by a resultant external force.,46,0.287
+2.4,Momentum and impulse,160,objective,A.2.11,The elastic and inelastic collisions of two bodies.,33,0.206
+2.4,Momentum and impulse,160,objective,A.2.9,The applied external impulse equals the change in momentum of the system.,30,0.188
+2.4,Momentum and impulse,160,objective,A.2.13,"Energy considerations in elastic collisions, inelastic collisions and explosions.",28,0.175
+2.4,Momentum and impulse,160,objective,A.2.8,"A resultant external force applied to a system constitutes an impulse J=FΔt, where F is the average ",24,0.15
+2.4,Momentum and impulse,160,objective,A.3.9,Power developed P is the rate of work done or energy transfer: P=ΔW/Δt=Fv.,15,0.094
+2.4,Momentum and impulse,160,objective,A.3.8,"If mechanical energy is conserved, work is the energy transformed between forms: Ek=mv²/2=p²/2m, ΔEp",12,0.075
+2.4,Momentum and impulse,160,objective,A.3.10,Efficiency η in terms of energy transfer or power: η=E_output/E_input=P_output/P_input.,10,0.062
+2.4,Momentum and impulse,160,objective,A.2.12,Explosions.,10,0.062
+2.4,Momentum and impulse,160,objective,A.2.10,"Newton's second law F=ma assumes constant mass, whereas F=Δp/Δt allows for situations where mass is ",9,0.056
+2.4,Momentum and impulse,160,unmapped,,,4,0.025
+2.5,,7,topic,A.3,"A.3 Work, energy and power",7,1.0
+2.5,,7,topic,A.1,A.1 Kinematics,1,0.143
+2.5,,7,objective,A.3.9,Power developed P is the rate of work done or energy transfer: P=ΔW/Δt=Fv.,2,0.286
+2.5,,7,objective,A.3.6,"Mechanical energy is the sum of kinetic energy, gravitational potential energy and elastic potential",2,0.286
+2.5,,7,objective,A.3.8,"If mechanical energy is conserved, work is the energy transformed between forms: Ek=mv²/2=p²/2m, ΔEp",2,0.286
+2.5,,7,objective,A.3.4,Work W done on a body by a constant force depends on the component of the force along the displaceme,2,0.286
+2.5,,7,objective,A.1.7,Motion with uniform and non-uniform acceleration.,1,0.143
+2.5,,7,objective,A.3.7,"In the absence of frictional, resistive forces, the total mechanical energy of a system is conserved",1,0.143
+2.5,,7,objective,A.3.10,Efficiency η in terms of energy transfer or power: η=E_output/E_input=P_output/P_input.,1,0.143
+2.5,,7,objective,A.3.5,Work done by the resultant force on a system equals the change in the energy of the system.,1,0.143
+2.5,,7,unmapped,,,0,0.0
+3.1,Thermal concepts,241,topic,B.1,B.1 Thermal energy transfers,190,0.788
+3.1,Thermal concepts,241,topic,B.3,B.3 Gas laws,25,0.104
+3.1,Thermal concepts,241,topic,B.4,B.4 Thermodynamics (HL),25,0.104
+3.1,Thermal concepts,241,topic,A.3,"A.3 Work, energy and power",20,0.083
+3.1,Thermal concepts,241,topic,A.2,A.2 Forces and momentum,7,0.029
+3.1,Thermal concepts,241,topic,E.3,E.3 Radioactive decay,7,0.029
+3.1,Thermal concepts,241,topic,B.5,B.5 Current and circuits,7,0.029
+3.1,Thermal concepts,241,topic,B.2,B.2 Greenhouse effect,6,0.025
+3.1,Thermal concepts,241,topic,D.3,D.3 Motion in electromagnetic fields,3,0.012
+3.1,Thermal concepts,241,topic,D.1,D.1 Gravitational fields,3,0.012
+3.1,Thermal concepts,241,topic,C.3,C.3 Wave phenomena,2,0.008
+3.1,Thermal concepts,241,topic,E.4,E.4 Fission,2,0.008
+3.1,Thermal concepts,241,topic,C.2,C.2 Wave model,2,0.008
+3.1,Thermal concepts,241,topic,D.2,D.2 Electric and magnetic fields,2,0.008
+3.1,Thermal concepts,241,topic,A.1,A.1 Kinematics,2,0.008
+3.1,Thermal concepts,241,topic,C.1,C.1 Simple harmonic motion,1,0.004
+3.1,Thermal concepts,241,topic,E.2,E.2 Quantum physics (HL),1,0.004
+3.1,Thermal concepts,241,topic,C.5,C.5 Doppler effect,1,0.004
+3.1,Thermal concepts,241,topic,D.4,D.4 Induction (HL),1,0.004
+3.1,Thermal concepts,241,objective,B.1.9,Quantitative analysis of thermal energy transfers using specific heat capacity and specific latent h,86,0.357
+3.1,Thermal concepts,241,objective,B.1.6,Internal energy is the total intermolecular potential energy plus the total random kinetic energy of,48,0.199
+3.1,Thermal concepts,241,objective,B.1.8,A phase change represents a change in particle behaviour arising from a change in energy at constant,42,0.174
+3.1,Thermal concepts,241,objective,B.1.7,Temperature difference determines the direction of the resultant thermal energy transfer between bod,23,0.095
+3.1,Thermal concepts,241,objective,B.1.3,Kelvin and Celsius scales are used to express temperature,16,0.066
+3.1,Thermal concepts,241,objective,B.1.5,"Kelvin temperature is a measure of the average kinetic energy of particles, Ek = 3/2 kB T",15,0.062
+3.1,Thermal concepts,241,objective,B.3.5,"Equations governing ideal gas behaviour, PV = NkBT and PV = nRT",15,0.062
+3.1,Thermal concepts,241,objective,B.1.10,"Conduction, convection and thermal radiation are the primary mechanisms for thermal energy transfer",14,0.058
+3.1,Thermal concepts,241,objective,B.4.1,"First law of thermodynamics, Q = ΔU + W, is conservation of energy applied to a closed system, relat",12,0.05
+3.1,Thermal concepts,241,objective,B.1.1,"Molecular theory in solids, liquids and gases",11,0.046
+3.1,Thermal concepts,241,unmapped,,,22,0.091
+3.2,Modelling a gas,366,topic,B.1,B.1 Thermal energy transfers,215,0.587
+3.2,Modelling a gas,366,topic,B.3,B.3 Gas laws,132,0.361
+3.2,Modelling a gas,366,topic,B.4,B.4 Thermodynamics (HL),53,0.145
+3.2,Modelling a gas,366,topic,A.3,"A.3 Work, energy and power",26,0.071
+3.2,Modelling a gas,366,topic,B.5,B.5 Current and circuits,20,0.055
+3.2,Modelling a gas,366,topic,A.2,A.2 Forces and momentum,19,0.052
+3.2,Modelling a gas,366,topic,E.3,E.3 Radioactive decay,18,0.049
+3.2,Modelling a gas,366,topic,B.2,B.2 Greenhouse effect,10,0.027
+3.2,Modelling a gas,366,topic,D.1,D.1 Gravitational fields,9,0.025
+3.2,Modelling a gas,366,topic,A.1,A.1 Kinematics,5,0.014
+3.2,Modelling a gas,366,topic,C.3,C.3 Wave phenomena,4,0.011
+3.2,Modelling a gas,366,topic,E.1,E.1 Structure of the atom,3,0.008
+3.2,Modelling a gas,366,topic,D.4,D.4 Induction (HL),3,0.008
+3.2,Modelling a gas,366,topic,C.2,C.2 Wave model,3,0.008
+3.2,Modelling a gas,366,topic,D.2,D.2 Electric and magnetic fields,3,0.008
+3.2,Modelling a gas,366,topic,D.3,D.3 Motion in electromagnetic fields,3,0.008
+3.2,Modelling a gas,366,topic,C.4,C.4 Standing waves and resonance,3,0.008
+3.2,Modelling a gas,366,topic,E.2,E.2 Quantum physics (HL),2,0.005
+3.2,Modelling a gas,366,topic,E.4,E.4 Fission,2,0.005
+3.2,Modelling a gas,366,topic,E.5,E.5 Fusion and stars,2,0.005
+3.2,Modelling a gas,366,topic,C.5,C.5 Doppler effect,1,0.003
+3.2,Modelling a gas,366,objective,B.1.9,Quantitative analysis of thermal energy transfers using specific heat capacity and specific latent h,142,0.388
+3.2,Modelling a gas,366,objective,B.3.5,"Equations governing ideal gas behaviour, PV = NkBT and PV = nRT",70,0.191
+3.2,Modelling a gas,366,objective,B.1.5,"Kelvin temperature is a measure of the average kinetic energy of particles, Ek = 3/2 kB T",39,0.107
+3.2,Modelling a gas,366,objective,B.1.8,A phase change represents a change in particle behaviour arising from a change in energy at constant,38,0.104
+3.2,Modelling a gas,366,objective,B.3.4,"The ideal gas law can be derived from the empirical gas laws for constant pressure, volume and tempe",36,0.098
+3.2,Modelling a gas,366,objective,B.4.1,"First law of thermodynamics, Q = ΔU + W, is conservation of energy applied to a closed system, relat",30,0.082
+3.2,Modelling a gas,366,objective,B.1.6,Internal energy is the total intermolecular potential energy plus the total random kinetic energy of,26,0.071
+3.2,Modelling a gas,366,objective,B.3.3,Ideal gases are described by kinetic theory and are a modelled system used to approximate the behavi,20,0.055
+3.2,Modelling a gas,366,objective,B.3.6,Change in momentum of particles colliding with a surface gives rise to pressure; pressure is related,19,0.052
+3.2,Modelling a gas,366,objective,B.4.2,"Work done by or on a closed system when its boundaries change, W = PΔV",18,0.049
+3.2,Modelling a gas,366,unmapped,,,13,0.036
+3.3,,116,topic,B.4,B.4 Thermodynamics (HL),56,0.483
+3.3,,116,topic,B.3,B.3 Gas laws,34,0.293
+3.3,,116,topic,B.1,B.1 Thermal energy transfers,32,0.276
+3.3,,116,topic,B.2,B.2 Greenhouse effect,8,0.069
+3.3,,116,objective,B.4.9,"Isovolumetric, isobaric, isothermal and adiabatic processes are obtained by keeping one variable fix",17,0.147
+3.3,,116,objective,B.1.14,"Energy transferred by radiation; black body modelled by the Stefan-Boltzmann law, L = σAT⁴",16,0.138
+3.3,,116,objective,B.3.5,"Equations governing ideal gas behaviour, PV = NkBT and PV = nRT",14,0.121
+3.3,,116,objective,B.4.2,"Work done by or on a closed system when its boundaries change, W = PΔV",12,0.103
+3.3,,116,objective,B.4.1,"First law of thermodynamics, Q = ΔU + W, is conservation of energy applied to a closed system, relat",11,0.095
+3.3,,116,objective,B.3.4,"The ideal gas law can be derived from the empirical gas laws for constant pressure, volume and tempe",10,0.086
+3.3,,116,objective,B.4.6,The second law of thermodynamics refers to the change in entropy of an isolated system and sets cons,9,0.078
+3.3,,116,objective,B.4.10,Adiabatic processes in monatomic ideal gases can be modelled by PV^(5/3) = constant,8,0.069
+3.3,,116,objective,B.3.3,Ideal gases are described by kinetic theory and are a modelled system used to approximate the behavi,7,0.06
+3.3,,116,objective,B.3.6,Change in momentum of particles colliding with a surface gives rise to pressure; pressure is related,6,0.052
+3.3,,116,unmapped,,,1,0.009
+3.4,,23,topic,B.4,B.4 Thermodynamics (HL),15,0.652
+3.4,,23,topic,B.1,B.1 Thermal energy transfers,5,0.217
+3.4,,23,topic,B.3,B.3 Gas laws,3,0.13
+3.4,,23,topic,B.2,B.2 Greenhouse effect,2,0.087
+3.4,,23,objective,B.4.2,"Work done by or on a closed system when its boundaries change, W = PΔV",5,0.217
+3.4,,23,objective,B.4.1,"First law of thermodynamics, Q = ΔU + W, is conservation of energy applied to a closed system, relat",4,0.174
+3.4,,23,objective,B.1.17,"Emission spectrum of a black body; temperature found using Wien's displacement law, λmax T = 2.9 × 1",3,0.13
+3.4,,23,objective,B.4.9,"Isovolumetric, isobaric, isothermal and adiabatic processes are obtained by keeping one variable fix",3,0.13
+3.4,,23,objective,B.4.4,Entropy S is a thermodynamic quantity relating to the degree of disorder of the particles in a syste,3,0.13
+3.4,,23,objective,B.4.6,The second law of thermodynamics refers to the change in entropy of an isolated system and sets cons,2,0.087
+3.4,,23,objective,B.4.11,Cyclic gas processes are used to run heat engines,2,0.087
+3.4,,23,objective,B.2.2,Emissivity as the ratio of power radiated per unit area to that of an ideal black surface at the sam,2,0.087
+3.4,,23,objective,B.1.14,"Energy transferred by radiation; black body modelled by the Stefan-Boltzmann law, L = σAT⁴",2,0.087
+3.4,,23,objective,B.4.13,"The Carnot cycle sets a limit for heat engine efficiency at the temperatures of its reservoirs, ηCar",2,0.087
+3.4,,23,unmapped,,,1,0.043
+3.5,,3,topic,B.4,B.4 Thermodynamics (HL),3,1.0
+3.5,,3,objective,B.4.8,"Entropy of a non-isolated system can decrease locally, compensated by an equal or greater increase i",1,0.333
+3.5,,3,objective,B.4.9,"Isovolumetric, isobaric, isothermal and adiabatic processes are obtained by keeping one variable fix",1,0.333
+3.5,,3,objective,B.4.4,Entropy S is a thermodynamic quantity relating to the degree of disorder of the particles in a syste,1,0.333
+3.5,,3,objective,B.4.10,Adiabatic processes in monatomic ideal gases can be modelled by PV^(5/3) = constant,1,0.333
+3.5,,3,objective,B.4.2,"Work done by or on a closed system when its boundaries change, W = PΔV",1,0.333
+3.5,,3,unmapped,,,0,0.0
+3.6,,1,topic,B.4,B.4 Thermodynamics (HL),1,1.0
+3.6,,1,objective,B.4.4,Entropy S is a thermodynamic quantity relating to the degree of disorder of the particles in a syste,1,1.0
+3.6,,1,objective,B.4.8,"Entropy of a non-isolated system can decrease locally, compensated by an equal or greater increase i",1,1.0
+3.6,,1,unmapped,,,0,0.0
+4.1,Oscillations,275,topic,C.1,C.1 Simple harmonic motion,160,0.582
+4.1,Oscillations,275,topic,C.2,C.2 Wave model,78,0.284
+4.1,Oscillations,275,topic,C.4,C.4 Standing waves and resonance,36,0.131
+4.1,Oscillations,275,topic,C.3,C.3 Wave phenomena,19,0.069
+4.1,Oscillations,275,topic,A.2,A.2 Forces and momentum,14,0.051
+4.1,Oscillations,275,topic,B.1,B.1 Thermal energy transfers,8,0.029
+4.1,Oscillations,275,topic,D.2,D.2 Electric and magnetic fields,7,0.025
+4.1,Oscillations,275,topic,D.1,D.1 Gravitational fields,6,0.022
+4.1,Oscillations,275,topic,B.5,B.5 Current and circuits,6,0.022
+4.1,Oscillations,275,topic,B.3,B.3 Gas laws,5,0.018
+4.1,Oscillations,275,topic,A.1,A.1 Kinematics,4,0.015
+4.1,Oscillations,275,topic,A.3,"A.3 Work, energy and power",4,0.015
+4.1,Oscillations,275,topic,B.4,B.4 Thermodynamics (HL),4,0.015
+4.1,Oscillations,275,topic,E.1,E.1 Structure of the atom,3,0.011
+4.1,Oscillations,275,topic,B.2,B.2 Greenhouse effect,3,0.011
+4.1,Oscillations,275,topic,D.4,D.4 Induction (HL),2,0.007
+4.1,Oscillations,275,topic,E.2,E.2 Quantum physics (HL),2,0.007
+4.1,Oscillations,275,topic,E.4,E.4 Fission,2,0.007
+4.1,Oscillations,275,topic,E.3,E.3 Radioactive decay,2,0.007
+4.1,Oscillations,275,topic,C.5,C.5 Doppler effect,1,0.004
+4.1,Oscillations,275,topic,D.3,D.3 Motion in electromagnetic fields,1,0.004
+4.1,Oscillations,275,topic,A.4,A.4 Rigid body mechanics (HL),1,0.004
+4.1,Oscillations,275,objective,C.1.2,the defining equation of simple harmonic motion as given by a = –ω²x,67,0.244
+4.1,Oscillations,275,objective,C.2.2,"wavelength λ, frequency f, time period T, and wave speed v applied to wave motion as given by v = fλ",53,0.193
+4.1,Oscillations,275,objective,C.1.9,"that problems can be solved using the equations for simple harmonic motion: x = x0 sin(ωt + φ), v = ",41,0.149
+4.1,Oscillations,275,objective,C.1.7,a qualitative approach to energy changes during one cycle of an oscillation,29,0.105
+4.1,Oscillations,275,objective,C.2.1,transverse and longitudinal travelling waves,26,0.095
+4.1,Oscillations,275,objective,C.1.3,"a particle undergoing simple harmonic motion can be described using time period T, frequency f, angu",24,0.087
+4.1,Oscillations,275,objective,C.1.1,conditions that lead to simple harmonic motion,23,0.084
+4.1,Oscillations,275,objective,C.1.5,the time period of a mass–spring system as given by T = 2π√(m/k),21,0.076
+4.1,Oscillations,275,objective,C.1.4,the time period in terms of frequency of oscillation and angular frequency as given by T = 1/f = 2π/,14,0.051
+4.1,Oscillations,275,objective,C.2.4,the nature of electromagnetic waves,14,0.051
+4.1,Oscillations,275,unmapped,,,22,0.08
+4.2,Travelling waves,173,topic,C.2,C.2 Wave model,117,0.676
+4.2,Travelling waves,173,topic,C.3,C.3 Wave phenomena,46,0.266
+4.2,Travelling waves,173,topic,C.1,C.1 Simple harmonic motion,28,0.162
+4.2,Travelling waves,173,topic,C.4,C.4 Standing waves and resonance,28,0.162
+4.2,Travelling waves,173,topic,A.2,A.2 Forces and momentum,9,0.052
+4.2,Travelling waves,173,topic,B.1,B.1 Thermal energy transfers,6,0.035
+4.2,Travelling waves,173,topic,D.2,D.2 Electric and magnetic fields,5,0.029
+4.2,Travelling waves,173,topic,A.3,"A.3 Work, energy and power",4,0.023
+4.2,Travelling waves,173,topic,A.1,A.1 Kinematics,4,0.023
+4.2,Travelling waves,173,topic,E.3,E.3 Radioactive decay,4,0.023
+4.2,Travelling waves,173,topic,D.1,D.1 Gravitational fields,3,0.017
+4.2,Travelling waves,173,topic,B.5,B.5 Current and circuits,3,0.017
+4.2,Travelling waves,173,topic,C.5,C.5 Doppler effect,2,0.012
+4.2,Travelling waves,173,topic,B.4,B.4 Thermodynamics (HL),2,0.012
+4.2,Travelling waves,173,topic,B.3,B.3 Gas laws,2,0.012
+4.2,Travelling waves,173,topic,E.4,E.4 Fission,2,0.012
+4.2,Travelling waves,173,topic,E.1,E.1 Structure of the atom,2,0.012
+4.2,Travelling waves,173,topic,E.2,E.2 Quantum physics (HL),1,0.006
+4.2,Travelling waves,173,topic,B.2,B.2 Greenhouse effect,1,0.006
+4.2,Travelling waves,173,topic,D.4,D.4 Induction (HL),1,0.006
+4.2,Travelling waves,173,objective,C.2.2,"wavelength λ, frequency f, time period T, and wave speed v applied to wave motion as given by v = fλ",83,0.48
+4.2,Travelling waves,173,objective,C.2.1,transverse and longitudinal travelling waves,51,0.295
+4.2,Travelling waves,173,objective,C.4.1,the nature and formation of standing waves in terms of superposition of two identical waves travelli,16,0.092
+4.2,Travelling waves,173,objective,C.1.2,the defining equation of simple harmonic motion as given by a = –ω²x,15,0.087
+4.2,Travelling waves,173,objective,C.4.3,standing waves patterns in strings and pipes,14,0.081
+4.2,Travelling waves,173,objective,C.3.2,"wave behaviour at boundaries in terms of reflection, refraction and transmission",12,0.069
+4.2,Travelling waves,173,objective,C.3.10,the condition for destructive interference as given by path difference = (n + ½)λ,9,0.052
+4.2,Travelling waves,173,objective,C.4.2,"nodes and antinodes, relative amplitude and phase difference of points along a standing wave",8,0.046
+4.2,Travelling waves,173,objective,C.2.4,the nature of electromagnetic waves,8,0.046
+4.2,Travelling waves,173,objective,C.3.7,superposition of waves and wave pulses,8,0.046
+4.2,Travelling waves,173,unmapped,,,11,0.064
+4.3,Wave characteristics,76,topic,C.3,C.3 Wave phenomena,40,0.526
+4.3,Wave characteristics,76,topic,C.2,C.2 Wave model,25,0.329
+4.3,Wave characteristics,76,topic,C.4,C.4 Standing waves and resonance,23,0.303
+4.3,Wave characteristics,76,topic,B.1,B.1 Thermal energy transfers,5,0.066
+4.3,Wave characteristics,76,topic,C.1,C.1 Simple harmonic motion,4,0.053
+4.3,Wave characteristics,76,topic,D.1,D.1 Gravitational fields,2,0.026
+4.3,Wave characteristics,76,topic,D.2,D.2 Electric and magnetic fields,2,0.026
+4.3,Wave characteristics,76,topic,A.2,A.2 Forces and momentum,2,0.026
+4.3,Wave characteristics,76,topic,B.3,B.3 Gas laws,1,0.013
+4.3,Wave characteristics,76,topic,E.2,E.2 Quantum physics (HL),1,0.013
+4.3,Wave characteristics,76,topic,D.4,D.4 Induction (HL),1,0.013
+4.3,Wave characteristics,76,topic,C.5,C.5 Doppler effect,1,0.013
+4.3,Wave characteristics,76,topic,E.3,E.3 Radioactive decay,1,0.013
+4.3,Wave characteristics,76,topic,A.3,"A.3 Work, energy and power",1,0.013
+4.3,Wave characteristics,76,topic,A.1,A.1 Kinematics,1,0.013
+4.3,Wave characteristics,76,objective,C.2.2,"wavelength λ, frequency f, time period T, and wave speed v applied to wave motion as given by v = fλ",22,0.289
+4.3,Wave characteristics,76,objective,C.3.6,"Snell's law as given by n1/n2 = sinθ2/sinθ1 = v2/v1, where n is the refractive index and θ is the an",19,0.25
+4.3,Wave characteristics,76,objective,C.4.3,standing waves patterns in strings and pipes,16,0.211
+4.3,Wave characteristics,76,objective,C.3.5,"Snell's law, critical angle and total internal reflection",9,0.118
+4.3,Wave characteristics,76,objective,C.2.1,transverse and longitudinal travelling waves,9,0.118
+4.3,Wave characteristics,76,objective,C.3.7,superposition of waves and wave pulses,7,0.092
+4.3,Wave characteristics,76,objective,C.3.10,the condition for destructive interference as given by path difference = (n + ½)λ,6,0.079
+4.3,Wave characteristics,76,objective,C.3.2,"wave behaviour at boundaries in terms of reflection, refraction and transmission",6,0.079
+4.3,Wave characteristics,76,objective,C.4.1,the nature and formation of standing waves in terms of superposition of two identical waves travelli,6,0.079
+4.3,Wave characteristics,76,objective,C.3.3,wave diffraction around a body and through an aperture,5,0.066
+4.3,Wave characteristics,76,unmapped,,,3,0.039
+4.4,Wave behaviour,279,topic,C.3,C.3 Wave phenomena,181,0.649
+4.4,Wave behaviour,279,topic,C.2,C.2 Wave model,52,0.186
+4.4,Wave behaviour,279,topic,C.4,C.4 Standing waves and resonance,43,0.154
+4.4,Wave behaviour,279,topic,C.1,C.1 Simple harmonic motion,19,0.068
+4.4,Wave behaviour,279,topic,C.5,C.5 Doppler effect,13,0.047
+4.4,Wave behaviour,279,topic,B.1,B.1 Thermal energy transfers,5,0.018
+4.4,Wave behaviour,279,topic,B.5,B.5 Current and circuits,4,0.014
+4.4,Wave behaviour,279,topic,A.2,A.2 Forces and momentum,4,0.014
+4.4,Wave behaviour,279,topic,A.1,A.1 Kinematics,3,0.011
+4.4,Wave behaviour,279,topic,E.2,E.2 Quantum physics (HL),3,0.011
+4.4,Wave behaviour,279,topic,A.3,"A.3 Work, energy and power",3,0.011
+4.4,Wave behaviour,279,topic,D.2,D.2 Electric and magnetic fields,2,0.007
+4.4,Wave behaviour,279,topic,E.1,E.1 Structure of the atom,2,0.007
+4.4,Wave behaviour,279,topic,B.3,B.3 Gas laws,2,0.007
+4.4,Wave behaviour,279,topic,B.2,B.2 Greenhouse effect,2,0.007
+4.4,Wave behaviour,279,topic,B.4,B.4 Thermodynamics (HL),1,0.004
+4.4,Wave behaviour,279,topic,E.4,E.4 Fission,1,0.004
+4.4,Wave behaviour,279,topic,D.4,D.4 Induction (HL),1,0.004
+4.4,Wave behaviour,279,topic,D.1,D.1 Gravitational fields,1,0.004
+4.4,Wave behaviour,279,topic,E.3,E.3 Radioactive decay,1,0.004
+4.4,Wave behaviour,279,objective,C.3.6,"Snell's law as given by n1/n2 = sinθ2/sinθ1 = v2/v1, where n is the refractive index and θ is the an",71,0.254
+4.4,Wave behaviour,279,objective,C.3.5,"Snell's law, critical angle and total internal reflection",44,0.158
+4.4,Wave behaviour,279,objective,C.2.2,"wavelength λ, frequency f, time period T, and wave speed v applied to wave motion as given by v = fλ",42,0.151
+4.4,Wave behaviour,279,objective,C.3.2,"wave behaviour at boundaries in terms of reflection, refraction and transmission",30,0.108
+4.4,Wave behaviour,279,objective,C.3.11,"Young's double-slit interference as given by s = λD/d, where s is fringe separation, d is slit separ",27,0.097
+4.4,Wave behaviour,279,objective,C.3.10,the condition for destructive interference as given by path difference = (n + ½)λ,25,0.09
+4.4,Wave behaviour,279,objective,C.4.3,standing waves patterns in strings and pipes,21,0.075
+4.4,Wave behaviour,279,objective,C.3.8,that double-source interference requires coherent sources,16,0.057
+4.4,Wave behaviour,279,objective,C.2.1,transverse and longitudinal travelling waves,14,0.05
+4.4,Wave behaviour,279,objective,C.4.2,"nodes and antinodes, relative amplitude and phase difference of points along a standing wave",13,0.047
+4.4,Wave behaviour,279,unmapped,,,34,0.122
+4.5,Standing waves,170,topic,C.4,C.4 Standing waves and resonance,92,0.541
+4.5,Standing waves,170,topic,C.3,C.3 Wave phenomena,55,0.324
+4.5,Standing waves,170,topic,C.2,C.2 Wave model,51,0.3
+4.5,Standing waves,170,topic,C.5,C.5 Doppler effect,26,0.153
+4.5,Standing waves,170,topic,C.1,C.1 Simple harmonic motion,17,0.1
+4.5,Standing waves,170,topic,A.2,A.2 Forces and momentum,12,0.071
+4.5,Standing waves,170,topic,E.3,E.3 Radioactive decay,8,0.047
+4.5,Standing waves,170,topic,A.3,"A.3 Work, energy and power",4,0.024
+4.5,Standing waves,170,topic,D.2,D.2 Electric and magnetic fields,4,0.024
+4.5,Standing waves,170,topic,A.1,A.1 Kinematics,3,0.018
+4.5,Standing waves,170,topic,D.1,D.1 Gravitational fields,3,0.018
+4.5,Standing waves,170,topic,E.2,E.2 Quantum physics (HL),3,0.018
+4.5,Standing waves,170,topic,B.4,B.4 Thermodynamics (HL),2,0.012
+4.5,Standing waves,170,topic,B.1,B.1 Thermal energy transfers,2,0.012
+4.5,Standing waves,170,topic,B.5,B.5 Current and circuits,1,0.006
+4.5,Standing waves,170,topic,E.1,E.1 Structure of the atom,1,0.006
+4.5,Standing waves,170,topic,D.4,D.4 Induction (HL),1,0.006
+4.5,Standing waves,170,objective,C.4.3,standing waves patterns in strings and pipes,63,0.371
+4.5,Standing waves,170,objective,C.2.2,"wavelength λ, frequency f, time period T, and wave speed v applied to wave motion as given by v = fλ",43,0.253
+4.5,Standing waves,170,objective,C.4.1,the nature and formation of standing waves in terms of superposition of two identical waves travelli,35,0.206
+4.5,Standing waves,170,objective,C.4.2,"nodes and antinodes, relative amplitude and phase difference of points along a standing wave",29,0.171
+4.5,Standing waves,170,objective,C.3.7,superposition of waves and wave pulses,19,0.112
+4.5,Standing waves,170,objective,C.3.11,"Young's double-slit interference as given by s = λD/d, where s is fringe separation, d is slit separ",17,0.1
+4.5,Standing waves,170,objective,C.3.10,the condition for destructive interference as given by path difference = (n + ½)λ,16,0.094
+4.5,Standing waves,170,objective,C.5.1,the nature of the Doppler effect for sound waves and electromagnetic waves,15,0.088
+4.5,Standing waves,170,objective,C.2.1,transverse and longitudinal travelling waves,15,0.088
+4.5,Standing waves,170,objective,C.5.5,the observed frequency for sound waves and mechanical waves due to the Doppler effect: moving source,14,0.082
+4.5,Standing waves,170,unmapped,,,2,0.012
+4.6,,5,topic,C.5,C.5 Doppler effect,3,0.6
+4.6,,5,topic,C.4,C.4 Standing waves and resonance,1,0.2
+4.6,,5,objective,C.5.1,the nature of the Doppler effect for sound waves and electromagnetic waves,3,0.6
+4.6,,5,objective,C.4.3,standing waves patterns in strings and pipes,1,0.2
+4.6,,5,objective,C.5.2,the representation of the Doppler effect in terms of wavefront diagrams when either the source or th,1,0.2
+4.6,,5,unmapped,,,1,0.2
+5.1,Electric fields,201,topic,D.2,D.2 Electric and magnetic fields,88,0.438
+5.1,Electric fields,201,topic,B.5,B.5 Current and circuits,78,0.388
+5.1,Electric fields,201,topic,A.2,A.2 Forces and momentum,30,0.149
+5.1,Electric fields,201,topic,D.3,D.3 Motion in electromagnetic fields,16,0.08
+5.1,Electric fields,201,topic,A.3,"A.3 Work, energy and power",13,0.065
+5.1,Electric fields,201,topic,B.1,B.1 Thermal energy transfers,13,0.065
+5.1,Electric fields,201,topic,E.2,E.2 Quantum physics (HL),11,0.055
+5.1,Electric fields,201,topic,E.1,E.1 Structure of the atom,9,0.045
+5.1,Electric fields,201,topic,E.3,E.3 Radioactive decay,7,0.035
+5.1,Electric fields,201,topic,D.1,D.1 Gravitational fields,6,0.03
+5.1,Electric fields,201,topic,C.1,C.1 Simple harmonic motion,5,0.025
+5.1,Electric fields,201,topic,B.4,B.4 Thermodynamics (HL),5,0.025
+5.1,Electric fields,201,topic,B.3,B.3 Gas laws,3,0.015
+5.1,Electric fields,201,topic,C.4,C.4 Standing waves and resonance,3,0.015
+5.1,Electric fields,201,topic,B.2,B.2 Greenhouse effect,3,0.015
+5.1,Electric fields,201,topic,A.1,A.1 Kinematics,3,0.015
+5.1,Electric fields,201,topic,C.2,C.2 Wave model,3,0.015
+5.1,Electric fields,201,topic,D.4,D.4 Induction (HL),2,0.01
+5.1,Electric fields,201,topic,C.5,C.5 Doppler effect,2,0.01
+5.1,Electric fields,201,topic,C.3,C.3 Wave phenomena,2,0.01
+5.1,Electric fields,201,objective,D.2.6,"Electric field strength, E = F/q",29,0.144
+5.1,Electric fields,201,objective,D.2.2,"Coulomb's law, F = k q1q2/r², for charged bodies treated as point charges, where k = 1/(4πε0)",24,0.119
+5.1,Electric fields,201,objective,B.5.9,Resistivity ρ = RA/L,21,0.104
+5.1,Electric fields,201,objective,B.5.14,"Electric cells are characterized by emf ε and internal resistance r, ε = I(R + r)",20,0.1
+5.1,Electric fields,201,objective,B.5.4,"Direct current I as a flow of charge carriers, I = Δq/Δt",20,0.1
+5.1,Electric fields,201,objective,B.5.12,"Electrical power dissipated by a resistor, P = IV = I²R = V²/R",20,0.1
+5.1,Electric fields,201,objective,D.2.7,Electric field lines,18,0.09
+5.1,Electric fields,201,objective,D.2.5,"Electric charge can be transferred between bodies by friction, electrostatic induction and contact, ",17,0.085
+5.1,Electric fields,201,objective,B.5.5,Electric potential difference V is the work done per unit charge moving a positive charge between tw,10,0.05
+5.1,Electric fields,201,objective,B.5.13,Combinations of resistors in series and parallel circuits,10,0.05
+5.1,Electric fields,201,unmapped,,,8,0.04
+5.2,Heating effect of electric currents,260,topic,B.5,B.5 Current and circuits,213,0.819
+5.2,Heating effect of electric currents,260,topic,B.1,B.1 Thermal energy transfers,18,0.069
+5.2,Heating effect of electric currents,260,topic,D.2,D.2 Electric and magnetic fields,17,0.065
+5.2,Heating effect of electric currents,260,topic,A.2,A.2 Forces and momentum,14,0.054
+5.2,Heating effect of electric currents,260,topic,A.3,"A.3 Work, energy and power",11,0.042
+5.2,Heating effect of electric currents,260,topic,D.3,D.3 Motion in electromagnetic fields,9,0.035
+5.2,Heating effect of electric currents,260,topic,D.4,D.4 Induction (HL),7,0.027
+5.2,Heating effect of electric currents,260,topic,B.4,B.4 Thermodynamics (HL),6,0.023
+5.2,Heating effect of electric currents,260,topic,C.2,C.2 Wave model,5,0.019
+5.2,Heating effect of electric currents,260,topic,A.1,A.1 Kinematics,4,0.015
+5.2,Heating effect of electric currents,260,topic,B.2,B.2 Greenhouse effect,4,0.015
+5.2,Heating effect of electric currents,260,topic,B.3,B.3 Gas laws,3,0.012
+5.2,Heating effect of electric currents,260,topic,C.1,C.1 Simple harmonic motion,3,0.012
+5.2,Heating effect of electric currents,260,topic,D.1,D.1 Gravitational fields,3,0.012
+5.2,Heating effect of electric currents,260,topic,E.2,E.2 Quantum physics (HL),2,0.008
+5.2,Heating effect of electric currents,260,topic,E.4,E.4 Fission,2,0.008
+5.2,Heating effect of electric currents,260,topic,C.3,C.3 Wave phenomena,2,0.008
+5.2,Heating effect of electric currents,260,topic,E.3,E.3 Radioactive decay,2,0.008
+5.2,Heating effect of electric currents,260,objective,B.5.13,Combinations of resistors in series and parallel circuits,85,0.327
+5.2,Heating effect of electric currents,260,objective,B.5.12,"Electrical power dissipated by a resistor, P = IV = I²R = V²/R",80,0.308
+5.2,Heating effect of electric currents,260,objective,B.5.14,"Electric cells are characterized by emf ε and internal resistance r, ε = I(R + r)",50,0.192
+5.2,Heating effect of electric currents,260,objective,B.5.8,Electrical resistance R = V/I,38,0.146
+5.2,Heating effect of electric currents,260,objective,B.5.11,"Ohmic and non-ohmic behaviour of electrical conductors, including the heating effect of resistors",37,0.142
+5.2,Heating effect of electric currents,260,objective,B.5.9,Resistivity ρ = RA/L,33,0.127
+5.2,Heating effect of electric currents,260,objective,B.1.9,Quantitative analysis of thermal energy transfers using specific heat capacity and specific latent h,17,0.065
+5.2,Heating effect of electric currents,260,objective,B.5.10,Ohm's law,14,0.054
+5.2,Heating effect of electric currents,260,objective,B.5.4,"Direct current I as a flow of charge carriers, I = Δq/Δt",9,0.035
+5.2,Heating effect of electric currents,260,objective,B.5.1,Cells provide a source of emf,9,0.035
+5.2,Heating effect of electric currents,260,unmapped,,,17,0.065
+5.3,Electric cells,93,topic,B.5,B.5 Current and circuits,71,0.763
+5.3,Electric cells,93,topic,D.3,D.3 Motion in electromagnetic fields,8,0.086
+5.3,Electric cells,93,topic,D.2,D.2 Electric and magnetic fields,8,0.086
+5.3,Electric cells,93,topic,A.3,"A.3 Work, energy and power",4,0.043
+5.3,Electric cells,93,topic,B.1,B.1 Thermal energy transfers,2,0.022
+5.3,Electric cells,93,topic,B.3,B.3 Gas laws,2,0.022
+5.3,Electric cells,93,topic,A.2,A.2 Forces and momentum,1,0.011
+5.3,Electric cells,93,topic,D.1,D.1 Gravitational fields,1,0.011
+5.3,Electric cells,93,topic,D.4,D.4 Induction (HL),1,0.011
+5.3,Electric cells,93,objective,B.5.13,Combinations of resistors in series and parallel circuits,37,0.398
+5.3,Electric cells,93,objective,B.5.14,"Electric cells are characterized by emf ε and internal resistance r, ε = I(R + r)",27,0.29
+5.3,Electric cells,93,objective,B.5.12,"Electrical power dissipated by a resistor, P = IV = I²R = V²/R",21,0.226
+5.3,Electric cells,93,objective,B.5.9,Resistivity ρ = RA/L,8,0.086
+5.3,Electric cells,93,objective,B.5.15,Resistors can have variable resistance,3,0.032
+5.3,Electric cells,93,objective,D.2.10,Magnetic field lines,3,0.032
+5.3,Electric cells,93,objective,B.5.11,"Ohmic and non-ohmic behaviour of electrical conductors, including the heating effect of resistors",3,0.032
+5.3,Electric cells,93,objective,B.5.1,Cells provide a source of emf,3,0.032
+5.3,Electric cells,93,objective,D.2.9,"Uniform electric field strength between parallel plates, E = V/d",3,0.032
+5.3,Electric cells,93,objective,B.5.8,Electrical resistance R = V/I,3,0.032
+5.3,Electric cells,93,unmapped,,,7,0.075
+5.4,Magnetic effects of electric currents,123,topic,D.3,D.3 Motion in electromagnetic fields,64,0.52
+5.4,Magnetic effects of electric currents,123,topic,B.5,B.5 Current and circuits,24,0.195
+5.4,Magnetic effects of electric currents,123,topic,D.2,D.2 Electric and magnetic fields,22,0.179
+5.4,Magnetic effects of electric currents,123,topic,D.4,D.4 Induction (HL),13,0.106
+5.4,Magnetic effects of electric currents,123,topic,A.2,A.2 Forces and momentum,13,0.106
+5.4,Magnetic effects of electric currents,123,topic,B.1,B.1 Thermal energy transfers,11,0.089
+5.4,Magnetic effects of electric currents,123,topic,C.2,C.2 Wave model,6,0.049
+5.4,Magnetic effects of electric currents,123,topic,A.1,A.1 Kinematics,5,0.041
+5.4,Magnetic effects of electric currents,123,topic,C.1,C.1 Simple harmonic motion,4,0.033
+5.4,Magnetic effects of electric currents,123,topic,A.3,"A.3 Work, energy and power",4,0.033
+5.4,Magnetic effects of electric currents,123,topic,E.3,E.3 Radioactive decay,3,0.024
+5.4,Magnetic effects of electric currents,123,topic,C.3,C.3 Wave phenomena,3,0.024
+5.4,Magnetic effects of electric currents,123,topic,E.2,E.2 Quantum physics (HL),2,0.016
+5.4,Magnetic effects of electric currents,123,topic,B.4,B.4 Thermodynamics (HL),2,0.016
+5.4,Magnetic effects of electric currents,123,topic,E.1,E.1 Structure of the atom,2,0.016
+5.4,Magnetic effects of electric currents,123,topic,D.1,D.1 Gravitational fields,2,0.016
+5.4,Magnetic effects of electric currents,123,topic,B.2,B.2 Greenhouse effect,1,0.008
+5.4,Magnetic effects of electric currents,123,topic,C.5,C.5 Doppler effect,1,0.008
+5.4,Magnetic effects of electric currents,123,topic,A.5,A.5 Galilean and special relativity (HL),1,0.008
+5.4,Magnetic effects of electric currents,123,topic,B.3,B.3 Gas laws,1,0.008
+5.4,Magnetic effects of electric currents,123,topic,C.4,C.4 Standing waves and resonance,1,0.008
+5.4,Magnetic effects of electric currents,123,objective,D.3.2,The motion of a charged particle in a uniform magnetic field,21,0.171
+5.4,Magnetic effects of electric currents,123,objective,D.3.5,"Magnitude and direction of the force on a current-carrying conductor in a magnetic field, F = BIL si",15,0.122
+5.4,Magnetic effects of electric currents,123,objective,D.3.6,"Force per unit length between parallel wires, F/L = μ0 I1I2/(2πr), where r is the wire separation",15,0.122
+5.4,Magnetic effects of electric currents,123,objective,D.3.4,"Magnitude and direction of the force on a charge moving in a magnetic field, F = qvB sinθ",14,0.114
+5.4,Magnetic effects of electric currents,123,objective,B.5.12,"Electrical power dissipated by a resistor, P = IV = I²R = V²/R",13,0.106
+5.4,Magnetic effects of electric currents,123,objective,D.3.3,The motion of a charged particle in perpendicularly orientated uniform electric and magnetic fields,11,0.089
+5.4,Magnetic effects of electric currents,123,objective,B.1.9,Quantitative analysis of thermal energy transfers using specific heat capacity and specific latent h,9,0.073
+5.4,Magnetic effects of electric currents,123,objective,D.2.10,Magnetic field lines,8,0.065
+5.4,Magnetic effects of electric currents,123,objective,D.3.1,The motion of a charged particle in a uniform electric field,8,0.065
+5.4,Magnetic effects of electric currents,123,objective,B.5.14,"Electric cells are characterized by emf ε and internal resistance r, ε = I(R + r)",7,0.057
+5.4,Magnetic effects of electric currents,123,unmapped,,,13,0.106
+5.5,,6,topic,D.3,D.3 Motion in electromagnetic fields,3,0.5
+5.5,,6,topic,D.2,D.2 Electric and magnetic fields,1,0.167
+5.5,,6,objective,D.3.4,"Magnitude and direction of the force on a charge moving in a magnetic field, F = qvB sinθ",1,0.167
+5.5,,6,objective,D.3.5,"Magnitude and direction of the force on a current-carrying conductor in a magnetic field, F = BIL si",1,0.167
+5.5,,6,objective,D.2.10,Magnetic field lines,1,0.167
+5.5,,6,objective,D.3.6,"Force per unit length between parallel wires, F/L = μ0 I1I2/(2πr), where r is the wire separation",1,0.167
+5.5,,6,unmapped,,,2,0.333
+5.6,,2,topic,B.5,B.5 Current and circuits,2,1.0
+5.6,,2,topic,A.3,"A.3 Work, energy and power",1,0.5
+5.6,,2,objective,B.5.12,"Electrical power dissipated by a resistor, P = IV = I²R = V²/R",2,1.0
+5.6,,2,objective,A.3.10,Efficiency η in terms of energy transfer or power: η=E_output/E_input=P_output/P_input.,1,0.5
+5.6,,2,unmapped,,,0,0.0
+6.1,Circular motion,185,topic,A.2,A.2 Forces and momentum,156,0.843
+6.1,Circular motion,185,topic,D.1,D.1 Gravitational fields,31,0.168
+6.1,Circular motion,185,topic,A.3,"A.3 Work, energy and power",23,0.124
+6.1,Circular motion,185,topic,A.1,A.1 Kinematics,12,0.065
+6.1,Circular motion,185,topic,B.1,B.1 Thermal energy transfers,9,0.049
+6.1,Circular motion,185,topic,B.5,B.5 Current and circuits,9,0.049
+6.1,Circular motion,185,topic,D.3,D.3 Motion in electromagnetic fields,8,0.043
+6.1,Circular motion,185,topic,B.2,B.2 Greenhouse effect,7,0.038
+6.1,Circular motion,185,topic,C.1,C.1 Simple harmonic motion,3,0.016
+6.1,Circular motion,185,topic,D.2,D.2 Electric and magnetic fields,3,0.016
+6.1,Circular motion,185,topic,E.2,E.2 Quantum physics (HL),3,0.016
+6.1,Circular motion,185,topic,E.1,E.1 Structure of the atom,3,0.016
+6.1,Circular motion,185,topic,C.2,C.2 Wave model,3,0.016
+6.1,Circular motion,185,topic,C.4,C.4 Standing waves and resonance,2,0.011
+6.1,Circular motion,185,topic,B.4,B.4 Thermodynamics (HL),2,0.011
+6.1,Circular motion,185,topic,B.3,B.3 Gas laws,2,0.011
+6.1,Circular motion,185,topic,A.4,A.4 Rigid body mechanics (HL),1,0.005
+6.1,Circular motion,185,topic,C.5,C.5 Doppler effect,1,0.005
+6.1,Circular motion,185,topic,E.3,E.3 Radioactive decay,1,0.005
+6.1,Circular motion,185,topic,C.3,C.3 Wave phenomena,1,0.005
+6.1,Circular motion,185,objective,A.2.14,Bodies moving in a circle at constant speed experience a centripetal acceleration directed towards t,94,0.508
+6.1,Circular motion,185,objective,A.2.15,Circular motion is caused by a centripetal force acting perpendicular to the velocity.,76,0.411
+6.1,Circular motion,185,objective,A.2.17,"Motion along a circular trajectory can be described by angular velocity ω, related to linear speed b",31,0.168
+6.1,Circular motion,185,objective,D.1.4,"Gravitational field strength g at a point is the force per unit mass on a small point mass, g = F/m ",19,0.103
+6.1,Circular motion,185,objective,A.2.16,A centripetal force changes the body's direction even if the magnitude of its velocity remains const,17,0.092
+6.1,Circular motion,185,objective,A.2.3,Forces acting on a body can be represented in a free-body diagram.,17,0.092
+6.1,Circular motion,185,objective,A.3.4,Work W done on a body by a constant force depends on the component of the force along the displaceme,12,0.065
+6.1,Circular motion,185,objective,D.1.2,"Newton's universal law of gravitation, F = Gm1m2/r², for bodies treated as point masses",12,0.065
+6.1,Circular motion,185,objective,A.2.5,"The nature and use of contact forces: normal force, surface friction, tension, elastic restoring for",8,0.043
+6.1,Circular motion,185,objective,D.3.2,The motion of a charged particle in a uniform magnetic field,8,0.043
+6.1,Circular motion,185,unmapped,,,3,0.016
+6.2,Newton’s law of gravitation,191,topic,D.1,D.1 Gravitational fields,163,0.853
+6.2,Newton’s law of gravitation,191,topic,A.2,A.2 Forces and momentum,35,0.183
+6.2,Newton’s law of gravitation,191,topic,A.1,A.1 Kinematics,11,0.058
+6.2,Newton’s law of gravitation,191,topic,B.1,B.1 Thermal energy transfers,10,0.052
+6.2,Newton’s law of gravitation,191,topic,B.5,B.5 Current and circuits,8,0.042
+6.2,Newton’s law of gravitation,191,topic,B.2,B.2 Greenhouse effect,6,0.031
+6.2,Newton’s law of gravitation,191,topic,D.2,D.2 Electric and magnetic fields,6,0.031
+6.2,Newton’s law of gravitation,191,topic,B.3,B.3 Gas laws,5,0.026
+6.2,Newton’s law of gravitation,191,topic,B.4,B.4 Thermodynamics (HL),4,0.021
+6.2,Newton’s law of gravitation,191,topic,A.3,"A.3 Work, energy and power",3,0.016
+6.2,Newton’s law of gravitation,191,topic,C.1,C.1 Simple harmonic motion,3,0.016
+6.2,Newton’s law of gravitation,191,topic,D.4,D.4 Induction (HL),3,0.016
+6.2,Newton’s law of gravitation,191,topic,C.3,C.3 Wave phenomena,2,0.01
+6.2,Newton’s law of gravitation,191,topic,A.4,A.4 Rigid body mechanics (HL),1,0.005
+6.2,Newton’s law of gravitation,191,topic,D.3,D.3 Motion in electromagnetic fields,1,0.005
+6.2,Newton’s law of gravitation,191,topic,E.3,E.3 Radioactive decay,1,0.005
+6.2,Newton’s law of gravitation,191,topic,E.1,E.1 Structure of the atom,1,0.005
+6.2,Newton’s law of gravitation,191,topic,C.2,C.2 Wave model,1,0.005
+6.2,Newton’s law of gravitation,191,topic,A.5,A.5 Galilean and special relativity (HL),1,0.005
+6.2,Newton’s law of gravitation,191,objective,D.1.4,"Gravitational field strength g at a point is the force per unit mass on a small point mass, g = F/m ",71,0.372
+6.2,Newton’s law of gravitation,191,objective,D.1.2,"Newton's universal law of gravitation, F = Gm1m2/r², for bodies treated as point masses",57,0.298
+6.2,Newton’s law of gravitation,191,objective,D.1.1,Kepler's three laws of orbital motion,26,0.136
+6.2,Newton’s law of gravitation,191,objective,D.1.14,"Orbital speed of a body orbiting a large mass, vorbital = √(GM/r)",26,0.136
+6.2,Newton’s law of gravitation,191,objective,D.1.7,"Gravitational potential energy for a two-body system, Ep = –Gm1m2/r, where r is the separation betwe",17,0.089
+6.2,Newton’s law of gravitation,191,objective,A.2.14,Bodies moving in a circle at constant speed experience a centripetal acceleration directed towards t,17,0.089
+6.2,Newton’s law of gravitation,191,objective,D.1.13,"Escape speed at any point in a gravitational field, vesc = √(2GM/r)",16,0.084
+6.2,Newton’s law of gravitation,191,objective,D.1.8,Gravitational potential Vg at a point is the work done per unit mass bringing a mass from infinity t,12,0.063
+6.2,Newton’s law of gravitation,191,objective,A.1.8,"The behaviour of projectiles without fluid resistance, and applying the equations of motion resolved",7,0.037
+6.2,Newton’s law of gravitation,191,objective,D.1.3,Conditions under which extended bodies can be treated as point masses,6,0.031
+6.2,Newton’s law of gravitation,191,unmapped,,,9,0.047
+6.3,,16,topic,D.1,D.1 Gravitational fields,16,1.0
+6.3,,16,topic,A.3,"A.3 Work, energy and power",1,0.062
+6.3,,16,objective,D.1.14,"Orbital speed of a body orbiting a large mass, vorbital = √(GM/r)",7,0.438
+6.3,,16,objective,D.1.13,"Escape speed at any point in a gravitational field, vesc = √(2GM/r)",4,0.25
+6.3,,16,objective,D.1.7,"Gravitational potential energy for a two-body system, Ep = –Gm1m2/r, where r is the separation betwe",4,0.25
+6.3,,16,objective,D.1.4,"Gravitational field strength g at a point is the force per unit mass on a small point mass, g = F/m ",3,0.188
+6.3,,16,objective,D.1.1,Kepler's three laws of orbital motion,2,0.125
+6.3,,16,objective,D.1.10,"Work done in moving a mass m in a gravitational field, W = mΔVg",1,0.062
+6.3,,16,objective,D.1.8,Gravitational potential Vg at a point is the work done per unit mass bringing a mass from infinity t,1,0.062
+6.3,,16,objective,A.3.5,Work done by the resultant force on a system equals the change in the energy of the system.,1,0.062
+6.3,,16,unmapped,,,0,0.0
+7.1,Discrete energy and radioactivity,433,topic,E.3,E.3 Radioactive decay,209,0.483
+7.1,Discrete energy and radioactivity,433,topic,E.1,E.1 Structure of the atom,165,0.381
+7.1,Discrete energy and radioactivity,433,topic,A.2,A.2 Forces and momentum,24,0.055
+7.1,Discrete energy and radioactivity,433,topic,E.2,E.2 Quantum physics (HL),22,0.051
+7.1,Discrete energy and radioactivity,433,topic,D.2,D.2 Electric and magnetic fields,16,0.037
+7.1,Discrete energy and radioactivity,433,topic,B.1,B.1 Thermal energy transfers,15,0.035
+7.1,Discrete energy and radioactivity,433,topic,C.2,C.2 Wave model,14,0.032
+7.1,Discrete energy and radioactivity,433,topic,C.3,C.3 Wave phenomena,11,0.025
+7.1,Discrete energy and radioactivity,433,topic,A.3,"A.3 Work, energy and power",11,0.025
+7.1,Discrete energy and radioactivity,433,topic,C.4,C.4 Standing waves and resonance,10,0.023
+7.1,Discrete energy and radioactivity,433,topic,B.5,B.5 Current and circuits,8,0.018
+7.1,Discrete energy and radioactivity,433,topic,C.1,C.1 Simple harmonic motion,6,0.014
+7.1,Discrete energy and radioactivity,433,topic,E.4,E.4 Fission,6,0.014
+7.1,Discrete energy and radioactivity,433,topic,D.3,D.3 Motion in electromagnetic fields,6,0.014
+7.1,Discrete energy and radioactivity,433,topic,E.5,E.5 Fusion and stars,5,0.012
+7.1,Discrete energy and radioactivity,433,topic,D.1,D.1 Gravitational fields,5,0.012
+7.1,Discrete energy and radioactivity,433,topic,A.1,A.1 Kinematics,5,0.012
+7.1,Discrete energy and radioactivity,433,topic,B.2,B.2 Greenhouse effect,4,0.009
+7.1,Discrete energy and radioactivity,433,topic,C.5,C.5 Doppler effect,4,0.009
+7.1,Discrete energy and radioactivity,433,topic,B.3,B.3 Gas laws,3,0.007
+7.1,Discrete energy and radioactivity,433,topic,A.5,A.5 Galilean and special relativity (HL),3,0.007
+7.1,Discrete energy and radioactivity,433,topic,B.4,B.4 Thermodynamics (HL),2,0.005
+7.1,Discrete energy and radioactivity,433,objective,E.3.8,"the radioactive decay equations involving α, β−, β+, γ",81,0.187
+7.1,Discrete energy and radioactivity,433,objective,E.1.5,that the frequency of the photon released during an atomic transition depends on the difference in e,59,0.136
+7.1,Discrete energy and radioactivity,433,objective,E.3.11,"the activity, count rate and half-life in radioactive decay",54,0.125
+7.1,Discrete energy and radioactivity,433,objective,E.1.3,that emission and absorption spectra provide evidence for discrete atomic energy levels,46,0.106
+7.1,Discrete energy and radioactivity,433,objective,E.3.12,the changes in activity and count rate during radioactive decay using integer values of half-life,40,0.092
+7.1,Discrete energy and radioactivity,433,objective,E.1.1,the Geiger–Marsden–Rutherford experiment and the discovery of the nucleus,38,0.088
+7.1,Discrete energy and radioactivity,433,objective,E.3.2,nuclear binding energy and mass defect,35,0.081
+7.1,Discrete energy and radioactivity,433,objective,E.1.4,that photons are emitted and absorbed during atomic transitions,33,0.076
+7.1,Discrete energy and radioactivity,433,objective,E.3.1,isotopes,30,0.069
+7.1,Discrete energy and radioactivity,433,objective,E.3.19,the decay constant λ and the radioactive decay law as given by N = N0e^(−λt),27,0.062
+7.1,Discrete energy and radioactivity,433,unmapped,,,31,0.072
+7.2,Nuclear reactions,102,topic,E.3,E.3 Radioactive decay,72,0.706
+7.2,Nuclear reactions,102,topic,E.1,E.1 Structure of the atom,22,0.216
+7.2,Nuclear reactions,102,topic,A.2,A.2 Forces and momentum,5,0.049
+7.2,Nuclear reactions,102,topic,E.4,E.4 Fission,4,0.039
+7.2,Nuclear reactions,102,topic,E.5,E.5 Fusion and stars,3,0.029
+7.2,Nuclear reactions,102,topic,D.2,D.2 Electric and magnetic fields,3,0.029
+7.2,Nuclear reactions,102,topic,C.2,C.2 Wave model,2,0.02
+7.2,Nuclear reactions,102,topic,A.3,"A.3 Work, energy and power",1,0.01
+7.2,Nuclear reactions,102,topic,C.1,C.1 Simple harmonic motion,1,0.01
+7.2,Nuclear reactions,102,topic,B.2,B.2 Greenhouse effect,1,0.01
+7.2,Nuclear reactions,102,topic,B.1,B.1 Thermal energy transfers,1,0.01
+7.2,Nuclear reactions,102,topic,E.2,E.2 Quantum physics (HL),1,0.01
+7.2,Nuclear reactions,102,topic,C.4,C.4 Standing waves and resonance,1,0.01
+7.2,Nuclear reactions,102,topic,C.3,C.3 Wave phenomena,1,0.01
+7.2,Nuclear reactions,102,objective,E.3.8,"the radioactive decay equations involving α, β−, β+, γ",20,0.196
+7.2,Nuclear reactions,102,objective,E.3.11,"the activity, count rate and half-life in radioactive decay",16,0.157
+7.2,Nuclear reactions,102,objective,E.3.2,nuclear binding energy and mass defect,13,0.127
+7.2,Nuclear reactions,102,objective,E.3.12,the changes in activity and count rate during radioactive decay using integer values of half-life,11,0.108
+7.2,Nuclear reactions,102,objective,E.1.5,that the frequency of the photon released during an atomic transition depends on the difference in e,10,0.098
+7.2,Nuclear reactions,102,objective,E.1.3,that emission and absorption spectra provide evidence for discrete atomic energy levels,10,0.098
+7.2,Nuclear reactions,102,objective,E.3.4,the mass-energy equivalence as given by E = mc² in nuclear reactions,9,0.088
+7.2,Nuclear reactions,102,objective,E.3.5,"the existence of the strong nuclear force, a short-range, attractive force between nucleons",5,0.049
+7.2,Nuclear reactions,102,objective,E.1.2,"nuclear notation ZX^A where A is the nucleon number, Z is the proton number and X is the chemical sy",5,0.049
+7.2,Nuclear reactions,102,objective,E.3.19,the decay constant λ and the radioactive decay law as given by N = N0e^(−λt),5,0.049
+7.2,Nuclear reactions,102,unmapped,,,4,0.039
+7.3,The structure of matter,218,topic,E.3,E.3 Radioactive decay,139,0.638
+7.3,The structure of matter,218,topic,A.2,A.2 Forces and momentum,17,0.078
+7.3,The structure of matter,218,topic,D.2,D.2 Electric and magnetic fields,11,0.05
+7.3,The structure of matter,218,topic,E.1,E.1 Structure of the atom,8,0.037
+7.3,The structure of matter,218,topic,E.5,E.5 Fusion and stars,6,0.028
+7.3,The structure of matter,218,topic,E.2,E.2 Quantum physics (HL),5,0.023
+7.3,The structure of matter,218,topic,E.4,E.4 Fission,4,0.018
+7.3,The structure of matter,218,topic,A.3,"A.3 Work, energy and power",3,0.014
+7.3,The structure of matter,218,topic,B.4,B.4 Thermodynamics (HL),2,0.009
+7.3,The structure of matter,218,topic,B.1,B.1 Thermal energy transfers,2,0.009
+7.3,The structure of matter,218,topic,D.3,D.3 Motion in electromagnetic fields,1,0.005
+7.3,The structure of matter,218,topic,A.1,A.1 Kinematics,1,0.005
+7.3,The structure of matter,218,topic,D.1,D.1 Gravitational fields,1,0.005
+7.3,The structure of matter,218,topic,C.3,C.3 Wave phenomena,1,0.005
+7.3,The structure of matter,218,topic,C.5,C.5 Doppler effect,1,0.005
+7.3,The structure of matter,218,objective,E.3.8,"the radioactive decay equations involving α, β−, β+, γ",62,0.284
+7.3,The structure of matter,218,objective,E.3.9,the existence of neutrinos and antineutrinos,30,0.138
+7.3,The structure of matter,218,objective,E.3.2,nuclear binding energy and mass defect,27,0.124
+7.3,The structure of matter,218,objective,E.3.11,"the activity, count rate and half-life in radioactive decay",26,0.119
+7.3,The structure of matter,218,objective,E.3.4,the mass-energy equivalence as given by E = mc² in nuclear reactions,18,0.083
+7.3,The structure of matter,218,objective,E.3.3,the variation of the binding energy per nucleon with nucleon number,15,0.069
+7.3,The structure of matter,218,objective,E.3.12,the changes in activity and count rate during radioactive decay using integer values of half-life,15,0.069
+7.3,The structure of matter,218,objective,A.2.7,Linear momentum p=mv remains constant unless the system is acted upon by a resultant external force.,13,0.06
+7.3,The structure of matter,218,objective,E.3.21,the activity as the rate of decay as given by A = λN = λN0e^(−λt),10,0.046
+7.3,The structure of matter,218,objective,E.3.22,the relationship between half-life and the decay constant as given by T1/2 = ln2/λ,10,0.046
+7.3,The structure of matter,218,unmapped,,,68,0.312
+7.4,,23,topic,E.3,E.3 Radioactive decay,19,0.826
+7.4,,23,topic,E.4,E.4 Fission,2,0.087
+7.4,,23,objective,E.3.8,"the radioactive decay equations involving α, β−, β+, γ",6,0.261
+7.4,,23,objective,E.3.9,the existence of neutrinos and antineutrinos,6,0.261
+7.4,,23,objective,E.3.4,the mass-energy equivalence as given by E = mc² in nuclear reactions,4,0.174
+7.4,,23,objective,E.3.11,"the activity, count rate and half-life in radioactive decay",3,0.13
+7.4,,23,objective,E.4.1,that energy is released in spontaneous and neutron-induced fission,2,0.087
+7.4,,23,objective,E.3.10,"the penetration and ionizing ability of alpha particles, beta particles and gamma rays",2,0.087
+7.4,,23,objective,E.3.12,the changes in activity and count rate during radioactive decay using integer values of half-life,2,0.087
+7.4,,23,objective,E.3.2,nuclear binding energy and mass defect,1,0.043
+7.4,,23,objective,E.3.7,"the changes in the state of the nucleus following alpha, beta and gamma radioactive decay",1,0.043
+7.4,,23,objective,E.3.3,the variation of the binding energy per nucleon with nucleon number,1,0.043
+7.4,,23,unmapped,,,4,0.174
+7.5,,1,unmapped,,,1,1.0
+7.6,,2,topic,E.3,E.3 Radioactive decay,2,1.0
+7.6,,2,topic,E.2,E.2 Quantum physics (HL),1,0.5
+7.6,,2,objective,E.3.2,nuclear binding energy and mass defect,2,1.0
+7.6,,2,objective,E.2.3,Einstein's explanation using the work function and the maximum kinetic energy of the photoelectrons ,1,0.5
+7.6,,2,objective,E.3.3,the variation of the binding energy per nucleon with nucleon number,1,0.5
+7.6,,2,objective,E.3.11,"the activity, count rate and half-life in radioactive decay",1,0.5
+7.6,,2,objective,E.3.12,the changes in activity and count rate during radioactive decay using integer values of half-life,1,0.5
+7.6,,2,unmapped,,,0,0.0
+7.7,,2,topic,E.3,E.3 Radioactive decay,1,0.5
+7.7,,2,objective,E.3.4,the mass-energy equivalence as given by E = mc² in nuclear reactions,1,0.5
+7.7,,2,objective,E.3.8,"the radioactive decay equations involving α, β−, β+, γ",1,0.5
+7.7,,2,objective,E.3.22,the relationship between half-life and the decay constant as given by T1/2 = ln2/λ,1,0.5
+7.7,,2,unmapped,,,1,0.5
+8.1,Energy sources,189,topic,A.3,"A.3 Work, energy and power",91,0.481
+8.1,Energy sources,189,topic,E.4,E.4 Fission,32,0.169
+8.1,Energy sources,189,topic,B.2,B.2 Greenhouse effect,28,0.148
+8.1,Energy sources,189,topic,E.3,E.3 Radioactive decay,28,0.148
+8.1,Energy sources,189,topic,B.1,B.1 Thermal energy transfers,17,0.09
+8.1,Energy sources,189,topic,B.4,B.4 Thermodynamics (HL),17,0.09
+8.1,Energy sources,189,topic,B.5,B.5 Current and circuits,13,0.069
+8.1,Energy sources,189,topic,E.5,E.5 Fusion and stars,12,0.063
+8.1,Energy sources,189,topic,A.2,A.2 Forces and momentum,11,0.058
+8.1,Energy sources,189,topic,B.3,B.3 Gas laws,5,0.026
+8.1,Energy sources,189,topic,C.1,C.1 Simple harmonic motion,4,0.021
+8.1,Energy sources,189,topic,C.2,C.2 Wave model,3,0.016
+8.1,Energy sources,189,topic,A.1,A.1 Kinematics,3,0.016
+8.1,Energy sources,189,topic,D.1,D.1 Gravitational fields,3,0.016
+8.1,Energy sources,189,topic,E.1,E.1 Structure of the atom,2,0.011
+8.1,Energy sources,189,topic,D.2,D.2 Electric and magnetic fields,2,0.011
+8.1,Energy sources,189,topic,D.4,D.4 Induction (HL),1,0.005
+8.1,Energy sources,189,topic,E.2,E.2 Quantum physics (HL),1,0.005
+8.1,Energy sources,189,topic,C.5,C.5 Doppler effect,1,0.005
+8.1,Energy sources,189,objective,A.3.10,Efficiency η in terms of energy transfer or power: η=E_output/E_input=P_output/P_input.,53,0.28
+8.1,Energy sources,189,objective,A.3.11,Energy density of the fuel sources.,35,0.185
+8.1,Energy sources,189,objective,A.3.9,Power developed P is the rate of work done or energy transfer: P=ΔW/Δt=Fv.,20,0.106
+8.1,Energy sources,189,objective,E.4.3,"the role of control rods, moderators, heat exchangers and shielding in a nuclear power plant",18,0.095
+8.1,Energy sources,189,objective,B.1.9,Quantitative analysis of thermal energy transfers using specific heat capacity and specific latent h,13,0.069
+8.1,Energy sources,189,objective,B.2.10,The augmentation of the greenhouse effect due to human activities is known as the enhanced greenhous,12,0.063
+8.1,Energy sources,189,objective,A.3.3,Energy transfers can be represented on a Sankey diagram.,11,0.058
+8.1,Energy sources,189,objective,E.4.1,that energy is released in spontaneous and neutron-induced fission,11,0.058
+8.1,Energy sources,189,objective,E.3.8,"the radioactive decay equations involving α, β−, β+, γ",11,0.058
+8.1,Energy sources,189,objective,E.4.2,the role of chain reactions in nuclear fission reactions,10,0.053
+8.1,Energy sources,189,unmapped,,,12,0.063
+8.2,Thermal energy transfer,98,topic,B.2,B.2 Greenhouse effect,55,0.561
+8.2,Thermal energy transfer,98,topic,B.1,B.1 Thermal energy transfers,31,0.316
+8.2,Thermal energy transfer,98,topic,A.3,"A.3 Work, energy and power",23,0.235
+8.2,Thermal energy transfer,98,topic,E.4,E.4 Fission,19,0.194
+8.2,Thermal energy transfer,98,topic,A.2,A.2 Forces and momentum,8,0.082
+8.2,Thermal energy transfer,98,topic,D.1,D.1 Gravitational fields,6,0.061
+8.2,Thermal energy transfer,98,topic,B.5,B.5 Current and circuits,5,0.051
+8.2,Thermal energy transfer,98,topic,E.3,E.3 Radioactive decay,5,0.051
+8.2,Thermal energy transfer,98,topic,E.5,E.5 Fusion and stars,2,0.02
+8.2,Thermal energy transfer,98,topic,B.3,B.3 Gas laws,2,0.02
+8.2,Thermal energy transfer,98,topic,D.2,D.2 Electric and magnetic fields,2,0.02
+8.2,Thermal energy transfer,98,topic,D.4,D.4 Induction (HL),1,0.01
+8.2,Thermal energy transfer,98,topic,D.3,D.3 Motion in electromagnetic fields,1,0.01
+8.2,Thermal energy transfer,98,topic,A.1,A.1 Kinematics,1,0.01
+8.2,Thermal energy transfer,98,topic,C.2,C.2 Wave model,1,0.01
+8.2,Thermal energy transfer,98,topic,C.5,C.5 Doppler effect,1,0.01
+8.2,Thermal energy transfer,98,objective,B.2.8,Absorption of infrared radiation by the main greenhouse gases in terms of molecular energy levels an,20,0.204
+8.2,Thermal energy transfer,98,objective,B.2.3,Albedo as a measure of the average energy reflected off a macroscopic system: total scattered power ,18,0.184
+8.2,Thermal energy transfer,98,objective,B.1.14,"Energy transferred by radiation; black body modelled by the Stefan-Boltzmann law, L = σAT⁴",17,0.173
+8.2,Thermal energy transfer,98,objective,B.2.10,The augmentation of the greenhouse effect due to human activities is known as the enhanced greenhous,17,0.173
+8.2,Thermal energy transfer,98,objective,A.3.10,Efficiency η in terms of energy transfer or power: η=E_output/E_input=P_output/P_input.,15,0.153
+8.2,Thermal energy transfer,98,objective,E.4.3,"the role of control rods, moderators, heat exchangers and shielding in a nuclear power plant",13,0.133
+8.2,Thermal energy transfer,98,objective,B.2.6,"Incoming radiative power depends on the projected surface of a planet, giving a mean incoming intens",10,0.102
+8.2,Thermal energy transfer,98,objective,A.3.11,Energy density of the fuel sources.,9,0.092
+8.2,Thermal energy transfer,98,objective,E.4.2,the role of chain reactions in nuclear fission reactions,7,0.071
+8.2,Thermal energy transfer,98,objective,B.2.4,Earth's albedo varies daily and is dependent on cloud formations and latitude,6,0.061
+8.2,Thermal energy transfer,98,unmapped,,,2,0.02
+8.3,,33,topic,A.3,"A.3 Work, energy and power",18,0.545
+8.3,,33,topic,B.2,B.2 Greenhouse effect,13,0.394
+8.3,,33,topic,B.5,B.5 Current and circuits,4,0.121
+8.3,,33,topic,B.1,B.1 Thermal energy transfers,4,0.121
+8.3,,33,topic,E.4,E.4 Fission,2,0.061
+8.3,,33,topic,C.2,C.2 Wave model,2,0.061
+8.3,,33,topic,C.3,C.3 Wave phenomena,2,0.061
+8.3,,33,topic,E.3,E.3 Radioactive decay,2,0.061
+8.3,,33,topic,D.2,D.2 Electric and magnetic fields,2,0.061
+8.3,,33,topic,D.1,D.1 Gravitational fields,2,0.061
+8.3,,33,topic,A.1,A.1 Kinematics,1,0.03
+8.3,,33,topic,A.2,A.2 Forces and momentum,1,0.03
+8.3,,33,objective,A.3.10,Efficiency η in terms of energy transfer or power: η=E_output/E_input=P_output/P_input.,12,0.364
+8.3,,33,objective,B.2.10,The augmentation of the greenhouse effect due to human activities is known as the enhanced greenhous,6,0.182
+8.3,,33,objective,A.3.11,Energy density of the fuel sources.,5,0.152
+8.3,,33,objective,B.2.3,Albedo as a measure of the average energy reflected off a macroscopic system: total scattered power ,4,0.121
+8.3,,33,objective,A.3.9,Power developed P is the rate of work done or energy transfer: P=ΔW/Δt=Fv.,4,0.121
+8.3,,33,objective,B.2.8,Absorption of infrared radiation by the main greenhouse gases in terms of molecular energy levels an,4,0.121
+8.3,,33,objective,A.3.3,Energy transfers can be represented on a Sankey diagram.,4,0.121
+8.3,,33,objective,B.2.6,"Incoming radiative power depends on the projected surface of a planet, giving a mean incoming intens",3,0.091
+8.3,,33,objective,B.1.9,Quantitative analysis of thermal energy transfers using specific heat capacity and specific latent h,3,0.091
+8.3,,33,objective,B.2.7,"Methane, water vapour, carbon dioxide and nitrous oxide are the main greenhouse gases, each with nat",2,0.061
+8.3,,33,unmapped,,,0,0.0
+8.4,,16,topic,B.2,B.2 Greenhouse effect,11,0.688
+8.4,,16,topic,A.3,"A.3 Work, energy and power",4,0.25
+8.4,,16,topic,B.1,B.1 Thermal energy transfers,2,0.125
+8.4,,16,topic,A.2,A.2 Forces and momentum,1,0.062
+8.4,,16,topic,D.2,D.2 Electric and magnetic fields,1,0.062
+8.4,,16,objective,B.2.8,Absorption of infrared radiation by the main greenhouse gases in terms of molecular energy levels an,4,0.25
+8.4,,16,objective,B.2.10,The augmentation of the greenhouse effect due to human activities is known as the enhanced greenhous,4,0.25
+8.4,,16,objective,B.2.6,"Incoming radiative power depends on the projected surface of a planet, giving a mean incoming intens",3,0.188
+8.4,,16,objective,B.2.7,"Methane, water vapour, carbon dioxide and nitrous oxide are the main greenhouse gases, each with nat",3,0.188
+8.4,,16,objective,B.2.9,The greenhouse effect can be explained in terms of both a resonance model and molecular energy level,2,0.125
+8.4,,16,objective,B.2.3,Albedo as a measure of the average energy reflected off a macroscopic system: total scattered power ,2,0.125
+8.4,,16,objective,A.3.10,Efficiency η in terms of energy transfer or power: η=E_output/E_input=P_output/P_input.,2,0.125
+8.4,,16,objective,A.3.9,Power developed P is the rate of work done or energy transfer: P=ΔW/Δt=Fv.,2,0.125
+8.4,,16,objective,B.2.5,The solar constant S,1,0.062
+8.4,,16,objective,B.1.16,Luminosity L of a body as given by b = L/(4πd²),1,0.062
+8.4,,16,unmapped,,,0,0.0
+8.5,,5,topic,A.3,"A.3 Work, energy and power",3,0.6
+8.5,,5,topic,B.1,B.1 Thermal energy transfers,2,0.4
+8.5,,5,topic,B.2,B.2 Greenhouse effect,2,0.4
+8.5,,5,topic,A.2,A.2 Forces and momentum,2,0.4
+8.5,,5,objective,A.3.10,Efficiency η in terms of energy transfer or power: η=E_output/E_input=P_output/P_input.,2,0.4
+8.5,,5,objective,B.2.8,Absorption of infrared radiation by the main greenhouse gases in terms of molecular energy levels an,2,0.4
+8.5,,5,objective,A.3.9,Power developed P is the rate of work done or energy transfer: P=ΔW/Δt=Fv.,2,0.4
+8.5,,5,objective,A.3.3,Energy transfers can be represented on a Sankey diagram.,1,0.2
+8.5,,5,objective,B.1.2,Density ρ = m/V,1,0.2
+8.5,,5,objective,B.2.10,The augmentation of the greenhouse effect due to human activities is known as the enhanced greenhous,1,0.2
+8.5,,5,objective,B.2.9,The greenhouse effect can be explained in terms of both a resonance model and molecular energy level,1,0.2
+8.5,,5,objective,A.2.3,Forces acting on a body can be represented in a free-body diagram.,1,0.2
+8.5,,5,objective,B.2.6,"Incoming radiative power depends on the projected surface of a planet, giving a mean incoming intens",1,0.2
+8.5,,5,objective,B.1.14,"Energy transferred by radiation; black body modelled by the Stefan-Boltzmann law, L = σAT⁴",1,0.2
+8.5,,5,unmapped,,,0,0.0
+9.1,Simple harmonic motion,76,topic,C.3,C.3 Wave phenomena,47,0.618
+9.1,Simple harmonic motion,76,topic,C.1,C.1 Simple harmonic motion,5,0.066
+9.1,Simple harmonic motion,76,topic,C.5,C.5 Doppler effect,4,0.053
+9.1,Simple harmonic motion,76,topic,C.2,C.2 Wave model,3,0.039
+9.1,Simple harmonic motion,76,topic,B.4,B.4 Thermodynamics (HL),3,0.039
+9.1,Simple harmonic motion,76,topic,C.4,C.4 Standing waves and resonance,2,0.026
+9.1,Simple harmonic motion,76,topic,A.2,A.2 Forces and momentum,2,0.026
+9.1,Simple harmonic motion,76,topic,E.1,E.1 Structure of the atom,1,0.013
+9.1,Simple harmonic motion,76,topic,B.3,B.3 Gas laws,1,0.013
+9.1,Simple harmonic motion,76,topic,E.3,E.3 Radioactive decay,1,0.013
+9.1,Simple harmonic motion,76,topic,A.1,A.1 Kinematics,1,0.013
+9.1,Simple harmonic motion,76,topic,A.3,"A.3 Work, energy and power",1,0.013
+9.1,Simple harmonic motion,76,topic,D.1,D.1 Gravitational fields,1,0.013
+9.1,Simple harmonic motion,76,topic,B.1,B.1 Thermal energy transfers,1,0.013
+9.1,Simple harmonic motion,76,objective,C.3.8,that double-source interference requires coherent sources,11,0.145
+9.1,Simple harmonic motion,76,objective,C.3.7,superposition of waves and wave pulses,9,0.118
+9.1,Simple harmonic motion,76,objective,C.3.9,the condition for constructive interference as given by path difference = nλ,8,0.105
+9.1,Simple harmonic motion,76,objective,C.3.12,"single-slit diffraction including intensity patterns as given by θ = λ/b, where b is the slit width",7,0.092
+9.1,Simple harmonic motion,76,objective,C.3.3,wave diffraction around a body and through an aperture,7,0.092
+9.1,Simple harmonic motion,76,objective,C.3.11,"Young's double-slit interference as given by s = λD/d, where s is fringe separation, d is slit separ",6,0.079
+9.1,Simple harmonic motion,76,objective,C.1.9,"that problems can be solved using the equations for simple harmonic motion: x = x0 sin(ωt + φ), v = ",4,0.053
+9.1,Simple harmonic motion,76,objective,C.3.13,that the single-slit pattern modulates the double slit interference pattern,3,0.039
+9.1,Simple harmonic motion,76,objective,C.3.10,the condition for destructive interference as given by path difference = (n + ½)λ,3,0.039
+9.1,Simple harmonic motion,76,objective,C.1.2,the defining equation of simple harmonic motion as given by a = –ω²x,3,0.039
+9.1,Simple harmonic motion,76,unmapped,,,12,0.158
+9.2,Single-slit diffraction,71,topic,C.3,C.3 Wave phenomena,51,0.718
+9.2,Single-slit diffraction,71,topic,C.5,C.5 Doppler effect,8,0.113
+9.2,Single-slit diffraction,71,topic,C.2,C.2 Wave model,4,0.056
+9.2,Single-slit diffraction,71,topic,C.4,C.4 Standing waves and resonance,3,0.042
+9.2,Single-slit diffraction,71,topic,C.1,C.1 Simple harmonic motion,2,0.028
+9.2,Single-slit diffraction,71,topic,A.4,A.4 Rigid body mechanics (HL),1,0.014
+9.2,Single-slit diffraction,71,topic,B.4,B.4 Thermodynamics (HL),1,0.014
+9.2,Single-slit diffraction,71,topic,A.3,"A.3 Work, energy and power",1,0.014
+9.2,Single-slit diffraction,71,topic,B.2,B.2 Greenhouse effect,1,0.014
+9.2,Single-slit diffraction,71,objective,C.3.12,"single-slit diffraction including intensity patterns as given by θ = λ/b, where b is the slit width",24,0.338
+9.2,Single-slit diffraction,71,objective,C.3.11,"Young's double-slit interference as given by s = λD/d, where s is fringe separation, d is slit separ",13,0.183
+9.2,Single-slit diffraction,71,objective,C.3.7,superposition of waves and wave pulses,6,0.085
+9.2,Single-slit diffraction,71,objective,C.3.10,the condition for destructive interference as given by path difference = (n + ½)λ,5,0.07
+9.2,Single-slit diffraction,71,objective,C.3.14,interference patterns from multiple slits and diffraction gratings as given by nλ = d sinθ,5,0.07
+9.2,Single-slit diffraction,71,objective,C.5.1,the nature of the Doppler effect for sound waves and electromagnetic waves,5,0.07
+9.2,Single-slit diffraction,71,objective,C.5.2,the representation of the Doppler effect in terms of wavefront diagrams when either the source or th,5,0.07
+9.2,Single-slit diffraction,71,objective,C.3.3,wave diffraction around a body and through an aperture,5,0.07
+9.2,Single-slit diffraction,71,objective,C.3.9,the condition for constructive interference as given by path difference = nλ,4,0.056
+9.2,Single-slit diffraction,71,objective,C.3.8,that double-source interference requires coherent sources,4,0.056
+9.2,Single-slit diffraction,71,unmapped,,,7,0.099
+9.3,Interference,86,topic,C.3,C.3 Wave phenomena,58,0.674
+9.3,Interference,86,topic,C.2,C.2 Wave model,10,0.116
+9.3,Interference,86,topic,C.5,C.5 Doppler effect,5,0.058
+9.3,Interference,86,topic,C.4,C.4 Standing waves and resonance,4,0.047
+9.3,Interference,86,topic,B.4,B.4 Thermodynamics (HL),3,0.035
+9.3,Interference,86,topic,E.1,E.1 Structure of the atom,2,0.023
+9.3,Interference,86,topic,E.2,E.2 Quantum physics (HL),2,0.023
+9.3,Interference,86,topic,C.1,C.1 Simple harmonic motion,2,0.023
+9.3,Interference,86,topic,A.1,A.1 Kinematics,2,0.023
+9.3,Interference,86,topic,A.2,A.2 Forces and momentum,2,0.023
+9.3,Interference,86,topic,B.3,B.3 Gas laws,1,0.012
+9.3,Interference,86,topic,A.3,"A.3 Work, energy and power",1,0.012
+9.3,Interference,86,topic,E.3,E.3 Radioactive decay,1,0.012
+9.3,Interference,86,topic,B.5,B.5 Current and circuits,1,0.012
+9.3,Interference,86,objective,C.3.12,"single-slit diffraction including intensity patterns as given by θ = λ/b, where b is the slit width",20,0.233
+9.3,Interference,86,objective,C.3.13,that the single-slit pattern modulates the double slit interference pattern,17,0.198
+9.3,Interference,86,objective,C.3.10,the condition for destructive interference as given by path difference = (n + ½)λ,14,0.163
+9.3,Interference,86,objective,C.3.11,"Young's double-slit interference as given by s = λD/d, where s is fringe separation, d is slit separ",13,0.151
+9.3,Interference,86,objective,C.3.8,that double-source interference requires coherent sources,11,0.128
+9.3,Interference,86,objective,C.2.2,"wavelength λ, frequency f, time period T, and wave speed v applied to wave motion as given by v = fλ",9,0.105
+9.3,Interference,86,objective,C.3.9,the condition for constructive interference as given by path difference = nλ,8,0.093
+9.3,Interference,86,objective,C.3.14,interference patterns from multiple slits and diffraction gratings as given by nλ = d sinθ,7,0.081
+9.3,Interference,86,objective,C.3.7,superposition of waves and wave pulses,6,0.07
+9.3,Interference,86,objective,C.3.5,"Snell's law, critical angle and total internal reflection",4,0.047
+9.3,Interference,86,unmapped,,,16,0.186
+9.4,Resolution,98,topic,C.3,C.3 Wave phenomena,53,0.541
+9.4,Resolution,98,topic,C.5,C.5 Doppler effect,11,0.112
+9.4,Resolution,98,topic,C.2,C.2 Wave model,4,0.041
+9.4,Resolution,98,topic,C.4,C.4 Standing waves and resonance,3,0.031
+9.4,Resolution,98,topic,E.3,E.3 Radioactive decay,3,0.031
+9.4,Resolution,98,topic,A.3,"A.3 Work, energy and power",3,0.031
+9.4,Resolution,98,topic,E.1,E.1 Structure of the atom,2,0.02
+9.4,Resolution,98,topic,A.2,A.2 Forces and momentum,2,0.02
+9.4,Resolution,98,topic,B.4,B.4 Thermodynamics (HL),2,0.02
+9.4,Resolution,98,topic,C.1,C.1 Simple harmonic motion,1,0.01
+9.4,Resolution,98,topic,A.1,A.1 Kinematics,1,0.01
+9.4,Resolution,98,topic,B.2,B.2 Greenhouse effect,1,0.01
+9.4,Resolution,98,topic,D.2,D.2 Electric and magnetic fields,1,0.01
+9.4,Resolution,98,topic,E.2,E.2 Quantum physics (HL),1,0.01
+9.4,Resolution,98,topic,B.5,B.5 Current and circuits,1,0.01
+9.4,Resolution,98,objective,C.3.14,interference patterns from multiple slits and diffraction gratings as given by nλ = d sinθ,24,0.245
+9.4,Resolution,98,objective,C.3.11,"Young's double-slit interference as given by s = λD/d, where s is fringe separation, d is slit separ",17,0.173
+9.4,Resolution,98,objective,C.3.12,"single-slit diffraction including intensity patterns as given by θ = λ/b, where b is the slit width",12,0.122
+9.4,Resolution,98,objective,C.3.8,that double-source interference requires coherent sources,9,0.092
+9.4,Resolution,98,objective,C.5.1,the nature of the Doppler effect for sound waves and electromagnetic waves,8,0.082
+9.4,Resolution,98,objective,C.3.9,the condition for constructive interference as given by path difference = nλ,6,0.061
+9.4,Resolution,98,objective,C.3.7,superposition of waves and wave pulses,5,0.051
+9.4,Resolution,98,objective,C.3.10,the condition for destructive interference as given by path difference = (n + ½)λ,5,0.051
+9.4,Resolution,98,objective,C.3.6,"Snell's law as given by n1/n2 = sinθ2/sinθ1 = v2/v1, where n is the refractive index and θ is the an",5,0.051
+9.4,Resolution,98,objective,C.5.3,"the relative change in frequency or wavelength observed for a light wave due to the Doppler effect, ",4,0.041
+9.4,Resolution,98,unmapped,,,27,0.276
+9.5,Doppler effect,19,topic,C.5,C.5 Doppler effect,14,0.737
+9.5,Doppler effect,19,topic,C.3,C.3 Wave phenomena,5,0.263
+9.5,Doppler effect,19,topic,C.1,C.1 Simple harmonic motion,4,0.211
+9.5,Doppler effect,19,topic,C.2,C.2 Wave model,2,0.105
+9.5,Doppler effect,19,topic,A.2,A.2 Forces and momentum,2,0.105
+9.5,Doppler effect,19,topic,C.4,C.4 Standing waves and resonance,1,0.053
+9.5,Doppler effect,19,topic,A.1,A.1 Kinematics,1,0.053
+9.5,Doppler effect,19,topic,E.3,E.3 Radioactive decay,1,0.053
+9.5,Doppler effect,19,objective,C.5.1,the nature of the Doppler effect for sound waves and electromagnetic waves,10,0.526
+9.5,Doppler effect,19,objective,C.5.5,the observed frequency for sound waves and mechanical waves due to the Doppler effect: moving source,7,0.368
+9.5,Doppler effect,19,objective,C.5.2,the representation of the Doppler effect in terms of wavefront diagrams when either the source or th,3,0.158
+9.5,Doppler effect,19,objective,C.3.10,the condition for destructive interference as given by path difference = (n + ½)λ,3,0.158
+9.5,Doppler effect,19,objective,C.5.3,"the relative change in frequency or wavelength observed for a light wave due to the Doppler effect, ",2,0.105
+9.5,Doppler effect,19,objective,C.3.6,"Snell's law as given by n1/n2 = sinθ2/sinθ1 = v2/v1, where n is the refractive index and θ is the an",2,0.105
+9.5,Doppler effect,19,objective,C.1.9,"that problems can be solved using the equations for simple harmonic motion: x = x0 sin(ωt + φ), v = ",2,0.105
+9.5,Doppler effect,19,objective,C.3.7,superposition of waves and wave pulses,2,0.105
+9.5,Doppler effect,19,objective,C.1.4,the time period in terms of frequency of oscillation and angular frequency as given by T = 1/f = 2π/,2,0.105
+9.5,Doppler effect,19,objective,C.5.4,that shifts in spectral lines provide information about the motion of bodies like stars and galaxies,1,0.053
+9.5,Doppler effect,19,unmapped,,,1,0.053
+9.6,,1,unmapped,,,1,1.0
+9.14,,1,unmapped,,,1,1.0
+10.1,Describing fields,102,topic,D.2,D.2 Electric and magnetic fields,48,0.471
+10.1,Describing fields,102,topic,D.1,D.1 Gravitational fields,47,0.461
+10.1,Describing fields,102,topic,A.2,A.2 Forces and momentum,9,0.088
+10.1,Describing fields,102,topic,D.3,D.3 Motion in electromagnetic fields,4,0.039
+10.1,Describing fields,102,topic,A.3,"A.3 Work, energy and power",4,0.039
+10.1,Describing fields,102,topic,B.5,B.5 Current and circuits,4,0.039
+10.1,Describing fields,102,topic,E.1,E.1 Structure of the atom,3,0.029
+10.1,Describing fields,102,topic,B.1,B.1 Thermal energy transfers,3,0.029
+10.1,Describing fields,102,topic,C.1,C.1 Simple harmonic motion,3,0.029
+10.1,Describing fields,102,topic,B.2,B.2 Greenhouse effect,3,0.029
+10.1,Describing fields,102,topic,A.1,A.1 Kinematics,3,0.029
+10.1,Describing fields,102,topic,B.4,B.4 Thermodynamics (HL),3,0.029
+10.1,Describing fields,102,topic,E.2,E.2 Quantum physics (HL),2,0.02
+10.1,Describing fields,102,topic,B.3,B.3 Gas laws,2,0.02
+10.1,Describing fields,102,topic,C.2,C.2 Wave model,1,0.01
+10.1,Describing fields,102,topic,D.4,D.4 Induction (HL),1,0.01
+10.1,Describing fields,102,topic,E.3,E.3 Radioactive decay,1,0.01
+10.1,Describing fields,102,topic,A.4,A.4 Rigid body mechanics (HL),1,0.01
+10.1,Describing fields,102,objective,D.1.8,Gravitational potential Vg at a point is the work done per unit mass bringing a mass from infinity t,25,0.245
+10.1,Describing fields,102,objective,D.1.4,"Gravitational field strength g at a point is the force per unit mass on a small point mass, g = F/m ",17,0.167
+10.1,Describing fields,102,objective,D.2.2,"Coulomb's law, F = k q1q2/r², for charged bodies treated as point charges, where k = 1/(4πε0)",14,0.137
+10.1,Describing fields,102,objective,D.2.6,"Electric field strength, E = F/q",11,0.108
+10.1,Describing fields,102,objective,D.2.7,Electric field lines,10,0.098
+10.1,Describing fields,102,objective,D.2.14,Electric potential Ve at a point is the work done per unit charge bringing a test charge from infini,8,0.078
+10.1,Describing fields,102,objective,D.1.9,"Gravitational field strength as the gravitational potential gradient, g = –ΔVg/Δr",7,0.069
+10.1,Describing fields,102,objective,D.1.10,"Work done in moving a mass m in a gravitational field, W = mΔVg",7,0.069
+10.1,Describing fields,102,objective,D.1.13,"Escape speed at any point in a gravitational field, vesc = √(2GM/r)",5,0.049
+10.1,Describing fields,102,objective,D.2.16,"Work done in moving a charge q in an electric field, W = qΔVe",5,0.049
+10.1,Describing fields,102,unmapped,,,1,0.01
+10.2,Fields at work,141,topic,D.2,D.2 Electric and magnetic fields,75,0.532
+10.2,Fields at work,141,topic,D.1,D.1 Gravitational fields,49,0.348
+10.2,Fields at work,141,topic,D.3,D.3 Motion in electromagnetic fields,19,0.135
+10.2,Fields at work,141,topic,A.2,A.2 Forces and momentum,9,0.064
+10.2,Fields at work,141,topic,A.1,A.1 Kinematics,6,0.043
+10.2,Fields at work,141,topic,A.3,"A.3 Work, energy and power",6,0.043
+10.2,Fields at work,141,topic,B.1,B.1 Thermal energy transfers,5,0.035
+10.2,Fields at work,141,topic,B.5,B.5 Current and circuits,4,0.028
+10.2,Fields at work,141,topic,E.1,E.1 Structure of the atom,3,0.021
+10.2,Fields at work,141,topic,B.4,B.4 Thermodynamics (HL),3,0.021
+10.2,Fields at work,141,topic,E.3,E.3 Radioactive decay,2,0.014
+10.2,Fields at work,141,topic,B.2,B.2 Greenhouse effect,2,0.014
+10.2,Fields at work,141,topic,B.3,B.3 Gas laws,2,0.014
+10.2,Fields at work,141,topic,C.3,C.3 Wave phenomena,2,0.014
+10.2,Fields at work,141,topic,D.4,D.4 Induction (HL),2,0.014
+10.2,Fields at work,141,topic,E.2,E.2 Quantum physics (HL),1,0.007
+10.2,Fields at work,141,topic,C.4,C.4 Standing waves and resonance,1,0.007
+10.2,Fields at work,141,topic,C.2,C.2 Wave model,1,0.007
+10.2,Fields at work,141,topic,A.5,A.5 Galilean and special relativity (HL),1,0.007
+10.2,Fields at work,141,objective,D.1.8,Gravitational potential Vg at a point is the work done per unit mass bringing a mass from infinity t,20,0.142
+10.2,Fields at work,141,objective,D.1.13,"Escape speed at any point in a gravitational field, vesc = √(2GM/r)",17,0.121
+10.2,Fields at work,141,objective,D.2.6,"Electric field strength, E = F/q",16,0.113
+10.2,Fields at work,141,objective,D.2.14,Electric potential Ve at a point is the work done per unit charge bringing a test charge from infini,14,0.099
+10.2,Fields at work,141,objective,D.2.16,"Work done in moving a charge q in an electric field, W = qΔVe",13,0.092
+10.2,Fields at work,141,objective,D.2.9,"Uniform electric field strength between parallel plates, E = V/d",12,0.085
+10.2,Fields at work,141,objective,D.2.15,"Electric field strength as the electric potential gradient, E = –ΔVe/Δr",12,0.085
+10.2,Fields at work,141,objective,D.1.7,"Gravitational potential energy for a two-body system, Ep = –Gm1m2/r, where r is the separation betwe",10,0.071
+10.2,Fields at work,141,objective,D.1.10,"Work done in moving a mass m in a gravitational field, W = mΔVg",9,0.064
+10.2,Fields at work,141,objective,D.2.17,Equipotential surfaces for electric fields,9,0.064
+10.2,Fields at work,141,unmapped,,,0,0.0
+10.3,,34,topic,D.3,D.3 Motion in electromagnetic fields,23,0.676
+10.3,,34,topic,D.2,D.2 Electric and magnetic fields,8,0.235
+10.3,,34,topic,B.4,B.4 Thermodynamics (HL),4,0.118
+10.3,,34,topic,E.3,E.3 Radioactive decay,2,0.059
+10.3,,34,topic,E.4,E.4 Fission,1,0.029
+10.3,,34,topic,B.5,B.5 Current and circuits,1,0.029
+10.3,,34,topic,B.3,B.3 Gas laws,1,0.029
+10.3,,34,topic,B.1,B.1 Thermal energy transfers,1,0.029
+10.3,,34,objective,D.3.4,"Magnitude and direction of the force on a charge moving in a magnetic field, F = qvB sinθ",11,0.324
+10.3,,34,objective,D.3.2,The motion of a charged particle in a uniform magnetic field,10,0.294
+10.3,,34,objective,D.3.5,"Magnitude and direction of the force on a current-carrying conductor in a magnetic field, F = BIL si",4,0.118
+10.3,,34,objective,D.2.10,Magnetic field lines,4,0.118
+10.3,,34,objective,D.3.3,The motion of a charged particle in perpendicularly orientated uniform electric and magnetic fields,3,0.088
+10.3,,34,objective,D.3.6,"Force per unit length between parallel wires, F/L = μ0 I1I2/(2πr), where r is the wire separation",3,0.088
+10.3,,34,objective,B.4.6,The second law of thermodynamics refers to the change in entropy of an isolated system and sets cons,3,0.088
+10.3,,34,objective,D.2.17,Equipotential surfaces for electric fields,2,0.059
+10.3,,34,objective,D.2.18,The relationship between equipotential surfaces and electric field lines,2,0.059
+10.3,,34,objective,D.2.16,"Work done in moving a charge q in an electric field, W = qΔVe",2,0.059
+10.3,,34,unmapped,,,0,0.0
+10.4,,8,topic,D.3,D.3 Motion in electromagnetic fields,8,1.0
+10.4,,8,objective,D.3.2,The motion of a charged particle in a uniform magnetic field,4,0.5
+10.4,,8,objective,D.3.5,"Magnitude and direction of the force on a current-carrying conductor in a magnetic field, F = BIL si",3,0.375
+10.4,,8,objective,D.3.6,"Force per unit length between parallel wires, F/L = μ0 I1I2/(2πr), where r is the wire separation",3,0.375
+10.4,,8,objective,D.3.4,"Magnitude and direction of the force on a charge moving in a magnetic field, F = qvB sinθ",3,0.375
+10.4,,8,unmapped,,,0,0.0
+11.1,Electromagnetic induction,67,topic,D.4,D.4 Induction (HL),55,0.821
+11.1,Electromagnetic induction,67,topic,D.3,D.3 Motion in electromagnetic fields,5,0.075
+11.1,Electromagnetic induction,67,topic,B.5,B.5 Current and circuits,5,0.075
+11.1,Electromagnetic induction,67,topic,D.2,D.2 Electric and magnetic fields,3,0.045
+11.1,Electromagnetic induction,67,topic,C.1,C.1 Simple harmonic motion,3,0.045
+11.1,Electromagnetic induction,67,topic,A.3,"A.3 Work, energy and power",2,0.03
+11.1,Electromagnetic induction,67,topic,B.2,B.2 Greenhouse effect,2,0.03
+11.1,Electromagnetic induction,67,topic,A.1,A.1 Kinematics,2,0.03
+11.1,Electromagnetic induction,67,topic,B.1,B.1 Thermal energy transfers,2,0.03
+11.1,Electromagnetic induction,67,topic,C.2,C.2 Wave model,2,0.03
+11.1,Electromagnetic induction,67,topic,A.2,A.2 Forces and momentum,2,0.03
+11.1,Electromagnetic induction,67,topic,B.4,B.4 Thermodynamics (HL),1,0.015
+11.1,Electromagnetic induction,67,topic,E.3,E.3 Radioactive decay,1,0.015
+11.1,Electromagnetic induction,67,topic,D.1,D.1 Gravitational fields,1,0.015
+11.1,Electromagnetic induction,67,topic,C.4,C.4 Standing waves and resonance,1,0.015
+11.1,Electromagnetic induction,67,objective,D.4.2,"A time-changing magnetic flux induces an emf, given by Faraday's law of induction, ε = –NΔΦ/Δt",37,0.552
+11.1,Electromagnetic induction,67,objective,D.4.1,"Magnetic flux, Φ = BA cosθ",16,0.239
+11.1,Electromagnetic induction,67,objective,D.4.4,The direction of induced emf is determined by Lenz's law and is a consequence of energy conservation,13,0.194
+11.1,Electromagnetic induction,67,objective,D.4.3,"A uniform magnetic field induces an emf in a straight conductor moving perpendicularly to it, ε = Bv",9,0.134
+11.1,Electromagnetic induction,67,objective,D.4.5,A uniform magnetic field induces a sinusoidal varying emf in a coil rotating within it,5,0.075
+11.1,Electromagnetic induction,67,objective,D.4.6,The effect on induced emf caused by changing the frequency of rotation,3,0.045
+11.1,Electromagnetic induction,67,objective,D.3.4,"Magnitude and direction of the force on a charge moving in a magnetic field, F = qvB sinθ",2,0.03
+11.1,Electromagnetic induction,67,objective,A.3.10,Efficiency η in terms of energy transfer or power: η=E_output/E_input=P_output/P_input.,2,0.03
+11.1,Electromagnetic induction,67,objective,B.2.10,The augmentation of the greenhouse effect due to human activities is known as the enhanced greenhous,2,0.03
+11.1,Electromagnetic induction,67,objective,D.2.9,"Uniform electric field strength between parallel plates, E = V/d",2,0.03
+11.1,Electromagnetic induction,67,unmapped,,,3,0.045
+11.2,Power generation and transmission,87,topic,D.4,D.4 Induction (HL),58,0.667
+11.2,Power generation and transmission,87,topic,B.5,B.5 Current and circuits,14,0.161
+11.2,Power generation and transmission,87,topic,A.3,"A.3 Work, energy and power",6,0.069
+11.2,Power generation and transmission,87,topic,B.1,B.1 Thermal energy transfers,6,0.069
+11.2,Power generation and transmission,87,topic,D.3,D.3 Motion in electromagnetic fields,5,0.057
+11.2,Power generation and transmission,87,topic,C.2,C.2 Wave model,4,0.046
+11.2,Power generation and transmission,87,topic,A.1,A.1 Kinematics,3,0.034
+11.2,Power generation and transmission,87,topic,D.2,D.2 Electric and magnetic fields,3,0.034
+11.2,Power generation and transmission,87,topic,A.2,A.2 Forces and momentum,3,0.034
+11.2,Power generation and transmission,87,topic,B.2,B.2 Greenhouse effect,2,0.023
+11.2,Power generation and transmission,87,topic,C.1,C.1 Simple harmonic motion,2,0.023
+11.2,Power generation and transmission,87,topic,E.3,E.3 Radioactive decay,2,0.023
+11.2,Power generation and transmission,87,topic,D.1,D.1 Gravitational fields,2,0.023
+11.2,Power generation and transmission,87,topic,C.4,C.4 Standing waves and resonance,1,0.011
+11.2,Power generation and transmission,87,topic,C.3,C.3 Wave phenomena,1,0.011
+11.2,Power generation and transmission,87,topic,E.4,E.4 Fission,1,0.011
+11.2,Power generation and transmission,87,objective,D.4.2,"A time-changing magnetic flux induces an emf, given by Faraday's law of induction, ε = –NΔΦ/Δt",34,0.391
+11.2,Power generation and transmission,87,objective,D.4.4,The direction of induced emf is determined by Lenz's law and is a consequence of energy conservation,16,0.184
+11.2,Power generation and transmission,87,objective,D.4.5,A uniform magnetic field induces a sinusoidal varying emf in a coil rotating within it,14,0.161
+11.2,Power generation and transmission,87,objective,D.4.6,The effect on induced emf caused by changing the frequency of rotation,11,0.126
+11.2,Power generation and transmission,87,objective,D.4.3,"A uniform magnetic field induces an emf in a straight conductor moving perpendicularly to it, ε = Bv",10,0.115
+11.2,Power generation and transmission,87,objective,B.5.12,"Electrical power dissipated by a resistor, P = IV = I²R = V²/R",8,0.092
+11.2,Power generation and transmission,87,objective,D.4.1,"Magnetic flux, Φ = BA cosθ",7,0.08
+11.2,Power generation and transmission,87,objective,D.3.5,"Magnitude and direction of the force on a current-carrying conductor in a magnetic field, F = BIL si",5,0.057
+11.2,Power generation and transmission,87,objective,A.3.10,Efficiency η in terms of energy transfer or power: η=E_output/E_input=P_output/P_input.,5,0.057
+11.2,Power generation and transmission,87,objective,A.3.9,Power developed P is the rate of work done or energy transfer: P=ΔW/Δt=Fv.,4,0.046
+11.2,Power generation and transmission,87,unmapped,,,10,0.115
+11.3,Capacitance,35,topic,B.5,B.5 Current and circuits,10,0.286
+11.3,Capacitance,35,topic,D.4,D.4 Induction (HL),7,0.2
+11.3,Capacitance,35,topic,D.2,D.2 Electric and magnetic fields,3,0.086
+11.3,Capacitance,35,topic,B.1,B.1 Thermal energy transfers,2,0.057
+11.3,Capacitance,35,topic,D.3,D.3 Motion in electromagnetic fields,2,0.057
+11.3,Capacitance,35,topic,A.3,"A.3 Work, energy and power",2,0.057
+11.3,Capacitance,35,topic,C.2,C.2 Wave model,2,0.057
+11.3,Capacitance,35,topic,E.3,E.3 Radioactive decay,1,0.029
+11.3,Capacitance,35,topic,C.1,C.1 Simple harmonic motion,1,0.029
+11.3,Capacitance,35,topic,B.4,B.4 Thermodynamics (HL),1,0.029
+11.3,Capacitance,35,topic,A.2,A.2 Forces and momentum,1,0.029
+11.3,Capacitance,35,topic,C.3,C.3 Wave phenomena,1,0.029
+11.3,Capacitance,35,objective,B.5.12,"Electrical power dissipated by a resistor, P = IV = I²R = V²/R",5,0.143
+11.3,Capacitance,35,objective,D.4.2,"A time-changing magnetic flux induces an emf, given by Faraday's law of induction, ε = –NΔΦ/Δt",4,0.114
+11.3,Capacitance,35,objective,D.4.5,A uniform magnetic field induces a sinusoidal varying emf in a coil rotating within it,2,0.057
+11.3,Capacitance,35,objective,D.4.6,The effect on induced emf caused by changing the frequency of rotation,2,0.057
+11.3,Capacitance,35,objective,D.2.9,"Uniform electric field strength between parallel plates, E = V/d",2,0.057
+11.3,Capacitance,35,objective,D.4.3,"A uniform magnetic field induces an emf in a straight conductor moving perpendicularly to it, ε = Bv",2,0.057
+11.3,Capacitance,35,objective,B.5.14,"Electric cells are characterized by emf ε and internal resistance r, ε = I(R + r)",2,0.057
+11.3,Capacitance,35,objective,A.3.10,Efficiency η in terms of energy transfer or power: η=E_output/E_input=P_output/P_input.,2,0.057
+11.3,Capacitance,35,objective,C.2.2,"wavelength λ, frequency f, time period T, and wave speed v applied to wave motion as given by v = fλ",2,0.057
+11.3,Capacitance,35,objective,B.1.9,Quantitative analysis of thermal energy transfers using specific heat capacity and specific latent h,1,0.029
+11.3,Capacitance,35,unmapped,,,12,0.343
+11.4,,1,topic,D.4,D.4 Induction (HL),1,1.0
+11.4,,1,objective,D.4.5,A uniform magnetic field induces a sinusoidal varying emf in a coil rotating within it,1,1.0
+11.4,,1,unmapped,,,0,0.0
+12.1,The interaction of matter with radiation,247,topic,E.2,E.2 Quantum physics (HL),165,0.668
+12.1,The interaction of matter with radiation,247,topic,E.1,E.1 Structure of the atom,46,0.186
+12.1,The interaction of matter with radiation,247,topic,E.3,E.3 Radioactive decay,12,0.049
+12.1,The interaction of matter with radiation,247,topic,B.5,B.5 Current and circuits,12,0.049
+12.1,The interaction of matter with radiation,247,topic,A.2,A.2 Forces and momentum,11,0.045
+12.1,The interaction of matter with radiation,247,topic,C.3,C.3 Wave phenomena,7,0.028
+12.1,The interaction of matter with radiation,247,topic,D.2,D.2 Electric and magnetic fields,7,0.028
+12.1,The interaction of matter with radiation,247,topic,D.3,D.3 Motion in electromagnetic fields,4,0.016
+12.1,The interaction of matter with radiation,247,topic,A.3,"A.3 Work, energy and power",4,0.016
+12.1,The interaction of matter with radiation,247,topic,C.2,C.2 Wave model,4,0.016
+12.1,The interaction of matter with radiation,247,topic,C.4,C.4 Standing waves and resonance,3,0.012
+12.1,The interaction of matter with radiation,247,topic,C.1,C.1 Simple harmonic motion,3,0.012
+12.1,The interaction of matter with radiation,247,topic,A.1,A.1 Kinematics,3,0.012
+12.1,The interaction of matter with radiation,247,topic,B.1,B.1 Thermal energy transfers,2,0.008
+12.1,The interaction of matter with radiation,247,topic,D.1,D.1 Gravitational fields,1,0.004
+12.1,The interaction of matter with radiation,247,topic,B.3,B.3 Gas laws,1,0.004
+12.1,The interaction of matter with radiation,247,objective,E.2.3,Einstein's explanation using the work function and the maximum kinetic energy of the photoelectrons ,75,0.304
+12.1,The interaction of matter with radiation,247,objective,E.2.6,the de Broglie wavelength for particles as given by λ = h/p,68,0.275
+12.1,The interaction of matter with radiation,247,objective,E.2.1,the photoelectric effect as evidence of the particle nature of light,61,0.247
+12.1,The interaction of matter with radiation,247,objective,E.2.2,"that photons of a certain frequency, known as the threshold frequency, are required to release photo",46,0.186
+12.1,The interaction of matter with radiation,247,objective,E.2.5,that matter exhibits wave–particle duality,26,0.105
+12.1,The interaction of matter with radiation,247,objective,E.2.4,diffraction of particles as evidence of the wave nature of matter,19,0.077
+12.1,The interaction of matter with radiation,247,objective,E.1.5,that the frequency of the photon released during an atomic transition depends on the difference in e,17,0.069
+12.1,The interaction of matter with radiation,247,objective,E.1.10,the discrete energy levels in the Bohr model for hydrogen as given by E = −13.6/n² eV,15,0.061
+12.1,The interaction of matter with radiation,247,objective,E.1.11,that quantized energy and orbits arise from the quantization of angular momentum in the Bohr model f,14,0.057
+12.1,The interaction of matter with radiation,247,objective,E.1.4,that photons are emitted and absorbed during atomic transitions,10,0.04
+12.1,The interaction of matter with radiation,247,unmapped,,,28,0.113
+12.2,Nuclear physics,87,topic,E.3,E.3 Radioactive decay,58,0.667
+12.2,Nuclear physics,87,topic,E.2,E.2 Quantum physics (HL),13,0.149
+12.2,Nuclear physics,87,topic,E.1,E.1 Structure of the atom,12,0.138
+12.2,Nuclear physics,87,topic,A.2,A.2 Forces and momentum,4,0.046
+12.2,Nuclear physics,87,topic,C.2,C.2 Wave model,3,0.034
+12.2,Nuclear physics,87,topic,B.1,B.1 Thermal energy transfers,2,0.023
+12.2,Nuclear physics,87,topic,E.5,E.5 Fusion and stars,2,0.023
+12.2,Nuclear physics,87,topic,D.2,D.2 Electric and magnetic fields,2,0.023
+12.2,Nuclear physics,87,topic,B.5,B.5 Current and circuits,2,0.023
+12.2,Nuclear physics,87,topic,C.3,C.3 Wave phenomena,2,0.023
+12.2,Nuclear physics,87,topic,E.4,E.4 Fission,1,0.011
+12.2,Nuclear physics,87,topic,B.3,B.3 Gas laws,1,0.011
+12.2,Nuclear physics,87,topic,D.1,D.1 Gravitational fields,1,0.011
+12.2,Nuclear physics,87,topic,C.4,C.4 Standing waves and resonance,1,0.011
+12.2,Nuclear physics,87,objective,E.3.22,the relationship between half-life and the decay constant as given by T1/2 = ln2/λ,20,0.23
+12.2,Nuclear physics,87,objective,E.3.19,the decay constant λ and the radioactive decay law as given by N = N0e^(−λt),18,0.207
+12.2,Nuclear physics,87,objective,E.3.8,"the radioactive decay equations involving α, β−, β+, γ",17,0.195
+12.2,Nuclear physics,87,objective,E.3.21,the activity as the rate of decay as given by A = λN = λN0e^(−λt),15,0.172
+12.2,Nuclear physics,87,objective,E.3.11,"the activity, count rate and half-life in radioactive decay",12,0.138
+12.2,Nuclear physics,87,objective,E.2.6,the de Broglie wavelength for particles as given by λ = h/p,9,0.103
+12.2,Nuclear physics,87,objective,E.3.17,that the spectrum of alpha and gamma radiations provides evidence for discrete nuclear energy levels,9,0.103
+12.2,Nuclear physics,87,objective,E.3.18,the continuous spectrum of beta decay as evidence for the neutrino,8,0.092
+12.2,Nuclear physics,87,objective,E.3.2,nuclear binding energy and mass defect,5,0.057
+12.2,Nuclear physics,87,objective,E.3.12,the changes in activity and count rate during radioactive decay using integer values of half-life,5,0.057
+12.2,Nuclear physics,87,unmapped,,,9,0.103
+12.3,,15,topic,E.3,E.3 Radioactive decay,9,0.6
+12.3,,15,topic,E.2,E.2 Quantum physics (HL),3,0.2
+12.3,,15,topic,B.4,B.4 Thermodynamics (HL),2,0.133
+12.3,,15,topic,E.1,E.1 Structure of the atom,1,0.067
+12.3,,15,objective,E.3.17,that the spectrum of alpha and gamma radiations provides evidence for discrete nuclear energy levels,4,0.267
+12.3,,15,objective,E.3.11,"the activity, count rate and half-life in radioactive decay",2,0.133
+12.3,,15,objective,E.3.22,the relationship between half-life and the decay constant as given by T1/2 = ln2/λ,2,0.133
+12.3,,15,objective,E.3.8,"the radioactive decay equations involving α, β−, β+, γ",2,0.133
+12.3,,15,objective,E.2.6,the de Broglie wavelength for particles as given by λ = h/p,2,0.133
+12.3,,15,objective,E.3.19,the decay constant λ and the radioactive decay law as given by N = N0e^(−λt),2,0.133
+12.3,,15,objective,E.2.1,the photoelectric effect as evidence of the particle nature of light,1,0.067
+12.3,,15,objective,E.2.2,"that photons of a certain frequency, known as the threshold frequency, are required to release photo",1,0.067
+12.3,,15,objective,E.2.3,Einstein's explanation using the work function and the maximum kinetic energy of the photoelectrons ,1,0.067
+12.3,,15,objective,B.4.4,Entropy S is a thermodynamic quantity relating to the degree of disorder of the particles in a syste,1,0.067
+12.3,,15,unmapped,,,1,0.067
+12.4,,2,topic,E.3,E.3 Radioactive decay,2,1.0
+12.4,,2,topic,E.4,E.4 Fission,1,0.5
+12.4,,2,objective,E.3.11,"the activity, count rate and half-life in radioactive decay",1,0.5
+12.4,,2,objective,E.3.12,the changes in activity and count rate during radioactive decay using integer values of half-life,1,0.5
+12.4,,2,objective,E.3.4,the mass-energy equivalence as given by E = mc² in nuclear reactions,1,0.5
+12.4,,2,objective,E.4.1,that energy is released in spontaneous and neutron-induced fission,1,0.5
+12.4,,2,unmapped,,,0,0.0
+A.1,The beginnings of relativity,95,topic,A.5,A.5 Galilean and special relativity (HL),80,0.842
+A.1,The beginnings of relativity,95,topic,A.4,A.4 Rigid body mechanics (HL),5,0.053
+A.1,The beginnings of relativity,95,topic,A.2,A.2 Forces and momentum,5,0.053
+A.1,The beginnings of relativity,95,topic,A.3,"A.3 Work, energy and power",2,0.021
+A.1,The beginnings of relativity,95,topic,A.1,A.1 Kinematics,2,0.021
+A.1,The beginnings of relativity,95,topic,E.3,E.3 Radioactive decay,1,0.011
+A.1,The beginnings of relativity,95,objective,A.5.1,Reference frames.,37,0.389
+A.1,The beginnings of relativity,95,objective,A.5.5,The two postulates of special relativity.,36,0.379
+A.1,The beginnings of relativity,95,objective,A.5.10,Time dilation: Δt=γΔt0.,28,0.295
+A.1,The beginnings of relativity,95,objective,A.5.11,Length contraction: L=L0/γ.,24,0.253
+A.1,The beginnings of relativity,95,objective,A.5.12,The relativity of simultaneity.,18,0.189
+A.1,The beginnings of relativity,95,objective,A.5.7,Lorentz transformation equations lead to the relativistic velocity addition equation u′=(u−v)/(1−uv/,17,0.179
+A.1,The beginnings of relativity,95,objective,A.5.9,Proper time interval and proper length.,13,0.137
+A.1,The beginnings of relativity,95,objective,A.5.4,Galilean transformation equations lead to the velocity addition equation u′=u−v.,11,0.116
+A.1,The beginnings of relativity,95,objective,A.5.15,Muon decay experiments provide experimental evidence for time dilation and length contraction.,5,0.053
+A.1,The beginnings of relativity,95,objective,A.5.3,In Galilean relativity the position x′ and time t′ of an event are given by x′=x−vt and t′=t.,5,0.053
+A.1,The beginnings of relativity,95,unmapped,,,6,0.063
+A.2,Lorentz transformations,175,topic,A.5,A.5 Galilean and special relativity (HL),160,0.914
+A.2,Lorentz transformations,175,topic,A.2,A.2 Forces and momentum,4,0.023
+A.2,Lorentz transformations,175,topic,A.1,A.1 Kinematics,2,0.011
+A.2,Lorentz transformations,175,topic,E.3,E.3 Radioactive decay,2,0.011
+A.2,Lorentz transformations,175,topic,E.2,E.2 Quantum physics (HL),1,0.006
+A.2,Lorentz transformations,175,topic,D.3,D.3 Motion in electromagnetic fields,1,0.006
+A.2,Lorentz transformations,175,topic,C.3,C.3 Wave phenomena,1,0.006
+A.2,Lorentz transformations,175,topic,E.1,E.1 Structure of the atom,1,0.006
+A.2,Lorentz transformations,175,topic,A.4,A.4 Rigid body mechanics (HL),1,0.006
+A.2,Lorentz transformations,175,objective,A.5.10,Time dilation: Δt=γΔt0.,69,0.394
+A.2,Lorentz transformations,175,objective,A.5.11,Length contraction: L=L0/γ.,58,0.331
+A.2,Lorentz transformations,175,objective,A.5.12,The relativity of simultaneity.,43,0.246
+A.2,Lorentz transformations,175,objective,A.5.7,Lorentz transformation equations lead to the relativistic velocity addition equation u′=(u−v)/(1−uv/,37,0.211
+A.2,Lorentz transformations,175,objective,A.5.9,Proper time interval and proper length.,33,0.189
+A.2,Lorentz transformations,175,objective,A.5.1,Reference frames.,33,0.189
+A.2,Lorentz transformations,175,objective,A.5.5,The two postulates of special relativity.,33,0.189
+A.2,Lorentz transformations,175,objective,A.5.13,Space–time diagrams.,25,0.143
+A.2,Lorentz transformations,175,objective,A.5.15,Muon decay experiments provide experimental evidence for time dilation and length contraction.,18,0.103
+A.2,Lorentz transformations,175,objective,A.5.4,Galilean transformation equations lead to the velocity addition equation u′=u−v.,11,0.063
+A.2,Lorentz transformations,175,unmapped,,,11,0.063
+A.3,Spacetime diagrams,57,topic,A.5,A.5 Galilean and special relativity (HL),36,0.632
+A.3,Spacetime diagrams,57,topic,A.2,A.2 Forces and momentum,2,0.035
+A.3,Spacetime diagrams,57,topic,A.1,A.1 Kinematics,1,0.018
+A.3,Spacetime diagrams,57,topic,E.2,E.2 Quantum physics (HL),1,0.018
+A.3,Spacetime diagrams,57,topic,E.3,E.3 Radioactive decay,1,0.018
+A.3,Spacetime diagrams,57,topic,E.1,E.1 Structure of the atom,1,0.018
+A.3,Spacetime diagrams,57,objective,A.5.13,Space–time diagrams.,26,0.456
+A.3,Spacetime diagrams,57,objective,A.5.14,The angle between a moving particle's world line and the time axis on a space–time diagram is relate,14,0.246
+A.3,Spacetime diagrams,57,objective,A.5.12,The relativity of simultaneity.,12,0.211
+A.3,Spacetime diagrams,57,objective,A.5.10,Time dilation: Δt=γΔt0.,11,0.193
+A.3,Spacetime diagrams,57,objective,A.5.11,Length contraction: L=L0/γ.,10,0.175
+A.3,Spacetime diagrams,57,objective,A.5.7,Lorentz transformation equations lead to the relativistic velocity addition equation u′=(u−v)/(1−uv/,7,0.123
+A.3,Spacetime diagrams,57,objective,A.5.1,Reference frames.,6,0.105
+A.3,Spacetime diagrams,57,objective,A.5.6,"The postulates lead to the Lorentz transformation equations x′=γ(x−vt), t′=γ(t−vx/c²), where γ=1/√(1",5,0.088
+A.3,Spacetime diagrams,57,objective,A.5.8,The space–time interval Δs between two events is invariant: (Δs)²=(cΔt)²−(Δx)².,4,0.07
+A.3,Spacetime diagrams,57,objective,A.5.9,Proper time interval and proper length.,2,0.035
+A.3,Spacetime diagrams,57,unmapped,,,18,0.316
+A.4,Relativistic mechanics (HL only),68,topic,A.5,A.5 Galilean and special relativity (HL),21,0.309
+A.4,Relativistic mechanics (HL only),68,topic,C.5,C.5 Doppler effect,7,0.103
+A.4,Relativistic mechanics (HL only),68,topic,E.3,E.3 Radioactive decay,7,0.103
+A.4,Relativistic mechanics (HL only),68,topic,A.2,A.2 Forces and momentum,3,0.044
+A.4,Relativistic mechanics (HL only),68,topic,C.3,C.3 Wave phenomena,2,0.029
+A.4,Relativistic mechanics (HL only),68,topic,C.4,C.4 Standing waves and resonance,1,0.015
+A.4,Relativistic mechanics (HL only),68,objective,A.5.5,The two postulates of special relativity.,7,0.103
+A.4,Relativistic mechanics (HL only),68,objective,A.5.7,Lorentz transformation equations lead to the relativistic velocity addition equation u′=(u−v)/(1−uv/,7,0.103
+A.4,Relativistic mechanics (HL only),68,objective,C.5.3,"the relative change in frequency or wavelength observed for a light wave due to the Doppler effect, ",5,0.074
+A.4,Relativistic mechanics (HL only),68,objective,A.5.1,Reference frames.,5,0.074
+A.4,Relativistic mechanics (HL only),68,objective,A.5.11,Length contraction: L=L0/γ.,5,0.074
+A.4,Relativistic mechanics (HL only),68,objective,E.3.4,the mass-energy equivalence as given by E = mc² in nuclear reactions,5,0.074
+A.4,Relativistic mechanics (HL only),68,objective,C.5.1,the nature of the Doppler effect for sound waves and electromagnetic waves,4,0.059
+A.4,Relativistic mechanics (HL only),68,objective,E.3.8,"the radioactive decay equations involving α, β−, β+, γ",3,0.044
+A.4,Relativistic mechanics (HL only),68,objective,A.2.7,Linear momentum p=mv remains constant unless the system is acted upon by a resultant external force.,3,0.044
+A.4,Relativistic mechanics (HL only),68,objective,A.5.10,Time dilation: Δt=γΔt0.,3,0.044
+A.4,Relativistic mechanics (HL only),68,unmapped,,,35,0.515
+A.5,General relativity (HL only),50,topic,A.5,A.5 Galilean and special relativity (HL),11,0.22
+A.5,General relativity (HL only),50,topic,E.2,E.2 Quantum physics (HL),3,0.06
+A.5,General relativity (HL only),50,topic,E.1,E.1 Structure of the atom,3,0.06
+A.5,General relativity (HL only),50,topic,D.1,D.1 Gravitational fields,3,0.06
+A.5,General relativity (HL only),50,topic,D.3,D.3 Motion in electromagnetic fields,1,0.02
+A.5,General relativity (HL only),50,objective,A.5.13,Space–time diagrams.,7,0.14
+A.5,General relativity (HL only),50,objective,A.5.8,The space–time interval Δs between two events is invariant: (Δs)²=(cΔt)²−(Δx)².,4,0.08
+A.5,General relativity (HL only),50,objective,E.1.5,that the frequency of the photon released during an atomic transition depends on the difference in e,3,0.06
+A.5,General relativity (HL only),50,objective,E.2.6,the de Broglie wavelength for particles as given by λ = h/p,3,0.06
+A.5,General relativity (HL only),50,objective,A.5.1,Reference frames.,2,0.04
+A.5,General relativity (HL only),50,objective,A.5.10,Time dilation: Δt=γΔt0.,2,0.04
+A.5,General relativity (HL only),50,objective,D.1.2,"Newton's universal law of gravitation, F = Gm1m2/r², for bodies treated as point masses",2,0.04
+A.5,General relativity (HL only),50,objective,D.3.4,"Magnitude and direction of the force on a charge moving in a magnetic field, F = qvB sinθ",1,0.02
+A.5,General relativity (HL only),50,objective,A.5.5,The two postulates of special relativity.,1,0.02
+A.5,General relativity (HL only),50,objective,A.5.12,The relativity of simultaneity.,1,0.02
+A.5,General relativity (HL only),50,unmapped,,,35,0.7
+B.1,Rigid bodies and rotational dynamics,31,topic,A.4,A.4 Rigid body mechanics (HL),24,0.774
+B.1,Rigid bodies and rotational dynamics,31,topic,A.2,A.2 Forces and momentum,5,0.161
+B.1,Rigid bodies and rotational dynamics,31,topic,A.3,"A.3 Work, energy and power",3,0.097
+B.1,Rigid bodies and rotational dynamics,31,topic,E.2,E.2 Quantum physics (HL),3,0.097
+B.1,Rigid bodies and rotational dynamics,31,topic,B.4,B.4 Thermodynamics (HL),2,0.065
+B.1,Rigid bodies and rotational dynamics,31,topic,A.1,A.1 Kinematics,1,0.032
+B.1,Rigid bodies and rotational dynamics,31,topic,D.2,D.2 Electric and magnetic fields,1,0.032
+B.1,Rigid bodies and rotational dynamics,31,topic,B.3,B.3 Gas laws,1,0.032
+B.1,Rigid bodies and rotational dynamics,31,topic,B.1,B.1 Thermal energy transfers,1,0.032
+B.1,Rigid bodies and rotational dynamics,31,objective,A.4.12,The kinetic energy of rotational motion: Ek=Iω²/2=L²/2I.,10,0.323
+B.1,Rigid bodies and rotational dynamics,31,objective,A.4.10,Angular momentum remains constant unless the body is acted upon by a resultant torque.,9,0.29
+B.1,Rigid bodies and rotational dynamics,31,objective,A.4.8,"Newton's second law for rotation: τ=Iα, where τ is the average torque.",8,0.258
+B.1,Rigid bodies and rotational dynamics,31,objective,A.4.5,"Equations of motion for uniform angular acceleration predict angular position, displacement, speed a",6,0.194
+B.1,Rigid bodies and rotational dynamics,31,objective,A.4.1,The torque τ of a force about an axis: τ=Fr sinθ.,5,0.161
+B.1,Rigid bodies and rotational dynamics,31,objective,A.4.6,The moment of inertia I depends on the distribution of mass of an extended body about an axis of rot,4,0.129
+B.1,Rigid bodies and rotational dynamics,31,objective,A.4.7,The moment of inertia for a system of point masses: I=Σmr².,4,0.129
+B.1,Rigid bodies and rotational dynamics,31,objective,A.4.4,"The rotation of a body can be described in terms of angular displacement, angular velocity and angul",3,0.097
+B.1,Rigid bodies and rotational dynamics,31,objective,A.2.5,"The nature and use of contact forces: normal force, surface friction, tension, elastic restoring for",3,0.097
+B.1,Rigid bodies and rotational dynamics,31,objective,A.4.2,Bodies in rotational equilibrium have a resultant torque of zero.,3,0.097
+B.1,Rigid bodies and rotational dynamics,31,unmapped,,,2,0.065
+B.2,Thermodynamics,19,topic,B.4,B.4 Thermodynamics (HL),12,0.632
+B.2,Thermodynamics,19,topic,B.3,B.3 Gas laws,5,0.263
+B.2,Thermodynamics,19,topic,A.4,A.4 Rigid body mechanics (HL),3,0.158
+B.2,Thermodynamics,19,topic,A.2,A.2 Forces and momentum,2,0.105
+B.2,Thermodynamics,19,topic,B.1,B.1 Thermal energy transfers,1,0.053
+B.2,Thermodynamics,19,topic,C.4,C.4 Standing waves and resonance,1,0.053
+B.2,Thermodynamics,19,objective,B.4.1,"First law of thermodynamics, Q = ΔU + W, is conservation of energy applied to a closed system, relat",9,0.474
+B.2,Thermodynamics,19,objective,B.4.10,Adiabatic processes in monatomic ideal gases can be modelled by PV^(5/3) = constant,9,0.474
+B.2,Thermodynamics,19,objective,B.4.12,"A heat engine can respond to different cycles and is characterized by its efficiency, η = useful wor",5,0.263
+B.2,Thermodynamics,19,objective,B.3.5,"Equations governing ideal gas behaviour, PV = NkBT and PV = nRT",3,0.158
+B.2,Thermodynamics,19,objective,A.2.5,"The nature and use of contact forces: normal force, surface friction, tension, elastic restoring for",2,0.105
+B.2,Thermodynamics,19,objective,B.4.9,"Isovolumetric, isobaric, isothermal and adiabatic processes are obtained by keeping one variable fix",2,0.105
+B.2,Thermodynamics,19,objective,B.4.2,"Work done by or on a closed system when its boundaries change, W = PΔV",2,0.105
+B.2,Thermodynamics,19,objective,B.4.5,"Entropy from macroscopic quantities, ΔS = ΔQ/T, and from individual particles, S = kB ln Ω, where Ω ",2,0.105
+B.2,Thermodynamics,19,objective,B.4.13,"The Carnot cycle sets a limit for heat engine efficiency at the temperatures of its reservoirs, ηCar",2,0.105
+B.2,Thermodynamics,19,objective,A.4.12,The kinetic energy of rotational motion: Ek=Iω²/2=L²/2I.,2,0.105
+B.2,Thermodynamics,19,unmapped,,,1,0.053
+B.3,Fluids and fluid dynamics (HL only),31,topic,B.4,B.4 Thermodynamics (HL),9,0.29
+B.3,Fluids and fluid dynamics (HL only),31,topic,B.3,B.3 Gas laws,8,0.258
+B.3,Fluids and fluid dynamics (HL only),31,topic,A.2,A.2 Forces and momentum,7,0.226
+B.3,Fluids and fluid dynamics (HL only),31,topic,A.1,A.1 Kinematics,3,0.097
+B.3,Fluids and fluid dynamics (HL only),31,topic,A.4,A.4 Rigid body mechanics (HL),3,0.097
+B.3,Fluids and fluid dynamics (HL only),31,topic,C.4,C.4 Standing waves and resonance,1,0.032
+B.3,Fluids and fluid dynamics (HL only),31,topic,A.3,"A.3 Work, energy and power",1,0.032
+B.3,Fluids and fluid dynamics (HL only),31,objective,A.2.5,"The nature and use of contact forces: normal force, surface friction, tension, elastic restoring for",7,0.226
+B.3,Fluids and fluid dynamics (HL only),31,objective,B.3.5,"Equations governing ideal gas behaviour, PV = NkBT and PV = nRT",5,0.161
+B.3,Fluids and fluid dynamics (HL only),31,objective,B.4.10,Adiabatic processes in monatomic ideal gases can be modelled by PV^(5/3) = constant,5,0.161
+B.3,Fluids and fluid dynamics (HL only),31,objective,B.3.1,"Pressure P = F/A, where F is the force exerted perpendicular to the surface",3,0.097
+B.3,Fluids and fluid dynamics (HL only),31,objective,B.4.1,"First law of thermodynamics, Q = ΔU + W, is conservation of energy applied to a closed system, relat",3,0.097
+B.3,Fluids and fluid dynamics (HL only),31,objective,B.4.2,"Work done by or on a closed system when its boundaries change, W = PΔV",2,0.065
+B.3,Fluids and fluid dynamics (HL only),31,objective,B.4.11,Cyclic gas processes are used to run heat engines,2,0.065
+B.3,Fluids and fluid dynamics (HL only),31,objective,A.1.6,"The equations of motion for solving problems with uniformly accelerated motion: s=(u+v)t/2, v=u+at, ",2,0.065
+B.3,Fluids and fluid dynamics (HL only),31,objective,B.4.9,"Isovolumetric, isobaric, isothermal and adiabatic processes are obtained by keeping one variable fix",2,0.065
+B.3,Fluids and fluid dynamics (HL only),31,objective,A.4.2,Bodies in rotational equilibrium have a resultant torque of zero.,2,0.065
+B.3,Fluids and fluid dynamics (HL only),31,unmapped,,,10,0.323
+B.4,Forced vibrations and resonance (HL only),34,topic,C.4,C.4 Standing waves and resonance,18,0.529
+B.4,Forced vibrations and resonance (HL only),34,topic,B.4,B.4 Thermodynamics (HL),14,0.412
+B.4,Forced vibrations and resonance (HL only),34,topic,B.3,B.3 Gas laws,3,0.088
+B.4,Forced vibrations and resonance (HL only),34,topic,A.2,A.2 Forces and momentum,3,0.088
+B.4,Forced vibrations and resonance (HL only),34,topic,B.1,B.1 Thermal energy transfers,3,0.088
+B.4,Forced vibrations and resonance (HL only),34,topic,C.1,C.1 Simple harmonic motion,2,0.059
+B.4,Forced vibrations and resonance (HL only),34,topic,A.1,A.1 Kinematics,1,0.029
+B.4,Forced vibrations and resonance (HL only),34,objective,C.4.5,the effect of damping on the maximum amplitude and resonant frequency of oscillation,16,0.471
+B.4,Forced vibrations and resonance (HL only),34,objective,C.4.4,the nature of resonance including natural frequency and amplitude of oscillation based on driving fr,10,0.294
+B.4,Forced vibrations and resonance (HL only),34,objective,B.4.1,"First law of thermodynamics, Q = ΔU + W, is conservation of energy applied to a closed system, relat",6,0.176
+B.4,Forced vibrations and resonance (HL only),34,objective,B.4.13,"The Carnot cycle sets a limit for heat engine efficiency at the temperatures of its reservoirs, ηCar",6,0.176
+B.4,Forced vibrations and resonance (HL only),34,objective,B.4.2,"Work done by or on a closed system when its boundaries change, W = PΔV",4,0.118
+B.4,Forced vibrations and resonance (HL only),34,objective,B.4.12,"A heat engine can respond to different cycles and is characterized by its efficiency, η = useful wor",4,0.118
+B.4,Forced vibrations and resonance (HL only),34,objective,B.4.6,The second law of thermodynamics refers to the change in entropy of an isolated system and sets cons,4,0.118
+B.4,Forced vibrations and resonance (HL only),34,objective,B.4.11,Cyclic gas processes are used to run heat engines,4,0.118
+B.4,Forced vibrations and resonance (HL only),34,objective,B.4.5,"Entropy from macroscopic quantities, ΔS = ΔQ/T, and from individual particles, S = kB ln Ω, where Ω ",3,0.088
+B.4,Forced vibrations and resonance (HL only),34,objective,C.4.6,"the effects of light, critical and heavy damping on the system",3,0.088
+B.4,Forced vibrations and resonance (HL only),34,unmapped,,,0,0.0
+B.5,,4,topic,B.4,B.4 Thermodynamics (HL),3,0.75
+B.5,,4,topic,C.3,C.3 Wave phenomena,1,0.25
+B.5,,4,objective,B.4.1,"First law of thermodynamics, Q = ΔU + W, is conservation of energy applied to a closed system, relat",2,0.5
+B.5,,4,objective,B.4.9,"Isovolumetric, isobaric, isothermal and adiabatic processes are obtained by keeping one variable fix",1,0.25
+B.5,,4,objective,C.3.7,superposition of waves and wave pulses,1,0.25
+B.5,,4,objective,B.4.3,Change in internal energy ΔU = 3/2 NkBΔT = 3/2 nRΔT is related to the change of temperature,1,0.25
+B.5,,4,objective,B.4.4,Entropy S is a thermodynamic quantity relating to the degree of disorder of the particles in a syste,1,0.25
+B.5,,4,objective,B.4.13,"The Carnot cycle sets a limit for heat engine efficiency at the temperatures of its reservoirs, ηCar",1,0.25
+B.5,,4,objective,B.4.11,Cyclic gas processes are used to run heat engines,1,0.25
+B.5,,4,objective,B.4.12,"A heat engine can respond to different cycles and is characterized by its efficiency, η = useful wor",1,0.25
+B.5,,4,unmapped,,,1,0.25
+C.1,Introduction to imaging,102,topic,C.3,C.3 Wave phenomena,12,0.118
+C.1,Introduction to imaging,102,topic,D.1,D.1 Gravitational fields,2,0.02
+C.1,Introduction to imaging,102,topic,D.2,D.2 Electric and magnetic fields,2,0.02
+C.1,Introduction to imaging,102,topic,B.1,B.1 Thermal energy transfers,2,0.02
+C.1,Introduction to imaging,102,topic,E.2,E.2 Quantum physics (HL),1,0.01
+C.1,Introduction to imaging,102,topic,E.1,E.1 Structure of the atom,1,0.01
+C.1,Introduction to imaging,102,topic,C.2,C.2 Wave model,1,0.01
+C.1,Introduction to imaging,102,topic,B.4,B.4 Thermodynamics (HL),1,0.01
+C.1,Introduction to imaging,102,objective,C.3.2,"wave behaviour at boundaries in terms of reflection, refraction and transmission",4,0.039
+C.1,Introduction to imaging,102,objective,C.3.4,wavefront-ray diagrams showing refraction and diffraction,4,0.039
+C.1,Introduction to imaging,102,objective,C.3.10,the condition for destructive interference as given by path difference = (n + ½)λ,3,0.029
+C.1,Introduction to imaging,102,objective,C.3.6,"Snell's law as given by n1/n2 = sinθ2/sinθ1 = v2/v1, where n is the refractive index and θ is the an",3,0.029
+C.1,Introduction to imaging,102,objective,B.1.16,Luminosity L of a body as given by b = L/(4πd²),2,0.02
+C.1,Introduction to imaging,102,objective,D.1.4,"Gravitational field strength g at a point is the force per unit mass on a small point mass, g = F/m ",2,0.02
+C.1,Introduction to imaging,102,objective,D.2.2,"Coulomb's law, F = k q1q2/r², for charged bodies treated as point charges, where k = 1/(4πε0)",2,0.02
+C.1,Introduction to imaging,102,objective,C.3.3,wave diffraction around a body and through an aperture,1,0.01
+C.1,Introduction to imaging,102,objective,E.1.5,that the frequency of the photon released during an atomic transition depends on the difference in e,1,0.01
+C.1,Introduction to imaging,102,objective,E.2.6,the de Broglie wavelength for particles as given by λ = h/p,1,0.01
+C.1,Introduction to imaging,102,unmapped,,,85,0.833
+C.2,Imaging instrumentation,79,topic,C.3,C.3 Wave phenomena,5,0.063
+C.2,Imaging instrumentation,79,topic,E.2,E.2 Quantum physics (HL),3,0.038
+C.2,Imaging instrumentation,79,topic,C.5,C.5 Doppler effect,2,0.025
+C.2,Imaging instrumentation,79,topic,E.1,E.1 Structure of the atom,2,0.025
+C.2,Imaging instrumentation,79,topic,B.2,B.2 Greenhouse effect,1,0.013
+C.2,Imaging instrumentation,79,topic,A.2,A.2 Forces and momentum,1,0.013
+C.2,Imaging instrumentation,79,topic,A.3,"A.3 Work, energy and power",1,0.013
+C.2,Imaging instrumentation,79,topic,C.4,C.4 Standing waves and resonance,1,0.013
+C.2,Imaging instrumentation,79,objective,C.3.6,"Snell's law as given by n1/n2 = sinθ2/sinθ1 = v2/v1, where n is the refractive index and θ is the an",3,0.038
+C.2,Imaging instrumentation,79,objective,E.1.5,that the frequency of the photon released during an atomic transition depends on the difference in e,2,0.025
+C.2,Imaging instrumentation,79,objective,E.2.6,the de Broglie wavelength for particles as given by λ = h/p,2,0.025
+C.2,Imaging instrumentation,79,objective,C.3.2,"wave behaviour at boundaries in terms of reflection, refraction and transmission",2,0.025
+C.2,Imaging instrumentation,79,objective,C.3.10,the condition for destructive interference as given by path difference = (n + ½)λ,2,0.025
+C.2,Imaging instrumentation,79,objective,E.2.1,the photoelectric effect as evidence of the particle nature of light,1,0.013
+C.2,Imaging instrumentation,79,objective,E.2.2,"that photons of a certain frequency, known as the threshold frequency, are required to release photo",1,0.013
+C.2,Imaging instrumentation,79,objective,E.2.3,Einstein's explanation using the work function and the maximum kinetic energy of the photoelectrons ,1,0.013
+C.2,Imaging instrumentation,79,objective,B.2.2,Emissivity as the ratio of power radiated per unit area to that of an ideal black surface at the sam,1,0.013
+C.2,Imaging instrumentation,79,objective,B.2.3,Albedo as a measure of the average energy reflected off a macroscopic system: total scattered power ,1,0.013
+C.2,Imaging instrumentation,79,unmapped,,,67,0.848
+C.3,Fibre optics,90,topic,C.3,C.3 Wave phenomena,19,0.211
+C.3,Fibre optics,90,topic,A.2,A.2 Forces and momentum,3,0.033
+C.3,Fibre optics,90,topic,C.2,C.2 Wave model,3,0.033
+C.3,Fibre optics,90,topic,E.4,E.4 Fission,2,0.022
+C.3,Fibre optics,90,topic,C.1,C.1 Simple harmonic motion,2,0.022
+C.3,Fibre optics,90,topic,E.3,E.3 Radioactive decay,1,0.011
+C.3,Fibre optics,90,topic,B.2,B.2 Greenhouse effect,1,0.011
+C.3,Fibre optics,90,topic,B.1,B.1 Thermal energy transfers,1,0.011
+C.3,Fibre optics,90,topic,A.3,"A.3 Work, energy and power",1,0.011
+C.3,Fibre optics,90,topic,B.5,B.5 Current and circuits,1,0.011
+C.3,Fibre optics,90,topic,E.2,E.2 Quantum physics (HL),1,0.011
+C.3,Fibre optics,90,objective,C.3.5,"Snell's law, critical angle and total internal reflection",12,0.133
+C.3,Fibre optics,90,objective,C.3.6,"Snell's law as given by n1/n2 = sinθ2/sinθ1 = v2/v1, where n is the refractive index and θ is the an",10,0.111
+C.3,Fibre optics,90,objective,A.2.1,Newton's three laws of motion.,2,0.022
+C.3,Fibre optics,90,objective,A.2.11,The elastic and inelastic collisions of two bodies.,2,0.022
+C.3,Fibre optics,90,objective,A.2.7,Linear momentum p=mv remains constant unless the system is acted upon by a resultant external force.,2,0.022
+C.3,Fibre optics,90,objective,A.2.9,The applied external impulse equals the change in momentum of the system.,2,0.022
+C.3,Fibre optics,90,objective,C.1.2,the defining equation of simple harmonic motion as given by a = –ω²x,2,0.022
+C.3,Fibre optics,90,objective,C.2.2,"wavelength λ, frequency f, time period T, and wave speed v applied to wave motion as given by v = fλ",2,0.022
+C.3,Fibre optics,90,objective,C.3.10,the condition for destructive interference as given by path difference = (n + ½)λ,2,0.022
+C.3,Fibre optics,90,objective,C.3.2,"wave behaviour at boundaries in terms of reflection, refraction and transmission",2,0.022
+C.3,Fibre optics,90,unmapped,,,61,0.678
+C.4,Medical imaging (HL only),45,topic,A.2,A.2 Forces and momentum,2,0.044
+C.4,Medical imaging (HL only),45,topic,C.4,C.4 Standing waves and resonance,2,0.044
+C.4,Medical imaging (HL only),45,topic,B.1,B.1 Thermal energy transfers,2,0.044
+C.4,Medical imaging (HL only),45,topic,B.2,B.2 Greenhouse effect,2,0.044
+C.4,Medical imaging (HL only),45,topic,C.1,C.1 Simple harmonic motion,2,0.044
+C.4,Medical imaging (HL only),45,topic,C.3,C.3 Wave phenomena,2,0.044
+C.4,Medical imaging (HL only),45,topic,E.2,E.2 Quantum physics (HL),1,0.022
+C.4,Medical imaging (HL only),45,topic,E.4,E.4 Fission,1,0.022
+C.4,Medical imaging (HL only),45,topic,A.3,"A.3 Work, energy and power",1,0.022
+C.4,Medical imaging (HL only),45,topic,C.2,C.2 Wave model,1,0.022
+C.4,Medical imaging (HL only),45,topic,E.1,E.1 Structure of the atom,1,0.022
+C.4,Medical imaging (HL only),45,objective,A.2.11,The elastic and inelastic collisions of two bodies.,2,0.044
+C.4,Medical imaging (HL only),45,objective,A.2.7,Linear momentum p=mv remains constant unless the system is acted upon by a resultant external force.,2,0.044
+C.4,Medical imaging (HL only),45,objective,C.4.4,the nature of resonance including natural frequency and amplitude of oscillation based on driving fr,2,0.044
+C.4,Medical imaging (HL only),45,objective,C.1.2,the defining equation of simple harmonic motion as given by a = –ω²x,2,0.044
+C.4,Medical imaging (HL only),45,objective,A.2.1,Newton's three laws of motion.,1,0.022
+C.4,Medical imaging (HL only),45,objective,C.4.5,the effect of damping on the maximum amplitude and resonant frequency of oscillation,1,0.022
+C.4,Medical imaging (HL only),45,objective,E.2.6,the de Broglie wavelength for particles as given by λ = h/p,1,0.022
+C.4,Medical imaging (HL only),45,objective,A.3.11,Energy density of the fuel sources.,1,0.022
+C.4,Medical imaging (HL only),45,objective,E.4.1,that energy is released in spontaneous and neutron-induced fission,1,0.022
+C.4,Medical imaging (HL only),45,objective,E.4.3,"the role of control rods, moderators, heat exchangers and shielding in a nuclear power plant",1,0.022
+C.4,Medical imaging (HL only),45,unmapped,,,35,0.778
+C.5,,24,topic,C.3,C.3 Wave phenomena,3,0.125
+C.5,,24,topic,B.5,B.5 Current and circuits,1,0.042
+C.5,,24,objective,C.3.6,"Snell's law as given by n1/n2 = sinθ2/sinθ1 = v2/v1, where n is the refractive index and θ is the an",3,0.125
+C.5,,24,objective,C.3.5,"Snell's law, critical angle and total internal reflection",2,0.083
+C.5,,24,objective,B.5.13,Combinations of resistors in series and parallel circuits,1,0.042
+C.5,,24,unmapped,,,20,0.833
+C.6,,5,topic,C.2,C.2 Wave model,1,0.2
+C.6,,5,objective,C.2.2,"wavelength λ, frequency f, time period T, and wave speed v applied to wave motion as given by v = fλ",1,0.2
+C.6,,5,unmapped,,,4,0.8
+D.1,Stellar quantities,83,topic,B.1,B.1 Thermal energy transfers,37,0.446
+D.1,Stellar quantities,83,topic,E.5,E.5 Fusion and stars,37,0.446
+D.1,Stellar quantities,83,topic,D.1,D.1 Gravitational fields,5,0.06
+D.1,Stellar quantities,83,topic,C.5,C.5 Doppler effect,3,0.036
+D.1,Stellar quantities,83,topic,E.1,E.1 Structure of the atom,3,0.036
+D.1,Stellar quantities,83,topic,D.2,D.2 Electric and magnetic fields,1,0.012
+D.1,Stellar quantities,83,objective,B.1.16,Luminosity L of a body as given by b = L/(4πd²),25,0.301
+D.1,Stellar quantities,83,objective,E.5.6,the use of stellar parallax as a method to determine the distance d to celestial bodies as given by ,18,0.217
+D.1,Stellar quantities,83,objective,E.5.4,the effect of stellar mass on the evolution of a star,13,0.157
+D.1,Stellar quantities,83,objective,B.1.14,"Energy transferred by radiation; black body modelled by the Stefan-Boltzmann law, L = σAT⁴",13,0.157
+D.1,Stellar quantities,83,objective,B.1.17,"Emission spectrum of a black body; temperature found using Wien's displacement law, λmax T = 2.9 × 1",13,0.157
+D.1,Stellar quantities,83,objective,E.5.5,the main regions of the Hertzsprung–Russell (HR) diagram and how to describe the main properties of ,12,0.145
+D.1,Stellar quantities,83,objective,E.5.1,that the stability of stars relies on an equilibrium between outward radiation pressure and inward g,6,0.072
+D.1,Stellar quantities,83,objective,E.1.6,that emission and absorption spectra provide information on the chemical composition,3,0.036
+D.1,Stellar quantities,83,objective,B.1.15,The concept of apparent brightness b,3,0.036
+D.1,Stellar quantities,83,objective,C.5.3,"the relative change in frequency or wavelength observed for a light wave due to the Doppler effect, ",2,0.024
+D.1,Stellar quantities,83,unmapped,,,32,0.386
+D.2,Stellar characteristics and stellar evolution,175,topic,B.1,B.1 Thermal energy transfers,111,0.634
+D.2,Stellar characteristics and stellar evolution,175,topic,E.5,E.5 Fusion and stars,110,0.629
+D.2,Stellar characteristics and stellar evolution,175,topic,E.1,E.1 Structure of the atom,11,0.063
+D.2,Stellar characteristics and stellar evolution,175,topic,C.5,C.5 Doppler effect,11,0.063
+D.2,Stellar characteristics and stellar evolution,175,topic,E.3,E.3 Radioactive decay,3,0.017
+D.2,Stellar characteristics and stellar evolution,175,topic,A.2,A.2 Forces and momentum,1,0.006
+D.2,Stellar characteristics and stellar evolution,175,objective,B.1.16,Luminosity L of a body as given by b = L/(4πd²),69,0.394
+D.2,Stellar characteristics and stellar evolution,175,objective,E.5.5,the main regions of the Hertzsprung–Russell (HR) diagram and how to describe the main properties of ,47,0.269
+D.2,Stellar characteristics and stellar evolution,175,objective,B.1.14,"Energy transferred by radiation; black body modelled by the Stefan-Boltzmann law, L = σAT⁴",46,0.263
+D.2,Stellar characteristics and stellar evolution,175,objective,E.5.4,the effect of stellar mass on the evolution of a star,41,0.234
+D.2,Stellar characteristics and stellar evolution,175,objective,B.1.17,"Emission spectrum of a black body; temperature found using Wien's displacement law, λmax T = 2.9 × 1",38,0.217
+D.2,Stellar characteristics and stellar evolution,175,objective,E.5.6,the use of stellar parallax as a method to determine the distance d to celestial bodies as given by ,36,0.206
+D.2,Stellar characteristics and stellar evolution,175,objective,B.1.15,The concept of apparent brightness b,21,0.12
+D.2,Stellar characteristics and stellar evolution,175,objective,E.1.6,that emission and absorption spectra provide information on the chemical composition,11,0.063
+D.2,Stellar characteristics and stellar evolution,175,objective,E.5.1,that the stability of stars relies on an equilibrium between outward radiation pressure and inward g,11,0.063
+D.2,Stellar characteristics and stellar evolution,175,objective,C.5.4,that shifts in spectral lines provide information about the motion of bodies like stars and galaxies,10,0.057
+D.2,Stellar characteristics and stellar evolution,175,unmapped,,,26,0.149
+D.3,Cosmology,119,topic,E.5,E.5 Fusion and stars,82,0.689
+D.3,Cosmology,119,topic,B.1,B.1 Thermal energy transfers,69,0.58
+D.3,Cosmology,119,topic,C.5,C.5 Doppler effect,6,0.05
+D.3,Cosmology,119,topic,E.1,E.1 Structure of the atom,4,0.034
+D.3,Cosmology,119,topic,E.2,E.2 Quantum physics (HL),2,0.017
+D.3,Cosmology,119,topic,C.4,C.4 Standing waves and resonance,1,0.008
+D.3,Cosmology,119,topic,A.5,A.5 Galilean and special relativity (HL),1,0.008
+D.3,Cosmology,119,objective,B.1.16,Luminosity L of a body as given by b = L/(4πd²),46,0.387
+D.3,Cosmology,119,objective,E.5.4,the effect of stellar mass on the evolution of a star,43,0.361
+D.3,Cosmology,119,objective,E.5.5,the main regions of the Hertzsprung–Russell (HR) diagram and how to describe the main properties of ,40,0.336
+D.3,Cosmology,119,objective,B.1.14,"Energy transferred by radiation; black body modelled by the Stefan-Boltzmann law, L = σAT⁴",28,0.235
+D.3,Cosmology,119,objective,B.1.17,"Emission spectrum of a black body; temperature found using Wien's displacement law, λmax T = 2.9 × 1",21,0.176
+D.3,Cosmology,119,objective,E.5.6,the use of stellar parallax as a method to determine the distance d to celestial bodies as given by ,18,0.151
+D.3,Cosmology,119,objective,B.1.15,The concept of apparent brightness b,13,0.109
+D.3,Cosmology,119,objective,E.5.1,that the stability of stars relies on an equilibrium between outward radiation pressure and inward g,7,0.059
+D.3,Cosmology,119,objective,E.5.2,that fusion is a source of energy in stars,5,0.042
+D.3,Cosmology,119,objective,E.5.7,how to determine stellar radii,5,0.042
+D.3,Cosmology,119,unmapped,,,13,0.109
+D.4,Stellar processes (HL only),162,topic,C.5,C.5 Doppler effect,74,0.457
+D.4,Stellar processes (HL only),162,topic,B.1,B.1 Thermal energy transfers,34,0.21
+D.4,Stellar processes (HL only),162,topic,E.5,E.5 Fusion and stars,31,0.191
+D.4,Stellar processes (HL only),162,topic,D.1,D.1 Gravitational fields,7,0.043
+D.4,Stellar processes (HL only),162,topic,A.3,"A.3 Work, energy and power",3,0.019
+D.4,Stellar processes (HL only),162,topic,E.1,E.1 Structure of the atom,2,0.012
+D.4,Stellar processes (HL only),162,topic,C.3,C.3 Wave phenomena,1,0.006
+D.4,Stellar processes (HL only),162,topic,A.1,A.1 Kinematics,1,0.006
+D.4,Stellar processes (HL only),162,topic,A.2,A.2 Forces and momentum,1,0.006
+D.4,Stellar processes (HL only),162,topic,B.3,B.3 Gas laws,1,0.006
+D.4,Stellar processes (HL only),162,topic,C.4,C.4 Standing waves and resonance,1,0.006
+D.4,Stellar processes (HL only),162,topic,D.2,D.2 Electric and magnetic fields,1,0.006
+D.4,Stellar processes (HL only),162,topic,A.4,A.4 Rigid body mechanics (HL),1,0.006
+D.4,Stellar processes (HL only),162,objective,C.5.4,that shifts in spectral lines provide information about the motion of bodies like stars and galaxies,55,0.34
+D.4,Stellar processes (HL only),162,objective,C.5.3,"the relative change in frequency or wavelength observed for a light wave due to the Doppler effect, ",43,0.265
+D.4,Stellar processes (HL only),162,objective,E.5.4,the effect of stellar mass on the evolution of a star,22,0.136
+D.4,Stellar processes (HL only),162,objective,B.1.17,"Emission spectrum of a black body; temperature found using Wien's displacement law, λmax T = 2.9 × 1",19,0.117
+D.4,Stellar processes (HL only),162,objective,B.1.16,Luminosity L of a body as given by b = L/(4πd²),12,0.074
+D.4,Stellar processes (HL only),162,objective,E.5.5,the main regions of the Hertzsprung–Russell (HR) diagram and how to describe the main properties of ,8,0.049
+D.4,Stellar processes (HL only),162,objective,B.1.14,"Energy transferred by radiation; black body modelled by the Stefan-Boltzmann law, L = σAT⁴",7,0.043
+D.4,Stellar processes (HL only),162,objective,E.5.6,the use of stellar parallax as a method to determine the distance d to celestial bodies as given by ,4,0.025
+D.4,Stellar processes (HL only),162,objective,D.1.14,"Orbital speed of a body orbiting a large mass, vorbital = √(GM/r)",3,0.019
+D.4,Stellar processes (HL only),162,objective,A.3.10,Efficiency η in terms of energy transfer or power: η=E_output/E_input=P_output/P_input.,3,0.019
+D.4,Stellar processes (HL only),162,unmapped,,,43,0.265
+D.5,Further cosmology (HL only),31,topic,C.5,C.5 Doppler effect,16,0.516
+D.5,Further cosmology (HL only),31,topic,B.1,B.1 Thermal energy transfers,7,0.226
+D.5,Further cosmology (HL only),31,topic,E.3,E.3 Radioactive decay,3,0.097
+D.5,Further cosmology (HL only),31,topic,E.5,E.5 Fusion and stars,2,0.065
+D.5,Further cosmology (HL only),31,topic,C.4,C.4 Standing waves and resonance,2,0.065
+D.5,Further cosmology (HL only),31,objective,C.5.3,"the relative change in frequency or wavelength observed for a light wave due to the Doppler effect, ",12,0.387
+D.5,Further cosmology (HL only),31,objective,C.5.4,that shifts in spectral lines provide information about the motion of bodies like stars and galaxies,11,0.355
+D.5,Further cosmology (HL only),31,objective,B.1.16,Luminosity L of a body as given by b = L/(4πd²),5,0.161
+D.5,Further cosmology (HL only),31,objective,B.1.15,The concept of apparent brightness b,3,0.097
+D.5,Further cosmology (HL only),31,objective,E.5.5,the main regions of the Hertzsprung–Russell (HR) diagram and how to describe the main properties of ,2,0.065
+D.5,Further cosmology (HL only),31,objective,E.5.6,the use of stellar parallax as a method to determine the distance d to celestial bodies as given by ,2,0.065
+D.5,Further cosmology (HL only),31,objective,E.3.10,"the penetration and ionizing ability of alpha particles, beta particles and gamma rays",1,0.032
+D.5,Further cosmology (HL only),31,objective,E.3.8,"the radioactive decay equations involving α, β−, β+, γ",1,0.032
+D.5,Further cosmology (HL only),31,objective,B.1.17,"Emission spectrum of a black body; temperature found using Wien's displacement law, λmax T = 2.9 × 1",1,0.032
+D.5,Further cosmology (HL only),31,objective,B.1.5,"Kelvin temperature is a measure of the average kinetic energy of particles, Ek = 3/2 kB T",1,0.032
+D.5,Further cosmology (HL only),31,unmapped,,,7,0.226
+E.3,,1,unmapped,,,1,1.0
+E.4,,1,unmapped,,,1,1.0
+E.5,,1,topic,E.1,E.1 Structure of the atom,1,1.0
+E.5,,1,objective,E.1.10,the discrete energy levels in the Bohr model for hydrogen as given by E = −13.6/n² eV,1,1.0
+E.5,,1,objective,E.1.3,that emission and absorption spectra provide evidence for discrete atomic energy levels,1,1.0
+E.5,,1,objective,E.1.5,that the frequency of the photon released during an atomic transition depends on the difference in e,1,1.0
+E.5,,1,unmapped,,,0,0.0
+F.1,,10,unmapped,,,10,1.0
+F.2,,10,topic,C.3,C.3 Wave phenomena,3,0.3
+F.2,,10,objective,C.3.5,"Snell's law, critical angle and total internal reflection",3,0.3
+F.2,,10,objective,C.3.6,"Snell's law as given by n1/n2 = sinθ2/sinθ1 = v2/v1, where n is the refractive index and θ is the an",1,0.1
+F.2,,10,unmapped,,,7,0.7
+F.3,,9,topic,C.3,C.3 Wave phenomena,4,0.444
+F.3,,9,objective,C.3.6,"Snell's law as given by n1/n2 = sinθ2/sinθ1 = v2/v1, where n is the refractive index and θ is the an",3,0.333
+F.3,,9,objective,C.3.5,"Snell's law, critical angle and total internal reflection",2,0.222
+F.3,,9,objective,C.3.2,"wave behaviour at boundaries in terms of reflection, refraction and transmission",1,0.111
+F.3,,9,unmapped,,,5,0.556
+F.4,,8,unmapped,,,8,1.0
+F.5,,4,unmapped,,,4,1.0
+G.1,,6,topic,C.2,C.2 Wave model,2,0.333
+G.1,,6,topic,C.3,C.3 Wave phenomena,2,0.333
+G.1,,6,objective,C.2.4,the nature of electromagnetic waves,2,0.333
+G.1,,6,objective,C.3.14,interference patterns from multiple slits and diffraction gratings as given by nλ = d sinθ,1,0.167
+G.1,,6,objective,C.3.8,that double-source interference requires coherent sources,1,0.167
+G.1,,6,objective,C.3.2,"wave behaviour at boundaries in terms of reflection, refraction and transmission",1,0.167
+G.1,,6,objective,C.3.6,"Snell's law as given by n1/n2 = sinθ2/sinθ1 = v2/v1, where n is the refractive index and θ is the an",1,0.167
+G.1,,6,unmapped,,,2,0.333
+G.2,,4,topic,C.3,C.3 Wave phenomena,1,0.25
+G.2,,4,topic,E.2,E.2 Quantum physics (HL),1,0.25
+G.2,,4,topic,E.1,E.1 Structure of the atom,1,0.25
+G.2,,4,objective,C.3.10,the condition for destructive interference as given by path difference = (n + ½)λ,1,0.25
+G.2,,4,objective,C.3.11,"Young's double-slit interference as given by s = λD/d, where s is fringe separation, d is slit separ",1,0.25
+G.2,,4,objective,E.1.3,that emission and absorption spectra provide evidence for discrete atomic energy levels,1,0.25
+G.2,,4,objective,E.1.5,that the frequency of the photon released during an atomic transition depends on the difference in e,1,0.25
+G.2,,4,objective,E.2.1,the photoelectric effect as evidence of the particle nature of light,1,0.25
+G.2,,4,unmapped,,,2,0.5
+G.3,,15,topic,E.2,E.2 Quantum physics (HL),5,0.333
+G.3,,15,topic,C.3,C.3 Wave phenomena,4,0.267
+G.3,,15,topic,E.1,E.1 Structure of the atom,1,0.067
+G.3,,15,objective,E.2.6,the de Broglie wavelength for particles as given by λ = h/p,4,0.267
+G.3,,15,objective,E.2.1,the photoelectric effect as evidence of the particle nature of light,3,0.2
+G.3,,15,objective,C.3.10,the condition for destructive interference as given by path difference = (n + ½)λ,2,0.133
+G.3,,15,objective,C.3.6,"Snell's law as given by n1/n2 = sinθ2/sinθ1 = v2/v1, where n is the refractive index and θ is the an",1,0.067
+G.3,,15,objective,C.3.14,interference patterns from multiple slits and diffraction gratings as given by nλ = d sinθ,1,0.067
+G.3,,15,objective,E.2.4,diffraction of particles as evidence of the wave nature of matter,1,0.067
+G.3,,15,objective,C.3.11,"Young's double-slit interference as given by s = λD/d, where s is fringe separation, d is slit separ",1,0.067
+G.3,,15,objective,E.1.5,that the frequency of the photon released during an atomic transition depends on the difference in e,1,0.067
+G.3,,15,unmapped,,,7,0.467
+G.4,,11,topic,E.2,E.2 Quantum physics (HL),6,0.545
+G.4,,11,topic,C.3,C.3 Wave phenomena,5,0.455
+G.4,,11,objective,C.3.14,interference patterns from multiple slits and diffraction gratings as given by nλ = d sinθ,4,0.364
+G.4,,11,objective,E.2.4,diffraction of particles as evidence of the wave nature of matter,3,0.273
+G.4,,11,objective,E.2.1,the photoelectric effect as evidence of the particle nature of light,3,0.273
+G.4,,11,objective,E.2.6,the de Broglie wavelength for particles as given by λ = h/p,3,0.273
+G.4,,11,objective,C.3.10,the condition for destructive interference as given by path difference = (n + ½)λ,1,0.091
+G.4,,11,objective,C.3.8,that double-source interference requires coherent sources,1,0.091
+G.4,,11,objective,C.3.9,the condition for constructive interference as given by path difference = nλ,1,0.091
+G.4,,11,unmapped,,,3,0.273
+G.5,,1,topic,C.3,C.3 Wave phenomena,1,1.0
+G.5,,1,objective,C.3.10,the condition for destructive interference as given by path difference = (n + ½)λ,1,1.0
+G.5,,1,objective,C.3.8,that double-source interference requires coherent sources,1,1.0
+G.5,,1,objective,C.3.9,the condition for constructive interference as given by path difference = nλ,1,1.0
+G.5,,1,unmapped,,,0,0.0

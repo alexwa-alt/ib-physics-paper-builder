@@ -73,3 +73,10 @@ within a topic from their saved text only, so diagrams and graphs are invisible 
   (free, from the PDF, by `scripts/build_fulltext.py`); equations and graphs come out as scattered fragments, so retagging from it
   is reliable for wording but not for diagrams. Mark-scheme text is as the PDF gives it. The site does not load these files.
 - 1999 questions are tagged (raw tags, concept names) but have **no difficulty band yet**.
+
+## Old-topic crosswalk
+
+`scripts/build_crosswalk.py` (no AI) writes `tagging/crosswalk.md` / `crosswalk.csv`: for every old sub-topic code the tagger recorded, where
+its questions landed in the current guide. It is evidence of what the tagger did, not an official table. Old codes with no title are not in
+the 2016 guide (the tagger used 2009/1999 numbering for older papers, or the code is noise, e.g. old "topic" E/F rows with 1-2 questions).
+Re-run it after any re-derive of the tags.
