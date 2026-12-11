@@ -4,7 +4,7 @@ Read each tag next to its question (images are in `site/`). Things to judge: are
 size, are the links to the current guide sensible, would the currency rating (see `derive_tags.py`) be
 right, and are the part marks correct?
 
-## physics-p1a (5150 questions)
+## physics-p1a (5290 questions)
 
 ### p1a-327 - 2025 nov hl
 Image: `site/images/p1a/327.png` | difficulty 2 | **current** (1.0): covered by the current guide
@@ -43407,6 +43407,1210 @@ Image: `site/images/p1a/5157.png` | difficulty 2 | **current** (1.0): covered by
 - guide2016: 5.1 (full, 0.8)
 - Notes: Charge passing a point per second = σ × width × speed = 5.0e-3 × 0.60 × 2.5 = 7.5e-3 A.
 
+### p1a-5404 - 1999 nov hl
+Image: `site/images/p1a/5404.png` | difficulty 1 | **current** (1.0): covered by the current guide
+- Summary: Two charged particles with different charges are accelerated through the same potential difference. Find the ratio of their final kinetic energies.
+- Concepts: work_done_by_electric_field, kinetic_energy_from_potential_difference
+- Context: particle accelerator | maths: arithmetic | formulas: Ek = qV
+- guide2025: D.2.16 (full, 0.8)
+- guide2016: 10.2 (partial, 0.5)
+- Notes: Older paper 1 question, HL, 1999 November.
+
+### p1a-5405 - 1999 nov hl
+Image: `site/images/p1a/5405.png` | difficulty 1 | **current** (1.0): covered by the current guide
+- Summary: A wire of resistance R is cut in half and the two halves are connected in parallel. Find the effective resistance.
+- Concepts: resistance_proportional_to_length, parallel_resistors
+- Context: - | maths: arithmetic | formulas: R = ρL/A; 1/R_total = 1/R1 + 1/R2
+- guide2025: B.5.13 (full, 0.8), B.5.9 (partial, 0.5)
+- guide2016: 5.2 (full, 0.7)
+
+### p1a-5406 - 1999 nov hl
+Image: `site/images/p1a/5406.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: Closing a switch adds a parallel resistor branch. Determine how the total current (ammeter) and the voltage across the parallel branch (voltmeter) change.
+- Concepts: parallel_resistors, emf_internal_resistance, lost_volts
+- Context: - | maths: arithmetic | formulas: ε = I(R + r); V = ε − Ir
+- guide2025: B.5.14 (full, 0.7), B.5.13 (full, 0.7)
+- guide2016: 5.2 (full, 0.6)
+
+### p1a-5407 - 1999 nov hl
+Image: `site/images/p1a/5407.png` | difficulty 2 | **partly** (0.5): only partly covered by the current guide
+- Summary: An alpha particle is repelled by a gold nucleus. Choose the graph showing how its kinetic energy depends on separation.
+- Concepts: coulomb_repulsion, electric_potential_energy_conversion, closest_approach
+- Context: Rutherford scattering experiment | maths: graph_gradient_or_area | formulas: Ep = kq1q2/r; Ek + Ep = constant
+- guide2025: D.2.12 (partial, 0.6), E.1.1 (partial, 0.6)
+- guide2016: 7.1 (partial, 0.5)
+
+### p1a-5408 - 1999 nov hl
+Image: `site/images/p1a/5408.png` | difficulty 1 | **current** (1.0): covered by the current guide
+- Summary: Doubling the current in one of two parallel wires changes the magnetic forces. Identify the diagram showing the new force magnitudes and directions.
+- Concepts: magnetic_force_on_current, newton_third_law_pair_forces, force_between_parallel_wires
+- Context: - | maths: - | formulas: F/L = μ0 I1 I2/(2πr)
+- guide2025: D.3.6 (full, 0.8)
+- guide2016: 10.4 (partial, 0.4)
+
+### p1a-5409 - 1999 nov hl
+Image: `site/images/p1a/5409.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: An alternating current in one loop induces a current in a neighbouring loop. Identify the graph showing the induced current's phase and amplitude relative to the primary current.
+- Concepts: mutual_induction, faradays_law, phase_difference_induced_emf
+- Context: transformer principle | maths: graph_gradient_or_area | formulas: ε = −NΔΦ/Δt
+- guide2025: D.4.2 (full, 0.8)
+- guide2016: 11.1 (full, 0.6)
+
+### p1a-5410 - 1999 nov hl
+Image: `site/images/p1a/5410.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: Heavier ions with the same speed and charge move on a larger circular arc in a magnetic field. Identify the diagram showing the C-14 path.
+- Concepts: charged_particle_circular_motion_in_magnetic_fie, mass_spectrometer, isotopes
+- Context: mass spectrometer | maths: algebra | formulas: r = mv/(qB); F = qvB
+- guide2025: D.3.2 (full, 0.8)
+- guide2016: 10.4 (partial, 0.5)
+
+### p1a-5411 - 1999 nov hl
+Image: `site/images/p1a/5411.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: Each downward transition emits a photon with frequency given by energy difference over h. Match the set of energy gaps to the spectrum with the matching frequency pattern.
+- Concepts: energy_level_transitions, photon_frequency_e_equals_hf, line_emission_spectrum
+- Context: - | maths: estimation | formulas: E = hf; ΔE = E_upper − E_lower
+- guide2025: E.1.3 (full, 0.8), E.1.5 (full, 0.8)
+- guide2016: 7.2 (full, 0.7)
+
+### p1a-5316 - 1999 nov sl
+Image: `site/images/p1a/5316.png` | difficulty 1 | **current** (1.0): covered by the current guide
+- Summary: A spacecraft of total mass 3m moving at V splits into a rear section of mass 2m that stops and a front section of mass m. Find the front section's velocity after separation.
+- Concepts: conservation_of_momentum, explosion_separation
+- Context: spacecraft separation | maths: algebra | formulas: p = mv; total momentum before = total momentum after
+- guide2025: A.2.7 (full, 0.9), A.2.12 (full, 0.8)
+- guide2016: 2.4 (full, 0.8)
+- Notes: Answer is 3V from 3mV = m v.
+
+### p1a-5317 - 1999 nov sl
+Image: `site/images/p1a/5317.png` | difficulty 1 | **current** (1.0): covered by the current guide
+- Summary: A trolley released from rest at P reaches Q by two frictionless paths that end at the same height. Compare its speeds at Q.
+- Concepts: conservation_of_mechanical_energy, gravitational_potential_energy
+- Context: trolley on track | maths: - | formulas: mgh = mv^2/2
+- guide2025: A.3.7 (full, 0.9)
+- guide2016: 2.3 (full, 0.8)
+- Notes: Answer C: speed depends only on height drop.
+
+### p1a-5318 - 1999 nov sl
+Image: `site/images/p1a/5318.png` | difficulty 1 | **current** (1.0): covered by the current guide
+- Summary: Asks which phases of matter have molecules in motion. The answer is that molecules move in all three phases.
+- Concepts: molecular_motion, states_of_matter
+- Context: - | maths: - | formulas: -
+- guide2025: B.1.1 (full, 0.9)
+- guide2016: 3.1 (full, 0.8)
+- Notes: Answer C.
+
+### p1a-5319 - 1999 nov sl
+Image: `site/images/p1a/5319.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: A small hot copper block touches a larger cool copper block with no heat lost. Compare the temperature changes of the two blocks at equilibrium.
+- Concepts: thermal_equilibrium, heat_capacity
+- Context: - | maths: algebra | formulas: Q = mcΔT
+- guide2025: B.1.7 (full, 0.8), B.1.9 (partial, 0.6)
+- guide2016: 3.1 (partial, 0.6)
+- Notes: Answer B: same material, so the smaller mass has the smaller heat capacity and changes temperature more for the same heat lost or gained.
+
+### p1a-5320 - 1999 nov sl
+Image: `site/images/p1a/5320.png` | difficulty 1 | **current** (1.0): covered by the current guide
+- Summary: A substance is heated at a constant power and its temperature-time graph is shown. Identify which segments show a mixture of two phases.
+- Concepts: phase_change, latent_heat
+- Context: - | maths: graph_gradient_or_area | formulas: Q = mL
+- guide2025: B.1.8 (full, 0.9)
+- guide2016: 3.1 (full, 0.7)
+- Notes: Answer B: the plateaus are phase changes at constant temperature.
+
+### p1a-5321 - 1999 nov sl
+Image: `site/images/p1a/5321.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: Using the same constant heating rate and the temperature-time graph, find the region with the greatest specific heat capacity.
+- Concepts: specific_heat_capacity, heating_curve
+- Context: - | maths: graph_gradient_or_area | formulas: Q = mcΔT; P = Q/t
+- guide2025: B.1.9 (full, 0.8)
+- guide2016: 3.1 (full, 0.7)
+- Notes: Answer D: at constant power, c is inversely proportional to the slope dT/dt, and OP has the smallest slope of the heating segments.
+
+### p1a-5322 - 1999 nov sl
+Image: `site/images/p1a/5322.png` | difficulty 1 | **current** (1.0): covered by the current guide
+- Summary: Explain microscopically why the pressure of a gas increases when it is isothermally compressed. Choose the best explanation.
+- Concepts: kinetic_theory_pressure, ideal_gas_behaviour
+- Context: - | maths: - | formulas: PV = NkT
+- guide2025: B.3.6 (full, 0.8)
+- guide2016: 3.2 (full, 0.7)
+- Notes: Answer D: isothermal means average molecular speed is unchanged, so C is wrong.
+
+### p1a-5323 - 1999 nov sl
+Image: `site/images/p1a/5323.png` | difficulty 1 | **current** (1.0): covered by the current guide
+- Summary: A transverse wave travels right along a rope. Determine the direction in which a marked point P on the rope oscillates.
+- Concepts: transverse_wave, particle_motion_in_wave
+- Context: waves on a rope | maths: - | formulas: -
+- guide2025: C.2.1 (full, 0.9)
+- guide2016: 4.2 (full, 0.7)
+- Notes: Answer A: transverse particle motion is perpendicular to wave propagation.
+
+### p1a-5380 - 1999 nov hl
+Image: `site/images/p1a/5380.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: Two identical stones are released one after the other with negligible air resistance. The question asks how their separation changes while both are falling.
+- Concepts: free_fall, relative_motion, uniform_acceleration
+- Context: falling stones from a building | maths: algebra | formulas: s = ut + at^2/2; v = u + at
+- guide2025: A.1.6 (full, 0.8), A.1.7 (partial, 0.4)
+- guide2016: 2.1 (full, 0.7)
+- Notes: Both stones have the same acceleration g, so the gap grows linearly with time because the second stone starts later.
+
+### p1a-5381 - 1999 nov hl
+Image: `site/images/p1a/5381.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: A ball decelerates uniformly on grass with a constant retarding force. The question asks what launch speed is needed to stop exactly at the hole when the start is twice as far away.
+- Concepts: constant_deceleration, kinematic_equations, work_energy_friction
+- Context: golf putting on grass | maths: algebra | formulas: v^2 = u^2 + 2as; W = F s
+- guide2025: A.1.6 (full, 0.8), A.3.5 (partial, 0.5)
+- guide2016: 2.1 (full, 0.7)
+- Notes: Stopping distance is proportional to u^2 for constant deceleration, so doubling distance needs speed sqrt(2) v.
+
+### p1a-5382 - 1999 nov hl
+Image: `site/images/p1a/5382.png` | difficulty 1 | **current** (1.0): covered by the current guide
+- Summary: A mass hangs on a spring and oscillates vertically. The question asks where along the motion the resultant force is zero.
+- Concepts: simple_harmonic_motion, equilibrium_position, net_force
+- Context: mass on a vertical spring | maths: - | formulas: F = -kx; a = -omega^2 x
+- guide2025: C.1.1 (full, 0.8), C.1.2 (partial, 0.5)
+- guide2016: 4.1 (full, 0.5)
+- Notes: Zero resultant force occurs at equilibrium, where spring force balances weight.
+
+### p1a-5383 - 1999 nov hl
+Image: `site/images/p1a/5383.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: A puck on a frictionless table is released from circular motion when its string snaps. The question asks which straight path it follows, given its tangential velocity direction.
+- Concepts: tangential_velocity, newton_first_law, circular_motion_release
+- Context: puck on air table | maths: vectors | formulas: -
+- guide2025: A.2.15 (full, 0.8), A.2.16 (partial, 0.5)
+- guide2016: 6.1 (full, 0.7)
+- Notes: After release the puck keeps the velocity it had at that instant, which is tangent to the circle.
+
+### p1a-5384 - 1999 nov hl
+Image: `site/images/p1a/5384.png` | difficulty 1 | **current** (1.0): covered by the current guide
+- Summary: A brick is pulled at constant speed on a rough surface and then turned to a smaller face. The question asks how the pulling force changes.
+- Concepts: kinetic_friction, friction_independent_of_area, newton_first_law
+- Context: brick sliding on a rough surface | maths: - | formulas: F = mu N
+- guide2025: A.2.5 (full, 0.8)
+- guide2016: 2.2 (full, 0.6)
+- Notes: Friction depends on normal force and surface materials, not on contact area.
+
+### p1a-5385 - 1999 nov hl
+Image: `site/images/p1a/5385.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: Two planets orbit the Sun at different radii. The question asks which planet must move faster, which needs the gravitational force balancing centripetal force.
+- Concepts: orbital_speed, gravitational_force_as_centripetal, mass_cancellation
+- Context: planetary orbits around the Sun | maths: algebra | formulas: GMm/r^2 = mv^2/r; v = sqrt(GM/r)
+- guide2025: D.1.2 (full, 0.7), D.1.14 (full, 0.6), D.1.1 (partial, 0.4)
+- guide2016: 6.2 (full, 0.7)
+- Notes: The planet's mass cancels, so only the orbital radius matters; the closer planet P is faster.
+
+### p1a-5386 - 1999 nov hl
+Image: `site/images/p1a/5386.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: Two equal-mass balls collide head-on and three possible outcomes are proposed. The question asks which are allowed by conservation of momentum and energy.
+- Concepts: momentum_conservation, elastic_inelastic_collision, kinetic_energy_loss
+- Context: head-on collision of balls | maths: arithmetic | formulas: p = mv; E_k = mv^2/2
+- guide2025: A.2.7 (full, 0.8), A.2.11 (full, 0.7), A.2.13 (partial, 0.5)
+- guide2016: 2.4 (partial, 0.4)
+- Notes: Outcome 2 conserves momentum and kinetic energy (elastic); outcome 3 conserves momentum but loses kinetic energy, which is allowed; outcome 1 has zero momentum and energy is lost.
+
+### p1a-5387 - 1999 nov hl
+Image: `site/images/p1a/5387.png` | difficulty 3 | **current** (1.0): covered by the current guide
+- Summary: A cylinder either slips frictionlessly or rolls down an incline. The question asks which takes less time to reach the bottom.
+- Concepts: rolling_without_slipping, moment_of_inertia, rotational_kinetic_energy
+- Context: cylinder rolling down an incline | maths: algebra | formulas: a = g sin(theta)/(1 + I/(m r^2)); E_k = I omega^2/2 + mv^2/2
+- guide2025: A.4.12 (full, 0.7), A.4.6 (partial, 0.5), A.3.7 (partial, 0.4)
+- guide2016: 2.3 (partial, 0.3)
+- Notes: Slipping has no rotational kinetic energy, so it accelerates faster and reaches the bottom sooner. The angle of inclination cancels in the comparison.
+
+### p1a-5372 - 1999 may hl
+Image: `site/images/p1a/5372.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: Estimate the time for a sample's activity to fall to 1/30 of its initial value, given a half-life of about 1 hour. The answer is about 5 hours, since 30 is close to 2^5.
+- Concepts: half_life, radioactive_decay_activity, exponential_decay
+- Context: - | maths: logs_exponentials, estimation | formulas: A = A0(1/2)^(t/T1/2)
+- guide2025: E.3.12 (full, 0.8), E.3.11 (partial, 0.6), E.3.22 (partial, 0.4)
+- guide2016: 7.3 (partial, 0.4)
+
+### p1a-5373 - 1999 may hl
+Image: `site/images/p1a/5373.png` | difficulty 1 | **current** (1.0): covered by the current guide
+- Summary: Identify which downward transition in a hydrogen energy-level diagram emits the photon of shortest wavelength. This is the transition with the largest energy drop, which is IV (0 eV to -13.6 eV).
+- Concepts: hydrogen_energy_levels, photon_emission, photon_energy_wavelength_relation
+- Context: - | maths: - | formulas: E = hf; c = fλ
+- guide2025: E.1.5 (full, 0.8), E.1.10 (partial, 0.5), E.1.4 (partial, 0.5)
+- guide2016: 7.1 (partial, 0.4)
+
+### p1a-5374 - 1999 may hl
+Image: `site/images/p1a/5374.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: Choose the graph of anode current against heater-grid potential difference from the Franck–Hertz experiment in helium. The correct graph shows current rising with peaks and dips at regular voltage intervals.
+- Concepts: franck_hertz_experiment, discrete_atomic_energy_levels, inelastic_electron_collision
+- Context: - | maths: - | formulas: -
+- guide2025: E.1.3 (full, 0.7)
+- guide2016: 7.1 (partial, 0.4)
+
+### p1a-5375 - 1999 may hl
+Image: `site/images/p1a/5375.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: Two electrons have kinetic energies in the ratio 4:1. Find the ratio of their de Broglie wavelengths, using λ = h/p with p = √(2mEk). The answer is 1:2.
+- Concepts: de_broglie_wavelength, kinetic_energy_momentum_relation
+- Context: - | maths: algebra | formulas: λ = h/p; p = √(2mEk)
+- guide2025: E.2.6 (full, 0.8), E.2.5 (partial, 0.4)
+- guide2016: 12.1 (partial, 0.5)
+
+### p1a-5376 - 1999 nov hl
+Image: `site/images/p1a/5376.png` | difficulty 1 | **current** (1.0): covered by the current guide
+- Summary: For a ball thrown vertically upwards, state whether its velocity and acceleration vectors are opposite or the same direction on the way up and on the way down. The answer is opposite on the way up and the same on the way down.
+- Concepts: velocity_acceleration_vectors, uniform_gravitational_acceleration
+- Context: thrown ball | maths: vectors | formulas: v = u + at
+- guide2025: A.1.2 (full, 0.8), A.1.1 (partial, 0.4)
+- guide2016: 2.1 (full, 0.7)
+
+### p1a-5377 - 1999 nov hl
+Image: `site/images/p1a/5377.png` | difficulty 1 | **current** (1.0): covered by the current guide
+- Summary: A trolley runs from rest down a frictionless slope and then onto a level track. Choose the velocity-time graph showing uniform acceleration then constant velocity. The answer is graph A.
+- Concepts: uniform_acceleration_on_incline, constant_velocity_no_resultant_force
+- Context: trolley on track | maths: graph_gradient_or_area | formulas: v = u + at
+- guide2025: A.1.7 (full, 0.7), A.2.1 (partial, 0.5)
+- guide2016: 2.1 (full, 0.7), 2.2 (partial, 0.5)
+
+### p1a-5378 - 1999 nov hl
+Image: `site/images/p1a/5378.png` | difficulty 1 | **current** (1.0): covered by the current guide
+- Summary: State which forces act on a ball at the top of its vertical path when it is thrown upwards, neglecting air resistance. The answer is only a downward force, its weight.
+- Concepts: weight_as_only_force, free_fall_at_apex
+- Context: thrown ball | maths: - | formulas: W = mg
+- guide2025: A.2.6 (full, 0.7), A.2.3 (partial, 0.4)
+- guide2016: 2.2 (full, 0.6)
+
+### p1a-5379 - 1999 nov hl
+Image: `site/images/p1a/5379.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: A car accelerates uniformly from rest and reaches 140 km/h at Marker 2. Determine where its speed is 70 km/h, using v² proportional to displacement. The answer is before Marker 1.
+- Concepts: uniform_acceleration_kinematics, v_squared_displacement_relation
+- Context: racing car | maths: algebra, estimation | formulas: v² = u² + 2as
+- guide2025: A.1.6 (full, 0.8), A.1.7 (partial, 0.4)
+- guide2016: 2.1 (full, 0.7)
+
+### p1a-5412 - 1999 nov hl
+Image: `site/images/p1a/5412.png` | difficulty 1 | **current** (1.0): covered by the current guide
+- Summary: Asks which concept the photoelectric effect provides experimental evidence for, choosing from the particle nature of light, matter waves, atomic energy levels and mass-energy equivalence. The answer is the particle nature of light.
+- Concepts: photoelectric_effect, particle_nature_of_light, wave_particle_duality
+- Context: - | maths: - | formulas: E = hf; E_max = hf - phi
+- guide2025: E.2.1 (full, 0.9)
+- guide2016: 12.1 (full, 0.6)
+
+### p1a-5413 - 1999 nov hl
+Image: `site/images/p1a/5413.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: A charged sphere is held stationary between parallel plates at 500 V. For a sphere of twice the mass to stay stationary at 2000 V with the same plate separation, find its charge in terms of Q. The answer is 2Q.
+- Concepts: millikan_experiment, electric_field_between_plates, force_balance
+- Context: Millikan oil drop experiment | maths: algebra | formulas: F_E = qV/d; F_E = mg; E = V/d
+- guide2025: D.2.9 (full, 0.8), D.2.4 (full, 0.8)
+- guide2016: 10.2 (partial, 0.4)
+- Notes: Plate separation is unchanged, so qV is proportional to mg, giving q2 = 2Q.
+
+### p1a-5414 - 1999 nov hl
+Image: `site/images/p1a/5414.png` | difficulty 1 | **current** (1.0): covered by the current guide
+- Summary: A nuclide of atomic number Z emits an electron (beta-minus decay) and then a gamma ray. Find the atomic number of the final nuclide. The answer is Z+1.
+- Concepts: beta_minus_decay, gamma_decay, conservation_of_nucleon_and_proton_number
+- Context: - | maths: - | formulas: Z -> Z+1 in beta-minus decay
+- guide2025: E.3.8 (full, 0.85), E.3.7 (partial, 0.6)
+- guide2016: 7.1 (partial, 0.5)
+
+### p1a-5415 - 1999 nov hl
+Image: `site/images/p1a/5415.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: Two samples have equal numbers of cobalt-60 and strontium-90 atoms, with half-lives 5.3 and 28 years. Compare their activities at this instant. The answer is that the cobalt-60 activity is greater.
+- Concepts: activity, decay_constant, half_life
+- Context: - | maths: logs_exponentials | formulas: A = lambda N; T_1/2 = ln2 / lambda
+- guide2025: E.3.11 (full, 0.85), E.3.22 (full, 0.7)
+- guide2016: 7.1 (full, 0.6)
+- Notes: Shorter half-life means larger decay constant, so with equal N the activity is larger.
+
+### p1a-5364 - 1999 may hl
+Image: `site/images/p1a/5364.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: Four identical bulbs-and-battery circuits are compared. The question asks which circuit drains the battery's stored energy fastest, which is the circuit with the largest current, i.e. the lowest total resistance.
+- Concepts: series_parallel_resistance, power_dissipation, emf_energy_drain
+- Context: battery life in circuits | maths: arithmetic | formulas: R_parallel: 1/R = sum(1/R_i); P = IV; I = V/R
+- guide2025: B.5.13 (full, 0.8), B.5.12 (partial, 0.5)
+- guide2016: 5.2 (full, 0.6)
+- Notes: Correct answer C: lowest total resistance gives largest current and fastest drain.
+
+### p1a-5365 - 1999 may hl
+Image: `site/images/p1a/5365.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: A circuit has a 20 ohm resistor in one branch and two parallel branches of 20 ohm and 5 ohm. The question asks which current relationship is correct.
+- Concepts: parallel_branch_current_division, ohms_law
+- Context: - | maths: algebra | formulas: V = IR; I2 R2 = I3 R3 (equal voltage across parallel branches)
+- guide2025: B.5.13 (full, 0.8)
+- guide2016: 5.2 (partial, 0.5)
+- Notes: Correct answer D: equal voltage across parallel branches gives 20 I2 = 5 I3.
+
+### p1a-5366 - 1999 may hl
+Image: `site/images/p1a/5366.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: Two antiparallel currents in wires P and Q are considered. The question asks for the direction of the magnetic field at Q due to P and the direction of the force on Q.
+- Concepts: magnetic_field_of_straight_wire, force_between_parallel_currents, right_hand_rule
+- Context: - | maths: - | formulas: F/L = mu0 I1 I2 / (2 pi r)
+- guide2025: D.3.6 (full, 0.8), D.2.10 (partial, 0.4)
+- guide2016: 5.4 (full, 0.6)
+- Notes: Correct answer C: field into page at Q, and antiparallel currents repel.
+
+### p1a-5367 - 1999 may hl
+Image: `site/images/p1a/5367.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: A straight wire carries an increasing current beside a loop. The question asks what current is induced in the loop.
+- Concepts: faradays_law_induction, lenz_law, magnetic_flux_change
+- Context: - | maths: - | formulas: emf = -N dPhi/dt
+- guide2025: D.4.2 (full, 0.8), D.4.4 (full, 0.7)
+- guide2016: 11.1 (full, 0.7)
+- Notes: Correct answer C: induced field opposes increasing flux into the page, giving anticlockwise current.
+
+### p1a-5368 - 1999 may hl
+Image: `site/images/p1a/5368.png` | difficulty 1 | **current** (1.0): covered by the current guide
+- Summary: Oxygen-15 with half-life about 2 minutes decays for 4 minutes. The question asks for the masses of oxygen and nitrogen remaining and produced.
+- Concepts: radioactive_half_life, radioactive_decay_mass
+- Context: - | maths: arithmetic | formulas: N = N0 (1/2)^(t/T1/2)
+- guide2025: E.3.11 (full, 0.7), E.3.12 (full, 0.6)
+- guide2016: 7.3 (full, 0.5)
+- Notes: Correct answer D: two half-lives leave 25 g of oxygen, and 75 g of nitrogen is formed.
+
+### p1a-5369 - 1999 may hl
+Image: `site/images/p1a/5369.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: A nuclide X decays through a sequence of radiations to become Y, whose proton number is two higher with the same nucleon number. The question asks which emitted sequence is possible.
+- Concepts: radioactive_decay_sequences, beta_decay_proton_number
+- Context: - | maths: - | formulas: alpha: A-4, Z-2; beta-minus: Z+1; gamma: no change
+- guide2025: E.3.8 (full, 0.8), E.3.7 (partial, 0.5)
+- guide2016: 7.3 (partial, 0.4)
+- Notes: Correct answer A: two beta-minus decays raise Z by 2 with A unchanged.
+
+### p1a-5370 - 1999 may hl
+Image: `site/images/p1a/5370.png` | difficulty 1 | **current** (1.0): covered by the current guide
+- Summary: A uranium-238 atom has half-life 4.5e9 years. The question asks for the probability that a particular atom has decayed after 9e9 years.
+- Concepts: radioactive_half_life, decay_probability
+- Context: - | maths: logs_exponentials | formulas: N = N0 (1/2)^(t/T1/2)
+- guide2025: E.3.11 (full, 0.7), E.3.19 (partial, 0.5)
+- guide2016: 7.3 (full, 0.5)
+- Notes: Correct answer C: two half-lives leave 1/4 undecayed, so probability of decay is 0.75.
+
+### p1a-5371 - 1999 may hl
+Image: `site/images/p1a/5371.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: A charged oil drop is held at rest between plates. Its charge drops from +3e to +2e. The question asks for the resultant force on the drop.
+- Concepts: electric_force_balance, net_force_on_charge
+- Context: Millikan oil drop | maths: algebra | formulas: F = qE; F_net = qE - mg
+- guide2025: D.2.6 (full, 0.7), A.2.6 (partial, 0.5)
+- guide2016: 5.1 (full, 0.5)
+- Notes: Correct answer B: electric force upward was mg with +3e, becomes 2/3 mg, so net 1/3 mg downward.
+
+### p1a-5396 - 1999 nov hl
+Image: `site/images/p1a/5396.png` | difficulty 1 | **current** (1.0): covered by the current guide
+- Summary: Given a snapshot of a transverse wave moving right along a rope, choose the diagram showing how point P oscillates as the wave passes. The answer is vertical oscillation about its equilibrium position.
+- Concepts: transverse_wave_particle_motion, wave_propagation_vs_particle_motion
+- Context: - | maths: - | formulas: -
+- guide2025: C.2.1 (full, 0.8)
+- guide2016: 4.2 (full, 0.6)
+
+### p1a-5397 - 1999 nov hl
+Image: `site/images/p1a/5397.png` | difficulty 1 | **current** (1.0): covered by the current guide
+- Summary: A pulse on a rope under tension reaches a fixed end. Choose what happens to the pulse on reflection.
+- Concepts: wave_reflection_at_fixed_end, phase_inversion_on_reflection
+- Context: - | maths: - | formulas: -
+- guide2025: C.3.2 (full, 0.8)
+- guide2016: 4.4 (full, 0.5)
+
+### p1a-5398 - 1999 nov hl
+Image: `site/images/p1a/5398.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: A standing wave is shown on a string fixed at both ends. Decide which of points P (antinode) and Q (between antinode and node) reaches the equilibrium line first.
+- Concepts: standing_wave_phase, nodes_and_antinodes
+- Context: - | maths: - | formulas: -
+- guide2025: C.4.2 (full, 0.8)
+- guide2016: 4.5 (full, 0.6)
+
+### p1a-5399 - 1999 nov hl
+Image: `site/images/p1a/5399.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: Coherent light passes through more slits of the same spacing. State how the new fringe pattern compares with the two-slit pattern.
+- Concepts: multi_slit_interference, diffraction_grating_maxima
+- Context: - | maths: - | formulas: nλ = d sinθ
+- guide2025: C.3.14 (full, 0.7)
+- guide2016: 9.1 (partial, 0.4)
+- Notes: Multi-slit pattern is AHL content.
+
+### p1a-5400 - 1999 nov hl
+Image: `site/images/p1a/5400.png` | difficulty 1 | **current** (1.0): covered by the current guide
+- Summary: For an open-closed organ pipe with fundamental frequency f, state the next resonant frequency.
+- Concepts: closed_pipe_harmonics, standing_wave_resonance
+- Context: organ pipe | maths: arithmetic | formulas: f_n = (2n-1)v/4L
+- guide2025: C.4.3 (full, 0.8)
+- guide2016: 4.5 (full, 0.6)
+
+### p1a-5401 - 1999 nov hl
+Image: `site/images/p1a/5401.png` | difficulty 2 | **legacy** (0.0): not covered by the current guide
+- Summary: Sound travels from a stationary source to a stationary listener, and a wind then blows from source to listener. State how the heard frequency changes.
+- Concepts: frequency_set_by_source, wind_effect_on_sound_speed
+- Context: - | maths: - | formulas: -
+- guide2025: C.5.1 (partial, 0.4)
+- guide2016: 9.2 (none, 0.2)
+- Notes: Relates to Doppler/sound propagation; wind changes wave speed and wavelength but not frequency since source and listener are both stationary.
+
+### p1a-5402 - 1999 nov hl
+Image: `site/images/p1a/5402.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: A negatively charged rod is brought near one of two touching uncharged metal spheres, which are then separated and the rod removed. State the final charges on R and S.
+- Concepts: electrostatic_induction, charge_conservation
+- Context: - | maths: - | formulas: -
+- guide2025: D.2.5 (full, 0.8)
+- guide2016: 5.1 (partial, 0.5)
+
+### p1a-5403 - 1999 nov hl
+Image: `site/images/p1a/5403.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: Field lines from two point charges P and Q are shown. Decide whether the charge on P is smaller than on Q, and whether the force on P is smaller than on Q.
+- Concepts: field_line_density_and_charge, newtons_third_law_electric_forces
+- Context: - | maths: - | formulas: E = F/q
+- guide2025: D.2.8 (full, 0.8), A.2.1 (partial, 0.4)
+- guide2016: 5.1 (partial, 0.5)
+
+### p1a-5284 - 1999 may sl
+Image: `site/images/p1a/5284.png` | difficulty 1 | **current** (1.0): covered by the current guide
+- Summary: Compares the fall time of a horizontally fired projectile with a vertically dropped ball from the same height. Asks which lands first, ignoring air resistance.
+- Concepts: projectile_motion, independence_of_horizontal_and_vertical_motion, free_fall
+- Context: cannonball fired from cliff | maths: - | formulas: s = ut + at^2/2
+- guide2025: A.1.8 (full, 0.9)
+- guide2016: 2.1 (partial, 0.6)
+- Notes: Older paper 1 item (1999), answer C.
+
+### p1a-5285 - 1999 may sl
+Image: `site/images/p1a/5285.png` | difficulty 1 | **current** (1.0): covered by the current guide
+- Summary: Identifies the direction of the net force on a particle moving at constant speed in a horizontal circle at the top point P. The force must point to the centre.
+- Concepts: centripetal_force, uniform_circular_motion, force_direction_perpendicular_to_velocity
+- Context: - | maths: vectors | formulas: a = v^2/r; F = mv^2/r
+- guide2025: A.2.15 (full, 0.9), A.2.14 (partial, 0.6)
+- guide2016: 6.1 (full, 0.8)
+- Notes: Older paper 1 item (1999), answer B.
+
+### p1a-5286 - 1999 may sl
+Image: `site/images/p1a/5286.png` | difficulty 1 | **current** (1.0): covered by the current guide
+- Summary: Asks how total kinetic energy and total momentum change in a perfectly inelastic collision where the objects stick together. Requires choosing the correct pair of changes.
+- Concepts: conservation_of_momentum, inelastic_collision, kinetic_energy_loss_in_collisions
+- Context: - | maths: - | formulas: p = mv; E_k = mv^2/2
+- guide2025: A.2.11 (full, 0.9), A.2.13 (full, 0.8)
+- guide2016: 2.4 (full, 0.6)
+- Notes: Older paper 1 item (1999), answer D.
+
+### p1a-5287 - 1999 may sl
+Image: `site/images/p1a/5287.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: Finds the final equilibrium temperature when hot metal of equal mass is mixed with cold water. Uses that the metal has smaller specific heat capacity than water.
+- Concepts: specific_heat_capacity, thermal_equilibrium, heat_exchange_calorimetry
+- Context: calorimeter mixing | maths: algebra | formulas: Q = mcΔT
+- guide2025: B.1.9 (full, 0.9), B.1.7 (partial, 0.5)
+- guide2016: 3.1 (full, 0.6)
+- Notes: Older paper 1 item (1999), answer A. Final temperature T = 100c_m/(c_m + c_w) < 50 °C.
+
+### p1a-5288 - 1999 may sl
+Image: `site/images/p1a/5288.png` | difficulty 1 | **current** (1.0): covered by the current guide
+- Summary: Explains why metal feels cooler than wood at the same temperature. The answer is the higher thermal conductivity of metal, which draws thermal energy from the hand faster.
+- Concepts: thermal_conduction, thermal_conductivity, perception_of_temperature
+- Context: touching metal vs wood | maths: - | formulas: ΔQ/Δt = kAΔT/Δx
+- guide2025: B.1.12 (full, 0.9), B.1.10 (partial, 0.6)
+- guide2016: 3.1 (partial, 0.5)
+- Notes: Older paper 1 item (1999), answer D.
+
+### p1a-5289 - 1999 may sl
+Image: `site/images/p1a/5289.png` | difficulty 1 | **current** (1.0): covered by the current guide
+- Summary: Compares the conduction rate k/thickness for three materials and picks the one with the smallest value as the best insulator.
+- Concepts: thermal_conduction, thermal_conductivity, insulator_comparison
+- Context: building insulation products | maths: arithmetic | formulas: ΔQ/Δt = kAΔT/Δx
+- guide2025: B.1.12 (full, 0.9)
+- guide2016: 3.1 (partial, 0.5)
+- Notes: Older paper 1 item (1999), answer B. Ratios k/L: I = 3, II = 1, III = 2.
+
+### p1a-5290 - 1999 may sl
+Image: `site/images/p1a/5290.png` | difficulty 1 | **current** (1.0): covered by the current guide
+- Summary: Determines how absolute temperature must change to double the average molecular speed. Uses the link between temperature and average kinetic energy.
+- Concepts: kinetic_theory_temperature, average_kinetic_energy, rms_molecular_speed
+- Context: - | maths: algebra | formulas: E_k = (3/2)k_B T; E_k = mv^2/2
+- guide2025: B.1.5 (full, 0.9)
+- guide2016: 3.2 (full, 0.7)
+- Notes: Older paper 1 item (1999), answer D. Speed ∝ √T, so T must quadruple.
+
+### p1a-5291 - 1999 may sl
+Image: `site/images/p1a/5291.png` | difficulty 1 | **current** (1.0): covered by the current guide
+- Summary: Asks which direction the particles oscillate in a transverse wave travelling to the right. The answer is at right angles to the direction of travel.
+- Concepts: transverse_waves, wave_direction_of_oscillation
+- Context: - | maths: - | formulas: -
+- guide2025: C.2.1 (full, 0.9)
+- guide2016: 4.2 (full, 0.6)
+- Notes: Older paper 1 item (1999), answer D. Only the 'at right angles' statement is required by the given information.
+
+### p1a-5292 - 1999 may sl
+Image: `site/images/p1a/5292.png` | difficulty 1 | **current** (1.0): covered by the current guide
+- Summary: Asks how the frequency and wavelength of sound change when it passes from water into air. Frequency is set by the source and stays constant, while lower wave speed in air shortens the wavelength.
+- Concepts: wave_speed_wavelength_frequency, frequency_set_by_source
+- Context: sound transmission across water surface | maths: algebra | formulas: v = fλ
+- guide2025: C.2.2 (full, 0.8)
+- guide2016: 4.2 (full, 0.6)
+- Notes: Older paper 1 MCQ.
+
+### p1a-5293 - 1999 may sl
+Image: `site/images/p1a/5293.png` | difficulty 1 | **current** (1.0): covered by the current guide
+- Summary: Asks for the fundamental wavelength of a 1 m pipe closed at one end. A closed-open pipe has a node at the closed end and an antinode at the open end, so L = λ/4 and λ = 4 m.
+- Concepts: standing_waves_closed_open_pipe, fundamental_harmonic
+- Context: organ pipe | maths: algebra | formulas: L = λ/4 for closed-open pipe
+- guide2025: C.4.3 (full, 0.9)
+- guide2016: 4.4 (full, 0.6)
+- Notes: Older paper 1 MCQ.
+
+### p1a-5294 - 1999 may sl
+Image: `site/images/p1a/5294.png` | difficulty 1 | **current** (1.0): covered by the current guide
+- Summary: Asks for the name given to light whose electric field oscillates in a single direction. This is polarisation, which shows light is a transverse wave.
+- Concepts: polarisation_transverse_waves, electromagnetic_wave_nature
+- Context: - | maths: - | formulas: -
+- guide2025: C.2.4 (full, 0.8)
+- guide2016: 4.3 (partial, 0.5)
+- Notes: Older paper 1 MCQ.
+
+### p1a-5295 - 1999 may sl
+Image: `site/images/p1a/5295.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: Asks which arrow gives the direction of the net electric field at X from a +Q and a -Q charge. The field from +Q points away from it, the field from -Q points towards it, and the vector sum points down and to the right.
+- Concepts: electric_field_superposition, field_direction_from_charge_sign
+- Context: - | maths: vectors, trigonometry | formulas: E = kQ/r²; E = F/q
+- guide2025: D.2.6 (full, 0.8), D.2.7 (full, 0.7)
+- guide2016: 5.1 (partial, 0.4)
+- Notes: Older paper 1 MCQ.
+
+### p1a-5296 - 1999 may sl
+Image: `site/images/p1a/5296.png` | difficulty 1 | **current** (1.0): covered by the current guide
+- Summary: Asks how the Coulomb force changes when both charges are doubled and the separation is doubled. Doubling both charges gives ×4 and doubling the separation gives ÷4, so the force is unchanged.
+- Concepts: coulomb_law, inverse_square_law
+- Context: - | maths: algebra | formulas: F = kq1q2/r²
+- guide2025: D.2.2 (full, 0.9)
+- guide2016: 5.1 (partial, 0.4)
+- Notes: Older paper 1 MCQ.
+
+### p1a-5297 - 1999 may sl
+Image: `site/images/p1a/5297.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: Asks which circuit drains the battery fastest. The fastest drain happens when the total resistance is lowest, so the current and power are highest; this is two bulbs in parallel (R/2).
+- Concepts: series_parallel_resistance, power_drawn_from_source, energy_stored_in_battery
+- Context: battery powered bulbs | maths: arithmetic, algebra | formulas: R_parallel: 1/R = 1/R1 + 1/R2; P = V²/R; E = Pt
+- guide2025: B.5.13 (full, 0.8), B.5.12 (partial, 0.5)
+- guide2016: 5.2 (partial, 0.4)
+- Notes: Older paper 1 MCQ.
+
+### p1a-5298 - 1999 may sl
+Image: `site/images/p1a/5298.png` | difficulty 1 | **current** (1.0): covered by the current guide
+- Summary: Asks for the voltage across the 2R resistor in a series circuit with a 6 V supply. The total resistance is 3R, so the current is 2/R and the voltage across Y is 4 V.
+- Concepts: voltage_divider_series_resistors, ohms_law
+- Context: - | maths: algebra | formulas: V = IR; R_total = R1 + R2
+- guide2025: B.5.13 (full, 0.8), B.5.8 (partial, 0.5)
+- guide2016: 5.2 (full, 0.5)
+- Notes: Older paper 1 MCQ.
+
+### p1a-5299 - 1999 may sl
+Image: `site/images/p1a/5299.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: Asks for the correct relation between branch currents in a circuit with 20 Ω and 5 Ω resistors in parallel. The two parallel branches have the same voltage, so I3 = 4I2.
+- Concepts: parallel_branch_current_division, ohms_law, kirchhoff_current_law
+- Context: - | maths: algebra, arithmetic | formulas: V = IR; I1 + I2 = I3 (junction rule)
+- guide2025: B.5.13 (full, 0.8), B.5.10 (partial, 0.5)
+- guide2016: 5.2 (full, 0.5)
+- Notes: Older paper 1 MCQ.
+
+### p1a-5332 - 1999 nov sl
+Image: `site/images/p1a/5332.png` | difficulty 1 | **current** (1.0): covered by the current guide
+- Summary: Identify which phenomenon provides evidence for discrete electron energy levels in atoms. The answer is spectral lines, since their discrete wavelengths imply photons are emitted only when electrons move between fixed levels.
+- Concepts: discrete_energy_levels, emission_spectra, photon_emission_transitions
+- Context: - | maths: - | formulas: E = hf
+- guide2025: E.1.3 (full, 0.9)
+- guide2016: 7.1 (partial, 0.6)
+
+### p1a-5333 - 1999 nov sl
+Image: `site/images/p1a/5333.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: A charged sphere is held stationary between parallel plates by balancing electric force against weight. When the mass doubles and the voltage quadruples, find the new charge. Since Q is proportional to m/V, the new charge is Q/2.
+- Concepts: millikan_oil_drop, electric_force_balance_weight, charge_quantisation
+- Context: Millikan oil-drop style experiment | maths: algebra | formulas: F = qE; E = V/d; W = mg
+- guide2025: D.2.6 (full, 0.7), D.3.1 (partial, 0.5)
+- guide2016: 10.2 (partial, 0.4)
+
+### p1a-5334 - 1999 nov sl
+Image: `site/images/p1a/5334.png` | difficulty 1 | **current** (1.0): covered by the current guide
+- Summary: A nuclide of atomic number Z emits a beta-minus electron followed by a gamma ray. Find the new atomic number, which is Z+1 because beta-minus decay converts a neutron into a proton.
+- Concepts: beta_minus_decay, gamma_emission, conservation_of_charge_nucleon_number
+- Context: - | maths: - | formulas: ZX^A → Z+1 Y^A + e + gamma
+- guide2025: E.3.8 (full, 0.9)
+- guide2016: 7.3 (partial, 0.5)
+
+### p1a-5335 - 1999 nov sl
+Image: `site/images/p1a/5335.png` | difficulty 1 | **current** (1.0): covered by the current guide
+- Summary: After three half-lives the activity has halved three times. The factor by which it has diminished is 2^3 = 8.
+- Concepts: half_life, activity_decay
+- Context: - | maths: logs_exponentials | formulas: N = N0 (1/2)^(t/T1/2)
+- guide2025: E.3.11 (full, 0.9), E.3.12 (full, 0.8)
+- guide2016: 7.4 (partial, 0.5)
+
+### p1a-5336 - 1999 may hl
+Image: `site/images/p1a/5336.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: Two 1000 N forces act at about 120 degrees to each other, as shown in a top view of a tree stump being pulled. Estimate the magnitude of their resultant, which is about 1000 N.
+- Concepts: vector_addition, resultant_force, resultant_of_two_forces_at_angle
+- Context: tractors pulling a tree stump | maths: vectors, trigonometry | formulas: R² = A² + B² + 2AB cosθ
+- guide2025: A.2.4 (full, 0.8)
+- guide2016: 2.2 (partial, 0.5)
+
+### p1a-5337 - 1999 may hl
+Image: `site/images/p1a/5337.png` | difficulty 1 | **current** (1.0): covered by the current guide
+- Summary: An object starts from rest under constant resultant force, so its constant acceleration gives v² = 2as. Identify the graph that gives a straight line, which is s versus v².
+- Concepts: uniform_acceleration, linearising_kinematic_graph, equations_of_motion
+- Context: - | maths: graph_gradient_or_area | formulas: v² = u² + 2as
+- guide2025: A.1.6 (full, 0.85)
+- guide2016: 2.1 (partial, 0.5)
+
+### p1a-5338 - 1999 may hl
+Image: `site/images/p1a/5338.png` | difficulty 2 | **legacy** (0.0): not covered by the current guide
+- Summary: Density is mass over volume, with volume equal to the cube of side length. Propagate the given percentage uncertainties: 0.5% for mass plus 3 x 1.0% for length gives 3.5%.
+- Concepts: percentage_uncertainty_propagation, density_calculation, cube_volume_uncertainty
+- Context: - | maths: uncertainty_propagation, arithmetic | formulas: ρ = m/V; V = L³; Δρ/ρ = Δm/m + 3ΔL/L
+- guide2025: B.1.2 (partial, 0.4)
+- guide2016: 1.2 (full, 0.7)
+- Notes: The current guide has no explicit uncertainty objective, so the link is to density only.
+
+### p1a-5339 - 1999 may hl
+Image: `site/images/p1a/5339.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: The potential of a point charge is V = kQ/r, so log V = log(kQ) - log r is a straight line of gradient -1. Identify graph A, which has gradient -1.
+- Concepts: electric_potential_point_charge, log_linearisation, inverse_distance_relationship
+- Context: - | maths: logs_exponentials, graph_gradient_or_area | formulas: V = kQ/r; log V = log(kQ) - log r
+- guide2025: D.2.14 (full, 0.8)
+- guide2016: 10.2 (partial, 0.4)
+- Notes: The potential-distance relation is an HL objective in the current guide.
+
+### p1a-5356 - 1999 may hl
+Image: `site/images/p1a/5356.png` | difficulty 1 | **partly** (0.5): only partly covered by the current guide
+- Summary: Identify the equation of a sinusoidal transverse wave of amplitude A, period T and wavelength λ travelling in the positive x-direction. The answer is C, y = A sin2π(t/T + x/λ), which is wrong for a +x wave, so the correct form is y = A sin2π(t/T − x/λ), option A.
+- Concepts: travelling_wave_equation, wave_phase_direction
+- Context: - | maths: algebra, trigonometry | formulas: y = A sin2π(t/T − x/λ); v = λ/T
+- guide2025: C.2.2 (partial, 0.6), C.2.1 (partial, 0.4)
+- guide2016: 4.2 (partial, 0.4)
+
+### p1a-5357 - 1999 may hl
+Image: `site/images/p1a/5357.png` | difficulty 1 | **current** (1.0): covered by the current guide
+- Summary: Define what 'coherent' means for two light sources producing interference fringes. The answer is that they have a fixed phase relationship.
+- Concepts: coherence, interference_fringes
+- Context: - | maths: - | formulas: -
+- guide2025: C.3.8 (full, 0.8)
+- guide2016: 9.1 (partial, 0.4)
+
+### p1a-5358 - 1999 may hl
+Image: `site/images/p1a/5358.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: Choose which pattern of heard frequency (increasing, constant or decreasing) fits a train sounding its whistle as it approaches and then passes a platform observer. The keyed answer D gives constant then decreasing frequency, which conflicts with standard Doppler reasoning (approach should give higher frequency).
+- Concepts: doppler_effect, moving_source
+- Context: train whistle at a station | maths: - | formulas: f' = f v/(v ± us)
+- guide2025: C.5.1 (full, 0.8), C.5.2 (partial, 0.6)
+- guide2016: 4.4 (partial, 0.4)
+
+### p1a-5359 - 1999 may hl
+Image: `site/images/p1a/5359.png` | difficulty 1 | **current** (1.0): covered by the current guide
+- Summary: Microwaves of wavelength 4.0 cm reflect from a surface, forming a standing wave. Find the distance a detector moves between successive points of minimum intensity. The answer is λ/2 = 2.0 cm.
+- Concepts: standing_waves, node_spacing
+- Context: microwave reflection experiment | maths: arithmetic | formulas: node spacing = λ/2
+- guide2025: C.4.1 (full, 0.7), C.4.2 (partial, 0.5)
+- guide2016: 4.4 (partial, 0.4)
+
+### p1a-5360 - 1999 may hl
+Image: `site/images/p1a/5360.png` | difficulty 1 | **partly** (0.5): only partly covered by the current guide
+- Summary: State the electric potential and electric field inside a charged solid conducting sphere. The answer is that the potential is constant but not zero and the field is zero.
+- Concepts: electrostatic_equilibrium_conductor, electric_potential_inside_conductor
+- Context: - | maths: - | formulas: E = -ΔV/Δr
+- guide2025: D.2.17 (partial, 0.5), D.2.15 (partial, 0.4)
+- guide2016: 10.2 (partial, 0.4)
+
+### p1a-5361 - 1999 may hl
+Image: `site/images/p1a/5361.png` | difficulty 2 | **legacy** (0.0): not covered by the current guide
+- Summary: A wire is rewound from a solenoid of diameter D and length l into one of diameter D/2 and length 2l, carrying the same current. Find the new field strength. The answer is B, since the number of turns doubles and the length doubles, so n = N/l is unchanged.
+- Concepts: solenoid_field, turns_per_length
+- Context: - | maths: algebra | formulas: B = μ0 n I; wire length = N πD
+- guide2025: D.2.10 (none, 0.3)
+- guide2016: 5.3 (partial, 0.4)
+
+### p1a-5362 - 1999 may hl
+Image: `site/images/p1a/5362.png` | difficulty 1 | **partly** (0.5): only partly covered by the current guide
+- Summary: An alternating voltage with peak value 300 V is applied across a 50 Ω resistor. Find the average power dissipated. The answer is D, (300)²/(50×2), using V_rms = V_peak/√2.
+- Concepts: rms_voltage, average_power_ac
+- Context: - | maths: arithmetic | formulas: P_avg = V_rms²/R; V_rms = V_0/√2
+- guide2025: B.5.12 (partial, 0.5)
+- guide2016: 5.2 (partial, 0.4)
+
+### p1a-5363 - 1999 may hl
+Image: `site/images/p1a/5363.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: Two charges +Q and −Q form a triangle with point X. Identify which arrow shows the direction of the net electric field at X. The answer is B (arrow II, pointing down and to the right), since the field from the nearer −Q dominates over that from the more distant +Q.
+- Concepts: electric_field_superposition, field_direction_point_charges
+- Context: - | maths: vectors | formulas: E = kQ/r²
+- guide2025: D.2.6 (full, 0.7), D.2.8 (partial, 0.5)
+- guide2016: 10.2 (partial, 0.4)
+
+### p1a-5388 - 1999 nov hl
+Image: `site/images/p1a/5388.png` | difficulty 2 | **legacy** (0.0): not covered by the current guide
+- Summary: Identify which pair of variables gives a straight line when plotting the thermistor relation I = Ke^(-A/T). The answer is ln I against 1/T.
+- Concepts: exponential_relationship_linearisation, thermistor_temperature_dependence, straight_line_graph_variables
+- Context: thermistor current | maths: logs_exponentials, graph_gradient_or_area | formulas: ln I = ln K − A/T
+- guide2025: B.5.11 (partial, 0.4)
+- guide2016: 
+- Notes: Answer D. Older-paper question on linearising data.
+
+### p1a-5389 - 1999 nov hl
+Image: `site/images/p1a/5389.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: A small hot copper block contacts a larger cool copper block, and the question asks how their temperature changes compare at equilibrium. The answer is that the small block changes temperature the most.
+- Concepts: thermal_equilibrium, specific_heat_capacity_energy_balance, heat_transfer_conservation
+- Context: - | maths: algebra | formulas: Q = mcΔT
+- guide2025: B.1.9 (full, 0.6), B.1.7 (partial, 0.4)
+- guide2016: 
+- Notes: Answer B: same material, so mcΔT balances and the smaller mass changes temperature more.
+
+### p1a-5390 - 1999 nov hl
+Image: `site/images/p1a/5390.png` | difficulty 1 | **current** (1.0): covered by the current guide
+- Summary: A substance heated at a constant power has a temperature-time graph with flat regions. The question asks which regions show the substance as a mixture of two phases. The answer is LM and NO.
+- Concepts: phase_change_at_constant_temperature, two_phase_coexistence, heating_curve
+- Context: - | maths: graph_gradient_or_area | formulas: Q = mL
+- guide2025: B.1.8 (full, 0.7)
+- guide2016: 
+- Notes: Answer B: flat regions at constant temperature are phase changes.
+
+### p1a-5391 - 1999 nov hl
+Image: `site/images/p1a/5391.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: Using the same heating graph, the question asks in which region the specific heat capacity is greatest. The answer is OP, where the temperature rises most slowly for a given power.
+- Concepts: specific_heat_capacity, temperature_time_graph_gradient, heating_curve
+- Context: - | maths: graph_gradient_or_area | formulas: Q = mcΔT
+- guide2025: B.1.9 (full, 0.6)
+- guide2016: 
+- Notes: Answer D: at constant power, a shallower gradient means larger mc, so OP has the greatest c among the heated (non-phase-change) regions.
+
+### p1a-5392 - 1999 nov hl
+Image: `site/images/p1a/5392.png` | difficulty 1 | **current** (1.0): covered by the current guide
+- Summary: A gas is isothermally compressed and the question asks for the best microscopic explanation of the pressure rise. The answer is that molecules hit the walls more frequently.
+- Concepts: kinetic_theory_pressure, isothermal_compression, molecular_collision_frequency
+- Context: - | maths: - | formulas: P = 1/3 ρv²
+- guide2025: B.3.6 (full, 0.7)
+- guide2016: 
+- Notes: Answer D: temperature is constant so molecular speeds are unchanged.
+
+### p1a-5393 - 1999 nov hl
+Image: `site/images/p1a/5393.png` | difficulty 1 | **current** (1.0): covered by the current guide
+- Summary: Two identical vessels hold equal numbers of moles of CO2 and H2 at the same temperature, and the question asks how their pressures compare. The answer is that the pressures are the same.
+- Concepts: ideal_gas_law, amount_of_substance, pressure_temperature_volume_relation
+- Context: - | maths: - | formulas: PV = nRT
+- guide2025: B.3.5 (full, 0.7)
+- guide2016: 
+- Notes: Answer A: ideal gas behaviour assumed at room temperature, so pressure depends only on n, V and T.
+
+### p1a-5394 - 1999 nov hl
+Image: `site/images/p1a/5394.png` | difficulty 2 | **partly** (0.5): only partly covered by the current guide
+- Summary: The solid curve shows a Maxwell-Boltzmann speed distribution, and the question asks which dotted curve correctly shows the distribution at a higher temperature. The answer is the diagram where the peak is lower, shifted to higher speed and broader.
+- Concepts: maxwell_boltzmann_distribution, temperature_and_molecular_speed, distribution_shape_change
+- Context: - | maths: graph_gradient_or_area | formulas: E_k = 3/2 k_B T
+- guide2025: B.1.5 (partial, 0.5)
+- guide2016: 
+- Notes: Answer B. The distribution shape is not in the current guide objectives explicitly, so coverage is partial.
+
+### p1a-5395 - 1999 nov hl
+Image: `site/images/p1a/5395.png` | difficulty 1 | **legacy** (0.0): not covered by the current guide
+- Summary: Two iron rods of different lengths are heated by the same temperature rise, and the question asks how their changes in length compare. The answer is that the longer rod changes more.
+- Concepts: linear_thermal_expansion, temperature_change_and_length
+- Context: - | maths: arithmetic | formulas: ΔL = αLΔT
+- guide2025: B.1.3 (partial, 0.3)
+- guide2016: 
+- Notes: Answer B. Thermal expansion itself is not an explicit objective in the current guide.
+
+### p1a-5324 - 1999 nov sl
+Image: `site/images/p1a/5324.png` | difficulty 1 | **current** (1.0): covered by the current guide
+- Summary: Given a double-slit interference pattern, the question asks for the path difference from slits X and Y to point P, which lies on a bright fringe. The answer is a whole-number multiple of the wavelength.
+- Concepts: double_slit_interference, path_difference, constructive_interference
+- Context: - | maths: arithmetic | formulas: path difference = nλ (constructive)
+- guide2025: C.3.9 (full, 0.9), C.3.8 (partial, 0.5)
+- guide2016: 9.2 (partial, 0.4), 4.4 (partial, 0.4)
+- Notes: Paper 1 SL question from the 1999 paper; the older guide places interference in the waves topic.
+
+### p1a-5325 - 1999 nov sl
+Image: `site/images/p1a/5325.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: Two uncharged touching spheres are charged by induction with a negative rod nearby, then separated and the rod removed. The question asks for the resulting charges on R and S.
+- Concepts: electrostatic_induction, charge_conservation, charge_redistribution_in_conductors
+- Context: - | maths: - | formulas: -
+- guide2025: D.2.5 (full, 0.9), D.2.3 (partial, 0.6)
+- guide2016: 10.1 (partial, 0.3)
+- Notes: Charging by induction; the answer requires the repelled electrons in S to be left positively charged.
+
+### p1a-5326 - 1999 nov sl
+Image: `site/images/p1a/5326.png` | difficulty 1 | **current** (1.0): covered by the current guide
+- Summary: An alpha particle approaches a gold nucleus head-on, and the question asks which graph shows electrostatic force against distance from the nucleus. The force follows an inverse-square law.
+- Concepts: coulomb_force_inverse_square, alpha_scattering, graph_shape_interpretation
+- Context: Rutherford gold foil scattering | maths: graph_gradient_or_area | formulas: F = k q1 q2 / r^2
+- guide2025: D.2.2 (full, 0.9), E.1.1 (partial, 0.6)
+- guide2016: 10.1 (partial, 0.4), 7.1 (partial, 0.4)
+- Notes: Requires recognising an inverse-square (1/s^2) curve.
+
+### p1a-5327 - 1999 nov sl
+Image: `site/images/p1a/5327.png` | difficulty 1 | **current** (1.0): covered by the current guide
+- Summary: Two identically charged balls repel with equal and opposite forces. The question asks which diagram shows the forces after the charge on the left ball is doubled, using Coulomb's law and Newton's third law.
+- Concepts: coulomb_force, newtons_third_law_action_reaction, charge_dependence_of_force
+- Context: - | maths: algebra | formulas: F = k q1 q2 / r^2
+- guide2025: D.2.2 (full, 0.9), A.2.1 (partial, 0.6)
+- guide2016: 10.1 (partial, 0.4)
+- Notes: Forces on the two balls are equal and opposite, so the right ball's force also doubles.
+
+### p1a-5328 - 1999 nov sl
+Image: `site/images/p1a/5328.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: An electron starts from rest near a negative plate and accelerates towards a positive plate in a uniform field. The question asks which graph shows kinetic energy against distance moved from the plate.
+- Concepts: uniform_electric_field, work_energy_theorem_electric, kinetic_energy_linear_in_displacement
+- Context: - | maths: graph_gradient_or_area | formulas: E = V/d; Ek = qEs; W = qΔV
+- guide2025: D.3.1 (full, 0.8), D.2.9 (partial, 0.6), A.3.5 (partial, 0.5)
+- guide2016: 10.1 (partial, 0.4)
+- Notes: The field is uniform, so the force and work are constant with distance, giving a straight line.
+
+### p1a-5329 - 1999 nov sl
+Image: `site/images/p1a/5329.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: A resistance wire is cut in half and the two pieces are connected in parallel. The question asks for the effective resistance, which follows from resistance being proportional to length and from parallel combination rules.
+- Concepts: resistance_proportional_to_length, parallel_resistors, resistivity
+- Context: - | maths: arithmetic, algebra | formulas: R = ρL/A; 1/R_total = 1/R1 + 1/R2
+- guide2025: B.5.9 (full, 0.8), B.5.13 (full, 0.8)
+- guide2016: 5.2 (partial, 0.4)
+- Notes: Each half has R/2, and two in parallel give R/4.
+
+### p1a-5330 - 1999 nov sl
+Image: `site/images/p1a/5330.png` | difficulty 1 | **current** (1.0): covered by the current guide
+- Summary: A battery is connected across a lamp, and a second identical lamp is added in series. The question asks how the battery current changes.
+- Concepts: series_resistance, ohms_law_current, battery_current
+- Context: - | maths: - | formulas: V = IR; R_total = R1 + R2
+- guide2025: B.5.13 (full, 0.8), B.5.10 (partial, 0.5)
+- guide2016: 5.2 (partial, 0.4)
+
+### p1a-5331 - 1999 nov sl
+Image: `site/images/p1a/5331.png` | difficulty 1 | **current** (1.0): covered by the current guide
+- Summary: The question asks for the best definition of electromagnetic induction. The answer is the production of an emf by a changing magnetic flux.
+- Concepts: electromagnetic_induction, faradays_law, magnetic_flux
+- Context: - | maths: - | formulas: ε = -NΔΦ/Δt
+- guide2025: D.4.2 (full, 0.9), D.4.1 (partial, 0.5)
+- guide2016: 11.1 (full, 0.8)
+- Notes: Electromagnetic induction is an AHL topic in the current guide (HL only).
+
+### p1a-5340 - 1999 may hl
+Image: `site/images/p1a/5340.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: Identify which speed-versus-time graph best represents a tennis ball dropped and bouncing several times. Speed rises linearly during each fall and falls linearly on each bounce, with peak speeds decreasing.
+- Concepts: free_fall_motion, coefficient_of_restitution, speed_time_graph
+- Context: bouncing tennis ball | maths: graph_gradient_or_area | formulas: v = u + at
+- guide2025: A.1.2 (full, 0.7), A.1.6 (partial, 0.5)
+- guide2016: 2.1 (full, 0.6)
+- Notes: Mostly SL content in a HL-labelled 1999 paper.
+
+### p1a-5341 - 1999 may hl
+Image: `site/images/p1a/5341.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: A train car coasting at constant speed loses sand vertically through a hole with no horizontal external force. Decide how its speed changes.
+- Concepts: conservation_of_momentum, variable_mass
+- Context: train car leaking sand | maths: - | formulas: p = mv
+- guide2025: A.2.7 (full, 0.8), A.2.10 (partial, 0.5)
+- guide2016: 2.4 (full, 0.7)
+
+### p1a-5342 - 1999 may hl
+Image: `site/images/p1a/5342.png` | difficulty 1 | **current** (1.0): covered by the current guide
+- Summary: Two 10 kg blocks on a frictionless surface are pulled by a 30 N force through a connecting rope. Find the tension in the rope.
+- Concepts: newtons_second_law, tension
+- Context: - | maths: arithmetic | formulas: F = ma; a = F/m_total
+- guide2025: A.2.1 (full, 0.8), A.2.5 (partial, 0.6)
+- guide2016: 2.2 (full, 0.7)
+
+### p1a-5343 - 1999 may hl
+Image: `site/images/p1a/5343.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: Sand falls vertically onto a belt moving at constant speed v at mass rate μ. Find the minimum power needed to keep the belt moving at constant speed.
+- Concepts: impulse_momentum_change_of_mass, power_energy_dissipation
+- Context: conveyor belt loaded with sand | maths: algebra | formulas: P = Fv; F = (Δm/Δt)v
+- guide2025: A.2.10 (full, 0.7), A.3.9 (full, 0.7)
+- guide2016: 2.3 (full, 0.6), 2.4 (partial, 0.5)
+
+### p1a-5344 - 1999 may hl
+Image: `site/images/p1a/5344.png` | difficulty 1 | **current** (1.0): covered by the current guide
+- Summary: Two freely moving objects collide and stick together and still move. State how total kinetic energy and total momentum change.
+- Concepts: inelastic_collision, conservation_of_momentum
+- Context: - | maths: - | formulas: p = mv; Ek = ½mv²
+- guide2025: A.2.11 (full, 0.8), A.2.13 (full, 0.6)
+- guide2016: 2.4 (full, 0.7)
+
+### p1a-5345 - 1999 may hl
+Image: `site/images/p1a/5345.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: A force P up a slope of angle θ just stops a block of mass M slipping down, with static friction coefficient μ. Find the minimum P.
+- Concepts: friction_on_incline, equilibrium_of_forces
+- Context: block on inclined plane | maths: trigonometry | formulas: P + μN = Mg sinθ; N = Mg cosθ
+- guide2025: A.2.4 (full, 0.7), A.2.5 (full, 0.7)
+- guide2016: 2.2 (full, 0.7)
+
+### p1a-5346 - 1999 may hl
+Image: `site/images/p1a/5346.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: Two springs of equal unstretched length with constants k1 and k2 carry masses m1 and m2 and oscillate with equal periods. Find the relation between masses and spring constants.
+- Concepts: spring_mass_period, simple_harmonic_motion
+- Context: - | maths: algebra | formulas: T = 2π√(m/k)
+- guide2025: C.1.5 (full, 0.8)
+- guide2016: 4.1 (partial, 0.5)
+
+### p1a-5347 - 1999 may hl
+Image: `site/images/p1a/5347.png` | difficulty 1 | **current** (1.0): covered by the current guide
+- Summary: Planet X has half the radius of planet Y and the same density. Find the ratio of surface gravitational field strengths gX/gY.
+- Concepts: gravitational_field_strength, density_mass_relation
+- Context: planets | maths: algebra | formulas: g = GM/r²; M = (4/3)πr³ρ
+- guide2025: D.1.4 (full, 0.8)
+- guide2016: 6.2 (full, 0.7)
+- Notes: Answer follows from g = GM/r² with M ∝ ρr³, so g ∝ ρr.
+
+### p1a-5276 - 1999 may sl
+Image: `site/images/p1a/5276.png` | difficulty 1 | **legacy** (0.0): not covered by the current guide
+- Summary: Asks which listed unit is a fundamental SI unit. The answer is the ampere, the SI base unit of electric current.
+- Concepts: si_base_units, derived_vs_fundamental_units
+- Context: - | maths: - | formulas: -
+- guide2025: A.1.1 (none, 0.3)
+- guide2016: 1.2 (full, 0.6)
+- Notes: Measurement and units are not a named objective in the current guide.
+
+### p1a-5277 - 1999 may sl
+Image: `site/images/p1a/5277.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: Two 1000 N forces act on a tree stump at 120 degrees to each other, as shown in a top view. Asks for the best estimate of the magnitude of their resultant. The answer is 1000 N.
+- Concepts: vector_addition_of_forces, resultant_force
+- Context: tractors pulling a tree stump | maths: vectors, trigonometry | formulas: R^2 = F1^2 + F2^2 + 2F1F2cosθ
+- guide2025: A.2.4 (full, 0.7)
+- guide2016: 2.2 (full, 0.6)
+- Notes: Estimation from a scale diagram is acceptable; the angle between the forces is about 120 degrees.
+
+### p1a-5278 - 1999 may sl
+Image: `site/images/p1a/5278.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: An object starts from rest under a constant resultant force. Asks which graph of measured quantities gives a straight line. The answer is s versus v squared, because v^2 = 2as.
+- Concepts: uniform_acceleration_kinematics, linearising_graphs
+- Context: - | maths: algebra, graph_gradient_or_area | formulas: v^2 = u^2 + 2as
+- guide2025: A.1.6 (full, 0.8), A.2.1 (partial, 0.5)
+- guide2016: 2.1 (full, 0.6)
+
+### p1a-5279 - 1999 may sl
+Image: `site/images/p1a/5279.png` | difficulty 1 | **current** (1.0): covered by the current guide
+- Summary: Asks which velocity-time graph represents an object under a constant resultant force. The answer is a straight line through the origin, since constant force gives constant acceleration.
+- Concepts: uniform_acceleration, velocity_time_graph
+- Context: - | maths: graph_gradient_or_area | formulas: F = ma; v = u + at
+- guide2025: A.1.7 (full, 0.7), A.2.1 (partial, 0.6)
+- guide2016: 2.2 (partial, 0.5)
+
+### p1a-5280 - 1999 may sl
+Image: `site/images/p1a/5280.png` | difficulty 1 | **current** (1.0): covered by the current guide
+- Summary: A car moves at constant velocity with a total weight of 1000 N. Asks what the resultant force on the car must be. The answer is zero.
+- Concepts: newtons_first_law, equilibrium_of_forces
+- Context: car travelling at constant velocity | maths: - | formulas: F_net = ma
+- guide2025: A.2.1 (full, 0.7)
+- guide2016: 2.2 (full, 0.6)
+
+### p1a-5281 - 1999 may sl
+Image: `site/images/p1a/5281.png` | difficulty 3 | **current** (1.0): covered by the current guide
+- Summary: A coasting train car leaks sand horizontally at a constant rate with no friction. Asks how its speed changes. The answer is that it remains constant, because the sand leaves with the car's horizontal velocity.
+- Concepts: conservation_of_momentum, variable_mass_systems
+- Context: train car losing sand | maths: - | formulas: p = mv; F = Δp/Δt
+- guide2025: A.2.7 (full, 0.7), A.2.10 (full, 0.6)
+- guide2016: 2.4 (full, 0.6)
+- Notes: Requires recognising that the falling sand carries the car's horizontal momentum away with it, so no horizontal external force acts.
+
+### p1a-5282 - 1999 may sl
+Image: `site/images/p1a/5282.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: Two 10 kg blocks joined by a rope are pulled by a 30 N horizontal force on a frictionless surface. Asks for the tension in the connecting rope. The answer is 15 N.
+- Concepts: newtons_second_law, tension_in_connected_bodies
+- Context: - | maths: arithmetic, algebra | formulas: F = ma; a = F/m_total; T = m a
+- guide2025: A.2.4 (full, 0.6), A.2.5 (partial, 0.5)
+- guide2016: 2.2 (full, 0.6)
+
+### p1a-5283 - 1999 may sl
+Image: `site/images/p1a/5283.png` | difficulty 1 | **current** (1.0): covered by the current guide
+- Summary: A woman standing on the ground has a weight of 500 N. Asks which force is the Newton's third law reaction to her weight. The answer is the woman pulling the Earth upward with 500 N.
+- Concepts: newtons_third_law, force_pairs
+- Context: person standing on ground | maths: - | formulas: W = mg
+- guide2025: A.2.2 (full, 0.7), A.2.1 (partial, 0.5)
+- guide2016: 2.2 (full, 0.6)
+
+### p1a-5300 - 1999 may sl
+Image: `site/images/p1a/5300.png` | difficulty 1 | **current** (1.0): covered by the current guide
+- Summary: Two antiparallel currents flow in wires P and Q. Students identify the direction of the magnetic field at Q due to P and the resulting force on Q.
+- Concepts: magnetic_field_of_straight_wire, force_between_parallel_currents
+- Context: - | maths: - | formulas: F/L = μ0 I1 I2/(2πr)
+- guide2025: D.3.6 (full, 0.9), D.2.10 (partial, 0.5)
+- guide2016: 
+
+### p1a-5301 - 1999 may sl
+Image: `site/images/p1a/5301.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: A straight wire carries an increasing current and a loop lies beneath it. Students determine the direction of the induced current in the loop.
+- Concepts: faradays_law, lenzs_law, magnetic_field_of_straight_wire
+- Context: - | maths: - | formulas: ε = -NΔΦ/Δt
+- guide2025: D.4.2 (full, 0.9), D.4.4 (full, 0.9)
+- guide2016: 
+
+### p1a-5302 - 1999 may sl
+Image: `site/images/p1a/5302.png` | difficulty 1 | **partly** (0.5): only partly covered by the current guide
+- Summary: A transformer with 10 primary and 100 secondary turns is connected to a steady 20 V battery. Students find the steady-state output voltage.
+- Concepts: transformer_action, steady_dc_no_induction
+- Context: - | maths: arithmetic | formulas: Vout/Vin = Ns/Np
+- guide2025: D.4.2 (partial, 0.5)
+- guide2016: 
+- Notes: Transformers are not named explicitly in the current guide objectives given.
+
+### p1a-5303 - 1999 may sl
+Image: `site/images/p1a/5303.png` | difficulty 1 | **current** (1.0): covered by the current guide
+- Summary: A charged oil drop of mass m and charge q is stationary between horizontal parallel plates a distance d apart. Students find the required potential difference.
+- Concepts: electric_field_between_parallel_plates, equilibrium_of_charged_particle
+- Context: Millikan oil drop experiment | maths: algebra | formulas: E = V/d; qE = mg
+- guide2025: D.2.9 (full, 0.9), D.2.6 (full, 0.8)
+- guide2016: 
+
+### p1a-5304 - 1999 may sl
+Image: `site/images/p1a/5304.png` | difficulty 1 | **current** (1.0): covered by the current guide
+- Summary: Oxygen-15 with half-life about 2 minutes decays to nitrogen-15. Students find the masses of oxygen and nitrogen after 4 minutes.
+- Concepts: radioactive_half_life, radioactive_decay_product_mass
+- Context: - | maths: arithmetic | formulas: N = N0 (1/2)^(t/T1/2)
+- guide2025: E.3.11 (full, 0.9), E.3.12 (full, 0.8)
+- guide2016: 
+
+### p1a-5305 - 1999 may sl
+Image: `site/images/p1a/5305.png` | difficulty 1 | **current** (1.0): covered by the current guide
+- Summary: A nuclide X undergoes a sequence of decays that increases its proton number by 2. Students choose the sequence of emitted radiations that could produce this.
+- Concepts: alpha_beta_decay_changes, nuclear_decay_equations
+- Context: - | maths: - | formulas: -
+- guide2025: E.3.8 (full, 0.9), E.3.7 (partial, 0.6)
+- guide2016: 
+
+### p1a-5306 - 1999 nov sl
+Image: `site/images/p1a/5306.png` | difficulty 1 | **partly** (0.5): only partly covered by the current guide
+- Summary: Gravitational field strength in N/kg is to be expressed in equivalent base units. Students pick the equivalent unit.
+- Concepts: gravitational_field_strength, units_equivalence
+- Context: - | maths: - | formulas: g = F/m; N = kg m s^-2
+- guide2025: A.2.6 (partial, 0.6)
+- guide2016: 
+
+### p1a-5307 - 1999 nov sl
+Image: `site/images/p1a/5307.png` | difficulty 1 | **current** (1.0): covered by the current guide
+- Summary: A ball is thrown vertically upwards and falls back down. Students compare the directions of its velocity and acceleration vectors during flight.
+- Concepts: projectile_motion_vertical, velocity_acceleration_direction
+- Context: - | maths: - | formulas: v = u + at
+- guide2025: A.1.2 (full, 0.8), A.1.8 (partial, 0.6)
+- guide2016: 
+
+### p1a-5308 - 1999 nov sl
+Image: `site/images/p1a/5308.png` | difficulty 1 | **current** (1.0): covered by the current guide
+- Summary: A trolley runs from rest down a frictionless slope onto a level track. The student selects the velocity-time graph that shows uniform acceleration on the slope followed by constant velocity on the level section.
+- Concepts: velocity_time_graph, uniform_acceleration_on_incline, constant_velocity_no_resultant_force
+- Context: trolley on sloping track | maths: graph_gradient_or_area | formulas: a = g sinθ on slope; v = u + at
+- guide2025: A.1.2 (full, 0.8), A.1.7 (partial, 0.6)
+- guide2016: 2.1 (full, 0.8)
+- Notes: Older paper 1 style question (1999).
+
+### p1a-5309 - 1999 nov sl
+Image: `site/images/p1a/5309.png` | difficulty 1 | **current** (1.0): covered by the current guide
+- Summary: A ball is thrown vertically upwards. The student must state which forces act on it at the top of its path.
+- Concepts: weight_at_top_of_flight, free_body_diagram
+- Context: thrown ball | maths: - | formulas: W = mg
+- guide2025: A.2.3 (full, 0.8), A.2.6 (partial, 0.6)
+- guide2016: 2.2 (full, 0.7)
+- Notes: Common misconception: the ball has zero velocity but weight still acts.
+
+### p1a-5310 - 1999 nov sl
+Image: `site/images/p1a/5310.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: A car accelerates uniformly from rest past equally spaced markers and reaches 140 km/h at Marker 2. The student identifies where its speed is 70 km/h.
+- Concepts: uniform_acceleration_v_squared, equations_of_motion
+- Context: racing car | maths: algebra | formulas: v^2 = u^2 + 2as
+- guide2025: A.1.6 (full, 0.8)
+- guide2016: 2.1 (full, 0.8)
+- Notes: Speed halving occurs at a quarter of the distance, since v^2 is proportional to s.
+
+### p1a-5311 - 1999 nov sl
+Image: `site/images/p1a/5311.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: Velocity-time graphs for a car starting from rest and a truck at constant speed are shown. The student compares the distances travelled at time T using areas under the graphs.
+- Concepts: displacement_area_under_graph, velocity_time_graph
+- Context: car overtaking a truck | maths: graph_gradient_or_area | formulas: s = area under v-t graph
+- guide2025: A.1.3 (full, 0.7), A.1.5 (partial, 0.5)
+- guide2016: 2.1 (full, 0.8)
+- Notes: Equal speeds at T do not mean equal distances; the area under the truck's line is larger.
+
+### p1a-5312 - 1999 nov sl
+Image: `site/images/p1a/5312.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: A tow-truck alone has maximum acceleration a. The student finds its maximum acceleration when towing a van of twice its mass, ignoring friction.
+- Concepts: newtons_second_law, resultant_force_system
+- Context: tow-truck towing a van | maths: algebra | formulas: F = ma
+- guide2025: A.2.1 (full, 0.8), A.2.4 (full, 0.7)
+- guide2016: 2.2 (full, 0.8)
+- Notes: Same driving force, total mass becomes three times the truck mass.
+
+### p1a-5313 - 1999 nov sl
+Image: `site/images/p1a/5313.png` | difficulty 1 | **current** (1.0): covered by the current guide
+- Summary: A heavy iron ball and a light wooden ball are dropped together from the same height. The student chooses the correct observation about which lands first, and the matching explanation.
+- Concepts: gravitational_acceleration_independent_of_mass, weight_proportional_to_mass
+- Context: free fall of balls | maths: - | formulas: g = F/m; a = g
+- guide2025: A.2.6 (full, 0.7), D.1.4 (partial, 0.6)
+- guide2016: 6.2 (partial, 0.5)
+- Notes: Classic misconception that heavier objects fall faster.
+
+### p1a-5314 - 1999 nov sl
+Image: `site/images/p1a/5314.png` | difficulty 1 | **current** (1.0): covered by the current guide
+- Summary: A mass oscillates on a vertical spring. The student identifies the point(s) of the motion where the resultant force is zero.
+- Concepts: simple_harmonic_motion_equilibrium, net_force_in_oscillation
+- Context: mass on vertical spring | maths: - | formulas: F = -kx; T = 2π√(m/k)
+- guide2025: C.1.1 (full, 0.8), A.2.5 (partial, 0.6)
+- guide2016: 4.1 (full, 0.6)
+- Notes: Midpoint is the equilibrium position where spring force balances weight.
+
+### p1a-5315 - 1999 nov sl
+Image: `site/images/p1a/5315.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: A puck moves in a horizontal circle on a frictionless table when its string snaps. The student selects the labelled path that gives its subsequent motion.
+- Concepts: tangential_velocity_after_string_snaps, newtons_first_law
+- Context: puck on air table | maths: vectors | formulas: F = mv^2/r
+- guide2025: A.2.15 (full, 0.8), A.2.16 (partial, 0.6)
+- guide2016: 6.1 (full, 0.8)
+- Notes: Velocity is tangent to the circle, so the puck moves off along the tangent, not radially.
+
+### p1a-5348 - 1999 may hl
+Image: `site/images/p1a/5348.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: Two identical satellites orbit the same planet at different radii. The question asks how the kinetic and potential energies of P (the inner satellite) compare with those of Q.
+- Concepts: orbital_kinetic_energy, gravitational_potential_energy, circular_orbit_speed
+- Context: satellite orbit | maths: algebra | formulas: Ek = GMm/2r; Ep = -GMm/r
+- guide2025: D.1.7 (full, 0.7), D.1.14 (partial, 0.5)
+- guide2016: 6.2 (full, 0.5)
+- Notes: Older exam paper (1999) with HL-level content on orbital energy.
+
+### p1a-5349 - 1999 may hl
+Image: `site/images/p1a/5349.png` | difficulty 1 | **current** (1.0): covered by the current guide
+- Summary: A mass on a string moves at constant speed in a horizontal circle. The question asks which quantity is zero at all points: angular momentum, linear acceleration, linear momentum or angular acceleration.
+- Concepts: uniform_circular_motion, centripetal_acceleration, angular_acceleration
+- Context: conical pendulum | maths: vectors | formulas: a = v^2/r; L = Iω; τ = Iα
+- guide2025: A.2.14 (full, 0.7), A.4.3 (partial, 0.4)
+- guide2016: 6.1 (full, 0.6)
+- Notes: Older exam paper (1999). Angular acceleration is zero because the speed is constant, but centripetal acceleration is not zero.
+
+### p1a-5350 - 1999 may hl
+Image: `site/images/p1a/5350.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: A hot metal block at 100 °C with mass equal to a cold water mass at 0 °C is placed in the water. The question asks for the equilibrium temperature, given the metal's specific heat capacity is less than water's.
+- Concepts: specific_heat_capacity, thermal_equilibrium, heat_exchange_calorimetry
+- Context: calorimeter experiment | maths: algebra | formulas: Q = mcΔT
+- guide2025: B.1.9 (full, 0.8)
+- guide2016: 3.2 (full, 0.5)
+- Notes: Older exam paper (1999).
+
+### p1a-5351 - 1999 may hl
+Image: `site/images/p1a/5351.png` | difficulty 2 | **legacy** (0.0): not covered by the current guide
+- Summary: A straight brass-iron bimetallic strip is heated or cooled. The question asks which way the strip bends when its temperature increases and when it decreases.
+- Concepts: linear_thermal_expansion, bimetallic_strip
+- Context: bimetallic strip thermostat | maths: arithmetic | formulas: ΔL = αLΔT
+- guide2025: 
+- guide2016: 3.1 (partial, 0.3)
+- Notes: Older exam paper (1999). Thermal expansion is not named explicitly in the current guide.
+
+### p1a-5352 - 1999 may hl
+Image: `site/images/p1a/5352.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: Three insulating products have different conductivities and thicknesses. The question asks which gives the best insulation for a given cross-sectional area.
+- Concepts: thermal_conduction, thermal_resistance
+- Context: building insulation | maths: arithmetic | formulas: ΔQ/Δt = kAΔT/Δx
+- guide2025: B.1.12 (full, 0.8)
+- guide2016: 3.3 (full, 0.5)
+- Notes: Older exam paper (1999). Insulation is judged by thickness/conductivity: I 0.33, II 1.0, III 0.5.
+
+### p1a-5353 - 1999 may hl
+Image: `site/images/p1a/5353.png` | difficulty 3 | **current** (1.0): covered by the current guide
+- Summary: An ideal gas expands isothermally absorbing heat Q, then returns to its original volume adiabatically. The question asks how the internal energy change in the adiabatic step compares with Q.
+- Concepts: adiabatic_process, first_law_thermodynamics, internal_energy_ideal_gas
+- Context: - | maths: logs_exponentials, algebra | formulas: Q = ΔU + W; ΔU = (3/2)nRΔT; PV^(5/3) = constant
+- guide2025: B.4.1 (full, 0.7), B.4.10 (partial, 0.5)
+- guide2016: 3.3 (partial, 0.3)
+- Notes: Older exam paper (1999). The adiabatic step is a compression, so the gas warms and ΔU = W on gas, which exceeds Q.
+
+### p1a-5354 - 1999 may hl
+Image: `site/images/p1a/5354.png` | difficulty 1 | **current** (1.0): covered by the current guide
+- Summary: A transverse wave travels from left to right. The question asks what direction the oscillations must be, given only this information.
+- Concepts: transverse_waves, wave_direction_of_oscillation
+- Context: - | maths: - | formulas: -
+- guide2025: C.2.1 (full, 0.8)
+- guide2016: 4.1 (full, 0.7)
+- Notes: Older exam paper (1999).
+
+### p1a-5355 - 1999 may hl
+Image: `site/images/p1a/5355.png` | difficulty 1 | **current** (1.0): covered by the current guide
+- Summary: Light in glass with critical angle 42° meets the glass-air interface at 45°. The question asks what happens to the light at that angle of incidence.
+- Concepts: critical_angle, total_internal_reflection, snells_law
+- Context: optical fibre | maths: trigonometry | formulas: n1 sinθ1 = n2 sinθ2; sin θc = n2/n1
+- guide2025: C.3.5 (full, 0.8)
+- guide2016: 4.4 (partial, 0.5)
+- Notes: Older exam paper (1999). Angle of incidence exceeds the critical angle, so total internal reflection occurs.
+
 ## physics-p1b (634 questions)
 
 ### p1b-14 - 2025 may sl/hl
@@ -50351,7 +51555,7 @@ Image: `site/None` | difficulty 1 | **legacy** (0.0): not covered by the current
   - part 20 [2] show: cosmological_redshift, scale_factor_of_universe -> C.5.4/partial
 - Notes: The cosmological redshift z = ΔΛ/λ = R/R0 - 1 appears in the 2016 guide's Option D (cosmology). The 2025 guide has no explicit cosmological redshift and scale factor objective.
 
-## physics-p2 (3444 questions)
+## physics-p2 (3554 questions)
 
 ### p2-5 - 2016 may hl
 Image: `site/images/p2/5_1.png` | difficulty 2 | **current** (1.0): covered by the current guide
@@ -90201,3 +91405,1208 @@ Image: `site/images/p2/3259_1.png` | difficulty 2 | **current** (1.0): covered b
 - guide2025: A.5.12 (full, 0.8)
 - guide2016: A.2 (full, 0.7)
   - part G3 [4] discuss: relativity_of_simultaneity, light_speed_invariance -> A.5.12/full
+
+### p2-3604 - 1999 nov hl
+Image: `site/images/p2/3604_1.png` | difficulty 1 | **current** (1.0): covered by the current guide
+- Summary: Order five astronomical objects by size, then state what determines a star's final fate. Describe the Sun's evolution after the red giant stage and say which remnant it forms.
+- Concepts: stellar_evolution, white_dwarf, red_giant, planetary_nebula, chandrasekhar_limit, astronomical_scale
+- Context: stellar evolution | maths: - | formulas: -
+  - part (a) [3] other: astronomical_scale -> E.5.5/partial
+  - part (b)(i) [1] state: stellar_evolution, chandrasekhar_limit -> E.5.4/full
+  - part (b)(ii) [4] describe: red_giant, planetary_nebula, white_dwarf -> E.5.4/full
+- Notes: Old Option F astrophysics (pre-2016 guide). Stellar evolution is partly in 2016 Option D and in E.5.4 of the current guide.
+
+### p2-3605 - 1999 nov hl
+Image: `site/images/p2/3605_1.png` | difficulty 2 | **current** (0.91): covered by the current guide
+- Summary: Explain the origin of dark lines in stellar spectra and what they reveal. Explain the wavelength shift, deduce what a 3.0% increase implies, and describe a feature of light from a non-visual binary.
+- Concepts: absorption_spectra, doppler_shift, redshift, spectroscopic_binary, stellar_composition
+- Context: stellar spectra | maths: arithmetic | formulas: Δλ/λ = v/c
+  - part (a) [3] explain: absorption_spectra, stellar_composition -> E.1.6/full
+  - part (b)(i) [2] explain: doppler_shift -> C.5.4/full
+  - part (b)(ii) [4] deduce: redshift, doppler_shift -> C.5.3/full
+  - part (c) [2] describe: spectroscopic_binary -> C.5.4/partial
+- Notes: The 3.0% shift is probably intended as recession speed of about 0.03c, or about 9×10^6 m/s.
+
+### p2-3606 - 1999 nov hl
+Image: `site/images/p2/3606_1.png` | difficulty 2 | **partly** (0.55): parts (c), (d), (e) are not in the current guide
+- Summary: Explain Wien's law and sketch black-body curves, then calculate the peak wavelength of the 3 K background radiation. Discuss why the radiation matters, why multi-wavelength measurements are needed, and what an open universe implies.
+- Concepts: wien_displacement_law, cosmic_microwave_background, black_body_spectrum, big_bang_evidence, open_universe
+- Context: cosmology | maths: arithmetic | formulas: λmax = 2.90×10^-3 / T
+  - part (a) [3] explain: wien_displacement_law, black_body_spectrum -> B.1.17/full
+  - part (b) [3] calculate: wien_displacement_law, cosmic_microwave_background -> B.1.17/full
+  - part (c) [2] explain: cosmic_microwave_background, big_bang_evidence -> B.1.17/none
+  - part (d) [2] explain: black_body_spectrum -> B.1.17/partial
+  - part (e) [1] suggest: open_universe -> no current link
+- Notes: CMB and cosmology are not explicit in the current guide; the 2016 guide has them in Option D.
+
+### p2-3553 - 1999 nov sl
+Image: `site/images/p2/3553_1.png` | difficulty 1 | **partly** (0.44): parts (b), (c), (d) are not in the current guide
+- Summary: Questions on the 3 K cosmic microwave background: find the peak wavelength with Wien's law, name its spectral region and telescope, explain its importance, why several wavelengths were measured, and how it changes in an open universe.
+- Concepts: wien_displacement_law, cosmic_microwave_background, big_bang_evidence, black_body_spectrum, open_universe
+- Context: cosmic microwave background | maths: arithmetic | formulas: λmax T = 2.9e-3 m K
+  - part (a)(i) [2] calculate: wien_displacement_law -> B.1.17/full
+  - part (a)(ii) [2] state: cosmic_microwave_background -> B.1.17/partial
+  - part (b) [2] explain: big_bang_evidence -> E.5.4/none
+  - part (c) [2] explain: black_body_spectrum -> B.1.17/partial
+  - part (d) [1] state: open_universe -> E.5.4/none
+
+### p2-3554 - 1999 nov sl
+Image: `site/images/p2/3554_1.png` | difficulty 2 | **partly** (0.5): parts (a) are not in the current guide
+- Summary: Explain light deflection near the Sun using general relativity, and describe Eddington's 1919 eclipse experiment.
+- Concepts: gravitational_light_deflection, general_relativity, curved_spacetime, eddington_experiment
+- Context: solar eclipse star positions | maths: - | formulas: -
+  - part (a) [3] explain: general_relativity, curved_spacetime -> A.5/none
+  - part (b) [3] describe: eddington_experiment -> A.5/none
+
+### p2-3555 - 1999 nov sl
+Image: `site/images/p2/3555_1.png` | difficulty 3 | **partly** (0.79): parts (d) are not in the current guide
+- Summary: A melon dropped in a moving rail car is viewed by three observers: sketch trajectories at low speeds, find the time for B at relativistic speeds, sketch spacetime paths, and give the measured mass.
+- Concepts: galilean_relativity, time_dilation, velocity_addition, spacetime_diagram, rest_mass_invariance, projectile_motion
+- Context: melon dropped in a moving rail car | maths: algebra, arithmetic | formulas: γ=1/√(1-v²/c²); Δt=γΔt0; u'=(u-v)/(1-uv/c²)
+  - part (a) [4] sketch: galilean_relativity, projectile_motion -> A.5.2/full, A.5.4/partial
+  - part (b) [3] calculate: time_dilation -> A.5.10/full
+  - part (c) [4] sketch: spacetime_diagram, velocity_addition -> A.5.13/full, A.5.7/partial
+  - part (d) [3] state: rest_mass_invariance -> A.5.5/partial
+
+### p2-3592 - 1999 nov hl
+Image: `site/images/p2/3592_1.png` | difficulty 2 | **current** (0.91): covered by the current guide
+- Summary: A refrigerator is modelled as a reversed gas cycle of two adiabatic and two isobaric processes. Sketch the cycle on a P-V diagram, identify the heat-in and heat-out stages, explain the second law, and calculate the maximum heat extraction rate for a 150 W motor between 0 °C and 25 °C.
+- Concepts: pv_diagram_cycle, adiabatic_process, isobaric_process, second_law_thermodynamics, carnot_coefficient_of_performance, refrigerator
+- Context: refrigerator | maths: arithmetic, algebra | formulas: COP_max = Tc/(Th-Tc); Q_c = COP × W
+  - part (a) [3] draw: pv_diagram_cycle, adiabatic_process -> B.4.9/full, B.4.11/partial
+  - part (b)(i) [1] state: isobaric_process -> B.4.11/partial
+  - part (b)(ii) [1] state: isobaric_process -> B.4.11/partial
+  - part (c) [2] explain: second_law_thermodynamics -> B.4.6/full, B.4.8/partial
+  - part (d) [4] calculate: carnot_coefficient_of_performance -> B.4.13/full
+- Notes: Refrigerator COP and Carnot limit are not in the 2016 guide, though second-law content partly was in the old Option/Topic 3.
+
+### p2-3593 - 1999 nov hl
+Image: `site/images/p2/3593_1.png` | difficulty 3 | **partly** (0.75): parts (c)(i), (c)(ii) are not in the current guide
+- Summary: An ionisation chamber with a thorium-230 alpha source: describe how the current arises, estimate ionisations per second from 50 pA, and find alpha energy. Then explain discrete nuclear energy levels, decay constant and mass of the source, and mass defect.
+- Concepts: ionisation_chamber, alpha_decay, nuclear_energy_levels, decay_constant, half_life, mass_defect
+- Context: radiation detection | maths: arithmetic, estimation, logs_exponentials | formulas: I = nqe; λ = ln2/T½; A = λN; E = hf; E = Δmc²
+  - part (a) [3] describe: ionisation_chamber -> E.3.10/partial
+  - part (b) [4] estimate: ionisation_chamber -> B.5.4/partial
+  - part (c)(i) [2] calculate: ionisation_chamber -> E.3.10/partial
+  - part (c)(ii) [2] calculate: ionisation_chamber -> E.3.10/partial
+  - part (d) [5] explain: nuclear_energy_levels -> E.3.17/full
+  - part (e)(i) [2] explain: half_life -> E.3.11/full
+  - part (e)(ii) [3] calculate: decay_constant -> E.3.22/full
+  - part (e)(iii) [6] calculate: decay_constant -> E.3.21/full
+  - part (f) [3] explain: mass_defect -> E.3.2/full
+
+### p2-3594 - 1999 nov hl
+Image: `site/images/p2/3594_1.png` | difficulty 2 | **partly** (0.8): parts (d) are not in the current guide
+- Summary: Standing waves on a violin string: sketch modes, compute wavelength, harmonic frequency, tension and shortened length. Then explain beats and Young's double-slit experiment with monochromatic and white light.
+- Concepts: standing_waves_string, harmonics, wave_speed_tension, beats, young_double_slit, interference
+- Context: violin string and light interference | maths: algebra, arithmetic | formulas: v = fλ; v = √(T/μ); λ = 2L; s = λD/d
+  - part (a) [2] sketch: standing_waves_string -> C.4.3/full
+  - part (b) [1] calculate: standing_waves_string -> C.4.3/full
+  - part (c) [1] calculate: harmonics -> C.4.3/full
+  - part (d) [3] calculate: wave_speed_tension -> C.4.3/partial
+  - part (e) [3] determine: standing_waves_string -> C.4.3/full
+  - part (f) [6] describe: beats -> C.3.7/partial
+  - part (g)(i) [4] describe: young_double_slit -> C.3.11/full
+  - part (g)(ii) [3] sketch: young_double_slit -> C.3.11/full
+  - part (g)(iii) [3] explain: interference -> C.3.9/full
+  - part (g)(iv) [4] describe: interference -> C.3.11/full
+- Notes: Beats were in older syllabi but not explicitly in recent guides.
+
+### p2-3598 - 1999 nov hl
+Image: `site/images/p2/3598_1.png` | difficulty 2 | **legacy** (0.0): not covered by the current guide
+- Summary: Asks for two assumptions needed to apply Poiseuille's equation to blood flow. Then asks how arterial thickening and hardening affect flow rate, blood pressure and flow control.
+- Concepts: poiseuille_equation, viscous_flow, laminar_flow, blood_flow_rate, blood_pressure
+- Context: human circulatory system | maths: algebra | formulas: Q = πPr^4/(8ηL)
+  - part (a) [2] state: laminar_flow, newtonian_fluid -> B.1.1/none
+  - part (b) [5] explain: poiseuille_equation, blood_pressure, blood_flow_rate -> B.3.1/none
+- Notes: Medical physics option (human circulatory system) from an old syllabus. Poiseuille flow is in neither current guide.
+
+### p2-3599 - 1999 nov hl
+Image: `site/images/p2/3599_1.png` | difficulty 2 | **legacy** (0.38): not covered by the current guide
+- Summary: Three audiograms are shown. Asks to describe how audiogram data are obtained, then to match patients to presbycusis, otosclerosis and noise-induced hearing loss with reasons.
+- Concepts: audiogram, hearing_loss, hearing_threshold, sound_intensity_level, frequency_response_of_ear
+- Context: human hearing tests | maths: - | formulas: -
+  - part (a) [3] describe: audiogram, hearing_threshold -> C.2.3/none
+  - part (b) [5] explain: hearing_loss, frequency_response_of_ear -> C.2.3/none
+- Notes: Medical physics hearing content from an old syllabus. It is not in the current guides, except sound waves in general.
+
+### p2-3600 - 1999 nov hl
+Image: `site/images/p2/3600_1.png` | difficulty 2 | **partly** (0.44): parts (a), (c)(i) are not in the current guide
+- Summary: Radioactive tracers in medicine: explain what a tracer is, and choose the best nuclide for blood volume measurement from half-life and decay data. Then explain biological half-life and find the fraction remaining after 24 h given physical and biological half-lives.
+- Concepts: radioactive_tracer, half_life, biological_half_life, effective_half_life, decay_modes
+- Context: medical diagnostics | maths: arithmetic, logs_exponentials | formulas: N = N0 (1/2)^(t/T); 1/Teff = 1/Tp + 1/Tb
+  - part (a) [2] explain: radioactive_tracer -> E.3.11/partial
+  - part (b) [3] justify: half_life, decay_modes, radioactive_tracer -> E.3.10/partial, E.3.11/partial
+  - part (c)(i) [2] explain: biological_half_life -> E.3.11/none
+  - part (c)(ii) [2] calculate: effective_half_life, half_life -> E.3.12/partial
+- Notes: Biological half-life is not in the current guides.
+
+### p2-3583 - 1999 may hl
+Image: `site/images/p2/3583_1.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: Use time dilation to find the relative speed of two observers from two measured time intervals. Then explain the relativity of simultaneity for events at different places, and whether true simultaneity can be determined.
+- Concepts: time_dilation, proper_time, relativity_of_simultaneity, inertial_frames
+- Context: - | maths: algebra | formulas: Δt = γΔt0; γ = 1/√(1−v²/c²)
+  - part (a) [3] calculate: time_dilation, lorentz_factor -> A.5.10/full
+  - part (b)(i) [3] explain: relativity_of_simultaneity -> A.5.12/full
+  - part (b)(ii) [2] explain: relativity_of_simultaneity, inertial_frames -> A.5.12/full
+- Notes: Old option G; maps to relativity options.
+
+### p2-3584 - 1999 may hl
+Image: `site/images/p2/3584_1.png` | difficulty 2 | **legacy** (0.0): not covered by the current guide
+- Summary: Questions on Einstein's explanation of gravity, gravitational redshift and its evidence. Calculate the frequency shift for light over 90 m height and comment.
+- Concepts: general_relativity, gravitational_redshift, spacetime_curvature, pound_rebka
+- Context: light travelling up a building | maths: arithmetic, estimation | formulas: Δf/f = gh/c²
+  - part (a) [3] other: general_relativity, spacetime_curvature -> A.5.1/none
+  - part (b) [2] explain: gravitational_redshift -> A.5.1/none
+  - part (c) [2] describe: pound_rebka -> A.5.1/none
+  - part (d) [3] calculate: gravitational_redshift -> A.5.1/none
+- Notes: General relativity is not in the 2025 guide, only partly in the 2016 option A.
+
+### p2-3585 - 1999 may hl
+Image: `site/images/p2/3585_1.png` | difficulty 3 | **legacy** (0.17): not covered by the current guide
+- Summary: Electrons accelerated through 1.8×10^5 V: find relativistic mass, velocity, total energy and momentum. Then find the relative velocity of two oppositely directed beams.
+- Concepts: relativistic_energy, relativistic_momentum, relativistic_velocity_addition, electron_acceleration
+- Context: electron beam accelerator | maths: algebra | formulas: E = γmc²; p = γmv; u' = (u−v)/(1−uv/c²); qV = ΔEk
+  - part (a)(i) [3] calculate: relativistic_mass, relativistic_energy -> A.5.6/partial
+  - part (a)(ii) [3] calculate: lorentz_factor -> A.5.6/partial
+  - part (a)(iii) [2] calculate: relativistic_energy -> A.5.6/partial
+  - part (a)(iv) [2] calculate: relativistic_momentum -> A.5.6/partial
+  - part (b) [2] calculate: relativistic_velocity_addition -> A.5.7/full
+- Notes: Relativistic energy and momentum are not explicitly in the 2025 guide; they are in 2016 option A.
+
+### p2-3514 - 1999 may sl
+Image: `site/images/p2/3514_1.png` | difficulty 2 | **partly** (0.62): only partly covered by the current guide
+- Summary: For the fusion reaction 2H + 2H -> 3He + n with mass change 0.0035 u, calculate the energy released and say what form it takes. Then show that the deuterium in 1 kg of water could power a 4 kW household for nearly 60 hours.
+- Concepts: mass_energy_equivalence, nuclear_fusion, deuterium_abundance, energy_released_in_reaction, power_and_energy
+- Context: fusion of deuterium from water as a household energy source | maths: arithmetic, estimation | formulas: E = mc^2; E = Pt; N = (m/M)N_A
+  - part (a) [2] calculate: mass_energy_equivalence -> E.3.4/full
+  - part (b) [1] state: energy_released_in_reaction -> E.3.4/partial
+  - part (c) [5] show: deuterium_abundance, nuclear_fusion, power_and_energy -> E.5.2/partial, B.3.2/partial
+- Notes: Fusion energy calculation; old Option B (engineering physics) content, but the physics is in core nuclear topics.
+
+### p2-3516 - 1999 may sl
+Image: `site/images/p2/3516_1.png` | difficulty 1 | **legacy** (0.17): not covered by the current guide
+- Summary: Give a renewable and a non-renewable energy source and explain the classification. Show that 35 000 MWh per year from ten turbines is about 400 kW per turbine, and state two disadvantages of wind power.
+- Concepts: renewable_energy_sources, non_renewable_energy, wind_power, power_and_energy, wind_energy_disadvantages
+- Context: wind farm electricity generation | maths: arithmetic | formulas: P = E/t
+  - part (a) [4] explain: renewable_energy_sources, non_renewable_energy -> A.3.11/partial
+  - part (b) [3] show: power_and_energy, wind_power -> A.3.9/partial
+  - part (c) [2] state: wind_energy_disadvantages -> no current link
+- Notes: Energy sources are in topic 8 of the older guide. The current guide has little on renewable sources, apart from energy density.
+
+### p2-3544 - 1999 nov sl
+Image: `site/images/p2/3544_1.png` | difficulty 1 | **current** (1.0): covered by the current guide
+- Summary: Complete an energy conversion matrix by naming processes or devices for the empty boxes (electrical to thermal, mechanical to electrical, mechanical to mechanical, thermal to mechanical, thermal to thermal).
+- Concepts: energy_conversion, energy_transformation_devices, conservation_of_energy
+- Context: energy conversion devices | maths: - | formulas: -
+- guide2025: 
+- guide2016: 
+  - part C3 [4] other: energy_conversion -> A.3.1/partial
+- Notes: Old option on energy conversion; matrix questions are not in either current guide.
+
+### p2-3545 - 1999 nov sl
+Image: `site/images/p2/3545_1.png` | difficulty 2 | **legacy** (0.0): not covered by the current guide
+- Summary: Explain, using scaling of quantities, why a child 70% as tall as her father loses body heat at about half his rate. Then explain why she still cannot survive cold exposure for as long as he can.
+- Concepts: scaling_surface_area_volume, heat_loss_rate, thermal_energy_capacity, biological_scaling
+- Context: human body heat loss | maths: estimation, algebra | formulas: area ∝ L^2; volume ∝ L^3
+- guide2025: 
+- guide2016: 
+  - part (i) [2] explain: scaling_surface_area_volume, heat_loss_rate -> B.1.10/partial
+  - part (ii) [4] explain: thermal_energy_capacity, biological_scaling -> B.1.9/partial
+- Notes: Biomedical physics option not in either current guide.
+
+### p2-3546 - 1999 nov sl
+Image: `site/images/p2/3546_1.png` | difficulty 2 | **legacy** (0.0): not covered by the current guide
+- Summary: State two assumptions needed for Poiseuille's equation to apply to blood flow. Explain, using the equation, how thickened and hardened arteries affect flow rate, blood pressure and control of flow.
+- Concepts: poiseuille_equation, viscous_flow, laminar_flow, blood_flow_radius_dependence
+- Context: human circulatory system | maths: algebra | formulas: flow rate = πPr^4/(8ηL)
+- guide2025: 
+- guide2016: 
+  - part (a) [2] state: laminar_flow, poiseuille_equation -> A.2.5/none
+  - part (b) [5] explain: blood_flow_radius_dependence, viscous_flow -> A.2.5/none
+- Notes: Biomedical physics option not in either current guide.
+
+### p2-3505 - 1999 may sl
+Image: `site/images/p2/3505_1.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: A van hits a stationary braked car and the two skid 15 m together. Find the van's speed before impact using momentum conservation and friction work, then explain whether a seat belt and a headrest protect the driver.
+- Concepts: conservation_of_momentum, inelastic_collision, friction_work_energy, stopping_distance, seat_belt_inertia, headrest_whiplash
+- Context: traffic accident | maths: arithmetic, algebra | formulas: m1u = (m1+m2)v; F = 0.3mg; v^2 = u^2 + 2as; W = Fs
+  - part (a) [12] determine: conservation_of_momentum, friction_work_energy -> A.2.11/full, A.3.5/partial
+  - part (b)(i) [3] explain: seat_belt_inertia -> A.2.1/full
+  - part (b)(ii) [3] explain: headrest_whiplash -> A.2.1/full
+
+### p2-3506 - 1999 may sl
+Image: `site/images/p2/3506_1.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: A body slides from rest down a smooth ramp and leaves horizontally from height h2 above the floor. Sketch its path and show the landing distance is d = 2√(h1h2).
+- Concepts: projectile_motion, conservation_of_energy, horizontal_launch
+- Context: ramp | maths: algebra | formulas: mgh = mv^2/2; h = gt^2/2; d = vt
+  - part (a) [1] sketch: projectile_motion -> A.1.8/full
+  - part (b) [6] show: conservation_of_energy, horizontal_launch -> A.1.8/full, A.3.7/full
+
+### p2-3507 - 1999 may sl
+Image: `site/images/p2/3507_1.png` | difficulty 2 | **current** (0.9): covered by the current guide
+- Summary: Four 3 Ω bulbs on a 15 V battery in a series-parallel circuit: compare brightness, find equivalent resistance and bulb D's I, V, P. Then discuss non-ohmic filaments, resistance changes, meter connection and a burnt-out bulb.
+- Concepts: ohmic_behaviour, series_parallel_resistors, electrical_power, metallic_conduction_model, ammeter_voltmeter_connection, non_ohmic_filament
+- Context: light bulb circuit | maths: arithmetic, algebra | formulas: V = IR; P = IV; 1/R = 1/R1 + 1/R2; R = R1 + R2
+  - part (a) [1] other: ohmic_behaviour -> B.5.11/full
+  - part (b) [3] other: series_parallel_resistors, electrical_power -> B.5.13/full
+  - part (c) [3] calculate: series_parallel_resistors -> B.5.13/full
+  - part (d) [4] calculate: electrical_power, series_parallel_resistors -> B.5.12/full
+  - part (e) [3] explain: metallic_conduction_model -> B.5.7/full, B.5.11/partial
+  - part (f) [4] explain: non_ohmic_filament -> B.5.11/full
+  - part (g) [3] explain: non_ohmic_filament, series_parallel_resistors -> B.5.13/partial
+  - part (h) [2] sketch: ammeter_voltmeter_connection -> B.5.3/partial
+  - part (i) [2] explain: ammeter_voltmeter_connection, series_parallel_resistors -> B.5.13/partial
+
+### p2-3517 - 1999 may sl
+Image: `site/images/p2/3517_1.png` | difficulty 2 | **partly** (0.86): only partly covered by the current guide
+- Summary: A heat engine operates between reservoirs at 1327 °C and 527 °C. The question asks why it cannot be 100% efficient, for the Carnot efficiency, for the energy rejected in one hour at 20% efficiency, and how an isothermal expansion is consistent with the Kelvin statement.
+- Concepts: second_law_thermodynamics, carnot_efficiency, heat_engine, kelvin_statement, isothermal_expansion, efficiency
+- Context: heat engine between reservoirs | maths: arithmetic | formulas: η = 1 - Tc/Th; η = W/Qin; P = E/t
+  - part (a) [3] explain: second_law_thermodynamics, heat_engine -> B.4.6/full
+  - part (b) [2] calculate: carnot_efficiency -> B.4.13/full
+  - part (c) [3] calculate: efficiency, heat_engine -> B.4.12/full
+  - part (d) [3] explain: kelvin_statement, isothermal_expansion -> B.4.6/partial, B.4.9/partial
+- Notes: Second law and heat engines are not in the 2016 core; they appear in the 2025 guide at HL (B.4). The 2016 guide has them at HL 8 or in options.
+
+### p2-3518 - 1999 may sl
+Image: `site/images/p2/3518_1.png` | difficulty 3 | **legacy** (0.0): not covered by the current guide
+- Summary: Blood flow question: explain how blood pressure depends on body posture, compare mean velocity and flow resistance of two arteries of different diameter, and explain artery changes during exercise.
+- Concepts: fluid_pressure_depth, poiseuille_flow, fluid_resistance, blood_flow, vasodilation
+- Context: human blood circulation | maths: algebra, arithmetic | formulas: p = ρgh; flow rate ∝ r^4 ΔP/(ηL); Q = Av
+  - part (a) [3] explain: fluid_pressure_depth, blood_flow -> B.3.1/partial
+  - part (b)(i) [1] calculate: poiseuille_flow -> no current link
+  - part (b)(ii) [3] calculate: fluid_resistance, poiseuille_flow -> no current link
+  - part (b)(iii) [2] explain: vasodilation, blood_flow -> no current link
+- Notes: Fluid dynamics and Poiseuille flow come from the old Medical Physics-type option. Neither current guide covers it, except that B.3.1 covers pressure in the first part.
+
+### p2-3519 - 1999 may sl
+Image: `site/images/p2/3519_1.png` | difficulty 2 | **legacy** (0.0): not covered by the current guide
+- Summary: Scaling in mammals: explain with estimates why a baby is more at risk from cold than an adult, and state one assumption made.
+- Concepts: scaling_surface_area_to_volume, heat_loss_rate, estimation
+- Context: mammal heat loss | maths: estimation, algebra | formulas: A ∝ L^2; V ∝ L^3
+  - part (a) [4] explain: scaling_surface_area_to_volume, heat_loss_rate -> B.1.10/partial
+  - part (b) [1] state: estimation -> no current link
+- Notes: Scaling in biology comes from the old Biomedical Physics option. It is not in the current guides; B.1.12 and B.1.10 on heat transfer are the nearest.
+
+### p2-3556 - 1999 nov sl
+Image: `site/images/p2/3556_1.png` | difficulty 2 | **legacy** (0.0): not covered by the current guide
+- Summary: A concave mirror (f = 10.0 cm) has an object 30.0 cm away. Students draw rays to locate the image, extend a given ray, calculate the image distance and state the image type. They then say where to put a candle to make a beam and name the shape of a torch reflector.
+- Concepts: concave_mirror_ray_diagram, mirror_equation, real_image, focal_point_beam, parabolic_reflector
+- Context: torch reflector | maths: algebra, arithmetic | formulas: 1/f = 1/u + 1/v
+- guide2025: 
+- guide2016: 
+  - part (a)(i) [3] draw: concave_mirror_ray_diagram -> C.3.2/partial
+  - part (a)(ii) [1] draw: law_of_reflection -> C.3.2/partial
+  - part (a)(iii) [3] calculate: mirror_equation -> no current link
+  - part (a)(iv) [1] state: real_image -> no current link
+  - part (b) [1] state: focal_point_beam -> no current link
+  - part (c) [1] state: parabolic_reflector -> no current link
+- Notes: Geometrical optics with mirrors is not in the 2016 or 2025 guides. It was in the old Option H (Optics), which the question's relativity label misnames.
+
+### p2-3557 - 1999 nov sl
+Image: `site/images/p2/3557_1.png` | difficulty 2 | **legacy** (0.2): not covered by the current guide
+- Summary: Thin-film interference in an air wedge between two glass plates. Students sketch the bands, explain how they form, show how the wedge thickness t is found, say what changes with white light, and name the light model that fits.
+- Concepts: thin_film_interference, air_wedge, phase_change_on_reflection, path_difference, wave_model_of_light
+- Context: measuring small thickness with an air wedge | maths: arithmetic | formulas: 2t = nλ
+- guide2025: 
+- guide2016: 
+  - part (a)(i) [1] sketch: air_wedge -> C.3.7/partial
+  - part (a)(ii) [3] explain: thin_film_interference, phase_change_on_reflection -> C.3.9/partial
+  - part (b) [2] explain: path_difference -> C.3.9/partial
+  - part (c) [3] explain: thin_film_interference -> no current link
+  - part (d) [1] state: wave_model_of_light -> C.3.7/partial
+- Notes: Thin-film interference was in the old Option H (Optics) and is not in the 2016 or 2025 guides, though the 2016 guide has it in 9.3 (HL), as an AHL topic.
+
+### p2-3558 - 1999 may hl
+Image: `site/images/p2/3558_1.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: A multiflash photograph of a jet accelerating on a runway, with two fixed lights 30 m apart as a scale. Students find the scale, average velocities, and average acceleration from measurements, then explain why constant thrust gives constant speed in the climb.
+- Concepts: average_velocity, average_acceleration, scale_from_image, forces_on_inclined_climb, uniform_acceleration
+- Context: aeroplane takeoff | maths: arithmetic, estimation | formulas: v = Δs/Δt, a = Δv/Δt
+- guide2025: 
+- guide2016: 
+  - part (a) [2] determine: scale_from_image -> A.1.5/partial
+  - part (b) [3] determine: average_velocity -> A.1.5/full
+  - part (c) [3] determine: average_acceleration -> A.1.5/full
+  - part (d) [3] explain: forces_on_inclined_climb -> A.2.4/full
+
+### p2-3601 - 1999 nov hl
+Image: `site/images/p2/3601_1.png` | difficulty 2 | **partly** (0.55): parts (a), (d)(iii) are not in the current guide
+- Summary: Newton and gravitation: the mathematical form he used in the Principia, the meaning of a universal force, a central force and an inverse square law. Then use g, the Earth's radius and the Moon's orbit data to compare the inverse-square-law acceleration with the centripetal acceleration.
+- Concepts: universal_gravitation, inverse_square_law, central_force, centripetal_acceleration, moon_orbit
+- Context: Newton's Moon test of gravitation | maths: arithmetic, algebra | formulas: g' = g(R/r)^2; a = 4π²r/T²
+  - part (a) [1] state: newton_principia -> no current link
+  - part (b) [2] explain: universal_gravitation -> D.1.2/partial
+  - part (c) [2] explain: central_force, inverse_square_law -> D.1.2/partial
+  - part (d)(i) [2] calculate: inverse_square_law -> D.1.4/partial
+  - part (d)(ii) [3] calculate: centripetal_acceleration -> A.2.14/full
+  - part (d)(iii) [1] state: moon_orbit -> D.1.2/partial
+- Notes: Historical physics option from the old syllabus; it is not in either current guide.
+
+### p2-3602 - 1999 nov hl
+Image: `site/images/p2/3602_1.png` | difficulty 2 | **partly** (0.86): only partly covered by the current guide
+- Summary: Mayer's mechanical equivalent of heat: find the percentage error from the gravitational PE of 1 kg falling 365 m compared with the heat needed to warm 1 kg of water by 1 °C. Then state the principle Joule established, sketch his apparatus with the two quantities measured, and give two sources of uncertainty.
+- Concepts: mechanical_equivalent_of_heat, conservation_of_energy, specific_heat_capacity, joule_experiment, percentage_error
+- Context: history of the energy conservation principle | maths: arithmetic | formulas: E = mgh; Q = mcΔT
+  - part (a) [2] calculate: percentage_error, specific_heat_capacity -> B.1.9/partial
+  - part (b)(i) [1] state: conservation_of_energy -> A.3.1/partial
+  - part (b)(ii) [4] sketch: joule_experiment -> no current link
+  - part (b)(iii) [4] explain: joule_experiment -> no current link
+- Notes: Historical physics option from the old syllabus; it is not in either current guide.
+
+### p2-3603 - 1999 nov hl
+Image: `site/images/p2/3603_1.png` | difficulty 2 | **legacy** (0.0): not covered by the current guide
+- Summary: Using tables of particle properties, give the quark content of a neutron. For neutron beta decay via a W particle, state the interaction, the W's charge, baryon number and lepton number, and the quark change.
+- Concepts: quark_model, neutron_beta_decay, weak_interaction, conservation_laws, w_boson
+- Context: neutron beta decay | maths: - | formulas: -
+  - part (a) [2] state: quark_model -> no current link
+  - part (b)(i) [1] state: weak_interaction -> E.3.7/partial
+  - part (b)(ii) [3] deduce: conservation_laws, w_boson -> no current link
+  - part (b)(iii) [2] explain: neutron_beta_decay, quark_model -> no current link
+- Notes: Historical physics option from the old syllabus. Quarks and the weak interaction are in the 2016 guide (topic 7) but not in the 2025 guide.
+
+### p2-3511 - 1999 may sl
+Image: `site/images/p2/3511_1.png` | difficulty 2 | **current** (0.93): covered by the current guide
+- Summary: Using a graph of gravitational potential against distance from a planet's centre, find the potential at the surface, the energy to move 1 kg to a higher point, the kind of energy it then has, the energy to reach infinity, and the escape velocity.
+- Concepts: gravitational_potential, potential_difference_energy, escape_speed, potential_graph_reading
+- Context: planet gravitational field | maths: graph_gradient_or_area, arithmetic, algebra | formulas: W = mΔV; v_esc = sqrt(2|V|); V = -GM/r
+  - part (a) [1] state: gravitational_potential -> D.1.8/full
+  - part (b) [2] determine: potential_difference_energy -> D.1.10/full
+  - part (c) [1] state: gravitational_potential_energy -> D.1.6/partial
+  - part (d) [1] state: gravitational_potential -> D.1.8/full
+  - part (e) [2] calculate: escape_speed -> D.1.13/full
+
+### p2-3512 - 1999 may sl
+Image: `site/images/p2/3512_1.png` | difficulty 1 | **current** (1.0): covered by the current guide
+- Summary: A car travels at constant speed round a circular bend. Calculate its acceleration, give its direction and identify the origin of the force causing it.
+- Concepts: centripetal_acceleration, centripetal_force, friction
+- Context: car on a bend | maths: arithmetic | formulas: a = v^2/r
+  - part (a) [2] calculate: centripetal_acceleration -> A.2.14/full
+  - part (b) [1] state: centripetal_acceleration -> A.2.15/full
+  - part (c) [1] state: friction, centripetal_force -> A.2.15/full
+
+### p2-3513 - 1999 may sl
+Image: `site/images/p2/3513_1.png` | difficulty 2 | **partly** (0.43): parts (a), (b)(i) are not in the current guide
+- Summary: Questions on the neutron: why it was postulated, the evidence from Chadwick's experiment that the radiation was neutral, the principles behind measuring its mass, and the equation for free neutron decay.
+- Concepts: neutron_discovery, chadwick_experiment, beta_decay, neutron_decay
+- Context: discovery of the neutron | maths: - | formulas: n -> p + e- + antineutrino
+  - part (a) [1] state: neutron_discovery -> E.1.2/partial
+  - part (b)(i) [2] state: chadwick_experiment -> E.3.10/partial
+  - part (b)(ii) [2] state: conservation_of_momentum, conservation_of_energy -> A.2.11/partial
+  - part (c) [2] state: neutron_decay, beta_decay -> E.3.8/full
+- Notes: Option label B (Engineering physics) does not match the content; the question covers nuclear physics.
+
+### p2-3541 - 1999 nov sl
+Image: `site/images/p2/3541_1.png` | difficulty 2 | **partly** (0.7): parts (b) are not in the current guide
+- Summary: Describe how He+ and He++ ions can be separated before injection into an accelerator, and how a high-speed He++ beam could be obtained in the early 1930s. Explain why the Bohr model works for He+ ionisation but not for neutral He.
+- Concepts: mass_spectrometer_velocity_selector, charged_particle_in_magnetic_field, alpha_particle_source, bohr_model_limitations, hydrogen_like_ion
+- Context: particle accelerator ion source | maths: algebra | formulas: qvB = mv^2/r; qE = qvB; r = mv/(qB)
+- guide2025: D.3.3 (partial, 0.5), E.1.10 (partial, 0.4)
+- guide2016: 5.4 (partial, 0.5), 12.1 (partial, 0.3)
+  - part (a) [6] describe: velocity_selector, magnetic_deflection, charge_to_mass_ratio -> D.3.3/full, D.3.2/partial
+  - part (b) [2] suggest: alpha_particle_source -> E.3.10/partial
+  - part (c) [2] explain: bohr_model_limitations, hydrogen_like_ion -> E.1.10/partial
+- Notes: Old option B (engineering physics), 1999 syllabus; beyond the current core.
+
+### p2-3542 - 1999 nov sl
+Image: `site/images/p2/3542_1.png` | difficulty 2 | **legacy** (0.36): not covered by the current guide
+- Summary: Heat pump question: label the diagram, state the first law relationship, and explain the second law 'other change'. Then calculate the COP of an ideal heat pump and the work input needed for a 1.5 kW house heat loss, and say how a real pump differs.
+- Concepts: heat_pump, coefficient_of_performance, first_law_thermodynamics, second_law_thermodynamics
+- Context: domestic heating | maths: arithmetic, algebra | formulas: QH = QC + W; COP = TH/(TH-TC)
+- guide2025: B.4.1 (partial, 0.4)
+- guide2016: 
+  - part (a) [2] label: heat_pump -> B.4.11/partial
+  - part (b) [1] state: first_law_thermodynamics -> B.4.1/full
+  - part (c) [2] state: second_law_thermodynamics -> B.4.6/partial
+  - part (d)(i) [2] show: coefficient_of_performance -> B.4.13/partial
+  - part (d)(ii) [3] calculate: coefficient_of_performance, power_input -> B.4.12/partial
+  - part (d)(iii) [1] predict: real_vs_ideal_heat_pump -> B.4.7/partial
+- Notes: Old energy extension option; heat pumps and COP are not in the 2016 or 2025 guides.
+
+### p2-3613 - 1999 nov hl
+Image: `site/images/p2/3613_1.png` | difficulty 2 | **legacy** (0.0): not covered by the current guide
+- Summary: Explain why no light is seen through two Polaroid sheets (crossed polarisers), then sketch intensity against rotation angle of sheet B through 360°.
+- Concepts: polarisation, polaroid, crossed_polarisers, malus_law, unpolarised_light
+- Context: two Polaroid sheets viewed by an observer | maths: trigonometry, graph_gradient_or_area | formulas: I = I0 cos^2 θ
+  - part (a) [3] explain: polarisation, crossed_polarisers -> C.2.1/partial
+  - part (b) [3] sketch: malus_law, polaroid -> C.2.1/none
+- Notes: Polarisation and Malus's law; the 2025 guide has no explicit polarisation objective.
+
+### p2-3520 - 1999 may sl
+Image: `site/images/p2/3520_1.png` | difficulty 2 | **legacy** (0.0): not covered by the current guide
+- Summary: Questions on human hearing: explain conductive hearing loss, why a hearing-aid user gains little from a Hi-Fi system, and estimate the least detectable intensity given a 40 dB loss at 1000 Hz.
+- Concepts: conductive_hearing_loss, sound_intensity_level_decibel, threshold_of_hearing, hearing_aid
+- Context: human hearing | maths: logs_exponentials | formulas: dB = 10 log(I/I0)
+  - part (a) [1] explain: conductive_hearing_loss -> C.2.3/none
+  - part (b) [3] explain: hearing_aid, sound_quality -> no current link
+  - part (c) [2] estimate: sound_intensity_level_decibel, threshold_of_hearing -> no current link
+- Notes: Old Option D (human hearing) topic; not in either current guide.
+
+### p2-3521 - 1999 may sl
+Image: `site/images/p2/3521_1.png` | difficulty 2 | **legacy** (0.0): not covered by the current guide
+- Summary: Questions on models of the solar system: why planets are 'wanderers', how Copernicus differed from Ptolemy, and how the Copernican model explains Mars' apparent wandering using a diagram.
+- Concepts: geocentric_model, heliocentric_model, retrograde_motion, planetary_motion
+- Context: history of astronomy | maths: - | formulas: -
+  - part (a) [2] explain: planetary_motion -> no current link
+  - part (b) [3] other: geocentric_model, heliocentric_model -> no current link
+  - part (c) [4] explain: retrograde_motion, heliocentric_model -> no current link
+- Notes: Old Option E Historical Physics; not in current guides.
+
+### p2-3522 - 1999 may sl
+Image: `site/images/p2/3522_1.png` | difficulty 2 | **partly** (0.6): parts (a), (b) are not in the current guide
+- Summary: Questions on Newton: why the Principia was in Latin, the modern term for 'quantity of matter', and why rockets can work in space using Newton's laws.
+- Concepts: newtons_third_law, rocket_propulsion, momentum_conservation, mass
+- Context: rocket travel in space | maths: - | formulas: F = Δp/Δt
+  - part (a) [1] suggest: history_of_science -> no current link
+  - part (b) [1] state: mass -> no current link
+  - part (c) [3] explain: newtons_third_law, rocket_propulsion, momentum_conservation -> A.2.1/full, A.2.7/partial
+- Notes: Old Option E Historical Physics; only part (c) maps to the current core.
+
+### p2-3565 - 1999 may hl
+Image: `site/images/p2/3565_1.png` | difficulty 2 | **partly** (0.8): parts (c) are not in the current guide
+- Summary: A heartbeat trace on a CRO with given vertical sensitivity and time-base settings is analysed for amplitude and pulse rate. Students sketch the trace for a doubled pulse rate and choose settings to examine the small signal A.
+- Concepts: cro_trace_reading, vertical_sensitivity, time_base, pulse_rate_from_period, frequency_period
+- Context: ECG heartbeat monitoring | maths: arithmetic, graph_gradient_or_area | formulas: f = 1/T; V = divisions × sensitivity
+  - part (a) [1] determine: vertical_sensitivity -> no current link
+  - part (b) [3] determine: time_base, pulse_rate_from_period -> C.2.2/partial
+  - part (c) [2] sketch: frequency_period -> no current link
+  - part (d) [4] explain: time_base, vertical_sensitivity -> no current link
+- Notes: CRO use is not in the 2016 or 2025 guides.
+
+### p2-3566 - 1999 may hl
+Image: `site/images/p2/3566_1.png` | difficulty 2 | **current** (0.96): covered by the current guide
+- Summary: A student finds the latent heat of fusion of ice by mixing ice with warm water. Students set up the energy balance equation, explain its terms, state an assumption and explain at molecular level why temperature stays constant during melting.
+- Concepts: specific_latent_heat, specific_heat_capacity, calorimetry_energy_balance, phase_change_molecular, internal_energy
+- Context: ice mixed with water in an insulating jug | maths: algebra, arithmetic | formulas: Q = mcΔT; Q = mL
+  - part (a) [5] other: calorimetry_energy_balance, specific_latent_heat -> B.1.9/full
+  - part (b) [4] explain: calorimetry_energy_balance -> B.1.9/full
+  - part (c) [1] state: calorimetry_energy_balance -> B.1.9/partial
+  - part (d) [4] explain: phase_change_molecular, internal_energy -> B.1.8/full, B.1.6/partial
+
+### p2-3567 - 1999 may hl
+Image: `site/images/p2/3567_1.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: A cottage wall has two layers of equal thickness, board with half the thermal conductivity of wood. Students compare the energy transfer rates and calculate the interface temperature in steady state.
+- Concepts: thermal_conduction, steady_state_conduction, thermal_conductivity, temperature_gradient
+- Context: cottage wall insulation | maths: algebra, arithmetic | formulas: ΔQ/Δt = kAΔT/Δx
+  - part (a) [2] explain: steady_state_conduction -> B.1.12/full
+  - part (b) [5] calculate: thermal_conduction, temperature_gradient -> B.1.12/full
+- Notes: Conduction equation with k is in the 2025 guide but not in the 2016 guide.
+
+### p2-3538 - 1999 nov sl
+Image: `site/images/p2/3538_1.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: A bungee jumper falls 45 m with a 25 m unstretched cord. Students complete an energy-change table, estimate the speed at A, find the resultant force at the lowest point, and find the final extension.
+- Concepts: energy_transformations, free_fall, hooke_law, resultant_force, elastic_potential_energy
+- Context: bungee jumping | maths: arithmetic, algebra | formulas: v^2 = 2gh; F = kx; F = ma; W = mg
+  - part (a) [5] other: energy_transformations, elastic_potential_energy -> A.3.6/full
+  - part (b) [3] estimate: free_fall -> A.1.6/full
+  - part (c) [3] calculate: hooke_law, resultant_force -> A.2.5/full, A.2.4/full
+  - part (d) [2] other: hooke_law -> A.2.5/full
+- Notes: Set in the Relativity option but is basic mechanics and energy.
+
+### p2-3539 - 1999 nov sl
+Image: `site/images/p2/3539_1.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: Projectiles are launched horizontally from a mountain on the Moon. Students show g_m = 1.62 m s^-2, find the minimum launch speed to clear the mountain, and find the speed for a circular orbit.
+- Concepts: gravitational_field_strength, projectile_motion, orbital_speed, newton_gravitation
+- Context: launching projectiles from a lunar mountain | maths: algebra, arithmetic | formulas: g = GM/r^2; s = ut + at^2/2; v = sqrt(GM/r); g = v^2/r
+  - part (a) [2] show: gravitational_field_strength -> D.1.4/full
+  - part (b) [3] determine: projectile_motion -> A.1.8/full
+  - part (c) [2] calculate: orbital_speed -> A.2.14/full, D.1.14/partial
+- Notes: Set in the Relativity option but tests gravitation and projectiles.
+
+### p2-3540 - 1999 nov sl
+Image: `site/images/p2/3540_1.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: Questions on nuclear stability, binding energy and the binding energy per nucleon curve. Students explain why both fusion and fission can occur naturally.
+- Concepts: nuclear_stability, binding_energy, binding_energy_per_nucleon_curve, fusion_and_fission, strong_nuclear_force
+- Context: - | maths: graph_gradient_or_area | formulas: -
+  - part (a) [2] describe: nuclear_stability, strong_nuclear_force -> E.3.15/full
+  - part (b)(i) [1] define: binding_energy -> E.3.2/full
+  - part (b)(ii) [4] sketch: binding_energy_per_nucleon_curve -> E.3.3/full
+  - part (b)(iii) [3] explain: fusion_and_fission, binding_energy_per_nucleon_curve -> E.3.3/full
+- Notes: Old Option B (atomic and nuclear physics extension). The nuclear content maps to E.3 in the current guide.
+
+### p2-3550 - 1999 nov sl
+Image: `site/images/p2/3550_1.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: Asks for Einstein's explanation of the photoelectric effect and why it was controversial. Also asks for one feature the wave model failed to explain, with the explanation from the photon model.
+- Concepts: photoelectric_effect, photon_model, threshold_frequency, wave_particle_duality
+- Context: - | maths: - | formulas: E = hf; Emax = hf - Φ
+  - part (a) [3] other: photon_model, wave_particle_duality -> E.2.1/full, E.2.3/partial
+  - part (b) [3] describe: threshold_frequency, photoelectric_effect -> E.2.2/full
+- Notes: Old option E (Astrophysics label mismatched); photoelectric effect is HL in the current guide.
+
+### p2-3551 - 1999 nov sl
+Image: `site/images/p2/3551_1.png` | difficulty 1 | **current** (1.0): covered by the current guide
+- Summary: Rank five astronomical objects (red giant, Jupiter, solar system, galaxy, neutron star) by increasing size.
+- Concepts: astronomical_scales, stellar_objects
+- Context: astronomy | maths: estimation | formulas: -
+  - part F1 [3] other: astronomical_scales -> E.5.4/partial
+
+### p2-3552 - 1999 nov sl
+Image: `site/images/p2/3552_1.png` | difficulty 2 | **partly** (0.88): only partly covered by the current guide
+- Summary: About stellar spectra: what absorption lines reveal, why they are shifted, features of a spectroscopic binary's light, and how a red-giant Sun's light would differ.
+- Concepts: absorption_spectra, doppler_shift, spectroscopic_binary, red_giant, wien_law
+- Context: stellar spectra | maths: - | formulas: Δλ/λ = v/c; λmax T = 2.9e-3
+  - part (a) [2] other: absorption_spectra -> E.1.6/full
+  - part (b) [2] explain: doppler_shift -> C.5.4/full
+  - part (c) [2] other: spectroscopic_binary, doppler_shift -> C.5.4/partial
+  - part (d) [2] other: red_giant, wien_law -> E.5.5/full, B.1.17/partial
+- Notes: Old option F; content partly in the old Astrophysics option.
+
+### p2-3577 - 1999 may hl
+Image: `site/images/p2/3577_1.png` | difficulty 2 | **legacy** (0.0): not covered by the current guide
+- Summary: Asks how Kelvin's interpretation of entropy differed from Boltzmann's, and about Maxwell's demon: describe it, what it tries to show, and why it fails.
+- Concepts: entropy, second_law_of_thermodynamics, maxwells_demon, statistical_entropy
+- Context: thought experiment | maths: - | formulas: S = kB ln Ω
+  - part (a) [2] other: entropy -> B.4.5/partial
+  - part (b)(i) [2] describe: maxwells_demon -> B.4.6/partial
+  - part (b)(ii) [1] other: second_law_of_thermodynamics -> B.4.6/partial
+  - part (b)(iii) [1] other: maxwells_demon -> B.4.8/partial
+- Notes: Old option (pre-2016); the 2016 guide has no entropy content, so the 2016 links are empty. The 2025 guide covers entropy in B.4.
+
+### p2-3578 - 1999 may hl
+Image: `site/images/p2/3578_1.png` | difficulty 1 | **partly** (0.5): parts (b) are not in the current guide
+- Summary: Tick which quantities are always conserved in particle interactions, then explain why conservation laws are useful.
+- Concepts: conservation_laws, baryon_number, strangeness, charge_conservation
+- Context: particle physics | maths: - | formulas: -
+  - part (a) [2] identify: conservation_laws, strangeness -> no current link
+  - part (b) [2] explain: conservation_laws -> no current link
+- Notes: Strangeness is no longer examined. Conservation of charge and baryon number appears in the 2016 guide's topic 7.
+
+### p2-3579 - 1999 may hl
+Image: `site/images/p2/3579_1.png` | difficulty 2 | **legacy** (0.38): not covered by the current guide
+- Summary: State three pieces of information obtainable from a star's spectrum. Then identify the system that gives a spectrum whose lines split and then recombine, and explain it with diagrams.
+- Concepts: stellar_spectra, spectroscopic_binary, doppler_shift, orbital_motion
+- Context: binary star | maths: - | formulas: Δf/f = v/c
+  - part (a) [3] state: stellar_spectra -> E.1.6/partial, C.5.4/partial
+  - part (b)(i) [3] describe: spectroscopic_binary -> C.5.4/partial
+  - part (b)(ii) [6] explain: doppler_shift, orbital_motion -> C.5.4/partial
+- Notes: Old astrophysics option; the Doppler shift of binary spectra is covered only partially by current content.
+
+### p2-3589 - 1999 may hl
+Image: `site/images/p2/3589_1.png` | difficulty 2 | **legacy** (0.0): not covered by the current guide
+- Summary: Explain why Polaroid sunglasses give a clearer view of a pond bottom by reducing reflected glare, and find the angle of viewing for the clearest view (Brewster angle, n=1.3).
+- Concepts: polarisation_by_reflection, brewster_angle, polarising_filter
+- Context: pond viewed through sunglasses | maths: trigonometry | formulas: tanθ = n
+- guide2025: 
+- guide2016: 9.4 (full, 0.6)
+  - part (a) [3] explain: polarisation_by_reflection, polarising_filter -> no current link
+  - part (b) [1] determine: brewster_angle -> no current link
+- Notes: Polarisation by reflection and Brewster's law are in the 2016 guide (topic 9) but are not in the current guide.
+
+### p2-3590 - 1999 nov hl
+Image: `site/images/p2/3590_1.png` | difficulty 2 | **partly** (0.79): only partly covered by the current guide
+- Summary: Analyse photoelectric stopping-potential data for lithium: find the threshold frequency, add error bars, find Planck's constant from the gradient, and sketch photocurrent-voltage graphs at two intensities.
+- Concepts: photoelectric_effect, stopping_potential, threshold_frequency, planck_constant_from_graph, error_bars, photocurrent_intensity
+- Context: photocell experiment | maths: graph_gradient_or_area, uncertainty_propagation | formulas: eVs = hf - Φ
+- guide2025: 
+- guide2016: 
+  - part (a) [1] predict: threshold_frequency -> E.2.2/full
+  - part (b) [3] other: error_bars -> no current link
+  - part (c) [4] determine: planck_constant_from_graph -> E.2.3/full
+  - part (d) [4] sketch: stopping_potential, photocurrent_intensity -> E.2.3/partial
+  - part (e) [2] sketch: photocurrent_intensity -> E.2.1/partial
+
+### p2-3591 - 1999 nov hl
+Image: `site/images/p2/3591_1.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: Draw labelled force arrows on a parachute mass, a car and a conical pendulum bob, then discuss how the forces give constant speed in each case.
+- Concepts: free_body_diagram, terminal_velocity, balanced_forces, centripetal_force, conical_pendulum
+- Context: parachute, car, pendulum | maths: - | formulas: F = ma
+- guide2025: 
+- guide2016: 
+  - part (a) [6] draw: free_body_diagram -> A.2.3/full
+  - part (b) [4] discuss: balanced_forces, centripetal_force -> A.2.4/full, A.2.15/partial
+
+### p2-3607 - 1999 nov hl
+Image: `site/images/p2/3607_1.png` | difficulty 3 | **current** (0.94): covered by the current guide
+- Summary: Three observers in relative motion watch a ball dropped in a carriage. Sketch trajectories for low speeds, then use relativistic velocity addition, time dilation and spacetime diagrams for 0.40c and 0.80c.
+- Concepts: galilean_relativity, relativistic_velocity_addition, time_dilation, spacetime_diagram, reference_frames
+- Context: dropped ball in moving rail carriage | maths: algebra, arithmetic | formulas: u' = (u-v)/(1-uv/c^2); t = γt0; γ = 1/√(1-v²/c²)
+  - part (a) [4] sketch: galilean_relativity, projectile_trajectory -> A.5.2/full, A.5.3/partial
+  - part (b) [4] calculate: relativistic_velocity_addition -> A.5.7/full
+  - part (c) [3] calculate: time_dilation -> A.5.10/full
+  - part (d) [3] sketch: spacetime_diagram, world_line -> A.5.13/full, A.5.14/full
+  - part (e) [2] describe: relativistic_trajectories, time_dilation -> A.5.10/partial
+
+### p2-3608 - 1999 nov hl
+Image: `site/images/p2/3608_1.png` | difficulty 2 | **partly** (0.56): parts (b)(i) are not in the current guide
+- Summary: Show the energy released in carbon-14 beta decay from atomic masses. Then find the ratio of the beta's kinetic to rest energy if it takes half the energy, and its speed.
+- Concepts: beta_decay_energy, mass_energy_equivalence, relativistic_kinetic_energy, relativistic_speed
+- Context: carbon-14 decay | maths: arithmetic, algebra | formulas: E = Δmc²; Ek = (γ-1)m0c²; γ = 1/√(1-v²/c²)
+  - part (a) [3] show: beta_decay_energy, mass_defect -> E.3.4/full, E.3.8/partial
+  - part (b)(i) [2] calculate: relativistic_kinetic_energy, rest_energy -> E.3.4/partial
+  - part (b)(ii) [3] calculate: relativistic_speed, lorentz_factor -> A.5.6/partial
+
+### p2-3609 - 1999 nov hl
+Image: `site/images/p2/3609_1.png` | difficulty 1 | **partly** (0.5): parts (a) are not in the current guide
+- Summary: Explain light deflection near the Sun using general relativity, and describe Eddington's 1919 measurement.
+- Concepts: general_relativity, gravitational_light_deflection, spacetime_curvature, eddington_experiment
+- Context: 1919 solar eclipse | maths: - | formulas: -
+  - part (a) [3] other: spacetime_curvature, gravitational_light_deflection -> no current link
+  - part (b) [3] describe: eddington_experiment -> no current link
+
+### p2-3532 - 1999 nov sl
+Image: `site/images/p2/3532_1.png` | difficulty 2 | **partly** (0.5): parts (a)(ii), (a)(iii) are not in the current guide
+- Summary: Distance against time squared graph for an object rolling down an incline. Asks what the gradient represents, systematic error, proportionality, acceleration, and drawing error-bar gradient lines.
+- Concepts: s_t_squared_graph, systematic_error, error_bars, uniform_acceleration, graph_gradient
+- Context: object rolling down an incline | maths: graph_gradient_or_area, uncertainty_propagation, algebra | formulas: s = ut + at^2/2
+  - part (a)(i) [2] other: gradient_meaning -> A.1.6/partial
+  - part (a)(ii) [2] explain: systematic_error -> no current link
+  - part (a)(iii) [2] explain: direct_proportionality -> no current link
+  - part (a)(iv) [2] calculate: acceleration_from_gradient -> A.1.6/full
+  - part (b) [2] other: error_bars, max_min_gradient -> no current link
+- Notes: Uncertainty and graphing skills are in the 2016 guide's Topic 1; in the 2025 guide they sit in the tools and inquiry sections.
+
+### p2-3533 - 1999 nov sl
+Image: `site/images/p2/3533_1.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: Water falls 75 m at 6.0 m^3/s. Outline the energy changes, estimate the available power with an assumption, and calculate the water's temperature rise given 70% conversion to internal energy.
+- Concepts: gravitational_potential_energy, power_from_flow_rate, specific_heat_capacity, energy_conversion, efficiency
+- Context: waterfall hydroelectric turbine | maths: arithmetic, estimation | formulas: P = ρ(ΔV/Δt)gh; Q = mcΔT
+  - part (a) [1] outline: energy_conversion -> A.3.1/full
+  - part (b) [4] estimate: power_from_flow_rate, gravitational_potential_energy -> A.3.9/full
+  - part (c) [4] calculate: specific_heat_capacity, efficiency -> B.1.9/full
+
+### p2-3534 - 1999 nov sl
+Image: `site/images/p2/3534_1.png` | difficulty 2 | **partly** (0.67): only partly covered by the current guide
+- Summary: Ionisation chamber with radon (alpha emitter) at 400 V gives a small current. Describe how the current arises, why it diminishes, and plot current against time for a 60 s half-life from 80 pA.
+- Concepts: ionisation_chamber, alpha_ionisation, radioactive_half_life, exponential_decay_graph, current_as_charge_flow
+- Context: ionisation chamber radiation detector | maths: logs_exponentials, graph_gradient_or_area | formulas: I = Δq/Δt; A = A0(1/2)^(t/T)
+  - part (a)(i) [3] describe: ionisation_chamber, alpha_ionisation -> E.3.10/partial
+  - part (a)(ii) [1] explain: radioactive_half_life -> E.3.11/partial
+  - part (b) [2] plot: exponential_decay_graph, radioactive_half_life -> E.3.12/full
+
+### p2-3523 - 1999 may sl
+Image: `site/images/p2/3523_1.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: Derive photon momentum p = h/λ and relate it to the de Broglie hypothesis. Then show, using the momentum of electrons accelerated through 1000 V, why a crystal was needed to measure their wavelength.
+- Concepts: photon_momentum, de_broglie_wavelength, electron_diffraction, davisson_germer_experiment, electron_accelerated_through_pd
+- Context: Davisson-Germer experiment | maths: algebra, arithmetic | formulas: E = hf; E = pc; p = h/λ; eV = p²/2m
+- guide2025: E.2.6 (full, 0.8), E.2.4 (partial, 0.6)
+- guide2016: 12.1 (full, 0.8)
+  - part (a) [3] derive: photon_momentum, de_broglie_wavelength -> E.2.6/full
+  - part (b) [3] show: electron_diffraction, electron_accelerated_through_pd -> E.2.4/full, E.2.6/partial
+
+### p2-3524 - 1999 may sl
+Image: `site/images/p2/3524_1.png` | difficulty 2 | **partly** (0.75): only partly covered by the current guide
+- Summary: State three pieces of information obtainable from a star's spectrum. Then, for a spectrum whose lines split into pairs and recombine over time, describe the system producing it and explain with diagrams.
+- Concepts: stellar_spectra, spectroscopic_binary, doppler_shift, orbital_motion
+- Context: binary star system | maths: - | formulas: Δf/f = v/c
+- guide2025: 
+- guide2016: 
+  - part (a) [3] state: stellar_spectra -> E.1.6/partial
+  - part (b)(i) [3] describe: spectroscopic_binary -> C.5.4/partial
+  - part (b)(ii) [6] explain: doppler_shift, orbital_motion -> C.5.4/full
+
+### p2-3525 - 1999 may sl
+Image: `site/images/p2/3525_1.png` | difficulty 2 | **legacy** (0.0): not covered by the current guide
+- Summary: Show that an infinite, static universe with uniformly distributed stars predicts a uniformly bright sky (Olbers' paradox). Then suggest alternative postulates that explain the dark night sky.
+- Concepts: olbers_paradox, inverse_square_law_brightness, expanding_universe, cosmological_models
+- Context: cosmology | maths: algebra | formulas: b = L/(4πd²)
+- guide2025: 
+- guide2016: 
+  - part (a) [5] show: olbers_paradox, inverse_square_law_brightness -> B.1.16/partial
+  - part (b) [3] state: expanding_universe, cosmological_models -> no current link
+
+### p2-3568 - 1999 may hl
+Image: `site/images/p2/3568_1.png` | difficulty 2 | **legacy** (0.0): not covered by the current guide
+- Summary: Sketch the interatomic potential energy curve, use its asymmetry and atomic vibrations to explain thermal expansion, and show that an iron rod expands by about 0.1% for a 100 °C rise.
+- Concepts: interatomic_potential_energy, thermal_expansion, asymmetric_potential_well, linear_expansion_coefficient
+- Context: solid expansion | maths: arithmetic | formulas: ΔL = αL ΔT
+  - part (a) [2] sketch: interatomic_potential_energy -> B.1.1/partial
+  - part (b) [4] explain: thermal_expansion, asymmetric_potential_well -> B.1.1/partial
+  - part (c) [3] show: linear_expansion_coefficient -> B.1.1/none
+
+### p2-3569 - 1999 may hl
+Image: `site/images/p2/3569_1.png` | difficulty 2 | **partly** (0.62): parts (b)(iii), (d)(i), (d)(ii) are not in the current guide
+- Summary: Uranium-235 fission: neutrons, chain reaction, mass-energy, power station calculations (reaction rate, water cooling, fuel mass), Sr-90 decay and comparison with fossil-fuel stations.
+- Concepts: nuclear_fission, chain_reaction, mass_defect, radioactive_half_life, power_station_efficiency, specific_heat_capacity
+- Context: nuclear power station | maths: arithmetic, logs_exponentials | formulas: E = mc²; Q = mcΔT; A = A0(1/2)^(t/T)
+  - part (a)(i) [1] other: nuclear_fission -> E.4.1/partial
+  - part (a)(ii) [2] explain: chain_reaction -> E.4.2/full
+  - part (a)(iii) [1] other: mass_defect -> E.3.4/full
+  - part (a)(iv) [2] show: mass_defect -> E.3.4/full
+  - part (b)(i) [4] estimate: power_station_efficiency -> A.3.10/partial
+  - part (b)(ii) [2] determine: specific_heat_capacity -> B.1.9/full
+  - part (b)(iii) [2] explain: power_station_efficiency -> A.3.10/partial
+  - part (b)(iv) [6] show: nuclear_fission, power_station_efficiency -> E.4.1/partial
+  - part (c)(i) [4] calculate: radioactive_half_life -> E.3.12/full
+  - part (c)(ii) [2] explain: radioactive_decay_probability -> E.3.6/full
+  - part (d)(i) [2] state: energy_source_comparison -> E.4.4/partial
+  - part (d)(ii) [2] state: energy_source_comparison -> B.2.10/partial
+
+### p2-3570 - 1999 may hl
+Image: `site/images/p2/3570_1.png` | difficulty 2 | **legacy** (0.0): not covered by the current guide
+- Summary: Blood flow: explain how posture affects blood pressure, compare mean velocity and flow resistance in two arteries of different diameter, and explain artery changes during exercise.
+- Concepts: hydrostatic_pressure, poiseuille_flow, fluid_resistance, blood_flow
+- Context: human blood circulation | maths: algebra, arithmetic | formulas: P = ρgh; Poiseuille: flow ∝ r^4 ΔP/(ηL)
+  - part (a) [3] explain: hydrostatic_pressure -> B.3.1/partial
+  - part (b)(i) [1] calculate: poiseuille_flow -> B.3.1/none
+  - part (b)(ii) [3] calculate: fluid_resistance -> B.3.1/none
+  - part (b)(iii) [2] explain: blood_flow -> B.3.1/none
+
+### p2-3580 - 1999 may hl
+Image: `site/images/p2/3580_1.png` | difficulty 2 | **legacy** (0.0): not covered by the current guide
+- Summary: Show that an infinite, static universe with uniformly distributed stars predicts a uniformly bright sky (Olbers' paradox). Then suggest alternative postulates that explain a dark night sky.
+- Concepts: olbers_paradox, inverse_square_law_brightness, expanding_universe, finite_age_universe, cosmological_models
+- Context: cosmology | maths: algebra | formulas: b = L/(4πd²)
+  - part (a) [5] show: olbers_paradox, inverse_square_law_brightness -> B.1.16/partial
+  - part (b) [3] other: expanding_universe, finite_age_universe -> E.5.4/none
+- Notes: Old 1999 option F (Communications) astrophysics-type content; cosmology models are now in the 2016 option D.
+
+### p2-3581 - 1999 may hl
+Image: `site/images/p2/3581_1.png` | difficulty 1 | **partly** (0.7): only partly covered by the current guide
+- Summary: About the supernova SN1987A: identify the type of progenitor star and its mass relative to the Sun, what may happen to the matter not ejected, and what property determines the final fate.
+- Concepts: supernova, stellar_evolution, neutron_star, black_hole, stellar_mass
+- Context: stellar evolution | maths: - | formulas: -
+  - part (a)(i) [1] state: supernova -> E.5.4/partial
+  - part (a)(ii) [1] state: stellar_mass -> E.5.4/full
+  - part (b)(i) [2] explain: neutron_star, black_hole -> E.5.4/partial
+  - part (b)(ii) [1] state: stellar_mass -> E.5.4/full
+- Notes: Old option F; now covered by stellar evolution in option D (2016).
+
+### p2-3582 - 1999 may hl
+Image: `site/images/p2/3582_1.png` | difficulty 2 | **partly** (0.6): parts (a) are not in the current guide
+- Summary: Use Hubble's law to show a star 1.65×10^6 light years away recedes at about 25 km/s. Then calculate the observed wavelength of 5.00×10^-9 m light emitted by it.
+- Concepts: hubble_law, doppler_redshift, recession_speed, light_year_parsec_conversion
+- Context: cosmology | maths: arithmetic, algebra | formulas: v = H d; Δλ/λ = v/c
+  - part (a) [2] show: hubble_law, light_year_parsec_conversion -> C.5.4/partial
+  - part (b) [3] calculate: doppler_redshift -> C.5.3/full
+- Notes: Hubble's law is not explicitly in the 2025 guide.
+
+### p2-3574 - 1999 may hl
+Image: `site/images/p2/3574_1.png` | difficulty 2 | **legacy** (0.0): not covered by the current guide
+- Summary: Asks why planets are called wanderers, how Copernicus' model differs from Ptolemy's, and how the Copernican model explains Mars' apparent wandering (retrograde motion), using an Earth-Mars orbit diagram.
+- Concepts: retrograde_motion, heliocentric_model, geocentric_model, planetary_motion
+- Context: historical models of the solar system | maths: - | formulas: -
+  - part (a) [2] explain: planetary_motion -> D.1/none
+  - part (b) [3] other: heliocentric_model, geocentric_model -> D.1.1/none
+  - part (c) [4] explain: retrograde_motion, heliocentric_model -> D.1.1/none
+- Notes: Historical models of the solar system are not in either current guide; this was a 1999 option topic.
+
+### p2-3575 - 1999 may hl
+Image: `site/images/p2/3575_1.png` | difficulty 1 | **partly** (0.6): parts (a), (b) are not in the current guide
+- Summary: Questions about Newton's Principia: why Latin was used, the modern term for 'quantity of matter', and using Newton's laws to refute the claim that rockets cannot work in space.
+- Concepts: newtons_third_law, rocket_propulsion, mass, momentum_conservation
+- Context: rocket travel in space | maths: - | formulas: F = Δp/Δt
+  - part (a) [1] suggest: history_of_physics -> no current link
+  - part (b) [1] state: mass -> A.2.1/partial
+  - part (c) [3] explain: newtons_third_law, rocket_propulsion, momentum_conservation -> A.2.1/full, A.2.7/partial
+- Notes: (a) is history of science.
+
+### p2-3576 - 1999 may hl
+Image: `site/images/p2/3576_1.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: Derive photon momentum in terms of wavelength and relate it to the de Broglie hypothesis. Then show, using the momentum of electrons accelerated through 1000 V, why Davisson and Germer used a crystal.
+- Concepts: photon_momentum, de_broglie_wavelength, electron_diffraction, electron_acceleration
+- Context: Davisson-Germer experiment | maths: algebra, arithmetic | formulas: p = h/λ; E = hf; E = mc²; eV = p²/2m
+  - part (a) [3] derive: photon_momentum, de_broglie_wavelength -> E.2.6/full
+  - part (b) [3] show: de_broglie_wavelength, electron_diffraction, electron_acceleration -> E.2.4/full, E.2.6/full
+
+### p2-3559 - 1999 may hl
+Image: `site/images/p2/3559_1.png` | difficulty 2 | **partly** (0.89): only partly covered by the current guide
+- Summary: A snapshot of a transverse wave on a spring at t=0 and t=0.1 s is given. Find direction, wavelength, amplitude, speed and frequency, then the motion, average speed and period of particle P.
+- Concepts: transverse_wave, wave_speed, wavelength_frequency, particle_oscillation, wave_graph_reading
+- Context: wave on a spring | maths: arithmetic, graph_gradient_or_area | formulas: v = fλ; T = 1/f
+  - part (a)(i) [1] determine: wave_direction -> C.2.1/full
+  - part (a)(ii) [1] determine: wavelength -> C.2.2/full
+  - part (a)(iii) [1] determine: amplitude -> C.2.2/full
+  - part (a)(iv) [1] determine: wave_speed -> C.2.2/full
+  - part (a)(v) [1] determine: wavelength_frequency -> C.2.2/full
+  - part (b)(i) [1] draw: particle_oscillation -> C.2.1/full
+  - part (b)(ii) [2] determine: average_speed -> A.1.5/partial
+  - part (b)(iii) [1] other: period -> C.2.2/full
+
+### p2-3560 - 1999 may hl
+Image: `site/images/p2/3560_1.png` | difficulty 2 | **partly** (0.88): only partly covered by the current guide
+- Summary: Two parallel wires 5 mm apart carry current; wire B lifts off when the magnetic force balances its weight. Find the current direction, minimum current, and explain the subsequent acceleration.
+- Concepts: force_between_parallel_wires, magnetic_force_on_current, weight_balance, non_uniform_acceleration
+- Context: parallel current-carrying wires | maths: algebra, arithmetic | formulas: F/L = μ0 I1 I2/(2πr); W = mg
+  - part (a) [1] state: force_between_parallel_wires -> D.3.6/full
+  - part (b) [5] determine: force_between_parallel_wires, weight_balance -> D.3.6/full
+  - part (c) [2] explain: non_uniform_acceleration -> A.2.4/partial
+
+### p2-3561 - 1999 may hl
+Image: `site/images/p2/3561_1.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: Electrons accelerated through V1 enter parallel plates with p.d. V2. Draw field lines, give the direction of a magnetic field that balances the electric force, and derive B in terms of V1, V2, d, e, m.
+- Concepts: velocity_selector, electron_acceleration_potential, uniform_electric_field, magnetic_force_on_charge
+- Context: electron beam in crossed E and B fields | maths: algebra | formulas: eV = mv^2/2; E = V/d; F = Bqv; F = qE
+  - part (a) [1] draw: electric_field_lines -> D.2.7/full
+  - part (b) [2] other: magnetic_force_on_charge -> D.3.3/full
+  - part (c) [4] derive: velocity_selector, electron_acceleration_potential -> D.3.3/full
+
+### p2-3526 - 1999 may sl
+Image: `site/images/p2/3526_1.png` | difficulty 2 | **legacy** (0.0): not covered by the current guide
+- Summary: A swimmer crosses a river with a current; calculate the times for the across-current and up-and-down-current routes and their ratio. Then relate the analogy to the Michelson-Morley experiment (ether, assumption, null result).
+- Concepts: michelson_morley_experiment, relative_velocity, luminiferous_ether, galilean_velocity_addition, null_result
+- Context: swimmer in a river as an analogy for light in the ether | maths: arithmetic, algebra | formulas: t = d/v; v = c ± u
+  - part (a)(i) [2] calculate: relative_velocity -> A.5.4/partial
+  - part (a)(ii) [1] calculate: relative_velocity -> A.5.4/partial
+  - part (b)(i) [1] other: luminiferous_ether -> A.5.5/partial
+  - part (b)(ii) [1] other: michelson_morley_experiment -> A.5.5/partial
+  - part (c) [1] state: luminiferous_ether -> A.5.5/partial
+  - part (d) [3] state: null_result -> A.5.5/partial
+- Notes: The 1999 Option G (Relativity) is mapped to the later Relativity option. Michelson-Morley is not explicit in the 2025 guide.
+
+### p2-3527 - 1999 may sl
+Image: `site/images/p2/3527_1.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: Use time dilation to find the relative speed of two observers from their measured time intervals. Then explain the relativity of simultaneity.
+- Concepts: time_dilation, proper_time, relativity_of_simultaneity, spacetime_diagram
+- Context: - | maths: algebra | formulas: Δt = γΔt0; γ = 1/√(1−v²/c²)
+  - part (a) [3] calculate: time_dilation, proper_time -> A.5.10/full
+  - part (b) [3] explain: relativity_of_simultaneity -> A.5.12/full
+
+### p2-3528 - 1999 may sl
+Image: `site/images/p2/3528_1.png` | difficulty 1 | **legacy** (0.0): not covered by the current guide
+- Summary: Explain Einstein's account of gravity as spacetime curvature. Explain gravitational redshift.
+- Concepts: general_relativity, spacetime_curvature, gravitational_redshift, equivalence_principle
+- Context: - | maths: - | formulas: -
+  - part (a) [3] other: spacetime_curvature -> no current link
+  - part (b) [2] explain: gravitational_redshift -> no current link
+- Notes: General relativity is not in the 2025 guide. It was in the 2016 Option A (A.4) and in the older 1999 syllabus.
+
+### p2-3571 - 1999 may hl
+Image: `site/images/p2/3571_1.png` | difficulty 2 | **legacy** (0.0): not covered by the current guide
+- Summary: Explain, using estimates, why a baby is at greater risk of dying from cold than an adult (surface area to volume ratio). State one assumption made.
+- Concepts: scaling_surface_area_to_volume, rate_of_heat_loss, body_cooling
+- Context: mammal heat loss | maths: estimation, arithmetic | formulas: area ∝ L^2; volume ∝ L^3
+- guide2025: 
+- guide2016: 
+  - part (a) [4] explain: scaling_surface_area_to_volume, rate_of_heat_loss -> B.1.10/partial
+  - part (b) [1] state: modelling_assumptions -> no current link
+- Notes: Old option on medical physics/scaling; not in current guides, nearest B.1.
+
+### p2-3572 - 1999 may hl
+Image: `site/images/p2/3572_1.png` | difficulty 2 | **legacy** (0.0): not covered by the current guide
+- Summary: Questions on human hearing: define conductive hearing loss, why Hi-Fi is of little use to such a person, and estimate the least detectable intensity given a 40 dB hearing loss.
+- Concepts: conductive_hearing_loss, intensity_level_decibel, hearing_threshold
+- Context: human ear | maths: logs_exponentials | formulas: IL = 10 log(I/I0)
+- guide2025: 
+- guide2016: 
+  - part (a) [1] explain: conductive_hearing_loss -> no current link
+  - part (b) [3] explain: hearing_aid, sound_quality_frequency_response -> no current link
+  - part (c) [2] estimate: intensity_level_decibel, hearing_threshold -> C.2.3/partial
+- Notes: Old human hearing option, not in current guides.
+
+### p2-3573 - 1999 may hl
+Image: `site/images/p2/3573_1.png` | difficulty 2 | **legacy** (0.0): not covered by the current guide
+- Summary: X-ray attenuation: name two attenuation mechanisms, use an ln(I) versus x graph to find the linear attenuation coefficient and half-value thickness, and explain X-ray tissue damage.
+- Concepts: x_ray_attenuation, linear_attenuation_coefficient, half_value_thickness, ionizing_radiation_damage
+- Context: medical x-rays | maths: logs_exponentials, graph_gradient_or_area | formulas: I = I0 e^(-μx); x_half = ln2/μ
+- guide2025: 
+- guide2016: 
+  - part (a) [2] other: x_ray_attenuation -> no current link
+  - part (b)(i) [2] calculate: linear_attenuation_coefficient -> E.3.19/partial
+  - part (b)(ii) [2] calculate: half_value_thickness -> E.3.22/partial
+  - part (c)(i) [3] explain: ionizing_radiation_damage -> E.3.10/partial
+  - part (c)(ii) [1] other: radiation_damage_cancer -> no current link
+- Notes: Old medical imaging option; not in current guides.
+
+### p2-3547 - 1999 nov sl
+Image: `site/images/p2/3547_1.png` | difficulty 2 | **partly** (0.43): parts (b)(i), (b)(ii) are not in the current guide
+- Summary: Three air-conduction audiograms are shown. Students describe how audiogram data are obtained and identify which patient fits presbycusis and which fits otosclerosis, with reasons.
+- Concepts: audiogram, hearing_loss, presbycusis, conductive_hearing_loss, hearing_threshold
+- Context: human hearing tests | maths: - | formulas: -
+- guide2025: 
+- guide2016: 
+  - part (a) [3] describe: audiogram, hearing_threshold -> C.2.3/none
+  - part (b)(i) [2] explain: presbycusis, hearing_loss -> C.2.3/none
+  - part (b)(ii) [2] explain: conductive_hearing_loss -> C.2.3/none
+- Notes: Hearing/audiology belonged to the old (pre-2014) options and is not in either listed guide.
+
+### p2-3548 - 1999 nov sl
+Image: `site/images/p2/3548_1.png` | difficulty 2 | **partly** (0.62): parts (a) are not in the current guide
+- Summary: Newton's work on gravitation: his mathematical method, meaning of universal, central force and inverse square law. Then calculate the Moon's orbital acceleration from g, Earth's radius and Earth-Moon distance.
+- Concepts: universal_gravitation, inverse_square_law, central_force, moon_orbit_acceleration
+- Context: Newton's Moon test | maths: arithmetic, algebra | formulas: g ∝ 1/r^2; g_moon = g (R/r)^2
+- guide2025: 
+- guide2016: 
+  - part (a) [1] state: history_of_physics -> no current link
+  - part (b) [2] other: universal_gravitation -> D.1.2/partial
+  - part (c) [2] explain: central_force, inverse_square_law -> D.1.2/partial
+  - part (d) [3] calculate: inverse_square_law, moon_orbit_acceleration -> D.1.4/full
+- Notes: Old option E (history of physics) content, partly out of syllabus.
+
+### p2-3549 - 1999 nov sl
+Image: `site/images/p2/3549_1.png` | difficulty 2 | **partly** (0.83): only partly covered by the current guide
+- Summary: Mayer equated the PE lost by 1 kg falling 365 m to heating 1 kg water by 1 °C; find the percentage error. Then state Joule's principle and sketch apparatus for the mechanical equivalent of heat.
+- Concepts: mechanical_equivalent_of_heat, specific_heat_capacity, conservation_of_energy, gravitational_potential_energy
+- Context: history of thermodynamics | maths: arithmetic | formulas: E = mgh; Q = mcΔT; percentage error
+- guide2025: 
+- guide2016: 
+  - part (a) [2] calculate: gravitational_potential_energy, specific_heat_capacity -> B.1.9/partial
+  - part (b)(i) [1] state: conservation_of_energy -> A.3.1/full
+  - part (b)(ii) [3] sketch: mechanical_equivalent_of_heat -> B.1.9/partial
+
+### p2-3610 - 1999 nov hl
+Image: `site/images/p2/3610_1.png` | difficulty 2 | **partly** (0.71): only partly covered by the current guide
+- Summary: Explains total internal reflection at a boundary between two materials (n2>n1) with ray diagrams. Also asks why TIR beats mirror reflection, and why optic fibre cladding is used with only slightly lower index.
+- Concepts: total_internal_reflection, critical_angle, optic_fibre_cladding, refraction
+- Context: optic fibre | maths: - | formulas: n1 sin θ1 = n2 sin θ2; sin c = n1/n2
+  - part (a) [3] explain: total_internal_reflection, critical_angle -> C.3.5/full
+  - part (b) [1] state: total_internal_reflection -> C.3.5/partial
+  - part (c) [3] explain: optic_fibre_cladding -> C.3.5/partial
+- Notes: Old Option H Optics; not in current guides except TIR basics.
+
+### p2-3611 - 1999 nov hl
+Image: `site/images/p2/3611_1.png` | difficulty 3 | **legacy** (0.2): not covered by the current guide
+- Summary: Thin air-wedge interference between glass plates: draw fringes, explain their formation, find the sample thickness, effect of white light, and the model of light.
+- Concepts: thin_film_interference, air_wedge, path_difference, phase_change_on_reflection, wave_model_of_light
+- Context: measuring small thickness with air wedge | maths: algebra | formulas: 2t = nλ (with half-wavelength phase shift)
+  - part (a)(i) [1] draw: air_wedge -> C.3.7/partial
+  - part (a)(ii) [3] explain: thin_film_interference, path_difference, phase_change_on_reflection -> C.3.9/partial
+  - part (b) [2] explain: air_wedge, path_difference -> C.3.9/partial
+  - part (c) [3] explain: thin_film_interference -> C.3.7/partial
+  - part (d) [1] state: wave_model_of_light -> C.3.7/partial
+- Notes: Old Option H Optics; thin film interference is covered in 2016 guide topic 9.3.
+
+### p2-3612 - 1999 nov hl
+Image: `site/images/p2/3612_1.png` | difficulty 2 | **legacy** (0.14): not covered by the current guide
+- Summary: Simple camera with fixed thin lens at 35 mm from the film: explain with a diagram why a smaller aperture sharpens the image, give the focal length, and calculate lens movement for an object 1.20 m away.
+- Concepts: thin_lens_equation, camera_aperture, spherical_aberration, focal_length
+- Context: simple camera | maths: algebra, arithmetic | formulas: 1/f = 1/u + 1/v
+  - part (a) [3] explain: camera_aperture, spherical_aberration -> no current link
+  - part (b) [1] state: focal_length -> no current link
+  - part (c) [3] calculate: thin_lens_equation -> no current link
+- Notes: Thin-lens imaging is not in the current guide or the 2016 core; it is nearest to 2016 Option C Imaging.
+
+### p2-3562 - 1999 may hl
+Image: `site/images/p2/3562_1.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: A van hits a stationary braked car and the two skid 15 m to rest. Find the van's speed before impact using momentum conservation and friction work, then explain whether a seat belt and a headrest would protect the driver.
+- Concepts: conservation_of_momentum, inelastic_collision, kinetic_friction, work_energy_theorem, inertia_in_collisions
+- Context: traffic accident | maths: arithmetic, algebra | formulas: m1u = (m1+m2)v; F = μR; v^2 = u^2 + 2as
+  - part (a) [12] determine: conservation_of_momentum, kinetic_friction, work_energy_theorem -> A.2.11/full, A.2.5/partial, A.3.5/partial
+  - part (b) [6] explain: inertia_in_collisions, newtons_laws -> A.2.1/full
+
+### p2-3563 - 1999 may hl
+Image: `site/images/p2/3563_1.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: A body slides down a smooth ramp and leaves horizontally. Sketch the path, then show the landing distance d = 2√(h1h2) and the landing angle tanθ = √(h2/h1).
+- Concepts: projectile_motion, conservation_of_energy, horizontal_launch, impact_angle
+- Context: body sliding off a ramp | maths: algebra, trigonometry | formulas: mgh = mv^2/2; s = ut + at^2/2; tanθ = vy/vx
+  - part (a) [1] sketch: projectile_motion -> A.1.8/full
+  - part (b) [6] show: conservation_of_energy, projectile_motion -> A.1.8/full, A.3.7/full
+  - part (c) [5] show: impact_angle, projectile_motion -> A.1.8/full
+
+### p2-3564 - 1999 may hl
+Image: `site/images/p2/3564_1.png` | difficulty 2 | **current** (0.95): covered by the current guide
+- Summary: A circuit has four identical 3 Ω bulbs on a 15 V battery. Compare brightness, calculate current, p.d. and power for bulb D, and explain filament heating, non-ohmic effects, meter connection and a burnt-out bulb.
+- Concepts: ohmic_behaviour, series_parallel_resistors, electrical_power, resistive_heating_microscopic, voltmeter_ammeter_connection, non_ohmic_filament
+- Context: light bulb circuit | maths: arithmetic | formulas: V = IR; P = IV; 1/R = 1/R1 + 1/R2
+  - part (a) [1] other: ohmic_behaviour -> B.5.10/full
+  - part (b) [3] explain: series_parallel_resistors, electrical_power -> B.5.13/full
+  - part (c) [6] calculate: series_parallel_resistors, electrical_power -> B.5.13/full, B.5.12/full
+  - part (d) [3] explain: resistive_heating_microscopic -> B.5.7/full, B.5.11/partial
+  - part (e) [3] explain: non_ohmic_filament, series_parallel_resistors -> B.5.11/full
+  - part (f) [2] sketch: voltmeter_ammeter_connection -> B.5.3/partial
+  - part (g) [2] explain: voltmeter_ammeter_connection, series_parallel_resistors -> B.5.13/partial
+
+### p2-3595 - 1999 nov hl
+Image: `site/images/p2/3595_1.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: Ball dropped from 20 m bounces elastically: kinematics, velocity-time graph, momentum conservation and SHM justification. Then a bullet embedded in a block with friction, and a turntable with a mass dropped on it (angular momentum).
+- Concepts: free_fall_kinematics, velocity_time_graph, inelastic_collision, friction_work_energy, conservation_of_angular_momentum, simple_harmonic_motion_conditions
+- Context: bouncing ball, bullet and block, turntable | maths: algebra, arithmetic, graph_gradient_or_area | formulas: s = ut + at^2/2; v^2 = u^2 + 2as; p = mv; L = I*omega; F = mu*R
+  - part (a)(i) [2] show: free_fall_kinematics -> A.1.6/full
+  - part (a)(ii) [2] show: free_fall_kinematics -> A.1.6/full
+  - part (a)(iii) [4] sketch: velocity_time_graph -> A.1.7/full
+  - part (a)(iv) [2] explain: conservation_of_linear_momentum -> A.2.7/full
+  - part (a)(v) [3] other: simple_harmonic_motion_conditions -> C.1.1/full
+  - part (b)(i) [2] calculate: inelastic_collision -> A.2.11/full
+  - part (b)(ii) [5] calculate: friction_work_energy -> A.3.5/full, A.2.5/partial
+  - part (c)(i) [3] calculate: angular_momentum -> A.4.9/full
+  - part (c)(ii) [2] explain: conservation_of_angular_momentum -> A.4.10/full
+  - part (c)(iii) [5] calculate: conservation_of_angular_momentum, moment_of_inertia -> A.4.7/full, A.4.10/full
+- Notes: Rotational momentum was not in the 2016 core; 1999 syllabus.
+
+### p2-3596 - 1999 nov hl
+Image: `site/images/p2/3596_1.png` | difficulty 2 | **partly** (0.77): parts (a)(ii), (c)(ii) are not in the current guide
+- Summary: DC motor structure, commutator, efficiency of a motor lifting a mass, transformer, and converting to an AC generator with output graph.
+- Concepts: dc_motor, commutator, motor_efficiency, transformer, ac_generator, rms_voltage
+- Context: d.c. motor | maths: arithmetic, graph_gradient_or_area | formulas: P = VI; P = mgh/t; Vp/Vs = Np/Ns; efficiency = Pout/Pin; V0 = sqrt2*Vrms
+  - part (a)(i) [2] determine: dc_motor -> D.3.5/full
+  - part (a)(ii) [3] explain: commutator -> D.3.5/partial
+  - part (b)(i) [2] other: voltmeter_ammeter_connection -> B.5.3/full
+  - part (b)(ii) [3] calculate: electrical_power -> B.5.12/full
+  - part (b)(iii) [3] calculate: power_gravitational_pe -> A.3.9/full
+  - part (b)(iv) [2] calculate: motor_efficiency -> A.3.10/full
+  - part (c)(i) [4] explain: transformer -> D.4.2/partial
+  - part (c)(ii) [2] calculate: transformer -> D.4.2/partial
+  - part (d)(i) [3] outline: ac_generator -> D.4.5/full
+  - part (d)(ii) [6] determine: ac_generator, rms_voltage -> D.4.6/full
+- Notes: Motor/generator content partly outside current guide.
+
+### p2-3597 - 1999 nov hl
+Image: `site/images/p2/3597_1.png` | difficulty 2 | **legacy** (0.0): not covered by the current guide
+- Summary: Explain by scaling why a child 70% as tall loses heat at about half her father's rate, and why she still cannot survive cold exposure as long.
+- Concepts: scaling_surface_area_volume, rate_of_heat_loss, thermal_capacity_scaling
+- Context: child and father in cold weather | maths: estimation, algebra | formulas: area ∝ L^2; volume ∝ L^3
+  - part (i) [2] explain: scaling_surface_area_volume -> B.1.10/partial
+  - part (ii) [4] explain: thermal_capacity_scaling -> B.1.9/partial
+- Notes: Scaling topic from old option; not in either current guide.
+
+### p2-3529 - 1999 may sl
+Image: `site/images/p2/3529_1.png` | difficulty 2 | **legacy** (0.0): not covered by the current guide
+- Summary: Explain how a virtual image in a plane mirror can be seen. Then discuss convex mirrors for shop security, and find the position, size and nature of the image of a 1.8 m customer 2.5 m from a convex mirror of radius 1.0 m.
+- Concepts: virtual_image, plane_mirror, convex_mirror, mirror_equation, magnification
+- Context: shop security mirror | maths: algebra, arithmetic | formulas: 1/f = 1/u + 1/v; f = R/2; m = v/u
+  - part (a) [3] explain: virtual_image, plane_mirror -> C.3.1/partial
+  - part (b)(i) [1] explain: convex_mirror -> C.3.1/none
+  - part (b)(ii) [1] state: convex_mirror -> C.3.1/none
+  - part (b)(iii) [4] calculate: mirror_equation, magnification -> C.3.1/none
+  - part (b)(iv) [1] state: virtual_image -> C.3.1/none
+- Notes: Geometrical optics with mirrors comes from the old Option H (Optics). It is not in the 2016 or 2025 guides, and the label 'Relativity' is wrong.
+
+### p2-3530 - 1999 may sl
+Image: `site/images/p2/3530_1.png` | difficulty 2 | **partly** (0.83): only partly covered by the current guide
+- Summary: Sketch the intensity pattern for double-slit interference when the slits are narrow compared with their separation, and when the slit width is comparable to their separation. Explain why the two patterns differ.
+- Concepts: double_slit_interference, single_slit_diffraction_envelope, intensity_distribution
+- Context: - | maths: graph_gradient_or_area | formulas: s = λD/d
+  - part (a) [2] sketch: double_slit_interference -> C.3.11/partial
+  - part (b) [2] sketch: single_slit_diffraction_envelope -> C.3.13/full
+  - part (c) [2] explain: single_slit_diffraction_envelope -> C.3.13/full
+- Notes: Old Option H. Diffraction modulating double-slit fringes appears in AHL topic 9 (2016) and C.3.13 (2025).
+
+### p2-3531 - 1999 may sl
+Image: `site/images/p2/3531_1.png` | difficulty 2 | **legacy** (0.0): not covered by the current guide
+- Summary: Explain why Polaroid sunglasses give a clearer view of the pond bottom than ordinary sunglasses. Find the angle to the normal at which the person should look, given n = 1.3.
+- Concepts: polarisation_by_reflection, brewster_angle, polaroid_filter
+- Context: pond glare | maths: trigonometry | formulas: tan θ_B = n
+  - part (a) [3] explain: polarisation_by_reflection, polaroid_filter -> C.2.1/none
+  - part (b) [1] calculate: brewster_angle -> C.3.6/none
+- Notes: Old Option H. Polarisation by reflection and the Brewster angle are in 2016 topic 9 (AHL). The 2025 guide has no polarisation.
+
+### p2-3502 - 1999 may sl
+Image: `site/images/p2/3502_1.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: From a photograph of flashing wing-light images and two fixed lights 30 m apart, find the scale of the film, the average velocities between spots, and the average acceleration of the aeroplane.
+- Concepts: scale_conversion, average_velocity, average_acceleration, uniform_acceleration
+- Context: aeroplane accelerating on runway | maths: arithmetic, estimation | formulas: v = s/t; a = (v-u)/t
+  - part (a) [2] determine: scale_conversion -> A.1.5/partial
+  - part (b) [3] determine: average_velocity -> A.1.5/full
+  - part (c) [3] determine: average_acceleration -> A.1.2/full
+
+### p2-3503 - 1999 may sl
+Image: `site/images/p2/3503_1.png` | difficulty 2 | **partly** (0.89): only partly covered by the current guide
+- Summary: From a graph of a transverse wave on a spring at two times, determine direction, wavelength, amplitude, speed and frequency. Then analyse the motion of particle P: direction, average speed and period.
+- Concepts: transverse_wave, wave_speed, wavelength_amplitude, particle_oscillation, wave_graph_reading
+- Context: wave on a stretched spring | maths: arithmetic, graph_gradient_or_area | formulas: v = fλ; T = 1/f
+  - part (a)(i) [1] determine: wave_direction -> C.2.1/full
+  - part (a)(ii) [1] determine: wavelength -> C.2.2/full
+  - part (a)(iii) [1] determine: amplitude -> C.2.2/full
+  - part (a)(iv) [1] determine: wave_speed -> C.2.2/full
+  - part (a)(v) [1] determine: wave_frequency -> C.2.2/full
+  - part (b)(i) [1] draw: particle_motion_in_wave -> C.2.1/full
+  - part (b)(ii) [2] determine: average_speed -> A.1.5/partial
+  - part (b)(iii) [1] other: period -> C.2.2/full
+
+### p2-3504 - 1999 may sl
+Image: `site/images/p2/3504_1.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: Write the beta-minus decay equation for carbon-14. Explain why activity falls despite a constant decay probability, and calculate the age of a bowl from its count rate relative to new wood.
+- Concepts: beta_minus_decay, radioactive_decay_random, half_life, carbon_dating, activity_count_rate
+- Context: radiocarbon dating of an archaeological bowl | maths: arithmetic, logs_exponentials | formulas: N = N0 (1/2)^(t/T½)
+  - part (a) [2] other: beta_minus_decay -> E.3.8/full
+  - part (b)(i) [3] explain: radioactive_decay_random, activity_count_rate -> E.3.6/full
+  - part (b)(ii) [3] calculate: half_life, carbon_dating -> E.3.12/full
+- Notes: 1999 question; 13/52 = 1/4 so two half-lives, about 11600 years.
+
+### p2-3535 - 1999 nov sl
+Image: `site/images/p2/3535_1.png` | difficulty 2 | **partly** (0.88): only partly covered by the current guide
+- Summary: Standing waves on a violin string: sketch modes, calculate wavelength, frequency and finger position. Also explain beats and describe Young's double slit experiment and its pattern.
+- Concepts: standing_waves_string, harmonics, beats, young_double_slit, interference_fringes, superposition
+- Context: violin string | maths: arithmetic, algebra | formulas: v = fλ; λ = 2L; s = λD/d
+  - part (a) [2] sketch: standing_waves_string, harmonics -> C.4.3/full
+  - part (b)(i) [2] calculate: standing_waves_string -> C.4.3/full
+  - part (b)(ii) [1] calculate: harmonics -> C.4.3/full
+  - part (c)(i) [1] sketch: standing_waves_string -> C.4.3/full
+  - part (c)(ii) [3] determine: standing_waves_string -> C.4.3/full
+  - part (d) [6] describe: beats, superposition -> C.3.7/partial
+  - part (e)(i) [4] describe: young_double_slit -> C.3.11/full
+  - part (e)(ii) [3] sketch: interference_fringes -> C.3.11/full
+  - part (e)(iii) [3] explain: interference_fringes, superposition -> C.3.9/full
+
+### p2-3536 - 1999 nov sl
+Image: `site/images/p2/3536_1.png` | difficulty 2 | **partly** (0.82): only partly covered by the current guide
+- Summary: A d.c. motor: forces, poles, commutator, measuring and efficiency of a motor lifting a mass. Then transformer principles, turns ratio and efficiency.
+- Concepts: dc_motor, commutator, transformer, motor_efficiency, electrical_power, force_on_conductor
+- Context: d.c. motor and transformer | maths: arithmetic, algebra | formulas: P = VI; P = mgh/t; efficiency = Pout/Pin; Vs/Vp = Ns/Np
+  - part (a)(i) [1] other: force_on_conductor -> D.3.5/full
+  - part (a)(ii) [2] determine: force_on_conductor -> D.3.5/full
+  - part (a)(iii) [3] explain: commutator, dc_motor -> D.3.5/partial
+  - part (b)(i) [2] other: electrical_power -> B.5.3/full
+  - part (b)(ii) [3] calculate: electrical_power -> B.5.12/full
+  - part (b)(iii) [3] calculate: power_mechanical -> A.3.9/full
+  - part (b)(iv) [2] calculate: motor_efficiency -> A.3.10/full
+  - part (c)(i) [4] explain: transformer -> D.4.2/partial
+  - part (c)(ii) [2] calculate: transformer -> D.4.2/partial
+  - part (c)(iii) [3] calculate: motor_efficiency -> A.3.10/full
+
+### p2-3537 - 1999 nov sl
+Image: `site/images/p2/3537_1.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: A ball dropped from 20 m bounces elastically; find fall time and speed, sketch displacement and velocity graphs, analyse collision forces, acceleration and whether motion is SHM.
+- Concepts: free_fall, bouncing_ball_graphs, newton_third_law, average_acceleration, simple_harmonic_motion_conditions, impulse
+- Context: bouncing ball | maths: arithmetic, graph_gradient_or_area | formulas: s = ut + at^2/2; v = u + at; F = ma
+  - part (a) [2] show: free_fall -> A.1.6/full
+  - part (b) [4] sketch: bouncing_ball_graphs -> A.1.7/full
+  - part (c) [2] show: free_fall -> A.1.6/full
+  - part (d) [4] sketch: bouncing_ball_graphs -> A.1.7/full
+  - part (e)(i) [2] identify: newton_third_law -> A.2.3/full
+  - part (e)(ii) [3] identify: newton_third_law -> A.2.1/full
+  - part (e)(iii) [3] calculate: average_acceleration -> A.1.5/full
+  - part (e)(iv) [3] calculate: impulse -> A.2.1/full
+  - part (f) [2] justify: simple_harmonic_motion_conditions -> C.1.1/full
+
+### p2-3508 - 1999 may sl
+Image: `site/images/p2/3508_1.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: A student mixes ice at -12 °C with warm water in an insulated jug and measures the final temperature. Students set up the energy balance for the latent heat of fusion, explain each term, state an assumption, and explain the constant temperature during melting at molecular level.
+- Concepts: specific_latent_heat_fusion, specific_heat_capacity, calorimetry_energy_balance, thermal_equilibrium, molecular_model_phase_change
+- Context: home experiment with ice and water | maths: algebra, arithmetic | formulas: Q = mcΔT; Q = mL
+  - part (a) [5] other: calorimetry_energy_balance, specific_latent_heat_fusion -> B.1.9/full
+  - part (b) [4] explain: calorimetry_energy_balance -> B.1.9/full
+  - part (c) [1] state: heat_loss_to_surroundings -> B.1.9/partial
+  - part (d) [1] other: heat_loss_to_surroundings -> B.1.9/partial
+  - part (e) [4] explain: molecular_model_phase_change, internal_energy -> B.1.8/full
+
+### p2-3509 - 1999 may sl
+Image: `site/images/p2/3509_1.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: A cottage wall has two layers of equal thickness, board with half the conductivity of wood, in steady state with surface temperatures 25 °C and -5 °C. Students compare the energy transfer rates, compare the temperature differences, and calculate the interface temperature.
+- Concepts: thermal_conduction, thermal_conductivity, steady_state_heat_flow, temperature_gradient, composite_wall
+- Context: insulated cottage wall | maths: algebra, arithmetic | formulas: ΔQ/Δt = kAΔT/Δx
+  - part (a) [2] explain: steady_state_heat_flow -> B.1.12/full
+  - part (b) [3] explain: thermal_conductivity, temperature_gradient -> B.1.12/full
+  - part (c) [5] calculate: composite_wall, thermal_conduction -> B.1.12/full
+- Notes: Conduction rate formula is not in the 2016 guide's core, though conduction is mentioned.
+
+### p2-3510 - 1999 may sl
+Image: `site/images/p2/3510_1.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: A 4.0 N block on an incline is just about to slip at 30°. Students draw the forces, show the coefficient of friction is 0.60, and calculate the initial acceleration at 60°.
+- Concepts: static_friction, inclined_plane, free_body_diagram, newtons_second_law, coefficient_of_friction
+- Context: block on a tilted plane | maths: trigonometry, algebra | formulas: F = μR; F = ma; W sinθ; R = W cosθ
+  - part (a)(i) [3] draw: free_body_diagram -> A.2.3/full
+  - part (a)(ii) [2] show: static_friction, coefficient_of_friction -> A.2.5/full
+  - part (b) [4] calculate: inclined_plane, newtons_second_law -> A.2.4/full
+- Notes: Labelled Option A Relativity but content is core mechanics.
+
+### p2-3586 - 1999 may hl
+Image: `site/images/p2/3586_1.png` | difficulty 2 | **legacy** (0.0): not covered by the current guide
+- Summary: Explain how a virtual image in a plane mirror can be seen, with diagrams. Then give the advantage and disadvantage of convex mirrors in shops, and find the position, size and nature of the image of a 1.8 m customer 2.5 m from a convex mirror of radius 1.0 m.
+- Concepts: virtual_image, plane_mirror, convex_mirror, mirror_equation, magnification, ray_diagram
+- Context: shop security mirror | maths: algebra, arithmetic | formulas: 1/f = 1/u + 1/v; f = R/2; m = v/u
+  - part (a) [3] explain: virtual_image, plane_mirror -> C.3.4/partial
+  - part (b)(i) [1] explain: convex_mirror -> C.3.2/none
+  - part (b)(ii) [1] state: convex_mirror -> C.3.2/none
+  - part (b)(iii) [4] determine: mirror_equation, magnification -> C.3.2/none
+  - part (b)(iv) [1] state: virtual_image -> C.3.2/none
+- Notes: Old Option H (Optics); mirror equation not in current guides.
+
+### p2-3587 - 1999 may hl
+Image: `site/images/p2/3587_1.png` | difficulty 2 | **current** (1.0): covered by the current guide
+- Summary: Sketch the double-slit intensity patterns for narrow slits and for slits whose width is comparable to their separation. Explain why the patterns differ.
+- Concepts: double_slit_interference, single_slit_diffraction, intensity_pattern, diffraction_envelope
+- Context: - | maths: - | formulas: s = λD/d; θ = λ/b
+  - part (i) [2] sketch: double_slit_interference -> C.3.11/full
+  - part (ii) [2] sketch: diffraction_envelope -> C.3.13/full
+  - part (iii) [2] explain: single_slit_diffraction -> C.3.13/full
+- Notes: Old Option H (Optics).
+
+### p2-3588 - 1999 may hl
+Image: `site/images/p2/3588_1.png` | difficulty 2 | **legacy** (0.2): not covered by the current guide
+- Summary: Explain why a car's two headlights are first seen as one source and later as two, then estimate the distance at which they are resolved using sensible estimates of the headlight separation and pupil size.
+- Concepts: rayleigh_criterion, optical_resolution, diffraction_aperture, estimation
+- Context: car headlights seen at night | maths: estimation, arithmetic | formulas: θ = 1.22λ/b; θ = s/d
+  - part (a)(i) [4] explain: rayleigh_criterion, diffraction_aperture -> C.3.12/partial
+  - part (a)(ii) estimates [3] estimate: estimation -> C.3.12/partial
+  - part (a)(ii) calculation [3] calculate: rayleigh_criterion -> C.3.12/partial
+- Notes: Old Option H (Optics); the Rayleigh criterion is in the 2016 topic 9 AHL.
