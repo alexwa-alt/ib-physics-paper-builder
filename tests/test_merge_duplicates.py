@@ -134,3 +134,14 @@ def test_structured_merge_hands_over_a_missing_mark_scheme():
     assert removed == {"p2-2"} and kept[0]["ms"] == [{"image": "m2.png"}] and kept[0]["ms_status"] == "ok"
     assert b["ms"] == []                                    # not left on the repeat, so its file is not deleted
     assert kept[0]["levels"] == ["sl", "hl"] and len(kept[0]["refs"]) == 2
+
+
+def test_id_map_follows_a_merge(tmp_path):
+    import json
+    import merge_duplicates as md
+    path = tmp_path / "id_map.json"
+    path.write_text(json.dumps({"p1": {"p1-1": "p1a-5", "p1-2": "p1a-6"}, "p1a": {"q4": "p1a-4"}}))
+    md.update_id_map(path, "p1a", [["p1a-4", "p1a-5"]])
+    m = json.loads(path.read_text())
+    assert m["p1"]["p1-1"] == "p1a-4" and m["p1"]["p1-2"] == "p1a-6"       # repointed at the kept question
+    assert m["p1a"] == {"q4": "p1a-4", "p1a-5": "p1a-4"}                   # the removed id gets an entry

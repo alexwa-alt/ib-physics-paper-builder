@@ -26,7 +26,7 @@ on:
         type: string
         default: ""
       from_year:
-        description: "Skip papers older than this year (papers before 2016 use an older layout that is not read reliably yet; empty = every year)"
+        description: "Skip papers older than this year (2016 = the current papers; 2009 also reads the older layouts (scripts/ingest_ib_old.py); empty = every year)"
         type: string
         default: "2016"
       dry_run:
@@ -80,9 +80,13 @@ jobs:
           pdfs=$(ls input/ib_physics_compiled_part*.pdf)
           failed=0
           for b in $banks; do
-            script=scripts/ingest_ib.py; [ "$b" = physics-p1a ] && script=scripts/ingest_ib_mcq.py
+            script=scripts/ingest_ib.py; extra=""
+            [ "$b" = physics-p1a ] && script=scripts/ingest_ib_mcq.py
+            if [ -n "$FROM" ] && [ "$FROM" -lt 2016 ] && [ "$b" != physics-p1a ]; then    # asking for years before 2016
+              script=scripts/ingest_ib_old.py; extra="--to-year 2015"      # 1B and 2: the older Paper 2 / Paper 3 layouts
+            fi                                                              # (1A reads the old Paper 1 with its own script)
             echo "::group::$b"
-            if python "$script" --bank "$b" --pdf $pdfs $opts 2>&1 | tee "log-$b.txt"; then :; else failed=1; fi
+            if python "$script" --bank "$b" --pdf $pdfs $opts $extra 2>&1 | tee "log-$b.txt"; then :; else failed=1; fi
             echo "::endgroup::"
           done
           {
@@ -96,7 +100,7 @@ jobs:
           exit $failed
 
       - name: Commit results
-        if: ${{ !inputs.dry_run }}
+        if: ${{ always() && !inputs.dry_run }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

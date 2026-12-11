@@ -253,6 +253,23 @@ def merge(questions, tags, placements, groups):
     return [q for q in questions if q["id"] not in removed], removed
 
 
+def update_id_map(path, bank_key, groups):
+    """Keep site/data/id_map.json (old id -> current id, written by merge_banks.py) true after a merge: an id that pointed
+    at a removed question now points at the one kept, and a removed id that was never renamed gets an entry of its own."""
+    m = load_json(path)
+    if m is None:
+        return
+    gone = {other: ids[0] for ids in groups for other in ids[1:]}
+    for table in m.values():
+        for old, new in table.items():
+            if new in gone:
+                table[old] = gone[new]
+    own = m.setdefault(bank_key, {})
+    for removed, kept in gone.items():
+        own.setdefault(removed, kept)
+    save_json(path, m)
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--bank", required=True)
@@ -339,6 +356,7 @@ def main():
         for name in images[rid]:
             if (site / name).exists():
                 os.remove(site / name)
+    update_id_map(site / "data" / "id_map.json", args.bank.split("-", 1)[-1], groups)
     write_manifest(cfg)
 
 

@@ -1,4 +1,7 @@
 # Plan: importing the pre-2016 papers cheaply (December 2026)
+> **Update (December 2026):** the banks were reorganised into 1A, 1B and 2 (see `PLAN-bank-reorganisation.md`). The old Paper 1 questions
+> (2009-2024) now sit in `physics-p1a`, and the old Paper 3 (options only before 2016) in `physics-p2`; names below that mention
+> `physics-p1` or `physics-p3` mean those. The pre-2016 questions are not tagged yet, so they are hidden by the default Syllabus status filter.
 
 ## What I found (checked, not assumed)
 - The pre-2016 papers are **already in the release PDFs** (the 35 `ib_physics_compiled_part*.pdf` files made by the Apps Script).
@@ -36,3 +39,20 @@ will give the exact number).
 - Which years: all of 2000-2015 (recommended in two steps), or only 2009-2015?
 - Era dates in `eras.yaml` (`guide2009`, `guide1999`) are still unverified; they only change the era label, not the currency rating.
 - Size: images add roughly 300 MB (now 191 MB); fine for a school server, near GitHub Pages' 1 GB limit if Pages is used.
+
+## Pilot results (free, no AI spend)
+
+Run on May 2003, May 2008 and May 2013 (TZ1), plus a dry run of Papers 2 and 3 over all of 1999-2015.
+
+- **Nothing is wrong with the Drive files for 2003 Paper 2.** The "2-page file" was a bug in `find_files`, which treated
+  an exam page headed "SECTION A" as a divider. Fixed (with a test). All 276 pre-2016 papers are the expected length.
+- **Paper 1** (`ingest_ib_mcq.py`) works unchanged except that 2003-era pages are wider than the fixed crop. Years before 2016
+  now use the adaptive crop from `ingest_ib_old.py`. A few images lose a few pixels at the very bottom edge (to check).
+- **Papers 2 and 3, 2000 to May 2013** (`ingest_ib_old.py`, new): 74 of 88 papers per component read correctly
+  (about 530 Paper 2 questions and 1,550 Paper 3 questions across 2000-2015 once the newer papers are added).
+- **Nov 2013 to 2015** (14 papers per component) use the newer numbered layout. The 2016+ splitter reads their questions,
+  but their mark schemes are prose, not tables, so a hybrid is still needed.
+- **Mark totals**: about 20% of Paper 2 and 14% of Paper 3 questions have a mark-scheme total that disagrees with the
+  paper's `[n]` total. 2000-2002 schemes are counted about double (layout difference). These only affect the marks shown.
+- **Image size**: about 465 MB in total, not 300 MB. Run `compress_images.py` after import.
+- 1999 papers are scans: skipped.
