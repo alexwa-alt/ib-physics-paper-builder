@@ -96383,6 +96383,170 @@
   "model": "claude-haiku-5-5",
   "updated": ""
  },
+ "p1a-3257": {
+  "status": "done",
+  "subpoints": [
+   "1.2.1"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 1,
+  "text": "A cart of mass 4.0 kg is being pulled with a force of 24 N. The cart accelerates at 3.0 m s^-2. What is the net force on the cart?\nA. 6.0 N\nB. 8.0 N\nC. 12 N\nD. 24 N",
+  "type": "calculation",
+  "era": "guide2009",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "newtons_second_law",
+   "net_force"
+  ],
+  "keywords": [
+   "Newton's second law",
+   "net force",
+   "F = ma",
+   "cart acceleration"
+  ],
+  "old_topics": [
+   "2.2"
+  ],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-3258": {
+  "status": "done",
+  "subpoints": [
+   "1.2.14",
+   "1.2.15"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "The maximum speed with which a car can take a circular turn of radius R is v. The maximum speed with which the same car, under the same conditions, can take a circular turn of radius 2R is\nA. 2v\nB. v√2\nC. 4v\nD. 2v√2",
+  "type": "calculation",
+  "era": "guide2009",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "centripetal_force",
+   "friction_limit_circular_motion"
+  ],
+  "keywords": [
+   "circular turn",
+   "maximum speed",
+   "centripetal force",
+   "friction",
+   "car cornering"
+  ],
+  "old_topics": [
+   "6.1"
+  ],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-3259": {
+  "status": "done",
+  "subpoints": [
+   "2.1.5"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 1,
+  "text": "A mass M of an ideal gas X is kept in a container of volume V at kelvin temperature T. A second container has volume 2V and contains a mass 2M of an ideal gas Y at kelvin temperature 2T.\nWhat is the ratio (average kinetic energy of molecules of gas Y)/(average kinetic energy of molecules of gas X)?\nA. 1\nB. 2\nC. 4\nD. 8",
+  "type": "calculation",
+  "era": "guide2009",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "kinetic_theory_temperature",
+   "average_kinetic_energy_temperature"
+  ],
+  "keywords": [
+   "ideal gas",
+   "average kinetic energy",
+   "kelvin temperature",
+   "kinetic theory"
+  ],
+  "old_topics": [
+   "3.2"
+  ],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-3262": {
+  "status": "done",
+  "subpoints": [
+   "3.1.3",
+   "3.2.2"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "A wave of period 5.0 ms travels through a medium. [Graph of displacement x / cm against distance d / m: sinusoid with amplitude 2 cm, wavelength 2.0 m.] What is the average speed of a point in the medium during one full oscillation?\nA. 0 m s^-1\nB. 4.0 m s^-1\nC. 16 m s^-1\nD. 400 m s^-1",
+  "type": "graph_or_diagram",
+  "era": "guide2009",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "average_speed_oscillation",
+   "wave_amplitude_period"
+  ],
+  "keywords": [
+   "transverse wave",
+   "average speed",
+   "period",
+   "amplitude",
+   "displacement graph"
+  ],
+  "old_topics": [
+   "4.1"
+  ],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-3263": {
+  "status": "done",
+  "subpoints": [
+   "3.1.9"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "A body undergoes simple harmonic motion. Which graph correctly shows the variation with displacement x of the velocity v of the body?\nA. [Ellipse in v-x axes]\nB. [Sinusoidal-looking curve crossing origin, negative then positive lobe]\nC. [Inverted-U curve peaking at x = 0 with v positive, falling to zero at ends]\nD. [Straight line of negative gradient through origin]",
+  "type": "graph_or_diagram",
+  "era": "guide2009",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "shm_velocity_displacement",
+   "shm_energy_exchange"
+  ],
+  "keywords": [
+   "simple harmonic motion",
+   "velocity displacement graph",
+   "ellipse",
+   "phase space"
+  ],
+  "old_topics": [
+   "4.1"
+  ],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
  "p1a-3264": {
   "status": "done",
   "subpoints": [
@@ -109156,6 +109320,100 @@
   "model": "claude-haiku-5-5",
   "updated": ""
  },
+ "p1a-3647": {
+  "status": "done",
+  "subpoints": [
+   "3.3.8"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 1,
+  "text": "Interference phenomena can be demonstrated using light. This is evidence that\nA. under some conditions light behaves as a stream of particles.\nB. light is a transverse wave.\nC. light is electromagnetic in character.\nD. light has wave characteristics.",
+  "type": "conceptual",
+  "era": "guide1999",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "interference_evidence_wave_nature",
+   "wave_particle_nature_of_light"
+  ],
+  "keywords": [
+   "interference",
+   "light",
+   "wave nature",
+   "evidence"
+  ],
+  "old_topics": [
+   "4.2"
+  ],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-3648": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 1,
+  "text": "Listed below are frequencies of tuning forks that are to be sounded in pairs. The largest number of beats will be heard from which pair of tuning forks?\nA. 201 and 200 Hz\nB. 253 and 260 Hz\nC. 535 and 540 Hz\nD. 1420 and 1424 Hz",
+  "type": "calculation",
+  "era": "guide1999",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "beats",
+   "superposition"
+  ],
+  "keywords": [
+   "beats",
+   "tuning fork",
+   "beat frequency",
+   "superposition"
+  ],
+  "old_topics": [
+   "4.2"
+  ],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-3649": {
+  "status": "done",
+  "subpoints": [
+   "4.2.2"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Two point charges, +2 nC and −1 nC, are fixed in position along a line as shown in the diagram below. [Line with region I to the left of +2 nC, region II between the charges, region III to the right of −1 nC.] A third charge of +1 nC is placed along the line so that the net electrostatic force on it is zero. In which of the three regions I, II, III, could the third charge be placed?\nA. Region I only\nB. Region II only\nC. Region III only\nD. Regions I or III",
+  "type": "calculation",
+  "era": "guide1999",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "coulomb_force",
+   "electrostatic_equilibrium"
+  ],
+  "keywords": [
+   "point charges",
+   "net force zero",
+   "Coulomb's law",
+   "electrostatic equilibrium"
+  ],
+  "old_topics": [
+   "5.1"
+  ],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
  "p1a-3650": {
   "status": "done",
   "subpoints": [
@@ -111611,6 +111869,174 @@
    "fall time",
    "h = gt^2/2",
    "comparison"
+  ],
+  "old_topics": [
+   "2.1"
+  ],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-3722": {
+  "status": "done",
+  "subpoints": [
+   "1.2.4",
+   "1.2.5"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 1,
+  "text": "Maria pushes a book up against the horizontal ceiling of her room as shown in the figure [book pressed against ceiling, hand pushing up from below]. The book weighs 20 N and she pushes upwards with a force of 25 N. The choices below list the magnitudes of the contact forces between the ceiling and the book, and between the book and her hand. Select the correct pair.\nA. ceiling and book 5 N; book and hand 45 N\nB. ceiling and book 5 N; book and hand 25 N\nC. ceiling and book 25 N; book and hand 5 N\nD. ceiling and book 20 N; book and hand 5 N",
+  "type": "calculation",
+  "era": "guide1999",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "equilibrium_of_forces",
+   "normal_force",
+   "newtons_third_law"
+  ],
+  "keywords": [
+   "contact forces",
+   "free body diagram",
+   "equilibrium",
+   "normal force",
+   "ceiling book"
+  ],
+  "old_topics": [
+   "2.2"
+  ],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-3723": {
+  "status": "done",
+  "subpoints": [
+   "1.2.4",
+   "1.2.1"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "A cart is pulled along a horizontal track by a rope that passes over a fixed pulley, as shown in the figure [cart on track, rope from cart to pulley at angle θ above horizontal, constant tension arrow toward pulley]. Assume the tension and frictional forces remain constant. As the cart moves to the right, its acceleration\nA. decreases.\nB. increases.\nC. remains constant.\nD. is zero.",
+  "type": "conceptual",
+  "era": "guide1999",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "tension_component",
+   "newtons_second_law",
+   "resultant_force"
+  ],
+  "keywords": [
+   "tension",
+   "rope angle",
+   "cart acceleration",
+   "horizontal component"
+  ],
+  "old_topics": [
+   "2.2"
+  ],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-3724": {
+  "status": "done",
+  "subpoints": [
+   "2.3.4",
+   "2.3.5"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 1,
+  "text": "The volume V, pressure P, and temperature T, of a fixed number of moles of an ideal gas are related by PV/T = constant. If the relationship between pressure and volume at constant temperature is investigated experimentally, which one of the following plots would produce a linear graph?\nA. P against V\nB. 1/P against 1/V\nC. P against 1/V\nD. No plot can produce a straight line",
+  "type": "graph_or_diagram",
+  "era": "guide1999",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "boyles_law",
+   "ideal_gas_law",
+   "linearising_graph"
+  ],
+  "keywords": [
+   "ideal gas",
+   "Boyle's law",
+   "linear graph",
+   "pressure volume",
+   "reciprocal plot"
+  ],
+  "old_topics": [
+   "3.2"
+  ],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-3725": {
+  "status": "done",
+  "subpoints": [
+   "4.1.4"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 1,
+  "text": "The units of gravitational field strength are\nA. N kg^-1.\nB. kg m^-2.\nC. N m s^-2.\nD. N.",
+  "type": "calculation",
+  "era": "guide1999",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "gravitational_field_strength",
+   "units"
+  ],
+  "keywords": [
+   "gravitational field strength",
+   "units",
+   "newton per kilogram"
+  ],
+  "old_topics": [
+   "6.1"
+  ],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-3726": {
+  "status": "done",
+  "subpoints": [
+   "1.1.8"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 1,
+  "text": "A projectile is launched horizontally from a high tower. Which one of the following graphs best represents the vertical component of the projectile's velocity from the time it is launched to the time it hits the ground? Assume negligible air resistance.\nA. [velocity-time curve rising then falling to zero, arch shape]\nB. [velocity-time triangle rising then falling to zero]\nC. [straight line from zero falling linearly to a negative velocity]\nD. [curve starting at positive velocity and decreasing to zero]",
+  "type": "graph_or_diagram",
+  "era": "guide1999",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "projectile_motion",
+   "free_fall",
+   "independence_of_components"
+  ],
+  "keywords": [
+   "horizontal projectile",
+   "vertical velocity",
+   "free fall",
+   "velocity time graph"
   ],
   "old_topics": [
    "2.1"
@@ -146656,29 +147082,27 @@
  },
  "p1a-4766": {
   "status": "done",
-  "subpoints": [
-   "2.5.12"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 1,
-  "text": "A resistor of resistance R is connected in series with a sinusoidal alternating supply having a maximum value of e.m.f. V0.\nThe best estimate for the average power dissipated in the resistor during one cycle of the alternating current is\nA. 2V0²/R\nB. √2 V0²/R\nC. V0²/√(2R)\nD. V0²/(2R)",
-  "band": 2,
+  "difficulty": 2,
+  "text": "A resistor of resistance R is connected in series with a sinusoidal alternating supply having a maximum value of e.m.f. V0. The best estimate for the average power dissipated in the resistor during one cycle of the alternating current is\nA. 2V0²/R.\nB. √2 V0²/R.\nC. V0²/(√2 R).\nD. V0²/(2R).",
   "type": "calculation",
   "era": "guide1999",
-  "currency": "current",
-  "currency_share": 1.0,
-  "currency_why": "covered by the current guide",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
-   "alternating_current_rms",
-   "average_power"
+   "rms_values",
+   "average_power_ac"
   ],
   "keywords": [
-   "alternating current",
+   "average power",
+   "sinusoidal supply",
    "peak emf",
    "rms voltage",
-   "average power"
+   "resistor"
   ],
   "old_topics": [
    "5.2"
@@ -159639,6 +160063,109 @@
    "remaining mass"
   ],
   "old_topics": [],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-5147": {
+  "status": "done",
+  "subpoints": [
+   "1.1.5",
+   "1.1.2"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 1,
+  "text": "Instantaneous velocity is defined as...\nA. displacement / time taken.\nB. rate of change of position.\nC. distance moved / time taken.\nD. rate of change of distance.",
+  "type": "conceptual",
+  "era": "guide2016",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "instantaneous_velocity",
+   "rate_of_change_of_position"
+  ],
+  "keywords": [
+   "instantaneous velocity",
+   "definition",
+   "rate of change of position"
+  ],
+  "old_topics": [
+   "2.1"
+  ],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-5148": {
+  "status": "done",
+  "subpoints": [
+   "1.1.7",
+   "1.1.5"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "The variation with time t of the acceleration a of an object is shown [straight line through origin, a rising from 0 to 10 m s^-2 as t rises from 0 to 10 s]. At t = 0 the object is at rest. What is the speed of the object when t = 8.0 s?\nA. 1.0 m s^-1\nB. 32 m s^-1\nC. 50 m s^-1\nD. 64 m s^-1",
+  "type": "graph_or_diagram",
+  "era": "guide2016",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "area_under_acceleration_time_graph",
+   "uniform_acceleration_change_in_velocity"
+  ],
+  "keywords": [
+   "acceleration time graph",
+   "speed from area",
+   "velocity from acceleration",
+   "triangle area"
+  ],
+  "old_topics": [
+   "2.1"
+  ],
+  "check": [],
+  "model": "claude-haiku-5-5",
+  "updated": ""
+ },
+ "p1a-5149": {
+  "status": "done",
+  "subpoints": [
+   "1.2.3",
+   "1.2.4",
+   "1.2.1"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 1,
+  "text": "A force acts on a cube of mass m that accelerates upwards along a vertical frictionless surface. The magnitude of the force is F and it acts at θ to the vertical. [A cube on a vertical wall, with force F applied at angle θ to the vertical dashed line.]\nWhat is the magnitude of the acceleration of the cube?\nA. (F cosθ - mg)/m\nB. (F sinθ - mg)/m\nC. (F cosθ - g)/m\nD. (F sinθ - g)/m",
+  "type": "calculation",
+  "era": "guide2016",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "resolving_forces",
+   "resultant_force",
+   "newtons_second_law",
+   "free_body_diagram"
+  ],
+  "keywords": [
+   "resultant force",
+   "Newton's second law",
+   "resolving forces",
+   "vertical wall",
+   "frictionless",
+   "acceleration"
+  ],
+  "old_topics": [
+   "2.2"
+  ],
   "check": [],
   "model": "claude-haiku-5-5",
   "updated": ""
