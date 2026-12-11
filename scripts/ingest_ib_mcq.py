@@ -35,6 +35,7 @@ import pymupdf
 from PIL import Image
 
 from common import bank_paths, config_outline, get_bank, load_config, save_json, to_16_grey, write_manifest
+from ingest_ib_old import content_rect_old
 from ingest_ib import (check_cover, content_rect, find_files, open_pdfs, parse_id, split_questions,  # noqa: F401 (shared geometry)
                        wanted_paper)
 
@@ -58,11 +59,12 @@ def trim(img, pad=8, threshold=200):
     return img.crop((max(0, x0 - pad), max(0, y0 - pad), min(img.width, x1 + pad), min(img.height, y1 + pad)))
 
 
-def question_image(doc, regions, dpi):
-    """One image for a question: each page's part rendered, trimmed and stacked. Returns (image, parts used)."""
+def question_image(doc, regions, dpi, rect_fn=content_rect):
+    """One image for a question: each page's part rendered, trimmed and stacked. Returns (image, parts used).
+    rect_fn picks the part of the page to keep (papers before 2016 have wider margins: see ingest_ib_old.py)."""
     parts = []
     for pno, y0, y1 in regions:
-        rect = content_rect(doc[pno], y0, y1)
+        rect = rect_fn(doc[pno], y0, y1)
         if rect is None:
             continue                       # only white space between this question and the next
         pix = doc[pno].get_pixmap(dpi=dpi, clip=rect, colorspace=pymupdf.csGRAY, alpha=False)
@@ -176,7 +178,7 @@ def main():
                 if old is not None and fill_answer(old, qp_id, q, key.get(q)):     # a markscheme that arrived later
                     filled.append(old["id"])
                 continue
-            img = question_image(doc, regions[q], dpi)
+            img = question_image(doc, regions[q], dpi, content_rect_old if meta["year"] < 2016 else content_rect)
             if img is None:
                 warnings.append(f"{qp_id} Q{q}: no content found, left out")
                 continue

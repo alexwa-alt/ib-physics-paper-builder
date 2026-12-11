@@ -80,8 +80,8 @@ def find_files(doc):
         m = DIVIDER_RE.match(head)
         if m:
             marks.append((p.number, m[1]))
-        elif head.lstrip().startswith("SECTION"):
-            marks.append((p.number, None))
+        elif head.lstrip().startswith("SECTION") and len(p.get_text()) < 200 and "Level (" in head:
+            marks.append((p.number, None))      # a divider page ("SECTION / Standard Level (SL) / Paper 2 ..."), not an exam page headed "SECTION A"
     out = {}
     for i, (pno, fid) in enumerate(marks):
         if fid is None:
