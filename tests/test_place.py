@@ -44,7 +44,7 @@ def test_request_lists_every_section_and_every_question(tmp_path):
     parts, check = place.build_request(bank, place.unplaced(bank), lambda q: [Path(q["pages"][0]["image"])])
     prompt = parts[0]
     assert all(f'{s["code"]} {s["title"]}' in prompt for s in SECTIONS)
-    assert "Paper 1B" in prompt and "IB Diploma" in prompt
+    assert "1B" in prompt and "IB Diploma" in prompt
     assert "Question id p6-1." in parts and "Question id p6-2." in parts
     assert Path("images/p6/1_1.png") in parts
     assert check["valid_sections"] == {"1.1", "1.4", "2.3"}

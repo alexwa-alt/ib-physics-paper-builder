@@ -15,10 +15,9 @@
   const DEFAULT_MANIFEST = {
     subjects: [
       { key: "physics", name: "IB Physics", code: "ibphys", syllabus: "data/syllabus.json", banks: [
-        { key: "physics-p1a", label: "Paper 1A", long: "Multiple choice", kind: "mcq", data: "data/p1a" },
-        { key: "physics-p1b", label: "Paper 1B", long: "Data-based questions", kind: "structured", minutes_per_mark: 1.5, data: "data/p1b" },
-        { key: "physics-p2", label: "Paper 2", long: "Structured questions", kind: "structured", focus: "theory", minutes_per_mark: 1.5, data: "data/p2" },
-        { key: "physics-p3", label: "Paper 3", long: "Experimental and option questions (2016-2024 syllabus only)", kind: "structured", minutes_per_mark: 1.7, data: "data/p3" }] },
+        { key: "physics-p1a", label: "1A", long: "Multiple choice", kind: "mcq", data: "data/p1a" },
+        { key: "physics-p1b", label: "1B", long: "Data-based questions", kind: "structured", minutes_per_mark: 1.5, data: "data/p1b" },
+        { key: "physics-p2", label: "2", long: "Structured questions", kind: "structured", focus: "theory", minutes_per_mark: 1.5, data: "data/p2" }] },
     ],
     skills: {
       readings: "Readings", tables: "Tables", graphs: "Graphs", calculations: "Calculations", uncertainties: "Uncertainties",
@@ -102,8 +101,8 @@
   function storeKey() { return LEGACY_STORE[state.bank.key] || `qbank.paper.${state.bank.key}.v1`; }
 
   // ------------------------------------------------------------ mixed tests (state)
-  // A mixed test holds questions from several papers of one subject, in sections (Paper 1A multiple choice first,
-  // then Paper 2, then Paper 1B), numbered straight through. While it is open, the paper panel shows the whole test
+  // A mixed test holds questions from several papers of one subject, in sections (1A Multiple Choice first,
+  // then 2 Structured, then 1B Data), numbered straight through. While it is open, the paper panel shows the whole test
   // and state.paper is the section of the paper being browsed, so adding, removing and reordering work as usual.
   // Saved per subject: {on, sections: {bankKey: [ids]}, title, cover, key, refs}. The papers' own saved
   // papers are left alone.
@@ -1823,7 +1822,7 @@
   // What is being built: the AI tab builds a full paper or a unit test, so it behaves like one of those.
   const buildKind = () => (inAI() ? aiScope() : modeValue());
   const kindValue = () => document.querySelector("input[name=p-kind]:checked")?.value || "p2";
-  const KIND_LABEL = { p2: "Paper 1A", p4: "Paper 2", p6: "Paper 1B", mix: "Balanced mix" };
+  const KIND_LABEL = { p2: "1A Multiple Choice", p4: "2 Structured", p6: "1B Data", mix: "Balanced mix" };
   const bankForKind = (k) => state.available.find((b) => (k === "p2" ? b.kind === "mcq"
     : b.kind !== "mcq" && b.focus === (k === "p4" ? "theory" : "practical")));
   const kindOfBank = (b) => (b.kind === "mcq" ? "p2" : b.focus === "theory" ? "p4" : "p6");

@@ -28,7 +28,7 @@ from tag import now  # noqa: E402
 from tag_claude import gh_output, image_block, image_tokens, make_client, split_by_size  # noqa: E402
 
 PER_REQUEST = 3      # the pilot's request size (the full run uses raw_tagging.per_request in config.yaml)
-SHARE = {"p1a": 5, "p1": 8, "p1b": 3, "p2": 7, "p3": 7}      # pilot mix, scaled to --count
+SHARE = {"p1a": 13, "p1b": 6, "p2": 14}      # pilot mix, scaled to --count
 GUIDE_TEXT = {"guide2025": "the CURRENT guide (first assessment 2025), Themes A-E",
               "guide2016": "the guide for exams 2016-2024 (topics 1-12 and options A-D)"}
 MAX_EDGE = {"mcq": 0, "structured": 1200}

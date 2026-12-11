@@ -17,7 +17,7 @@ Before any tagging there is no transcribed text, so add --by-image: the match th
 pixel-for-pixel identical picture (question number ignored). Run it again with text after tagging to catch the rest.
 
 Usage:
-  python scripts/merge_duplicates.py --bank physics-p1 --by-image   # report only, before tagging
+  python scripts/merge_duplicates.py --bank physics-p1a --by-image   # report only, before tagging
   python scripts/merge_duplicates.py --bank chemistry-p2            # report only
   python scripts/merge_duplicates.py --bank chemistry-p2 --apply    # make the change
 """

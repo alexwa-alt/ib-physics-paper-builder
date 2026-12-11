@@ -1,4 +1,4 @@
-"""Add raw IB Physics past papers to a structured bank: Paper 2, Paper 1B (data-based questions) or Paper 3.
+"""Add raw IB Physics past papers to a structured bank: 2 Structured or 1B Data (see `papers:` in config.yaml).
 
 Input is the "super PDF" made by scripts/apps_script/compile_papers.gs: every question paper and markscheme one
 after another, each preceded by a divider page that reads "SOURCE FILE" and then an id such as
@@ -13,10 +13,12 @@ No AI is used. For each question paper this script
   * adds the question to site/data/<bank>/questions.json in the same format the other structured banks use.
 
 Paper 1B uses exactly the same layout (short questions with parts, answered in boxes), except that its markscheme
-prints each part's marks as "[1]" in the Total column; both forms are read. Which paper a bank holds is set by
-"paper:" in config.yaml ("2" for physics-p2, "1B" for physics-p1b).
+prints each part's marks as "[1]" in the Total column; both forms are read. Which papers a bank holds is set by
+"papers:" in config.yaml (["2", "3"] for physics-p2, ["1B", "3"] for physics-p1b).
 
-Paper 3 (the old syllabus only, 2016-2024: Section A, then Section B with Options A-D) has the same layout again.
+Paper 3 (the old syllabus only, 2016-2024: Section A, then Section B with Options A-D) has the same layout again. It is
+shared between two banks: its Section A questions (no option) go to physics-p1b, its Option questions to physics-p2
+(`paper_split:` in config.yaml). Paper 1 (old) goes to physics-p1a beside Paper 1A, and the tags mark it Legacy.
 "Section B" / "Option A - Relativity" headings between questions are cut off the question above, and each question
 records the option it belongs to. 2016-2024 papers number questions 1, 2, 3 ... straight through; earlier papers
 number them per option (A1, B2 ...) and have a different markscheme, which this script does not read yet.
@@ -27,7 +29,6 @@ New questions have no section yet (papers are in exam order, not topic order). R
 Usage:
   python scripts/ingest_ib.py --bank physics-p2 --pdf input/ib_physics_compiled_part1.pdf [part2.pdf ...]
   python scripts/ingest_ib.py --bank physics-p1b --pdf input/ib_physics_compiled_part1.pdf [part2.pdf ...]
-  python scripts/ingest_ib.py --bank physics-p3 --pdf input/ib_physics_compiled_part1.pdf [part2.pdf ...]
   python scripts/ingest_ib.py --bank physics-p2 --pdf ... --only ibphys_sl_2025may    # a pilot: one session
   python scripts/ingest_ib.py --bank physics-p2 --pdf ... --from-year 2016 --dry-run                   # report only, write nothing
 """
@@ -40,7 +41,7 @@ import sys
 import pymupdf
 from PIL import Image
 
-from common import bank_paths, config_outline, get_bank, load_config, save_json, to_16_grey, write_manifest
+from common import bank_paths, bank_papers, config_outline, split_allows, get_bank, load_config, save_json, to_16_grey, write_manifest
 
 # A divider page: "SOURCE FILE" then the id. A "SECTION" page (a heading before each group) is also a boundary.
 ID_RE = re.compile(r"ibphys_(?P<level>sl|hl)_(?P<year>\d{4})(?P<term>may|nov)_(?P<kind>qp|ms)_p(?P<paper>\d[ab]?)(?P<tz>tz\d)?")
@@ -110,7 +111,7 @@ def open_pdfs(paths, keep=None):
 
 def wanted_paper(bank, fid, only=None, from_year=None):
     meta = parse_id(fid)
-    if not meta or meta["component"] != str(bank.get("paper", "2")).upper():
+    if not meta or meta["component"] not in bank_papers(bank):
         return False
     if from_year and meta["year"] < from_year:
         return False
@@ -401,6 +402,8 @@ def main():
         print(f"  {qp_id}: {len(regions)} questions, markscheme rows for questions {sorted(segs)}")
         for q in sorted(regions):
             ref = f"{qp_id} Q{q}"
+            if not split_allows(bank, meta["component"], options.get(q)):
+                continue                          # Paper 3: a no-option question belongs to 1B, an Option question to Paper 2
             if (qp_id, q) in have:
                 skipped += 1
                 continue

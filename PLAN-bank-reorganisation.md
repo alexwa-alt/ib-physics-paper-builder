@@ -1,6 +1,6 @@
 # Plan: three banks only (1A Multiple Choice, 1B Data, 2 Structured), December 2026
 
-Status: PLAN ONLY. Nothing has been changed yet.
+Status: DONE (December 2026). Steps 1-4 below were carried out; see the commit history. Staff store: it held no drafts, so no ids needed changing.
 
 ## Your decisions
 1. The site ends with exactly three banks: **1A Multiple Choice**, **1B Data**, **2 Structured**.

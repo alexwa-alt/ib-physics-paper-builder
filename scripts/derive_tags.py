@@ -199,8 +199,11 @@ def derive_one(q, raw, check, mapping, now=""):
                                      for g, ls in (obj.get("links") or {}).items()
                                      if g != mapping["current_guide"] for l in ls}),
                 "check": cross_check(tags, mapping), "model": raw.get("model"), "updated": now})
-    if tags.get("option"):
-        out["option"] = tags["option"]
+    # The option letter comes from the paper's own "Option A" heading (read by ingest_ib.py), which is more reliable than
+    # the AI's guess: the AI left it out for about 60% of option questions and named one for a question with no option.
+    letter = (q.get("option") or {}).get("letter") if isinstance(q.get("option"), dict) else None
+    if letter or (not q.get("option") and "option" not in q and tags.get("option")):
+        out["option"] = letter or tags["option"]
     return out
 
 

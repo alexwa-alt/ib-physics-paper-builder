@@ -8,7 +8,7 @@
    "banks": [
     {
      "key": "physics-p1a",
-     "label": "Paper 1A",
+     "label": "1A",
      "kind": "mcq",
      "long": "Multiple choice",
      "focus": null,
@@ -18,19 +18,8 @@
      "ai": true
     },
     {
-     "key": "physics-p1",
-     "label": "Paper 1 (old)",
-     "kind": "mcq",
-     "long": "Multiple choice (2016-2024 syllabus)",
-     "focus": null,
-     "minutes_per_mark": null,
-     "data": "data/p1",
-     "available": true,
-     "ai": true
-    },
-    {
      "key": "physics-p1b",
-     "label": "Paper 1B",
+     "label": "1B",
      "kind": "structured",
      "long": "Data-based questions",
      "focus": "practical",
@@ -41,23 +30,12 @@
     },
     {
      "key": "physics-p2",
-     "label": "Paper 2",
+     "label": "2",
      "kind": "structured",
      "long": "Structured questions",
      "focus": "theory",
      "minutes_per_mark": 1.5,
      "data": "data/p2",
-     "available": true,
-     "ai": false
-    },
-    {
-     "key": "physics-p3",
-     "label": "Paper 3",
-     "kind": "structured",
-     "long": "Experimental and option questions (2016-2024 syllabus only)",
-     "focus": "practical",
-     "minutes_per_mark": 1.7,
-     "data": "data/p3",
      "available": true,
      "ai": false
     }

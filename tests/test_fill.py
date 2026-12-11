@@ -80,7 +80,7 @@ def test_fill_stops_at_target_and_budget(tmp_path, monkeypatch, p1a_empty):
 
 def test_all_banks_lists_every_bank_ai_can_write_for():
     cfg = load_config()
-    assert set(fill.ai_banks(cfg)) == {"physics-p1a", "physics-p1"}       # multiple choice only, until IB structured writing exists
+    assert set(fill.ai_banks(cfg)) == {"physics-p1a"}       # multiple choice only, until IB structured writing exists
     cfg["generator"]["structured"]["banks"].append("physics-p2")
     assert "physics-p2" in fill.ai_banks(cfg)
     cfg["generator"]["structured"]["banks"].remove("physics-p2")

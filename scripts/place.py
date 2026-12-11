@@ -52,12 +52,12 @@ Return JSON exactly in this form:
 {{"results": [{{"id": "p2-1", "section": "1.4", "confidence": "high", "reason": "Projectile motion with air resistance ignored."}}]}}"""
 
 KIND_NOTES = {
-    "p1a": "These are Paper 1A multiple-choice questions.",
-    "p1b": "These are Paper 1B questions: short data-based and experimental questions with parts.",
-    "p2": "These are Paper 2 questions: structured questions with several parts.",
-    "p3": "These are Paper 3 questions from the previous syllabus: a Section A experimental question, or a question "
-          "from an option (A Relativity, B Engineering physics, C Imaging, D Astrophysics). Option topics often have no "
-          "exact section: give the closest one with low confidence.",
+    "p1a": "These are 1A multiple-choice questions (Paper 1A, and the previous syllabus's Paper 1).",
+    "p1b": "These are 1B Data questions: short data-based and experimental questions with parts (some are Section A "
+           "experimental questions from the previous syllabus's Paper 3).",
+    "p2": "These are 2 Structured questions with several parts. Some come from the previous syllabus's Paper 3 options "
+          "(A Relativity, B Engineering physics, C Imaging, D Astrophysics); option topics often have no exact "
+          "section: give the closest one with low confidence.",
 }
 
 

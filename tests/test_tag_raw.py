@@ -28,7 +28,7 @@ def env(tmp_path, monkeypatch):
     monkeypatch.setattr(raw_tags, "RAW_DIR", tmp_path / "raw")
     q = {"id": "p1-1", "image": "a.png", "levels": ["sl"], "answer": "B",
          "refs": [{"year": 2018, "session": "may", "component": "1"}]}
-    return NS(bank={"id": "physics-p1", "kind": "mcq"}, q=q, mapping=derive_tags.load_mapping())
+    return NS(bank={"id": "physics-p1a", "kind": "mcq"}, q=q, mapping=derive_tags.load_mapping())
 
 
 def test_request_names_both_guides_and_the_answer(env):
@@ -51,7 +51,7 @@ def answer(qid, **kw):
 def test_save_answer_keeps_the_original_and_reports_rejections(env):
     text = "Here you go:\n" + json.dumps({"results": [answer("p1-1")]})
     assert tag_raw.save_answer(env.bank, [env.q], text, "m", "fp") == {}
-    rec = raw_tags.load_raw("physics-p1")["p1-1"]
+    rec = raw_tags.load_raw("physics-p1a")["p1-1"]
     assert rec["raw_answer"]["id"] == "p1-1" and rec["syllabus"] == "fp"
     bad = tag_raw.save_answer(env.bank, [env.q], json.dumps({"results": [answer("p1-1", difficulty=9)]}), "m", "fp")
     assert "difficulty" in bad["p1-1"]
@@ -62,13 +62,13 @@ def test_save_answer_keeps_the_original_and_reports_rejections(env):
 def test_review_lists_currency(env, tmp_path):
     tag_raw.save_answer(env.bank, [env.q], json.dumps({"results": [answer("p1-1")]}), "m", "fp")
     cfg = common.load_config()
-    md = tag_raw.review_markdown(cfg, [common.get_bank(cfg, "physics-p1")], env.mapping)
+    md = tag_raw.review_markdown(cfg, [common.get_bank(cfg, "physics-p1a")], env.mapping)
     assert "### p1-1" in md and "**current**" in md and "guide2025: A.1.2 (full, 0.7)" in md
 
 
 def test_custom_ids_fit_and_round_trip():
     cfg = common.load_config()
-    for short, prefix, n in (("p1", "p1-", 1720), ("p1a", "q", 325), ("p3", "p3-", 610)):
+    for short, prefix, n in (("p1a", "p1a-", 2045), ("p1b", "p1b-", 102), ("p2", "p2-", 980)):
         bank = dict(common.get_bank(cfg, f"physics-{short}"))
         qs = [{"id": f"{prefix}{n - i}"} for i in range(8)]
         cid = tag_raw.custom_id(bank, qs)
