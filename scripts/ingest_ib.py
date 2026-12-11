@@ -182,6 +182,10 @@ def question_starts(page, loose=False):
             spans = line["spans"]
             if not spans:
                 continue
+            if loose:                            # a thin space may come before the bold number
+                spans = [sp for sp in spans if sp["text"].strip()]
+                if not spans:
+                    continue
             t = spans[0]["text"].strip()
             if loose and len(spans) > 1 and spans[1]["text"].strip() == ".":
                 t += "."
