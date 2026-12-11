@@ -164,7 +164,7 @@ BAND_TO_LEVEL = {1: 1, 2: 1, 3: 2, 4: 3, 5: 3}     # five bands to the older thr
 def load_bands():
     """{question id: band 1-5} from tagging/difficulty.json (scripts/rank_difficulty.py), overridden by difficulty-images.json."""
     out = {}
-    for name in ("difficulty.json", "difficulty-images.json"):      # the image-based ranking of diagram questions overrides
+    for name in ("difficulty.json", "difficulty-images.json", "difficulty-images-p2.json"):      # the image-based ranking of diagram questions overrides
         p = ROOT / "tagging" / name
         if p.exists():
             out.update(json.loads(p.read_text()))

@@ -1,0 +1,63 @@
+name: 9c. Difficulty re-rank of structured questions from images (batch, a few dollars)
+
+# Re-ranks bank 2 from its page images (1,000 px) with the Message Batches API (half price) and writes
+# tagging/difficulty-images-p2.json (it overrides difficulty.json in derive_tags.py). See scripts/rank_difficulty_batch.py.
+# If the wait runs out, run again with the batch ids it printed in "batch".
+on:
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Only show the size and estimated cost"
+        type: boolean
+        default: true
+      max_usd:
+        description: "Spending cap in US dollars"
+        default: "12"
+      batch:
+        description: "Leave blank (batch ids to collect, from an earlier run)"
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: difficulty-batch
+  cancel-in-progress: false
+
+jobs:
+  rank:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    environment: claude
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt "anthropic>=2.15,<3"
+      - name: Rank
+        env:
+          CLAUDE_API_KEY: ${{ secrets.CLAUDE_API_KEY }}
+          DRY: ${{ inputs.dry_run }}
+          MAXUSD: ${{ inputs.max_usd }}
+          BATCH: ${{ inputs.batch }}
+        shell: bash
+        run: |
+          extra="--max-usd ${MAXUSD:-12}"; [ "$DRY" = true ] && extra="$extra --dry-run"; [ -n "$BATCH" ] && extra="$extra --batch $BATCH"
+          set -o pipefail
+          python scripts/rank_difficulty_batch.py $extra 2>&1 | tee log.txt
+        # the batch ids are in log.txt if this step stops waiting
+      - name: Summary
+        if: always()
+        run: |
+          { echo '```'; tail -40 log.txt; echo '```'; [ -f tagging/difficulty-images-p2-report.md ] && cat tagging/difficulty-images-p2-report.md; } >> "$GITHUB_STEP_SUMMARY"
+      - name: Commit results
+        if: ${{ !inputs.dry_run }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add tagging/difficulty-images-p2.json tagging/difficulty-images-p2-report.md
+          if git diff --staged --quiet; then echo "Nothing new"; exit 0; fi
+          git commit -m "Difficulty re-rank of structured questions from images"
+          bash scripts/push_retry.sh
