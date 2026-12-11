@@ -395,6 +395,30 @@ def decode_id(cid, cfg):
     return bank_id, [prefix + n for n in nums.split("-")]
 
 
+def decode_groups(cid, cfg):
+    """[(bank id, question ids in that bank, {id in the answer: current id})] for one request's custom id.
+    A batch sent before the banks were merged names old ids (p3-1250); site/data/id_map.json says what they became."""
+    short, nums = cid.split("_", 1)
+    bank_id = f"physics-{short}"
+    try:
+        prefix = get_bank(cfg, bank_id).get("id_prefix", "q")
+        ids = [prefix + n for n in nums.split("-")]
+        return [(bank_id, ids, {})]
+    except (SystemExit, KeyError, ValueError):
+        pass
+    id_map = load_json(SITE / "data" / "id_map.json") or {}
+    groups = {}
+    for n in nums.split("-"):
+        old = f"{short}-{n}"
+        new = (id_map.get(short) or {}).get(old)
+        if new:
+            g = groups.setdefault("physics-" + new.split("-")[0], ([], {}))
+            if new not in g[0]:
+                g[0].append(new)
+            g[1][old] = new
+    return [(b, ids, ren) for b, (ids, ren) in groups.items()]
+
+
 def needs_work(bank, rec):
     """No raw record yet, or a multiple-choice record from before the `text` field existed (prompt version 1)."""
     return rec is None or (bank["kind"] == "mcq" and not rec["tags"].get("text"))
@@ -517,27 +541,32 @@ def apply(args):
     banks, questions = {}, {}
     for batch_id in [i for i in args.batch.split(",") if i]:
         for item in client.messages.batches.results(batch_id):
-            bank_id, qids = decode_id(item.custom_id, cfg)
-            if bank_id not in banks:
-                banks[bank_id] = get_bank(cfg, bank_id)
-                questions[bank_id] = {q["id"]: q for q in load_json(bank_paths(cfg, bank_id)["questions"])["questions"]}
-            qs = [questions[bank_id][i] for i in qids if i in questions[bank_id]]
-            done = raw_tags.load_raw(bank_id)
-            qs = [q for q in qs if needs_work(banks[bank_id], done.get(q["id"]))]    # a re-collected batch never saves twice
-            if not qs:
-                continue
-            r = item.result
-            if r.type != "succeeded":
-                counts["failed_requests"] += len(qs)
-                continue
-            usage = usage_dict(r.message.usage)
-            for k in total:
-                total[k] += usage[k]
-            dollars += cost_usd(usage, rs_prices(dict(rs, model=r.message.model)))   # each request at its own model's price
-            text = "".join(b.text for b in r.message.content if b.type == "text")
-            failed = save_answer(banks[bank_id], qs, text, r.message.model, fp, usage, "lean" if rs["lean"] else "full")
-            counts["saved"] += len(qs) - len(failed)
-            counts["rejected"] += len(failed)
+            counted = False
+            for bank_id, qids, rename in decode_groups(item.custom_id, cfg):
+                if bank_id not in banks:
+                    banks[bank_id] = get_bank(cfg, bank_id)
+                    questions[bank_id] = {q["id"]: q for q in load_json(bank_paths(cfg, bank_id)["questions"])["questions"]}
+                qs = [questions[bank_id][i] for i in qids if i in questions[bank_id]]
+                done = raw_tags.load_raw(bank_id)
+                qs = [q for q in qs if needs_work(banks[bank_id], done.get(q["id"]))]    # a re-collected batch never saves twice
+                if not qs:
+                    continue
+                r = item.result
+                if r.type != "succeeded":
+                    counts["failed_requests"] += len(qs)
+                    continue
+                usage = usage_dict(r.message.usage)
+                if not counted:
+                    counted = True
+                    for k in total:
+                        total[k] += usage[k]
+                    dollars += cost_usd(usage, rs_prices(dict(rs, model=r.message.model)))   # each request at its own model's price
+                text = "".join(b.text for b in r.message.content if b.type == "text")
+                for old, new in rename.items():
+                    text = text.replace(f'"{old}"', f'"{new}"')
+                failed = save_answer(banks[bank_id], qs, text, r.message.model, fp, usage, "lean" if rs["lean"] else "full")
+                counts["saved"] += len(qs) - len(failed)
+                counts["rejected"] += len(failed)
     print(f"Saved raw tags for {counts['saved']} questions; {counts['rejected']} answers failed the checks "
           f"(kept in tagging/raw/*.rejected.jsonl); {counts['failed_requests']} questions were in requests that failed.")
     print(f"Tokens: {total}  = US${dollars:.2f} at batch prices (each request priced for its own model)")
