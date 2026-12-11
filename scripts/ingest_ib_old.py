@@ -247,7 +247,7 @@ def main():
         print(f"  {qp_id}: {len(regions)} questions, markscheme blocks for {len(segs)}")
         for q in sorted(regions, key=label_key):
             ref = f"{qp_id} {q}"
-            if (qp_id, q) in have:
+            if (qp_id, int(q[1:]) if q[0] == "Q" else q) in have:
                 continue
             opt = {"letter": q[0], "name": names.get(q[0], "")} if meta["component"] == "3" else None
             if not split_allows(bank, meta["component"], opt):
