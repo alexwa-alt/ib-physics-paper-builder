@@ -41,7 +41,7 @@ jobs:
         run: |
           extra=""; [ "$DRY" = true ] && extra="--dry-run"
           python scripts/audit_mapping.py all $extra --max-usd "$MAX" 2>&1 | tee log.txt
-          { echo '```'; head -40 log.txt; echo '```'; [ -f tagging/audit/report.md ] && cat tagging/audit/report.md; } >> "$GITHUB_STEP_SUMMARY"
+          { echo '```'; head -40 log.txt; echo '```'; if [ -f tagging/audit/report.md ]; then cat tagging/audit/report.md; fi; } >> "$GITHUB_STEP_SUMMARY"
       - name: Commit results
         if: ${{ !inputs.dry_run }}
         run: |
