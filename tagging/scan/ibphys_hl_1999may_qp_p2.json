@@ -1,0 +1,749 @@
+{
+"1": {
+"kind": "cover",
+"paper_code": "M99/430/H(2)",
+"page_no": null,
+"items": []
+},
+"2": {
+"kind": "question",
+"paper_code": "M99/430/H(2)",
+"page_no": 2,
+"items": [
+{
+"label": "A1",
+"top": 0.172,
+"bottom": 0.93,
+"text": "This question is about determining the acceleration of an aeroplane on a runway.\n\nA jet aeroplane accelerates along the runway before takeoff at night. The regular flashes from the wing light on the moving aeroplane are photographed by a camera. There are also two fixed lights A and B alongside the runway, 30 m apart. The situation is shown in Figure 1.\n\n[Figure F1]\n\nThe moving wing light appears as a succession of spots R, S, T, U and V on the photographic film, as shown in Figure 2 below. The aeroplane is already moving by the time the first image R is recorded. The wing light flashes every 2.0 seconds. The photograph also records the images of the two fixed lights A and B.\n\n[Figure F2]\n\nBy making appropriate measurements on the photograph above, determine:\n\n(a) the distance on the runway represented by 1 mm on the film.",
+"marks": [
+[
+"(a)",
+2
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "apparatus",
+"top": 0.285,
+"bottom": 0.478,
+"left": 0.115,
+"right": 0.71,
+"description": "Figure 1: Plan view (not to scale). A runway with a jet aeroplane on the left, with its flashing wing light indicated by an arrow. Two fixed lights A and B alongside the runway, 30 m apart (marked with a double arrow). A camera is below the fixed lights, further from the runway.",
+"caption": "Figure 1: Plan view (not to scale)"
+},
+{
+"id": "F2",
+"kind": "other",
+"top": 0.593,
+"bottom": 0.76,
+"left": 0.09,
+"right": 0.905,
+"description": "Figure 2: Photographic film record. A rectangular frame. In the upper part are five spots (stars) in a horizontal row labelled R, S, T, U, V, with increasing spacing left to right (R at x~0.13, S ~0.24, T ~0.40, U ~0.60, V ~0.84 of page width). Below, near the centre, the label 'fixed lights' and two stars labelled A (x~0.40) and B (x~0.52), lower in the frame, with A under T and B to the right.",
+"caption": "Figure 2: Photographic film record."
+}
+]
+}
+]
+},
+"3": {
+"kind": "question",
+"paper_code": "M99/430/H(2)",
+"page_no": 3,
+"items": [
+{
+"label": "",
+"top": 0.115,
+"bottom": 0.465,
+"text": "(Question A1 continued)\n\n(b) the average velocity of the aeroplane between:\n\n(i) points R and S.\n\n(ii) points U and V.\n\n(c) the average acceleration of the aeroplane along the runway.",
+"marks": [
+[
+"(b)",
+3
+],
+[
+"(c)",
+3
+]
+],
+"figures": []
+},
+{
+"label": "",
+"top": 0.485,
+"bottom": 0.9,
+"text": "The figure below shows a film record of a jet aeroplane obtained over a longer period of time, so that images are recorded both before and after takeoff.\n\n[Figure F1]\n\nThe film shows that in the first few seconds after takeoff the speed remains approximately constant, although the aeroplane maintains the same engine thrust as before.\n\n(d) Explain why the same thrust can cause the aeroplane to accelerate while on the runway but travel at constant speed while ascending.",
+"marks": [
+[
+"(d)",
+3
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "other",
+"top": 0.535,
+"bottom": 0.632,
+"left": 0.158,
+"right": 0.855,
+"description": "Film record in a box: a row of star-shaped images of the aeroplane with dotted lines between them. On the runway at left, six images with spacing increasing to the right, the sixth at the takeoff point (labelled 'Takeoff point' with an arrow). After takeoff, the images rise along an upward-sloping path to the right, with three more images roughly evenly spaced (about equal spacing), ending at upper right."
+}
+]
+}
+]
+},
+"4": {
+"kind": "question",
+"paper_code": "M99/430/H(2)",
+"page_no": 4,
+"items": [
+{
+"label": "A2",
+"top": 0.115,
+"bottom": 0.83,
+"text": "This question is about a transverse wave on a stretched spring.\n\nThe thicker line in the figure below shows part of a wave on a spring at time $t = 0$, while the thinner line shows the wave one tenth of a second later at time $t = 0.1\\ \\mathrm{s}$.\n\n[Figure F1]\n\n(a) For the wave, determine:\n\n(a)(i) the direction of wave travel.\n\n(a)(ii) the wavelength.\n\n(a)(iii) the wave amplitude.\n\n(a)(iv) the wave speed.\n\n(a)(v) the wave frequency.",
+"marks": [
+[
+"(a)(i)",
+1
+],
+[
+"(a)(ii)",
+1
+],
+[
+"(a)(iii)",
+1
+],
+[
+"(a)(iv)",
+1
+],
+[
+"(a)(v)",
+1
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "wave-diagram",
+"top": 0.205,
+"bottom": 0.395,
+"left": 0.095,
+"right": 0.91,
+"description": "Graph of displacement (cm, axis from -6 to 6 in steps of 2) against distance (m, marked 1 to 6) on a grid. A thicker sine-like line shows the wave at t=0: starts at 0 at distance 0 rising, peak +5 cm near 1.0-1.2 m, crosses zero at about 2 m, trough -5 cm near 3.0-3.2 m, crosses zero at about 4 m, peak +5 cm near 5 m, crosses zero near 6 m, going down to about -4 at the right edge. A point P is marked on the thick line at about 1.9 m, displacement +2 cm, on the downward slope. A thinner line shows the wave at t=0.1 s, shifted to the right: starts at about -4 cm at distance 0, crosses zero at about 0.4 m, peak +5 cm near 1.5-2 m, zero near 2.4 m, trough near 3.5-4 m, zero near 4.3 m, peak near 5.5 m, falling to zero at the right edge."
+}
+]
+}
+]
+},
+"5": {
+"kind": "question",
+"paper_code": "M99/430/H(2)",
+"page_no": 5,
+"items": [
+{
+"label": "",
+"top": 0.115,
+"bottom": 0.45,
+"text": "(Question A2 continued)\n\n(b)\nConsider the motion of an individual particle of the spring, labelled P on the diagram.\n\n(b)(i)\nDraw an arrow on the diagram to indicate the direction of motion of particle P at time $t = 0$.\n\n(b)(ii)\nDetermine the average speed of particle P between times $t = 0$ and $t = 0.1\\ \\mathrm{s}$.\n\n(b)(iii)\nWhat is the period of oscillation of particle P?",
+"marks": [
+[
+"(b)(i)",
+1
+],
+[
+"(b)(ii)",
+2
+],
+[
+"(b)(iii)",
+1
+]
+],
+"figures": []
+}
+]
+},
+"6": {
+"kind": "question",
+"paper_code": "M99/430/H(2)",
+"page_no": 6,
+"items": [
+{
+"label": "A3",
+"top": 0.115,
+"bottom": 0.915,
+"text": "The diagram shows two horizontal parallel wires A and B each 250 mm long. Wire A is rigidly fixed a distance 5 mm vertically above wire B. Wire B lies on a surface with light flexible connecting wires attached to it.\n\n[Figure F1]\n\nA fixed current of 8A flows in wire A. The current in wire B is gradually increased until B just starts to lift off the surface, and is then kept constant.\n\n(a) For wire B to lift, must the currents in A and B be in the same or opposite directions?\n\n(b) If the mass of wire B is 0.4 g, determine the minimum current required to lift it off the surface.\n\n(c) After wire B has just lifted off the surface, it *accelerates* towards wire A, even though the current is not further increased. Explain why it accelerates, rather than staying just above the surface or rising at constant speed, and state whether the acceleration is constant or not.",
+"marks": [
+[
+"(a)",
+1
+],
+[
+"(b)",
+5
+],
+[
+"(c)",
+2
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "apparatus",
+"top": 0.2,
+"bottom": 0.28,
+"left": 0.12,
+"right": 0.76,
+"description": "Two horizontal parallel wires. Wire A at top, labelled 'Wire A', 250 mm long (double-headed arrow above), labelled 'Rigidly fixed' at right end. Wire B below, 5 mm vertically below A (vertical double arrow labelled 5 mm), labelled 'Wire B' and 'Lying on surface', resting on a hatched surface."
+}
+]
+}
+]
+},
+"7": {
+"kind": "question",
+"paper_code": "M99/430/H(2)",
+"page_no": 7,
+"items": [
+{
+"label": "A4",
+"top": 0.125,
+"bottom": 0.855,
+"text": "This question is about electrons in electric and magnetic fields.\n\nElectrons of mass m and charge e are accelerated from rest through a potential difference $V_1$ between cathode C and anode A as shown. They then enter the space between two parallel charged plates P and Q, which are a distance d apart and have a potential difference $V_2$ between them. The apparatus is in a vacuum.\n\n[Figure F1]\n\n(a) Draw in electric field lines between plates P and Q.\n\nNormally the electrons would be deflected by the electric field between P and Q. However, a magnetic field B is also applied, of such a magnitude and direction as to oppose the electric force on the electrons, so that the path of the electron beam is straight under the combined action of both fields.\n\n(b) What must be the direction of the magnetic field B? Represent the field B appropriately on the diagram above.\n\n(c) Derive an expression for the required magnetic field B such that the electron beam is undeflected, in terms of $V_1, V_2$, d, e, and m.",
+"marks": [
+[
+"(a)",
+1
+],
+[
+"(b)",
+2
+],
+[
+"(c)",
+4
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "apparatus",
+"top": 0.24,
+"bottom": 0.35,
+"left": 0.24,
+"right": 0.75,
+"description": "Cathode C (vertical bar at left) and anode A (vertical bar with gap) separated by potential difference $V_1$ marked with a double-headed arrow above. A dotted line shows the electron path e moving right through the anode gap into the space between two horizontal parallel plates: upper plate P labelled + and lower plate Q labelled -, separated by distance d (double-headed vertical arrow). Potential difference $V_2$ is marked with a vertical double-headed arrow at right of the plates. The dotted electron path runs midway between the plates, arrow pointing right."
+}
+]
+}
+]
+},
+"8": {
+"kind": "question",
+"paper_code": "M99/430/H(2)",
+"page_no": 8,
+"items": [
+{
+"label": "B1",
+"top": 0.108,
+"bottom": 0.877,
+"text": "1. This question is about the application of physics principles to a traffic accident.\n\nIn the accident, a moving van ran into the back of a car which was stationary with its handbrake on. The vehicles then moved straight onwards, remaining in contact, but came to rest after a certain distance.\n\n[Figure F1]\n\nSuppose you are brought in as a scientific consultant to determine the speed at which the van must have been travelling when it hit the car. You gather the following information.\n\n- There are skid marks on the road, 15 m long, made by the car's rear tyres after the collision, but no skid marks for the van.\n- The car's handbrake acts only on the rear wheels, which support $\\frac{3}{8}$ of the car's weight.\n- The coefficient of sliding friction between the rear tyres and the road is 0.8.\n- The masses of the van and car are 1200 kg and 800 kg respectively.\n\n(a) Using this information and principles of physics, determine the speed of the van just before it hit the car. You may take $g = 10\\ \\mathrm{m\\,s^{-2}} = 10\\ \\mathrm{N\\,kg^{-1}}$.\n\n(Hint: there are two stages to consider, namely the collision and skidding to a halt after the collision.)",
+"marks": [
+[
+"(a)",
+12
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "other",
+"top": 0.285,
+"bottom": 0.36,
+"left": 0.22,
+"right": 0.82,
+"description": "A van on the left with an arrow above it pointing right (direction of motion), and a car stationary a short distance ahead to its right, both on a road."
+}
+]
+}
+]
+},
+"9": {
+"kind": "question",
+"paper_code": "M99/430/H(2)",
+"page_no": 9,
+"items": [
+{
+"label": "",
+"top": 0.115,
+"bottom": 0.325,
+"text": "(Question B1 continued)",
+"marks": [],
+"figures": []
+},
+{
+"label": "",
+"top": 0.352,
+"bottom": 0.94,
+"text": "(b) The driver sitting in the car was wearing a safety belt and had a headrest behind her head. Explain whether or not the safety belt and/or headrest could serve a protective function in this particular accident. Refer to the sequence of events and to principles of physics in your answers.\n\nSafety belt:\n\nHeadrest:",
+"marks": [
+[
+"Safety belt",
+3
+],
+[
+"Headrest",
+3
+]
+],
+"figures": []
+}
+]
+},
+"10": {
+"kind": "question",
+"paper_code": "M99/430/H(2)",
+"page_no": 10,
+"items": [
+{
+"label": "B1",
+"top": 0.115,
+"bottom": 0.885,
+"text": "2. A body slides with negligible friction from point A down a smooth curved ramp, starting from rest. The end of the ramp is horizontal at point B. The end of the ramp is a height $h_1$ below A and a height $h_2$ above the floor, as shown in the diagram.\n\n[Figure F1]\n\n(a) On the diagram above sketch in the shape of the path taken by the body after it leaves the ramp.\n\n(b) Show that the body will hit the floor at a distance d from point O given by $d = 2\\sqrt{h_1 h_2}$.\n\n(c) Show that the body will hit the floor at an angle $\\theta$ to the horizontal given by $\\tan\\theta = \\sqrt{h_2/h_1}$.",
+"marks": [
+[
+"(a)",
+1
+],
+[
+"(b)",
+6
+],
+[
+"(c)",
+5
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "apparatus",
+"top": 0.175,
+"bottom": 0.43,
+"left": 0.23,
+"right": 0.76,
+"description": "A smooth curved ramp starts at point A at top left (a small body shown at A) and curves down, becoming horizontal at point B. A vertical wall/block extends down from B to the floor on the left side; the right edge of the block is below B, ending at point O on the floor. Height h1 is marked by a double arrow between the level of A and the level of B (dashed lines). Height h2 is marked by a double arrow between the level of B and the floor (dashed lines). The floor is a horizontal thick line extending right from the block past O."
+}
+]
+}
+]
+},
+"11": {
+"kind": "question",
+"paper_code": "M99/430/H(2)",
+"page_no": 11,
+"items": [
+{
+"label": "B2",
+"top": 0.113,
+"bottom": 0.81,
+"text": "1. Four bulb circuit\n\nFour identical light bulbs and a 15 V battery are connected in the circuit shown below. The battery has negligible internal resistance. Assume initially that the bulbs are *ohmic* and each has resistance $3\\,\\Omega$.\n\n[Figure F1]\n\n(a) What is meant by *ohmic* behaviour for a conductor?\n\n(b) How will the brightnesses of the four bulbs compare with each other? Explain, giving qualitative physical reasoning without any calculations.",
+"marks": [
+[
+"(a)",
+1
+],
+[
+"(b)",
+3
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "circuit",
+"top": 0.22,
+"bottom": 0.4,
+"left": 0.16,
+"right": 0.7,
+"description": "Circuit with a 15 V battery on the left branch. Bulb A ($3\\,\\Omega$) is in the top wire between the battery and a junction. From that junction, bulb B ($3\\,\\Omega$) is in a vertical branch going down to the bottom wire. Bulb C ($3\\,\\Omega$) is in the top wire from the junction to the right-hand side, and bulb D ($3\\,\\Omega$) is in the right vertical branch going down to the bottom wire. So B is in parallel with the series pair C and D, and this combination is in series with A and the battery. Labels: 15V, A, B, C, D, each with 3Ω."
+}
+]
+}
+]
+},
+"12": {
+"kind": "question",
+"paper_code": "M99/430/H(2)",
+"page_no": 12,
+"items": [
+{
+"label": "",
+"top": 0.115,
+"bottom": 0.81,
+"text": "(Question B2 continued)\n\n(c) For bulb D calculate:\n\n(i) the current\n\n(ii) the potential difference\n\n(iii) the power.\n\n(d) Because the bulb filaments get hot, the bulbs will *not* in fact have ohmic behaviour as assumed above. In terms of a simple microscopic model of electric conduction in a metal, explain why a light bulb filament becomes hot when electric current flows through it.",
+"marks": [
+[
+"(c)",
+6
+],
+[
+"(d)",
+3
+]
+],
+"figures": []
+}
+]
+},
+"13": {
+"kind": "question",
+"paper_code": "M99/430/H(2)",
+"page_no": 13,
+"items": [
+{
+"label": "",
+"top": 0.115,
+"bottom": 0.745,
+"text": "(Question B2 continued)\n\n(e) A consequence of non-ohmic behaviour is that the resistances of the bulbs will not in fact be identical when used in this circuit. As a result, would you expect the actual potential difference across bulb D to be greater than, less than or equal to the value you have calculated in part (c) above? Explain your reasoning.\n\n(f) Sketch in on the original diagram how an ammeter and a voltmeter should be connected in order to measure the actual current and potential difference for bulb D.\n\n(g) Suppose bulb D burns out (its filament breaks) while the voltmeter is connected across its socket. Will the voltmeter reading become zero, increase, decrease or remain unchanged? Explain.",
+"marks": [
+[
+"(e)",
+3
+],
+[
+"(f)",
+2
+],
+[
+"(g)",
+2
+]
+],
+"figures": []
+}
+]
+},
+"14": {
+"kind": "question",
+"paper_code": "M99/430/H(2)",
+"page_no": 14,
+"items": [
+{
+"label": "B2",
+"top": 0.115,
+"bottom": 0.87,
+"text": "2. Cathode Ray Oscilloscope\n\nA resting patient's heartbeat is monitored electrically using a Cathode Ray Oscilloscope (CRO), giving a trace on the CRO screen as shown in the figure. The settings of the vertical sensitivity and time-base controls on the CRO are also shown.\n\n[Figure F1]\n\n(a) Determine the maximum amplitude of the detected electrical signal above the 0 V baseline.\n\n(b) Determine the patient's resting pulse rate in beats per minute.\n\n(c) Sketch on the grid below the trace you would expect if the patient's heartbeat was monitored during *exercise* so that the pulse rate doubled.\n\n[Figure F2]",
+"marks": [
+[
+"(a)",
+1
+],
+[
+"(b)",
+3
+],
+[
+"(c)",
+2
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "graph",
+"top": 0.23,
+"bottom": 0.42,
+"left": 0.17,
+"right": 0.87,
+"description": "CRO screen grid (about 10 divisions wide, 6 high) showing a heartbeat trace with baseline marked 0 on the left. Three tall sharp peaks (about 3 divisions above baseline) at roughly equal spacing, each followed by a downward dip and small bump; a point labelled A is circled on a dip after the second peak. Beside it are two control dials: Vertical sensitivity/div with settings 0.5, 0.2, 0.1 V and 1, 2, 5 V and 50, 20, 10 mV, pointer set at 50 mV/div (upper right); Time base/div with settings 1 s, 500, 200, 100, 50, 20, 10, 5 ms, pointer set at 5 ms/div... pointing to 500/200 side (left, about 500 ms)."
+},
+{
+"id": "F2",
+"kind": "graph",
+"top": 0.715,
+"bottom": 0.87,
+"left": 0.19,
+"right": 0.67,
+"description": "Empty CRO grid, about 10 divisions wide by 6 high, with a horizontal baseline drawn along the fourth grid line from the top."
+}
+]
+}
+]
+},
+"15": {
+"kind": "question",
+"paper_code": "M99/430/H(2)",
+"page_no": 15,
+"items": [
+{
+"label": "",
+"top": 0.113,
+"bottom": 0.49,
+"text": "(Question B2 continued)\n\n(d)\nThe circle labelled A shows a small signal which occurs prior to each heartbeat. Suppose you wished to examine it in more detail. What settings would you choose for the time-base and vertical sensitivity controls of the CRO to make the signal appear conveniently large on the screen? Explain your choices briefly.",
+"marks": [
+[
+"(d)",
+4
+]
+],
+"figures": []
+}
+]
+},
+"16": {
+"kind": "question",
+"paper_code": "M99/430/H(2)",
+"page_no": 16,
+"items": [
+{
+"label": "B3",
+"top": 0.115,
+"bottom": 0.69,
+"text": "1. This question is about determining the specific latent heat of fusion of ice.\n\nA student determines the specific latent heat of fusion of ice at home as follows. She takes ice from the freezer, measures its mass and mixes it with a known mass of water in an insulating jug. She stirs until all the ice has melted and measures the final temperature of the mixture. She also measured the temperature in the freezer and the initial temperature of the water.\n\nShe records her measurements as follows:\n\n| | | |\n|---|---|---|\n| Mass of ice used | $m_i$ | $0.12\\ \\mathrm{kg}$ |\n| Initial temperature of ice | $T_i$ | $-12\\ ^\\circ\\mathrm{C}$ |\n| Initial mass of water | $m_w$ | $0.40\\ \\mathrm{kg}$ |\n| Initial temperature of water | $T_w$ | $22\\ ^\\circ\\mathrm{C}$ |\n| Final temperature of mixture | $T_f$ | $15\\ ^\\circ\\mathrm{C}$ |\n\nThe heat capacities of water and ice are $c_w = 4.2\\ \\mathrm{kJ\\,kg^{-1}\\,^\\circ C^{-1}}$ and $c_i = 2.1\\ \\mathrm{kJ\\,kg^{-1}\\,^\\circ C^{-1}}$ respectively.\n\n(a) Set up the appropriate equation, representing energy transfers during the process of coming to thermal equilibrium, that will enable her to solve for the specific latent heat $L_i$ of ice. Insert values into the equation from the data above, **but do not solve the equation.**",
+"marks": [
+[
+"(a)",
+5
+]
+],
+"figures": []
+}
+]
+},
+"17": {
+"kind": "question",
+"paper_code": "M99/430/H(2)",
+"page_no": 17,
+"items": [
+{
+"label": "",
+"top": 0.12,
+"bottom": 0.76,
+"text": "(Question B3 continued)\n\n(b) Explain the physical meaning of each *energy transfer term* in your equation (but not each symbol).\n\n(c) State an assumption you have made about the experiment, in setting up your equation in (a).\n\n(d) Explain from the microscopic point of view, in terms of molecular behaviour, why the temperature of the ice does not increase while it is melting.",
+"marks": [
+[
+"(b)",
+4
+],
+[
+"(c)",
+1
+],
+[
+"(d)",
+4
+]
+],
+"figures": []
+}
+]
+},
+"18": {
+"kind": "question",
+"paper_code": "M99/430/H(2)",
+"page_no": 18,
+"items": [
+{
+"label": "B3. 2.",
+"top": 0.105,
+"bottom": 0.93,
+"text": "Two-layer cottage wall\n\nThe wall of a heated cottage is made of two layers of **equal thickness**, insulating board on the inside and wood on the outside, as shown below. The thermal conductivity of the board is **half** that of wood. In the steady state, with energy flowing steadily from inside to outside, the inside surface temperature of the board is $25\\ ^\\circ\\mathrm{C}$ and the outside surface temperature of the wood is $-5\\ ^\\circ\\mathrm{C}$.\n\n[Figure F1]\n\n(a) Will the rate of energy transfer be greatest through the wood layer, the board layer, or the same for both? Explain your reasoning.\n\n(b) Calculate the temperature $T$ at the interface between board and wood.",
+"marks": [
+[
+"(a)",
+2
+],
+[
+"(b)",
+5
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "other",
+"top": 0.265,
+"bottom": 0.53,
+"left": 0.3,
+"right": 0.56,
+"description": "Cross-section of a wall with two layers side by side. Left: a thin vertical line marking the inside surface, with the label 'Inside' to its left, and the layer labelled 'board' next to it. Right: a thicker hatched layer labelled 'wood', with 'Outside' to its right. An arrow at the top labelled 'Interface' points to the boundary between board and wood. At the bottom, arrows label the inside surface of the board as 25 °C, the interface as T, and the outside surface of the wood as -5 °C."
+}
+]
+}
+]
+},
+"19": {
+"kind": "question",
+"paper_code": "M99/430/H(2)",
+"page_no": 19,
+"items": [
+{
+"label": "B3",
+"top": 0.115,
+"bottom": 0.965,
+"text": "3. This question is about solids and their expansion with temperature.\n\n(a) For two atoms in a solid, sketch a graph of interatomic potential energy V(r) as a function of distance r between two atoms, on the axes below.\n\n[Figure F1]\n\n(b) Refer to characteristics of the graph and the thermal vibrations of atoms, to explain why solids expand with increasing temperature.\n\n(c) Solid expansion is relatively small; show that an iron rod will only expand in length by about $0.1\\%$ if its temperature increases by $100\\ \\mathrm{^\\circ C}$. The coefficient of linear expansion of iron is $1.2\\times10^{-5}\\ \\mathrm{^\\circ C^{-1}}$.",
+"marks": [
+[
+"(a)",
+2
+],
+[
+"(b)",
+4
+],
+[
+"(c)",
+3
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "graph",
+"top": 0.215,
+"bottom": 0.455,
+"left": 0.195,
+"right": 0.79,
+"description": "Empty axes for sketching. Vertical axis labelled V(r) with the axis extending above and below a horizontal line; the horizontal axis labelled r at the right end is drawn at the V=0 level, about 40% of the way down the vertical axis. No curve is drawn."
+}
+]
+}
+]
+},
+"20": {
+"kind": "question",
+"paper_code": "M99/430/H(2)",
+"page_no": 20,
+"items": [
+{
+"label": "B4",
+"top": 0.105,
+"bottom": 0.8,
+"text": "This question is about a nuclear fission reactor for providing electrical power.\n\nIn a nuclear reactor, power is to be generated by the fission of uranium -235. The absorption of a neutron by $^{235}$U results in the splitting of the nucleus into two smaller nuclei plus a number of neutrons and the release of energy. The splitting can occur in many ways; for example:\n\n$$\\mathrm{n} + {}^{235}_{92}\\mathrm{U} \\rightarrow {}^{90}_{38}\\mathrm{Sr} + {}^{143}_{54}\\mathrm{Xe} + \\text{neutrons} + \\text{energy}$$\n\n(a) *The nuclear fission reaction*\n\n(a)(i) How many neutrons are produced in this reaction?\n\n(a)(ii) Explain why the release of several neutrons in each reaction is crucial for the operation of a fission reactor.\n\n(a)(iii) The sum of the rest masses of the uranium plus neutron before the reaction is $0.22\\ \\mathrm{u}$ greater than the sum of the rest masses of the fission products. What becomes of this 'missing mass'?\n\n(a)(iv) Show that the energy released in the above fission reaction is about $200\\ \\mathrm{MeV}$.",
+"marks": [
+[
+"(a)(i)",
+1
+],
+[
+"(a)(ii)",
+2
+],
+[
+"(a)(iii)",
+1
+],
+[
+"(a)(iv)",
+2
+]
+],
+"figures": []
+}
+]
+},
+"21": {
+"kind": "question",
+"paper_code": "M99/430/H(2)",
+"page_no": 21,
+"items": [
+{
+"label": "",
+"top": 0.105,
+"bottom": 0.82,
+"text": "(Question B4 continued)\n\n(b) *A nuclear fission power station*\n\n(b)(i) Suppose a nuclear fission power station generates electrical power at 550 MW. Estimate the minimum number of fission reactions occurring each second in the reactor, stating any assumption you have made about efficiency.\n\n(b)(ii) In a reactor, some energy is lost as heat carried away by water. Determine the power lost in this way if 30 tonnes ($30\\times10^{3}$ kg) of water pass through the system every second, rising in temperature by $9\\ ^\\circ\\mathrm{C}$ in doing so. The specific heat capacity of water is $4.2\\ \\mathrm{kJ\\,kg^{-1}\\,^\\circ C^{-1}}$.\n\n(b)(iii) Suppose one had an optimum design of reactor and perfectly efficient generators in the power station. In this case could *all* the energy produced from the fission process be converted to electrical energy, with none lost as waste heat? Explain why or why not.",
+"marks": [
+[
+"(b)(i)",
+4
+],
+[
+"(b)(ii)",
+2
+],
+[
+"(b)(iii)",
+2
+]
+],
+"figures": []
+}
+]
+},
+"22": {
+"kind": "question",
+"paper_code": "M99/430/H(2)",
+"page_no": 22,
+"items": [
+{
+"label": "",
+"top": 0.115,
+"bottom": 0.47,
+"text": "(Question B4 continued)\n\n(iv) Show that this reactor will use a mass of approximately 20 mg of U-235 as 'fuel' in one second. Take into account both the electrical power output and the power loss to the water.",
+"marks": [
+[
+"(iv)",
+6
+]
+],
+"figures": []
+},
+{
+"label": "(c)",
+"top": 0.495,
+"bottom": 0.8,
+"text": "(c) *After the station shuts down*\n\nAt the end of its working life, the reactor is shut down ('decommissioned'). One of the fission products that will remain hazardous is the strontium-90, which is radioactive with a half-life of 29 years.\n\n(i) Calculate how many years it will be before the activity of the strontium-90 drops to one per cent of its initial value.",
+"marks": [
+[
+"(c)(i)",
+4
+]
+],
+"figures": []
+}
+]
+},
+"23": {
+"kind": "question",
+"paper_code": "M99/430/H(2)",
+"page_no": 23,
+"items": [
+{
+"label": "",
+"top": 0.115,
+"bottom": 0.32,
+"text": "(Question B4 continued)\n\n(ii) Explain why, if the probability of decay of any individual strontium nucleus is constant, the overall activity of a strontium sample decreases with time.",
+"marks": [
+[
+"(ii)",
+2
+]
+],
+"figures": []
+},
+{
+"label": "",
+"top": 0.345,
+"bottom": 0.77,
+"text": "(d) *Comparing with fossil-fuel station*\n\nInstead of a nuclear power station, a fossil-fuel power station (burning coal or oil) could be used.\n\n(i) State **two** advantages of a fossil fuel station compared to a nuclear station.\n\n(ii) State **two** disadvantages of a fossil fuel station compared to a nuclear station.",
+"marks": [
+[
+"(d)(i)",
+2
+],
+[
+"(d)(ii)",
+2
+]
+],
+"figures": []
+}
+]
+}
+}

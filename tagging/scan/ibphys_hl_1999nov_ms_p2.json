@@ -1,0 +1,883 @@
+{
+"1": {
+"kind": "cover",
+"paper_code": "N99/430/H(2)M",
+"page_no": null,
+"items": []
+},
+"2": {
+"kind": "markscheme",
+"paper_code": "N99/430/H(2)M",
+"page_no": 7,
+"items": [
+{
+"label": "A1",
+"top": 0.125,
+"bottom": 0.8,
+"text": "(a) $5.6\\times10^{14}$ Hz\n*Accept $(5.4 \\rightarrow 5.8)\\times10^{14}$ Hz*\nReject 5.5 Hz\n\n(b) Correct values for stopping potential error bars for A and C ($0.5\\pm0.1$ V, $2.5\\pm0.1$ V)\nCorrect values for frequency bars for point A $6.75\\pm0.68$\nCorrect values for frequency bars for point C $11.75\\pm1.18$\n\n*Correct answer is*\n\n[Figure F1]\n\n(c) Use of Einstein's photoelectric equation\nIdentifying the gradient of line $= h/e$\n*i.e.* $h = \\text{gradient} \\times 1.6\\times10^{-19}$\nCorrect evaluation of gradient of candidate's line\n*e.g.* gradient $= 4.0\\times10^{-15}$ V s (ignore units)\nCorrect evaluation of h\n*e.g.* $h = 4.0\\times10^{-15}\\times1.6\\times10^{-19} = 6.4\\times10^{-34}$ J s\n\nAccept $5.8 \\rightarrow 7.0\\times10^{-34}$ J s\nSubstitution of single value is maximum three out of four.",
+"marks": [
+[
+"(a)",
+1
+],
+[
+"(b)",
+1
+],
+[
+"(b)",
+1
+],
+[
+"(b)",
+1
+],
+[
+"(c)",
+1
+],
+[
+"(c)",
+1
+],
+[
+"(c)",
+1
+],
+[
+"(c)",
+1
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "graph",
+"top": 0.32,
+"bottom": 0.595,
+"left": 0.15,
+"right": 0.87,
+"description": "Graph of stopping potential / V (0.0 to 3.0, y-axis) against frequency / 10^14 Hz (0 to 15, x-axis) on fine grid. Points with error bars: A at about (6.75, 0.5) with horizontal and vertical error bars; B at about (9, 1.7) with no bars; C at about (11.75, 2.5) with horizontal and vertical error bars."
+}
+]
+}
+]
+},
+"3": {
+"kind": "markscheme",
+"paper_code": "N99/430/H(2)M",
+"page_no": 8,
+"items": [
+{
+"label": "",
+"top": 0.105,
+"bottom": 0.49,
+"text": "(d)\nTop section *i.e.* flat from +2 V and on\nStopping potential correctly shown ($\\approx$0.5 V). Accept 0.1 $\\rightarrow$ 1.0 V\nAny line between the above two sections\nGood shape\n\n*Answer is*\n\n[Figure F1]\n\n(e)\nSame stopping potential as above\nhalf the maximum current *i.e.* 25 μA",
+"marks": [
+[
+"(d)",
+1
+],
+[
+"(d)",
+1
+],
+[
+"(d)",
+1
+],
+[
+"(d)",
+1
+],
+[
+"(e)",
+1
+],
+[
+"(e)",
+1
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "graph",
+"top": 0.227,
+"bottom": 0.435,
+"left": 0.17,
+"right": 0.85,
+"description": "Graph on grid paper. Horizontal axis voltage / V from -3 to 3 (ticks at -3, -2, -1, 0, 1, 2, 3). Vertical axis current / μA with labels 50, 25, 0, -25, -50. Two curves both starting at about -0.5 V on the zero-current line and rising: curve (d) rises to a flat plateau at 50 μA from about +2 V onwards; curve (e) rises more gently to a plateau at 25 μA. Curves labelled (d) and (e) at right end."
+}
+]
+},
+{
+"label": "A2",
+"top": 0.568,
+"bottom": 0.865,
+"text": "(a)(i)\nWeight DOWN\nTension (tensions) UP (*do not allow friction*)\n\n(a)(ii)\nVertical pair - Weight DOWN + reaction(s) from ground UP\nHorizontal pair - Thrust / force from engine RIGHT\n- Friction / wind resistance LEFT\n\n(a)(iii)\nTension ALONG STRING\nWeight DOWN\n**N.B.** Extra (incorrect) forces reduce total awarded by *[1 mark]* each\n\n(b)\nSensible discussion for (i) - realisation that resultant force = zero\nSensible discussion (ii) - realisation that resultant force = zero\nSensible discussion (iii) - realisation that resultant force = CPF\n- idea of where resultant comes from *i.e. component of T.*",
+"marks": [
+[
+"(a)(i)",
+1
+],
+[
+"(a)(i)",
+1
+],
+[
+"(a)(ii)",
+1
+],
+[
+"(a)(ii)",
+1
+],
+[
+"(a)(iii)",
+1
+],
+[
+"(a)(iii)",
+1
+],
+[
+"(b)",
+1
+],
+[
+"(b)",
+1
+],
+[
+"(b)",
+1
+],
+[
+"(b)",
+1
+]
+],
+"figures": []
+}
+]
+},
+"4": {
+"kind": "markscheme",
+"paper_code": "N99/430/H(2)M",
+"page_no": 9,
+"items": [
+{
+"label": "A3",
+"top": 0.098,
+"bottom": 0.73,
+"text": "(a)\nAny closed cycle\nShape correct\nCorrect labelling of corners\n\n[Figure F1]\n\n(b)(i) D$\\to$A\n(b)(ii) B$\\to$C\n\n(c)\nAny statement of second law\nCorrect and appropriate discussion\n\n(d)\nUse of coefficient of performance = $T_{\\mathrm{cold}}$ / Temp difference\nConversion of temperatures into Kelvin\n$x / 150 = 273 / 25$\nso $x = 1638 = 1.6\\ \\mathrm{kW}$",
+"marks": [
+[
+"(a)",
+1
+],
+[
+"(a)",
+1
+],
+[
+"(a)",
+1
+],
+[
+"(b)(i)",
+1
+],
+[
+"(b)(ii)",
+1
+],
+[
+"(c)",
+1
+],
+[
+"(c)",
+1
+],
+[
+"(d)",
+1
+],
+[
+"(d)",
+1
+],
+[
+"(d)",
+1
+],
+[
+"(d)",
+1
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "graph",
+"top": 0.175,
+"bottom": 0.5,
+"left": 0.245,
+"right": 0.78,
+"description": "Pressure (vertical axis) against Volume (horizontal axis) on graph paper. Closed cycle ABCD with arrows: A at lower right, D at lower left on a lower isobar with arrow D to A (rightwards); B upper right, C upper left on an upper isobar with arrow B to C (leftwards); curved adiabatic lines from A up to B and from C down to D, with arrows pointing upward on A to B and downward on C to D."
+}
+]
+}
+]
+},
+"5": {
+"kind": "markscheme",
+"paper_code": "N99/430/H(2)M",
+"page_no": 10,
+"items": [
+{
+"label": "B1",
+"top": 0.13,
+"bottom": 0.88,
+"text": "(a) The alpha particles ionise the air molecules\nThe potential difference across the chamber will cause the ions to migrate\nThereby creating a current\n\n(b) Any assumption e.g. no recombinations, singly ionised etc.\nNumber of ionisation events = current / charge from ionisation\n$= 50\\times10^{-12}/1.6\\times10^{-19}$\n$\\approx 3\\times10^{8}$\n\n*N.B. do not penalise a candidate that thinks each ionisation contributes $3.2\\times10^{-19}$ C and so gets an answer of $1.5\\times10^{8}$*\n\n(c)(i) Number of ionisations $= 3\\times10^{8}/1500$\n$= 2\\times10^{5}$\n\n(c)(ii) Energy of $\\alpha = 2\\times10^{5}\\times23\\ \\mathrm{eV}$\n$= 4.6\\ \\mathrm{MeV}$\n\n(d)\n[Figure F1]\n\n3 energy levels of daughter\n1 energy level of parent\nAlpha spectra\nGamma spectra\nGood diagram",
+"marks": [
+[
+"(a)",
+1
+],
+[
+"(a)",
+1
+],
+[
+"(a)",
+1
+],
+[
+"(b)",
+1
+],
+[
+"(b)",
+1
+],
+[
+"(b)",
+1
+],
+[
+"(b)",
+1
+],
+[
+"(c)(i)",
+1
+],
+[
+"(c)(i)",
+1
+],
+[
+"(c)(ii)",
+1
+],
+[
+"(c)(ii)",
+1
+],
+[
+"(d)",
+1
+],
+[
+"(d)",
+1
+],
+[
+"(d)",
+1
+],
+[
+"(d)",
+1
+],
+[
+"(d)",
+1
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "other",
+"top": 0.5,
+"bottom": 0.77,
+"left": 0.14,
+"right": 0.82,
+"description": "Energy level diagram: a single parent level 'thorium-230' at top, with three thick arrows (alpha decays) going down to three daughter levels: 'excited state of daughter' (upper), 'excited state of daughter' (middle), and 'ground state of daughter' (bottom). Thin lines labelled 'alpha' indicate the alpha spectrum lines. Vertical arrows labelled 'gamma' go from the upper excited state to ground state, and from the middle excited state to ground state."
+}
+]
+}
+]
+},
+"6": {
+"kind": "markscheme",
+"paper_code": "N99/430/H(2)M",
+"page_no": 11,
+"items": [
+{
+"label": "",
+"text": "(e)(i) No\nsince long half life means decay rate effectively constant\n\n(ii) Use of $\\lambda = \\ln 2 / t_{1/2}$\n$= .693 / 8.0\\times10^{4}\\times3.2\\times10^{7}$\n$= 2.7\\times10^{-13}\\ \\mathrm{s^{-1}}$\n\n(ii) Use of $dN/dt = -\\lambda N$\nso $1500 = 2.7\\times10^{-13}\\,N$\nto give $N = 5.5\\times10^{15}$ atoms\nMass = number of moles $\\times\\ 230$ g\n$= (5.5\\times10^{15} / 6.0\\times10^{23})\\times230$\n$= 2\\ \\mu\\mathrm{g}$",
+"marks": [
+[
+"(e)(i)",
+1
+],
+[
+"(e)(i)",
+1
+],
+[
+"(e)(ii)",
+1
+],
+[
+"(e)(ii)",
+1
+],
+[
+"(e)(ii)",
+1
+],
+[
+"(e)(ii)",
+1
+],
+[
+"(e)(ii)",
+1
+],
+[
+"(e)(ii)",
+1
+],
+[
+"(e)(ii)",
+1
+],
+[
+"(e)(ii)",
+1
+],
+[
+"(e)(ii)",
+1
+]
+],
+"top": 0.1,
+"bottom": 0.34,
+"figures": []
+},
+{
+"label": "(f)",
+"text": "(f) Mention of binding energy **or** forces between protons\nMention of $E = mc^2$\nGood explanation of mass deficiency in terms of energy needed to put the nucleus together",
+"marks": [
+[
+"(f)",
+1
+],
+[
+"(f)",
+1
+],
+[
+"(f)",
+1
+]
+],
+"top": 0.37,
+"bottom": 0.45,
+"figures": []
+}
+]
+},
+"7": {
+"kind": "markscheme",
+"paper_code": "N99/430/H(2)M",
+"page_no": 12,
+"items": [
+{
+"label": "B2",
+"top": 0.09,
+"bottom": 0.93,
+"text": "(a) Appropriate diagrams here [1 mark] each\ne.g.\n[Figure F1]\nFundamental — *The candidate does not need to show this dotted line for a mark* — Harmonic\n\n(b) $l$ = half wavelength, therefore wavelength = $0.800\\ \\mathrm{m}$\nwatch for 'ecf'\n\n(c) As appropriate: 2 **or** 3 × fundamental\n\n(d) use of $c = f\\lambda$ to get $c = 352\\ \\mathrm{m\\,s^{-1}}$\n\nUse of $v=\\sqrt{\\dfrac{T}{\\mu}}$ to get $T=\\dfrac{mv^{2}}{l}$\n\n$= 0.001\\times352^{2}/0.4 = 309.76\\ \\mathrm{N} = 310\\ \\mathrm{N}$\n\n(e) Speed constant explicit **or** implied from ratio calculation\nNew wavelength $= 0.8\\times440/524 = 0.672\\ \\mathrm{m}$\nNew string length = half of this figure, i.e. $0.336\\ \\mathrm{m}$ therefore finger placed $6.4\\ \\mathrm{cm}$ from end\n(Bald $0.336\\ \\mathrm{m}$ gets [3 marks])\n[Figure F2]\n\n(f) Sound whose amplitude rises and falls periodically\nProduced by superposition of two waves of similar frequency\nAt some moment the two waves interfere constructively, producing constructive interference / loud sound\nLater the two waves interfere destructively, producing destructive interference / cancellation of sound\nAny additional detail / quality gets [1 mark] each up to a maximum of [2 marks]\ne.g. correct diagram for the superposition of the waves; identifying constructive interference section of diagram; knowing that beat frequency = frequency difference etc.",
+"marks": [
+[
+"(a)",
+2
+],
+[
+"(b)",
+1
+],
+[
+"(c)",
+1
+],
+[
+"(d)",
+1
+],
+[
+"(d)",
+1
+],
+[
+"(d)",
+1
+],
+[
+"(e)",
+1
+],
+[
+"(e)",
+1
+],
+[
+"(e)",
+1
+],
+[
+"(f)",
+1
+],
+[
+"(f)",
+1
+],
+[
+"(f)",
+1
+],
+[
+"(f)",
+1
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "wave-diagram",
+"top": 0.15,
+"bottom": 0.27,
+"left": 0.1,
+"right": 0.9,
+"description": "Two string standing-wave diagrams: fundamental (single loop, solid upper curve and dashed lower curve between two end points) and harmonic (second harmonic with two loops crossing at central node, solid and dashed curves)."
+},
+{
+"id": "F2",
+"kind": "graph",
+"top": 0.37,
+"bottom": 0.73,
+"left": 0.14,
+"right": 0.87,
+"description": "Oscilloscope-style grid trace of a beat waveform: sinusoidal oscillation whose amplitude rises and falls periodically, with large amplitude peaks and small amplitude minima, repeating about twice across the grid."
+}
+]
+}
+]
+},
+"8": {
+"kind": "markscheme",
+"paper_code": "N99/430/H(2)M",
+"page_no": 13,
+"items": [
+{
+"label": "(g)",
+"text": "(i)\nSuitable source\n*(e.g. single narrow slit **or** distant straight filament)*\nDouble slit\nScreen **or** suitable eyepiece\n*(e.g. travelling microscope **or** micrometer eyepiece)*\nSensible layout with reasonable distances seen / implied\n*N.B. Use of a laser on a double slit is not correct - award a maximum of [2 marks]*\n\n(ii)\nAppropriate pattern consisting of fringes\nApproximately equally spaced\nAny further quality / detail\n*e.g. correct attempt to sketch intensity distribution etc.*\n\n(iii)\nThe two sources are coherent\nIdea that light arrives at the screen with a phase difference that depends on the path length difference.\nBright fringes appear where distances of screen to $S_1$ and $S_2$ differ by an integral number of wavelengths (**or** explanation of dark fringes)\n\n(iv)\nCentral image white\nFringes appear multicoloured\nSince wavelength different *etc.*\nAny correct extra detail\n*e.g. red (high wavelength) edge further out than blue one.*",
+"marks": [
+[
+"(i)",
+1
+],
+[
+"(i)",
+1
+],
+[
+"(i)",
+1
+],
+[
+"(i)",
+1
+],
+[
+"(ii)",
+1
+],
+[
+"(ii)",
+1
+],
+[
+"(ii)",
+1
+],
+[
+"(iii)",
+1
+],
+[
+"(iii)",
+1
+],
+[
+"(iii)",
+1
+],
+[
+"(iv)",
+1
+],
+[
+"(iv)",
+1
+],
+[
+"(iv)",
+1
+],
+[
+"(iv)",
+1
+]
+],
+"top": 0.1,
+"bottom": 0.53,
+"figures": []
+}
+]
+},
+"9": {
+"kind": "markscheme",
+"paper_code": "N99/430/H(2)M",
+"page_no": 14,
+"items": [
+{
+"label": "B3",
+"top": 0.098,
+"bottom": 0.87,
+"text": "(a)(i) use of $s = ut + \\frac{1}{2}at^2$ **or** similar plus correct substitution\nProper rearrangement to get $t = 2\\ \\mathrm{s}$\n*(N.B. watch for $t = distance / g$!! - award [0 marks])*\n\n(ii) Use of $v = u + at$ **or** similar\nProper rearrangement\n*Again - care with student versions!*\n\n(iii) Correct maximum value of velocity\nCorrect time period\nReversal of velocity\nShape\n\n*Answer is*\n\n[Figure F1]\n\nAccept answer flipped in $x$-axis - *i.e.* positive velocities initially\n\n(iv) Look for:\nIf the earth and the object are considered then momentum of the system is conserved\nPlus any other sensible points\n*e.g.* Vector nature of momentum\nMomentum of object is not conserved — It is accelerated by the gravitational force of the earth *etc.*\n\n(v) No\nDefinition / detailed description of SHM\nReason why this is not SHM",
+"marks": [
+[
+"(a)(i)",
+1
+],
+[
+"(a)(i)",
+1
+],
+[
+"(a)(ii)",
+1
+],
+[
+"(a)(ii)",
+1
+],
+[
+"(a)(iii)",
+1
+],
+[
+"(a)(iii)",
+1
+],
+[
+"(a)(iii)",
+1
+],
+[
+"(a)(iii)",
+1
+],
+[
+"(a)(iv)",
+1
+],
+[
+"(a)(iv)",
+1
+],
+[
+"(a)(v)",
+1
+],
+[
+"(a)(v)",
+1
+],
+[
+"(a)(v)",
+1
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "graph",
+"top": 0.375,
+"bottom": 0.652,
+"left": 0.175,
+"right": 0.895,
+"description": "Velocity/m s^-1 (vertical, gridlines at 20, 10, 0, -10, -20) against time/s (horizontal, 0 to 9). Sawtooth of straight sloping lines: starts at 0 at t=0, falls linearly to -20 at t=2; then jumps to +20 at t=2, falls linearly through 0 at t=4 to -20 at t=6; jumps to +20 at t=6, falls through 0 at t=8 to -20 at t=10 (reaching about -20 at right edge). Each segment has gradient -10 m s^-2."
+}
+]
+}
+]
+},
+"10": {
+"kind": "markscheme",
+"paper_code": "N99/430/H(2)M",
+"page_no": 15,
+"items": [
+{
+"label": "",
+"top": 0.095,
+"bottom": 0.25,
+"text": "(b)(i) $0.01 \\times 300 = 2.00 \\times v$\n$v = 1.50\\ \\mathrm{m\\,s^{-1}}$\n\n(ii) Realisation that work done = change in kinetic energy\nk.e. $= \\tfrac{1}{2}\\times 1 \\times (1.5)^2 = 2.25\\,\\mathrm{J}$\nFrictional force $= \\mu R = 0.4 \\times 2 \\times 10 = 8.0\\ \\mathrm{N}$\nWork done against friction $= 8.0 \\times d$\nTherefore $d = 2.25/8 = 28\\ \\mathrm{cm}$",
+"marks": [
+[
+"(b)(i)",
+1
+],
+[
+"(b)(i)",
+1
+],
+[
+"(b)(ii)",
+1
+],
+[
+"(b)(ii)",
+1
+],
+[
+"(b)(ii)",
+1
+],
+[
+"(b)(ii)",
+1
+],
+[
+"(b)(ii)",
+1
+]
+]
+},
+{
+"label": "",
+"top": 0.265,
+"bottom": 0.545,
+"text": "(c)(i) $\\omega = 0.5\\ \\mathrm{rev/s} = \\pi\\ \\mathrm{radians/s}$\nAng mom $= I\\omega$\n$= 0.005 \\times \\pi = 0.016$\nCorrect units ($\\mathrm{kg\\,m^2\\,s^{-1}}$ or J s)\n\n(ii) Conservation of angular momentum (or words to that effect)\nMention of no external torque\n\n(iii) Attempt to use the conservation of angular momentum\nCalculate of new moment of inertia\n$I = 5\\times10^{-3}\\times 30/25$\n$= 6\\times10^{-3}\\ \\mathrm{kg\\,m^2}$\nUse of new $I$ = old $I + mr^2$\nSo $r^2 = 0.001/0.05 = 0.02$\nSo $r = 0.141\\ \\mathrm{m} = 14\\ \\mathrm{cm}$",
+"marks": [
+[
+"(c)(i)",
+1
+],
+[
+"(c)(i)",
+1
+],
+[
+"(c)(i)",
+1
+],
+[
+"(c)(ii)",
+1
+],
+[
+"(c)(ii)",
+1
+],
+[
+"(c)(iii)",
+1
+],
+[
+"(c)(iii)",
+1
+],
+[
+"(c)(iii)",
+1
+],
+[
+"(c)(iii)",
+1
+],
+[
+"(c)(iii)",
+1
+]
+]
+}
+],
+"figures": []
+},
+"11": {
+"kind": "markscheme",
+"paper_code": "N99/430/H(2)M",
+"page_no": 16,
+"items": [
+{
+"label": "B4",
+"top": 0.095,
+"bottom": 0.66,
+"text": "(a)(i) Poles such that the field left to right\n*Essentially two or nothing, but [1 mark] possible if only one pole is marked!*\n\n(a)(ii) To reverse the current direction\nEvery $180^\\circ$ / when coil is vertical\nSo that rotation is maintained (or words to that effect)\n\n(b)(i) Voltmeter parallel\nAmmeter series\n\n(b)(ii) Use of Power = voltage $\\times$ current\n$P = 6\\,\\mathrm{V}\\times 0.50\\,\\mathrm{A}$\n$= 3.0\\ \\mathrm{W}$\n\n(b)(iii) Work done $= 6.0\\times 10\\times 0.8 = 48\\ \\mathrm{J}$\nTherefore power $= \\frac{48}{24}$\n$= 2.0\\ \\mathrm{W}$\n\n(b)(iv) Efficiency $= \\frac{\\text{Power OUT}}{\\text{Power IN}}$\n$= \\frac{2}{3} = 67\\%$\n\n(c)(i) Idea that transformer is made up of two coils around an iron core explicit **or** implied\nStep-down transformer OR fewer turns on secondary\na.c. therefore changing field due to primary\nInduces changing e.m.f in secondary\n\n(c)(ii) Use of turns ratio = p.d. ratio\nSecondary turns $= \\left(\\frac{6}{230}\\right)\\times 690 = 18$",
+"marks": [
+[
+"(a)(i)",
+2
+],
+[
+"(a)(ii)",
+1
+],
+[
+"(a)(ii)",
+1
+],
+[
+"(a)(ii)",
+1
+],
+[
+"(b)(i)",
+1
+],
+[
+"(b)(i)",
+1
+],
+[
+"(b)(ii)",
+1
+],
+[
+"(b)(ii)",
+1
+],
+[
+"(b)(ii)",
+1
+],
+[
+"(b)(iii)",
+1
+],
+[
+"(b)(iii)",
+1
+],
+[
+"(b)(iii)",
+1
+],
+[
+"(b)(iv)",
+1
+],
+[
+"(b)(iv)",
+1
+],
+[
+"(c)(i)",
+1
+],
+[
+"(c)(i)",
+1
+],
+[
+"(c)(i)",
+1
+],
+[
+"(c)(i)",
+1
+],
+[
+"(c)(ii)",
+1
+],
+[
+"(c)(ii)",
+1
+]
+],
+"figures": []
+}
+]
+},
+"12": {
+"kind": "markscheme",
+"paper_code": "N99/430/H(2)M",
+"page_no": 17,
+"items": [
+{
+"label": "(d)",
+"text": "(i) *Any three sensible points - [1 mark] each, up to maximum of [3 marks]*\n\n*e.g.* Remove battery.\nForce the coil to rotate\nDifferent connections to coil / replace commutator\nDetails of new connections *etc.*\n\n(ii) Output sinusoidal\nCalculation that time period $= 0.1$ second\nCorrect representation of time period on graph.\nCalculation of peak p.d for 1st set-up $= 14.14\\ \\mathrm{V}$\nRealisation that double speed means double the p.d.\nCorrect peak value $= 28.3\\ \\mathrm{V}$\n\n**N.B.** with 'ecf' a graph of time period $0.1\\ \\mathrm{s}$ of peak value $= 20\\ \\mathrm{V}$ gets [5 marks]\n\n[Figure F1]",
+"marks": [
+[
+"(d)(i)",
+3
+],
+[
+"(d)(ii)",
+1
+],
+[
+"(d)(ii)",
+1
+],
+[
+"(d)(ii)",
+1
+],
+[
+"(d)(ii)",
+1
+],
+[
+"(d)(ii)",
+1
+],
+[
+"(d)(ii)",
+1
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "graph",
+"top": 0.365,
+"bottom": 0.635,
+"left": 0.31,
+"right": 0.74,
+"description": "Graph on grid of p.d./V (vertical axis, from -30 to 30 in steps of 10) against Time/s (horizontal axis, marks at 0.1 and 0.2). A sine curve starting at 0 at t=0, rising to a peak of about 28 V at about 0.025 s, crossing zero at 0.1 s... wait: crossing zero at about 0.05 s, minimum about -28 V at about 0.075 s, returning to zero at 0.1 s, then repeating with a second peak near 0.125 s and second trough near 0.175 s, reaching zero at 0.2 s. Period 0.1 s, amplitude about 28.3 V."
+}
+]
+}
+]
+}
+}

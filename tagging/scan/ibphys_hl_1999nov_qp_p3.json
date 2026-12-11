@@ -1,0 +1,800 @@
+{
+"1": {
+"kind": "cover",
+"paper_code": "N99/430/H(3)",
+"page_no": null,
+"items": []
+},
+"2": {
+"kind": "question",
+"paper_code": "N99/430/H(3)",
+"page_no": 2,
+"items": [
+{
+"label": "D1",
+"top": 0.155,
+"bottom": 0.76,
+"text": "A physics teacher and his child, Youlie are out walking when the weather turns cold. Youlie is only $70\\ \\%$ as tall as her father. By considering how various quantities scale, explain the following.\n\n(i) Why does Youlie lose body heat at about half the rate of her father?\n\n(ii) Despite this Youlie can not survive exposure to the cold weather for as long as her father.",
+"marks": [
+[
+"(i)",
+2
+],
+[
+"(ii)",
+4
+]
+],
+"figures": []
+}
+]
+},
+"3": {
+"kind": "question",
+"paper_code": "N99/430/H(3)",
+"page_no": 3,
+"items": [
+{
+"label": "D2",
+"top": 0.088,
+"bottom": 0.855,
+"text": "Poiseuille's equation is often used in calculations relating to blood flow in the human circulatory system.\n\n(a) State **two** assumptions that need to be made about the properties of blood and its flow in blood vessels, in order that Poiseuille's equation can be applied.\n\n(b) Arteriosclerosis involves both thickening and hardening of the arteries. With reference to the Poiseuille equation explain what consequences these **two** aspects of arteriosclerosis have for\n\n- blood flow rates\n- blood pressure\n- the control of blood flow rates (*e.g.* during exercise).",
+"marks": [
+[
+"(a)",
+2
+],
+[
+"(b)",
+5
+]
+],
+"figures": []
+}
+]
+},
+"4": {
+"kind": "question",
+"paper_code": "N99/430/H(3)",
+"page_no": 4,
+"items": [
+{
+"label": "D3",
+"top": 0.088,
+"bottom": 0.915,
+"text": "Three air conduction audiograms, for three different patients, are shown below.\nEach patient shows some form of hearing loss.\n\n[Figure F1]\n\n(a) Describe the procedure for obtaining the data displayed.\n\n(b) State and **give reasons to explain** which of the above patients could be suffering from\n\n(i) presbycusis (hearing loss due to old age).\n\n(ii) otosclerosis (a form of conductive hearing loss).\n\n(iii) hearing loss associated with noise exposure.",
+"marks": [
+[
+"(a)",
+3
+],
+[
+"(b)",
+5
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "graph",
+"top": 0.145,
+"bottom": 0.413,
+"left": 0.205,
+"right": 0.84,
+"description": "Audiogram graph. x-axis: frequency /Hz at top with values 250, 500, 1000, 2000, 4000, 8000. y-axis: hearing loss /dB from 0 at top down to -80, gridlines every 10 dB. Legend: A solid line with diamonds, B dotted line with squares, C dash-dot line with circles. Patient A (diamonds, dashed): -10 at 250, -5 at 500, -10 at 1000, -7 at 2000, -40 at 4000, -10 at 8000 (a sharp dip at 4000 Hz). Patient B (squares, dotted): -20 at 250, -20 at 500, -38 at 1000, -45 at 2000, -58 at 4000, -65 at 8000 (steadily increasing loss with frequency). Patient C (circles, dash-dot): -30 at 250, -32 at 500, -30 at 1000, -25 at 2000, -25 at 4000, -25 at 8000 (roughly flat loss about -25 to -32)."
+}
+]
+}
+]
+},
+"5": {
+"kind": "question",
+"paper_code": "N99/430/H(3)",
+"page_no": 5,
+"items": [
+{
+"label": "D4",
+"top": 0.085,
+"bottom": 0.835,
+"text": "Radioactive tracers are used in medical research and many diagnostic procedures.\n\n(a) Explain what is meant by a 'radioactive tracer' and why they are useful.\n\n(b) In measurements of blood volume, a tracer substance is injected into the patient's blood. After about 15 minutes the tracer will have spread uniformly thoughout the circulatory system. A blood sample is then removed from a vein and the count rate is compared to that from a standard sample of the tracer.\n\nThe table below presents half-life and decay mode data for three nuclides. Assume that all can be safely used from a chemical stand point *i.e.* none are 'poisonous'.\n\n| | | |\n|---|---|---|\n| $^{99}$Tc | 6.0 hours | gamma |\n| $^{90}$Sr | 28.8 years | beta |\n| $^{223}$Fr | 21.8 minutes | alpha, beta, gamma |\n\nOn the basis of the above data, select the most appropriate nuclide to act as a radioactive tracer for the blood volume measurements. State the reasons for your selection and why the others are rejected.",
+"marks": [
+[
+"(a)",
+2
+],
+[
+"(b)",
+3
+]
+],
+"figures": []
+}
+]
+},
+"6": {
+"kind": "question",
+"paper_code": "N99/430/H(3)",
+"page_no": 6,
+"items": [
+{
+"label": "",
+"top": 0.085,
+"bottom": 0.54,
+"text": "(Question D4 continued)\n\n(c)\nWhen radioactive isotopes are used to study physiological processes that take many hours or days, the biological half-life must be considered as well as the physical half-life.\n\n(i)\nExplain what is meant by *biological half-life*.\n\n(ii)\nA radioactive tracer with a 12 hour physical half-life is injected into a patient. The substance involved has a 24 hour biological half-life. What proportion of the radioactive nuclide will still be present in the patient's body after 24 hours?",
+"marks": [
+[
+"(c)(i)",
+2
+],
+[
+"(c)(ii)",
+2
+]
+],
+"figures": []
+}
+]
+},
+"7": {
+"kind": "question",
+"paper_code": "N99/430/H(3)",
+"page_no": 7,
+"items": [
+{
+"label": "E1",
+"top": 0.09,
+"bottom": 0.81,
+"text": "OPTION E—HISTORICAL PHYSICS\n\nAnswer ALL questions in this option.\n\nThis question is about Newton's contribution to the understanding of Gravitation.\n\n(a) In order to solve many problems in mechanics, Newton invented the branch of mathematics we now call *Calculus*. However, in the *Principia* he did not use this new mathematics. What was the predominant form of mathematics that he used?\n\n(b) One of Newton's important contributions in the field of mechanics was to realise that the force of gravity was *universal*.\n\nWhat is meant by the phrase 'the force of gravity is universal'?\n\n(c) Newton concluded that the same force was responsible for the acceleration of a falling object on the Earth's surface and for the acceleration **of the Moon in its orbit**. This he showed would be true as long as that force was a 'central force' and followed an 'inverse square law'.\n\nIn this context, explain what is meant by a 'central force' and by 'an inverse square law'.",
+"marks": [
+[
+"(a)",
+1
+],
+[
+"(b)",
+2
+],
+[
+"(c)",
+2
+]
+],
+"figures": []
+}
+]
+},
+"8": {
+"kind": "question",
+"paper_code": "N99/430/H(3)",
+"page_no": 8,
+"items": [
+{
+"label": "",
+"top": 0.085,
+"bottom": 0.83,
+"text": "(Question E1 continued)\n\n(d)\n\nThe following data was well known in Newton's time (although not so precisely):\n\n| | |\n|---|---|\n| acceleration due to gravity at the Earth's surface | $= 9.81\\ \\mathrm{m\\,s^{-2}}$ |\n| Earth's radius | $= 6.37\\times10^{6}\\ \\mathrm{m}$ |\n| Earth—Moon distance | $= 3.84\\times10^{8}\\ \\mathrm{m}$ |\n| Moon's period | $= 27.3$ days |\n\nWe can repeat a part of Newton's work using the above data, and **only this data**.\n\n(d)(i)\n\nAssuming the force of gravity is universal and obeys an inverse square law, calculate the acceleration expected at the Moon's orbit, due to this force.\n\n(d)(ii)\n\nCalculate the centripetal acceleration required for the Moon to maintain its orbit.\n\n(d)(iii)\n\nIn order for Newton to arrive at the conclusion he did, what must be true about the two accelerations calculated in (i) and (ii) above?",
+"marks": [
+[
+"(d)(i)",
+2
+],
+[
+"(d)(ii)",
+3
+],
+[
+"(d)(iii)",
+1
+]
+],
+"figures": []
+}
+]
+},
+"9": {
+"kind": "question",
+"paper_code": "N99/430/H(3)",
+"page_no": 9,
+"items": [
+{
+"label": "E2",
+"top": 0.088,
+"bottom": 0.885,
+"text": "The first quantitative determination of what is known as the *mechanical equivalent of heat* was made by Julius Mayer. He deduced that the potential energy released when a mass of $1.00\\ \\mathrm{kg}$ falls through a height of $365\\ \\mathrm{m}$ was equivalent to the heat energy required to raise the temperature of $1.00\\ \\mathrm{kg}$ of water by $1.00\\ ^\\circ\\mathrm{C}$.\n\n(a) Given that the modern value for the specific heat of water is $4186\\ \\mathrm{J\\,kg^{-1}\\,K^{-1}}$, by what percentage was Mayer's result for the mechanical equivalent of heat in error?\n\n(b) Soon after Mayer's estimate, James Joule published the results of many experiments on the mechanical equivalent of heat.\n\n(b)(i) What physical principle did Joule help establish through this work?\n\n(b)(ii) Sketch and label a piece of apparatus that would be appropriate for investigating the mechanical equivalent of heat. State the **two** quantities that Joule needed to measure in this experiment.",
+"marks": [
+[
+"(a)",
+2
+],
+[
+"(b)(i)",
+1
+],
+[
+"(b)(ii)",
+4
+]
+],
+"figures": []
+}
+]
+},
+"10": {
+"kind": "question",
+"paper_code": "N99/430/H(3)",
+"page_no": 10,
+"items": [
+{
+"label": "",
+"top": 0.125,
+"bottom": 0.31,
+"text": "(Question E2 continued)\n\n(iii) Give **two** sources of experimental uncertainty that Joule needed to minimise. Explain how these uncertainties would have affected the quantities he needed to measure.",
+"marks": [
+[
+"(iii)",
+4
+]
+],
+"figures": []
+},
+{
+"label": "E3",
+"top": 0.355,
+"bottom": 0.73,
+"text": "The following two tables summarise some of the properties of the neutron, proton, electron and antineutrino and of two quarks.\n\n(You may find some of the data useful in answering this question.)\n\n[Figure F1]\n\n[Figure F2]\n\n(a) What are the quarks making up a neutron?",
+"marks": [
+[
+"(a)",
+2
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "table",
+"top": 0.44,
+"bottom": 0.535,
+"left": 0.18,
+"right": 0.85,
+"description": "Table with columns particle name, charge, baryon number, lepton number. Rows: neutron (n): 0, 1, 0; proton (p+): 1, 1, 0; electron (e-): -1, 0, 1; antineutrino (ν̄): 0, 0, -1."
+},
+{
+"id": "F2",
+"kind": "table",
+"top": 0.545,
+"bottom": 0.605,
+"left": 0.18,
+"right": 0.85,
+"description": "Table with columns quark name ('flavour'), charge, baryon number, lepton number. Rows: up (u): 2/3, 1/3, 0; down (d): -1/3, 1/3, 0."
+}
+]
+}
+]
+},
+"11": {
+"kind": "question",
+"paper_code": "N99/430/H(3)",
+"page_no": 11,
+"items": [
+{
+"label": "",
+"top": 0.085,
+"bottom": 0.74,
+"text": "(Question E3 continued)\n\n(b) The diagram below shows the decay of a free neutron as mediated by the intermediate, short-lived W particle, which is represented by the wavy line.\n\n[Figure F1]\n\n(i) What fundamental interaction is involved in this decay process?\n\n(ii) What must be the charge, baryon number and lepton number of the W particle?\n\n(iii) In terms of the current quark model of nucleon structure, what changes have taken place in the internal make up of the neutron to change it into a proton?",
+"marks": [
+[
+"(b)(i)",
+1
+],
+[
+"(b)(ii)",
+3
+],
+[
+"(b)(iii)",
+2
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "other",
+"top": 0.17,
+"bottom": 0.3,
+"left": 0.42,
+"right": 0.62,
+"description": "Feynman-style diagram of free neutron decay. A line from the bottom labelled n goes up to a vertex; from the vertex a line goes up-left labelled p+. A wavy line (W particle) goes from the vertex to the right, to a second vertex where an electron line labelled e- goes up and an antineutrino line labelled \\bar{\\nu} goes up-right. Arrows show outgoing directions."
+}
+]
+}
+]
+},
+"12": {
+"kind": "question",
+"paper_code": "N99/430/H(3)",
+"page_no": 12,
+"items": [
+{
+"label": "F1",
+"top": 0.085,
+"bottom": 0.55,
+"text": "OPTION F—ASTROPHYSICS\n\nAnswer ALL questions in this option.\n\n(a) Number the following objects in order of increasing size, 1 (smallest) to 5 (largest).\n\nred giant [ ]\nJupiter [ ]\nsolar system [ ]\ngalaxy [ ]\nneutron star [ ]\n\n(b)(i) What property of a star determines whether it ultimately becomes a black hole, a neutron star or a white dwarf?\n\n(b)(ii) Describe the last stages of our sun's evolution **after** it has entered the red giant stage and explain which **one** of the three objects above it is expected to form. *i.e.* will it end up as a black hole, a neutron star or a white dwarf?",
+"marks": [
+[
+"(a)",
+3
+],
+[
+"(b)(i)",
+1
+],
+[
+"(b)(ii)",
+4
+]
+],
+"figures": []
+}
+]
+},
+"13": {
+"kind": "question",
+"paper_code": "N99/430/H(3)",
+"page_no": 13,
+"items": [
+{
+"label": "F2",
+"top": 0.085,
+"bottom": 0.72,
+"text": "This question is about the analysis of light emitted by stars.\n\nWhen light from a star is passed through a spectrometer and recorded, a continuous spectrum is observed with a number of dark lines across it.\n\n(a) Explain the origin of the dark lines. What can we learn about the stars from these?\n\n(b)(i) If the spectrum from a star is compared to laboratory measurements of spectra, it is often found that similar patterns of dark lines are not at the wavelengths they would normally be. What is the reason for this apparent shift in wavelength?\n\n(b)(ii) If the wavelength of such a dark line was measured to be $3.0\\ \\%$ greater than the wavelength **measured on Earth**, what can be deduced from this measurement?\n\n(c) The light from many stars can have features other than the dark lines. Describe a feature you might expect to observe in the light from a binary system that was not visual.",
+"marks": [
+[
+"(a)",
+3
+],
+[
+"(b)(i)",
+2
+],
+[
+"(b)(ii)",
+4
+],
+[
+"(c)",
+2
+]
+],
+"figures": []
+}
+]
+},
+"14": {
+"kind": "question",
+"paper_code": "N99/430/H(3)",
+"page_no": 14,
+"items": [
+{
+"label": "F3",
+"top": 0.078,
+"bottom": 0.842,
+"text": "This question is about Wien's displacement law and the 3 K 'background' radiation.\n\n(a) Wien's displacement law states that $\\lambda_p = \\dfrac{2.90\\times10^{-3}}{T}$ metres.\n\nWhat is $\\lambda_p$ and what does this law tell us when applied to the study of stellar spectra? Explain, using one or more sketches.\n\n(b) Using Wien's displacement law, calculate the dominant wavelength for the 3 K 'background' radiation. Name the spectral region in which this radiation occurs and state what type of telescope is used for its observation.\n\n(c) Why has the discovery of the 'background' radiation been important for astrophysics? (Indeed, so much so that a Nobel Prize was awarded to its discoverers).",
+"marks": [
+[
+"(a)",
+3
+],
+[
+"(b)",
+3
+],
+[
+"(c)",
+2
+]
+],
+"figures": []
+}
+]
+},
+"15": {
+"kind": "question",
+"paper_code": "N99/430/H(3)",
+"page_no": 15,
+"items": [
+{
+"label": "",
+"top": 0.085,
+"bottom": 0.37,
+"text": "(Question F3 continued)\n\n(d) Why was it important to make measurements of the relative intensity of the 3 K radiation at more than one wavelength?\n\n(e) What changes to this radiation might be expected to take place if the universe is 'open'?",
+"marks": [
+[
+"(d)",
+2
+],
+[
+"(e)",
+1
+]
+],
+"figures": []
+}
+]
+},
+"16": {
+"kind": "question",
+"paper_code": "N99/430/H(3)",
+"page_no": 16,
+"items": [
+{
+"label": "G1",
+"top": 0.145,
+"bottom": 0.915,
+"text": "Consider three observers A, B and C as shown in the figure below. Observer A is in an open rail carriage moving smoothly at a constant velocity $-v$ relative to observer B. Observer C is in a car moving in the opposite direction to A at a constant velocity of $2v$ relative to B.\n\nAt some instant of time all three observers are aligned as shown in the figure below, and at that time observer A, in the railway carriage, drops a ball.\n\nObserver A measures the time taken for the ball to fall to the floor to be $0.50\\ \\mathrm{s}$.\n\n[Figure F1]\n\n(a) Suppose $v$ and $2v$ to be 'everyday' low speeds, say $2$ and $4\\ \\mathrm{m\\,s^{-1}}$ respectively. Complete the figures below by sketching the trajectory of the ball until the time it hits the carriage floor, as measured with respect to all **three** observers. Neglect air drag.\n\nIndicate a scale for **horizontal** displacements.\n\n[Figure F2]",
+"marks": [
+[
+"(a)",
+4
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "apparatus",
+"top": 0.27,
+"bottom": 0.44,
+"left": 0.28,
+"right": 0.72,
+"description": "Observer A stands in an open rail carriage at top, moving left with velocity $v$ (arrow pointing left). Observer B stands on the ground below the carriage. Observer C is in a car below B, moving right with velocity $2v$ (arrow pointing right)."
+},
+{
+"id": "F2",
+"kind": "other",
+"top": 0.545,
+"bottom": 0.885,
+"left": 0.25,
+"right": 0.82,
+"description": "Three empty rectangular boxes labelled 'with respect to observer A', 'with respect to observer B', 'with respect to observer C'. Each has a dot (the ball) at top centre and a horizontal line labelled FLOOR near the bottom, for sketching the ball's trajectory."
+}
+]
+}
+]
+},
+"17": {
+"kind": "question",
+"paper_code": "N99/430/H(3)",
+"page_no": 17,
+"items": [
+{
+"label": "",
+"top": 0.085,
+"bottom": 0.3,
+"text": "(Question G1 continued)\n\n(b) Suppose that the speeds of A and C relative to observer B were relativistic, say $0.40c$ and $0.80c$ respectively. Calculate the velocity of B and the velocity of C relative to A.",
+"marks": [
+[
+"(b)",
+4
+]
+],
+"figures": []
+},
+{
+"label": "",
+"top": 0.31,
+"bottom": 0.43,
+"text": "(c) For the relativistic case in (b) above, what time interval would observer B measure for the ball to fall to the floor?",
+"marks": [
+[
+"(c)",
+3
+]
+],
+"figures": []
+},
+{
+"label": "",
+"top": 0.44,
+"bottom": 0.71,
+"text": "(d) For the relativistic case in (b) above, on the axes below, sketch the spacetime paths of observers B and C from the **point of view of observer A**. The dashed lines marked '$c$' represent the speed of light.\n\n[Figure F1]",
+"marks": [
+[
+"(d)",
+3
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "graph",
+"top": 0.53,
+"bottom": 0.71,
+"left": 0.26,
+"right": 0.77,
+"description": "Spacetime axes with vertical t axis (arrow up) and horizontal x axis (arrow right) meeting at the origin. Two dotted diagonal lines labelled 'c' go up from the origin to the left and right at 45 degrees, representing the speed of light. No other paths drawn."
+}
+]
+},
+{
+"label": "",
+"top": 0.745,
+"bottom": 0.87,
+"text": "(e) For the relativistic case in (b) above, describe how you would expect the **three** trajectories determined in (a) to change, if at all.",
+"marks": [
+[
+"(e)",
+2
+]
+],
+"figures": []
+}
+]
+},
+"18": {
+"kind": "question",
+"paper_code": "N99/430/H(3)",
+"page_no": 18,
+"items": [
+{
+"label": "G2",
+"top": 0.085,
+"bottom": 0.76,
+"text": "(a) The $^{14}_{6}$ carbon nucleus is radioactive and decays according to\n\n$^{14}\\mathrm{C} \\rightarrow {}^{14}\\mathrm{N} + \\beta^{-} + \\bar{\\nu}$\n\nShow that the energy released in this disintegration process is 0.157 MeV. This energy is shared between the $^{14}$N, the $\\beta^{-}$ and the $\\bar{\\nu}$.\n\nThe **atomic** mass of $^{14}$C is 14.003242 u and that for $^{14}$N is 14.003074 u.\n\n(b)\n(i) Suppose that half of the energy released in the above decay goes to the emitted $\\beta^{-}$. What is the ratio of the kinetic energy of the $\\beta^{-}$ to its rest mass energy?\n\n(ii) What is the speed of the beta particle?",
+"marks": [
+[
+"(a)",
+3
+],
+[
+"(b)(i)",
+2
+],
+[
+"(b)(ii)",
+3
+]
+],
+"figures": []
+}
+]
+},
+"19": {
+"kind": "question",
+"paper_code": "N99/430/H(3)",
+"page_no": 19,
+"items": [
+{
+"label": "G3",
+"top": 0.09,
+"bottom": 0.7,
+"text": "One of the effects of gravity on light predicted by General Relativity is the deflection of light as it passes close to a massive object such as the sun.\n\n(a) How is this explained on the basis of the General Theory of Relativity?\n\n(b) Arthur Eddington made the first measurements of this effect in 1919. Describe the experiment and how it was conducted.",
+"marks": [
+[
+"(a)",
+3
+],
+[
+"(b)",
+3
+]
+],
+"figures": []
+}
+]
+},
+"20": {
+"kind": "question",
+"paper_code": "N99/430/H(3)",
+"page_no": 20,
+"items": [
+{
+"label": "H1",
+"top": 0.085,
+"bottom": 0.77,
+"text": "OPTION H—OPTICS\n\nAnswer ALL questions in this option.\n\n(a) The figure below shows two materials in contact. Their refractive indices are $n_1$ and $n_2$, with $n_2 > n_1$. Use this figure to help explain the phenomenon of *total internal reflection*. (Draw the paths of light rays incident at different angles upon the boundary).\n\n[Figure F1]\n\n(b) In high quality optical instruments, total internal reflection is often used to reflect a beam or ray of light rather than simple reflection off a mirror. Why is total internal reflection preferable?",
+"marks": [
+[
+"(a)",
+3
+],
+[
+"(b)",
+1
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "ray-diagram",
+"top": 0.23,
+"bottom": 0.42,
+"left": 0.32,
+"right": 0.76,
+"description": "Two irregularly shaped blobs in contact along a nearly horizontal, slightly tilted boundary. Upper lighter shaded region labelled 'material, n1'; lower darker region labelled 'material, n2'. No rays drawn (to be added by the student)."
+}
+]
+}
+]
+},
+"21": {
+"kind": "question",
+"paper_code": "N99/430/H(3)",
+"page_no": 21,
+"items": [
+{
+"label": "",
+"top": 0.075,
+"bottom": 0.52,
+"text": "(Question H1 continued)\n\n(c) In the fabrication of an optic fibre the central core material is covered by a thin layer of similar material, the cladding, of slightly lesser refractive index, as shown in the figure below.\n\n[Figure F1]\n\nWhy is a cladding used and why is the refractive index of the cladding only **slightly** less than that of the core?",
+"marks": [
+[
+"(c)",
+3
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "other",
+"top": 0.2,
+"bottom": 0.3,
+"left": 0.34,
+"right": 0.6,
+"description": "Diagram of a section of optic fibre drawn as a tube. An arrow labelled 'cladding' points to the thin outer shaded ring; an arrow labelled 'core' points to the central inner region of the fibre end."
+}
+]
+}
+]
+},
+"22": {
+"kind": "question",
+"paper_code": "N99/430/H(3)",
+"page_no": 22,
+"items": [
+{
+"label": "H2",
+"top": 0.085,
+"bottom": 0.915,
+"text": "(a) When monochromatic light illuminates a thin wedge of air formed between two very flat glass plates a series of bright and dark bands are observed.\n\n(i) Use **Diagram A** below to show some bright and dark bands as they would appear to the observer.\n\n**Diagram A**\n\n[Figure F1]\n\n(ii) **Diagram B** below shows a cross-sectional view of the air wedge. Use this to explain how the bands are formed.\n\n**Diagram B**\n\n[Figure F2]\n\n(b) This arrangement can be used to measure small distances, much less than the thickness of a sheet of paper. A sample whose thickness, $t$, is to be measured is shown in the figures above. Explain how $t$ can be determined.",
+"marks": [
+[
+"(a)(i)",
+1
+],
+[
+"(a)(ii)",
+3
+],
+[
+"(b)",
+2
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "apparatus",
+"top": 0.205,
+"bottom": 0.415,
+"left": 0.32,
+"right": 0.75,
+"description": "Two thin flat glass plates stacked at a slight angle forming an air wedge, with thickness t marked at the right-hand end where a spacer separates the plates. Labels: 'glass plates' (arrows to the two plates), 'air wedge'. Above: 'monochromatic light' with three downward arrows, and an 'observer' eye symbol at the top. The top plate is where bands are to be drawn."
+},
+{
+"id": "F2",
+"kind": "apparatus",
+"top": 0.49,
+"bottom": 0.595,
+"left": 0.22,
+"right": 0.67,
+"description": "Cross-section of the air wedge: a lower rectangular glass plate and an upper glass plate tilted, touching at left, raised at right on a black block (sample) of thickness t. Labels: 'glass plates' with arrows to both plates, 'air wedge' pointing to the wedge-shaped air gap, t marked at the right with arrows."
+}
+]
+}
+]
+},
+"23": {
+"kind": "question",
+"paper_code": "N99/430/H(3)",
+"page_no": 23,
+"items": [
+{
+"label": "",
+"top": 0.085,
+"bottom": 0.415,
+"text": "(Question H2 continued)\n\n(c) How would the appearance of the bright and dark fringes change if a white light source was used? Explain why this change occurs.\n\n(d) Which model of light is most appropriate to understanding the phenomenon described in (a)?",
+"marks": [
+[
+"(c)",
+3
+],
+[
+"(d)",
+1
+]
+],
+"figures": []
+}
+]
+},
+"24": {
+"kind": "question",
+"paper_code": "N99/430/H(3)",
+"page_no": 24,
+"items": [
+{
+"label": "H3.",
+"top": 0.085,
+"bottom": 0.895,
+"text": "**Figure A** below shows a simple camera. It has a single, thin lens, fixed in position so as to produce a clear image of a distant object on the film as shown in **Figure B**. The lens to film distance is 35.0 mm.\n\n[Figure F1]\n\n(a)\nIf the aperture is reduced the image of a distant object becomes even sharper. Using a diagram explain why this is so.\n\n(b)\nWhat is the focal length of the lens?\n\n(c)\nIf a 'close up' photograph was taken the image would not be focused on the film. In a camera where the lens is adjustable, the lens would be moved to bring the image into focus. Suppose an object is at a distance of $1.20\\ \\mathrm{m}$ from the lens, calculate by how much the lens would need to be moved.",
+"marks": [
+[
+"(a)",
+3
+],
+[
+"(b)",
+1
+],
+[
+"(c)",
+3
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "apparatus",
+"top": 0.15,
+"bottom": 0.31,
+"left": 0.17,
+"right": 0.88,
+"description": "Figure A: side-view sketch of a simple camera body with labels: 'aperture' (arrow pointing to the front opening), 'fixed lens' (arrow pointing to a thin lens at the front), 'film' (arrow pointing to the film at the back). A dimension marker below shows the lens to film distance of 35 mm. Figure B: same camera with two parallel rays from a distant object entering from the left, passing through the lens and converging to a point on the film."
+}
+]
+}
+]
+},
+"25": {
+"kind": "question",
+"paper_code": "N99/430/H(3)",
+"page_no": 25,
+"items": [
+{
+"label": "H4",
+"top": 0.108,
+"bottom": 0.835,
+"text": "(a) The figure below shows two sheets of Polaroid. A ray of unpolarised light is shown incident on sheet A but an observer viewing the sheets from behind sheet B, as shown below, cannot see any light.\n\nExplain this observation.\n\n[Figure F1]\n\n(b) Polaroid A is held stationary while Polaroid B is rotated about its axis through $360^\\circ$. On the axes below sketch a graph to show the variation of light intensity, $I$, as seen by the 'observer', with the angle of rotation, $\\theta$, of sheet B.\n\n[Figure F2]",
+"marks": [
+[
+"(a)",
+3
+],
+[
+"(b)",
+3
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "apparatus",
+"top": 0.205,
+"bottom": 0.33,
+"left": 0.2,
+"right": 0.8,
+"description": "Two oval Polaroid sheets, A and B, side by side. An arrow labelled 'unpolarised light' points toward sheet A from the left, and a ray continues from A to B. An 'observer' (eye symbol) is to the right of sheet B, looking toward the sheets."
+},
+{
+"id": "F2",
+"kind": "graph",
+"top": 0.755,
+"bottom": 0.83,
+"left": 0.25,
+"right": 0.8,
+"description": "Empty axes. The vertical axis is labelled I, the horizontal axis is labelled θ (deg), with tick marks at 90, 180, 270 and 360. No curve is drawn."
+}
+]
+}
+]
+}
+}

@@ -1,0 +1,980 @@
+{
+"1": {
+"kind": "cover",
+"paper_code": "N99/430/H(1)",
+"page_no": null,
+"items": []
+},
+"2": {
+"kind": "question",
+"paper_code": "N99/430/H(1)",
+"page_no": 2,
+"items": [
+{
+"label": "1",
+"top": 0.092,
+"bottom": 0.445,
+"text": "*Velocity and acceleration of a ball in the air.* A ball is thrown vertically upwards and then comes back down.\n\n[Figure F1]\n\nDuring the ball's flight, its **velocity** and **acceleration** vectors are\n\nA. always in opposite directions.\nB. always in the same direction.\nC. first in opposite directions and then in the same direction.\nD. first in the same direction and then in opposite directions.",
+"marks": [],
+"figures": [
+{
+"id": "F1",
+"kind": "other",
+"top": 0.135,
+"bottom": 0.28,
+"left": 0.47,
+"right": 0.58,
+"description": "A vertical line with a rounded top, a ball (black dot) on it part way down, and a downward-pointing arrow beside the lower part of the line, ending just above a horizontal ground line at the bottom."
+}
+]
+},
+{
+"label": "2",
+"top": 0.469,
+"bottom": 0.93,
+"text": "*Graph of motion on track sections.* A trolley runs from rest down a sloping track section onto a level section as shown. Friction is negligible.\n\n[Figure F2]\n\nWhich velocity-time graph best represents the motion on both sections?\n\nA. [Figure F3]\nB. [Figure F4]\nC. [Figure F5]\nD. [Figure F6]",
+"marks": [],
+"figures": [
+{
+"id": "F2",
+"kind": "apparatus",
+"top": 0.5,
+"bottom": 0.6,
+"left": 0.38,
+"right": 0.69,
+"description": "A trolley on a sloping track going down to the right, with an arrow pointing down the slope, joining a level horizontal track section."
+},
+{
+"id": "F3",
+"kind": "graph",
+"top": 0.645,
+"bottom": 0.77,
+"left": 0.27,
+"right": 0.53,
+"description": "Graph A, v against t: line rising linearly from the origin, then becoming horizontal (constant positive v)."
+},
+{
+"id": "F4",
+"kind": "graph",
+"top": 0.645,
+"bottom": 0.77,
+"left": 0.6,
+"right": 0.85,
+"description": "Graph B, v against t: line starting at high v decreasing linearly to a low value, then constant at a small value (near zero)."
+},
+{
+"id": "F5",
+"kind": "graph",
+"top": 0.8,
+"bottom": 0.92,
+"left": 0.27,
+"right": 0.53,
+"description": "Graph C, v against t: line rising linearly from origin, then dropping vertically to near zero and continuing flat near zero."
+},
+{
+"id": "F6",
+"kind": "graph",
+"top": 0.8,
+"bottom": 0.92,
+"left": 0.6,
+"right": 0.85,
+"description": "Graph D, v against t: constant high v, then decreasing linearly to zero."
+}
+]
+}
+]
+},
+"3": {
+"kind": "question",
+"paper_code": "N99/430/H(1)",
+"page_no": 3,
+"items": [
+{
+"label": "3",
+"top": 0.092,
+"bottom": 0.272,
+"text": "*Force at the top.* A ball is thrown vertically upwards. At the **top** of its path, what forces, if any, act on the ball?\n\nA. No forces\nB. Only a downward force\nC. Only an upward force\nD. Both an upward and a downward force",
+"marks": [],
+"figures": []
+},
+{
+"label": "4",
+"top": 0.298,
+"bottom": 0.632,
+"text": "*Acceleration on a marked track.* A racing car accelerates uniformly from rest along a straight track. The track has markers spaced at equal distances along it from the start, as shown below. The car reaches a speed of $140\\ \\mathrm{km\\,h^{-1}}$ as it passes Marker 2.\n\n[Figure F1]\n\nAt what part of the track would the car have been travelling at an instantaneous speed of $70\\ \\mathrm{km\\,h^{-1}}$?\n\nA. Before Marker 1\nB. At Marker 1\nC. Between Marker 1 and Marker 2\nD. After Marker 2",
+"marks": [],
+"figures": [
+{
+"id": "F1",
+"kind": "other",
+"top": 0.368,
+"bottom": 0.45,
+"left": 0.13,
+"right": 0.9,
+"description": "Straight horizontal track with a car at the left labelled 'Start' with 'Speed = 0'. Vertical markers on the track: 'Marker 1' at the middle-left and 'Marker 2' further right, at equal spacing from the start. Above Marker 2: 'Speed = 140 km h^-1'."
+}
+]
+},
+{
+"label": "5",
+"top": 0.658,
+"bottom": 0.852,
+"text": "*Distance between two falling objects.* Two identical stones are dropped from a tall building, one after the other. While both stones are falling, what will happen to the **distance between them**? Assume air resistance is negligible.\n\nA. It will increase\nB. It will decrease\nC. It will remain the same\nD. It will first increase and then remain constant",
+"marks": [],
+"figures": []
+}
+]
+},
+"4": {
+"kind": "question",
+"paper_code": "N99/430/H(1)",
+"page_no": 4,
+"items": [
+{
+"label": "6",
+"top": 0.075,
+"bottom": 0.425,
+"text": "*Two golf putts.* A golfer plays a putt stroke on a level green of fine grass. She strikes the ball so that it has the right minimum initial speed $v$ to ensure that after slowing on the grass, the ball just reaches the hole and falls into it.\n\n[Figure F1]\n\nHer partner's ball is exactly **twice** as far from the hole. In order for this ball to just reach the hole, at what speed must it be travelling immediately after being struck? Assume a constant retarding force on the grass.\n\nA. $v$\nB. $\\sqrt{2}\\,v$\nC. $2\\,v$\nD. $4\\,v$",
+"marks": [],
+"figures": [
+{
+"id": "F1",
+"kind": "other",
+"top": 0.135,
+"bottom": 0.255,
+"left": 0.22,
+"right": 0.85,
+"description": "Line drawing of two golfers on a level green. The partner's golfer (left) is standing at a ball, the first golfer (middle) has just struck her ball and is looking toward the hole. A flag on a pole stands in the hole at the right. The partner's ball is twice as far from the hole as the first golfer's ball."
+}
+]
+},
+{
+"label": "7",
+"top": 0.445,
+"bottom": 0.9,
+"text": "*Force on an oscillating mass.* A mass oscillates up and down at the end of a spring. The extent of the motion of its centre of mass is indicated by the arrows.\n\n[Figure F2]\n\nAt what point(s) of the motion is there a **zero** resultant force on the mass?\n\nA. Only at the top (point X)\nB. At the midpoint of the motion (point Y)\nC. Only at the bottom (point Z)\nD. At both the top (point X) and the bottom (point Z)",
+"marks": [],
+"figures": [
+{
+"id": "F2",
+"kind": "apparatus",
+"top": 0.49,
+"bottom": 0.74,
+"left": 0.26,
+"right": 0.7,
+"description": "A spring hangs from a fixed support at the top, with a square mass attached at its lower end. A vertical double-headed arrow to the right shows the extent of motion, with dotted lines marking: 'top of motion' X (top of arrow), 'midpoint of motion' Y (middle), 'bottom of motion' Z (bottom of arrow). The label 'Spring' is beside the spring."
+}
+]
+}
+]
+},
+"5": {
+"kind": "question",
+"paper_code": "N99/430/H(1)",
+"page_no": 5,
+"items": [
+{
+"label": "8",
+"top": 0.095,
+"bottom": 0.575,
+"text": "*String snaps during circular motion.* A puck (flat disc) is undergoing frictionless circular motion on a **horizontal** air table at the end of a string. The string snaps when the puck is in the position shown.\n\n[Figure F1]\n\nWhich labelled path best represents the motion of the puck after the string snaps?\n\nA. Path 1\nB. Path 2\nC. Path 3\nD. Path 4",
+"marks": [],
+"figures": [
+{
+"id": "F1",
+"kind": "other",
+"top": 0.14,
+"bottom": 0.38,
+"left": 0.24,
+"right": 0.77,
+"description": "Top view of motion, which is in the horizontal plane. A circular path traced with arrows showing the puck moving anticlockwise... the puck (shaded disc) is at the upper left of the circle, with the string running from the puck to the centre (small circle) at lower right, drawn with a snap mark on the string. Four labelled paths leave the puck: Path 1 is a straight arrow pointing up-left, directly away from the centre (radially outward); Path 2 is an arrow pointing up (slightly right); Path 3 is a straight arrow pointing up-right along the tangent; Path 4 is a curved arrow bending to the right (curving clockwise). Caption: 'Top view of motion, which is in the horizontal plane'."
+}
+]
+},
+{
+"label": "9",
+"top": 0.595,
+"bottom": 0.935,
+"text": "*Friction on different brick faces.* A brick initially has its largest-area face in contact with a rough surface as shown on the left in the figure. A force F is required to pull the brick along the surface at constant speed.\n\n[Figure F2]\n\nThe brick is now turned so that a face of smaller area is in contact as on the right in the figure. What force is required to pull it along at constant speed? The material of the brick is uniform on all faces.\n\nA. A smaller force\nB. The same force\nC. A greater force\nD. One cannot say without knowing the coefficient of friction",
+"marks": [],
+"figures": [
+{
+"id": "F2",
+"kind": "apparatus",
+"top": 0.655,
+"bottom": 0.735,
+"left": 0.12,
+"right": 0.97,
+"description": "A rough horizontal surface drawn in perspective. On the left a brick lies on its largest face, pulled by a force F to the right, with an arrow labelled 'motion' pointing right above it. On the right the brick stands on a smaller-area face (tall orientation), pulled by a force labelled '?' to the right, with an arrow labelled 'motion' above it."
+}
+]
+}
+]
+},
+"6": {
+"kind": "question",
+"paper_code": "N99/430/H(1)",
+"page_no": 6,
+"items": [
+{
+"label": "10",
+"top": 0.088,
+"bottom": 0.52,
+"text": "*Speeds of two planets.* Suppose planets P and Q are in circular orbits around their sun, with Planet Q further from the sun, as shown.\n\n[Figure F1]\n\nWhat must be true of the comparative speeds of P and Q in their orbits?\n\nA. The speed of P must be greater than that of Q.\nB. The speed of P must be less than that of Q.\nC. The speeds of P and Q must be the same.\nD. The comparative speeds cannot be predicted without knowing the comparative masses.",
+"marks": [],
+"figures": [
+{
+"id": "F1",
+"kind": "other",
+"top": 0.138,
+"bottom": 0.34,
+"left": 0.4,
+"right": 0.69,
+"description": "Two concentric circular orbits around a Sun (black dot at the centre, labelled 'Sun'). Planet P is on the inner orbit at upper right, labelled 'P'. Planet Q is on the larger outer orbit at right, labelled 'Q'. Q's orbit is further from the sun."
+}
+]
+}
+]
+},
+"7": {
+"kind": "question",
+"paper_code": "N99/430/H(1)",
+"page_no": 7,
+"items": [
+{
+"label": "11",
+"top": 0.095,
+"bottom": 0.67,
+"text": "*Possible collision situations.* Two balls of equal mass are travelling at the same speed 'v' in opposite directions as shown below.\n\n[Figure F1]\n\nThe balls then collide head-on. They may be made of various materials, soft or hard. The diagrams below show three hypothetical situations **after** the collision.\n\n1. [Figure F2]\n2. [Figure F3]\n3. [Figure F4]\n\nWhich of the situations shown above is/are **physically possible**, for suitable ball materials?\n\nA. 1 only\nB. 2 only\nC. 1 and 2 but not 3\nD. 1, 2 and 3",
+"marks": [],
+"figures": [
+{
+"id": "F1",
+"kind": "other",
+"top": 0.15,
+"bottom": 0.2,
+"left": 0.32,
+"right": 0.75,
+"description": "Two balls each of mass m. Left ball moves right with arrow labelled v; right ball moves left with arrow labelled v, so they approach each other."
+},
+{
+"id": "F2",
+"kind": "other",
+"top": 0.275,
+"bottom": 0.33,
+"left": 0.4,
+"right": 0.56,
+"description": "Situation 1: two touching balls, each labelled m, in the centre, captioned '(both stationary)'."
+},
+{
+"id": "F3",
+"kind": "other",
+"top": 0.35,
+"bottom": 0.41,
+"left": 0.24,
+"right": 0.72,
+"description": "Situation 2: left ball m moving left with arrow labelled v; right ball m moving right with arrow labelled v, separated widely."
+},
+{
+"id": "F4",
+"kind": "other",
+"top": 0.44,
+"bottom": 0.49,
+"left": 0.34,
+"right": 0.62,
+"description": "Situation 3: left ball m moving left with arrow labelled v/2; right ball m moving right with arrow labelled v/2, close together."
+}
+]
+}
+]
+},
+"8": {
+"kind": "question",
+"paper_code": "N99/430/H(1)",
+"page_no": 8,
+"items": [
+{
+"label": "12",
+"top": 0.092,
+"bottom": 0.548,
+"text": "*Slipping or rolling down a plane.* A cylinder is placed on an inclined plane as shown. If the surface is frictionless the cylinder will slip down the plane without rotating, while if there is friction the cylinder will roll down.\n\n[Figure F1]\n\nHow will the times taken to reach the bottom of the plane compare for slipping and for rolling?\n\nA. The time will be shorter for slipping.\nB. The time will be shorter for rolling.\nC. Times for slipping and rolling will be the same.\nD. Times cannot be compared without knowing the angle of inclination.",
+"marks": [],
+"figures": [
+{
+"id": "F1",
+"kind": "force-diagram",
+"top": 0.16,
+"bottom": 0.365,
+"left": 0.36,
+"right": 0.73,
+"description": "A right-angled triangle forming an inclined plane, with the vertical side on the left and the horizontal base at the bottom; the slope descends from the top left to the bottom right. A shaded cylinder (circle) rests on the slope at the top left."
+}
+]
+},
+{
+"label": "13",
+"top": 0.572,
+"bottom": 0.87,
+"text": "*Variables for a straight line plot.* The properties of an electrical component called a 'thermistor' are being investigated. A fixed potential difference is applied across the thermistor, and the current through it is measured at various temperatures. The following relationship is proposed for the dependence of thermistor current I on temperature T:\n\n$I = K e^{-A/T}$, where K and A are constants for the thermistor\n\nIf the proposed relationship is correct, which variables would give a straight line graph when plotted against each other?\n\nA. I against $\\ln T$\nB. $\\ln I$ against T\nC. $\\ln I$ against $\\ln T$\nD. $\\ln I$ against $\\frac{1}{T}$",
+"marks": [],
+"figures": []
+}
+]
+},
+"9": {
+"kind": "question",
+"paper_code": "N99/430/H(1)",
+"page_no": 9,
+"items": [
+{
+"label": "14",
+"top": 0.088,
+"bottom": 0.448,
+"text": "*Temperature changes of blocks in contact.* A small hot copper block is placed in thermal contact with a larger cool copper block.\n\n[Figure F1]\n\nHow will the temperature **changes** of the two blocks compare in coming to thermal equilibrium? Assume negligible heat is lost to the surroundings.\n\nA. The temperature changes of the blocks will be equal.\nB. The temperature of the small block will change the most.\nC. The temperature of the large block will change the most.\nD. The temperature changes cannot be compared without more data about the blocks.",
+"marks": [],
+"figures": [
+{
+"id": "F1",
+"kind": "apparatus",
+"top": 0.148,
+"bottom": 0.26,
+"left": 0.425,
+"right": 0.585,
+"description": "Two shaded copper blocks side by side in contact. The smaller block on the left, labelled \"hot\", is shorter in height; the larger block on the right, labelled \"cool\", is taller and wider."
+}
+]
+}
+]
+},
+"10": {
+"kind": "question",
+"paper_code": "N99/430/H(1)",
+"page_no": 10,
+"items": [
+{
+"label": "15",
+"top": 0.092,
+"bottom": 0.545,
+"text": "The following information relates to questions 15 and 16 below.\n\nA substance is heated at a constant rate of energy transfer. A graph of its temperature against time is shown below.\n\n[Figure F1]\n\n*Mixture of two phases.* Which regions of the graph correspond to the substance existing in a mixture of two phases?\n\nA. KL, MN and OP\nB. LM and NO\nC. All regions\nD. No regions",
+"marks": [],
+"figures": [
+{
+"id": "F1",
+"kind": "graph",
+"top": 0.165,
+"bottom": 0.368,
+"left": 0.2,
+"right": 0.86,
+"description": "Graph of temperature (vertical axis) against time (horizontal axis). Starting at K near the origin, temperature rises linearly to L, then is flat (horizontal) from L to M, then rises more steeply from M to N, then is flat from N to O at a higher temperature, then rises with a smaller slope from O to P. Slope KL is gentler than MN; slope OP is gentler than KL. Points labelled K, L, M, N, O, P."
+}
+]
+},
+{
+"label": "16",
+"top": 0.562,
+"bottom": 0.725,
+"text": "*Greatest specific heat capacity.* In which region of the graph is the specific heat capacity of the substance greatest?\n\nA. KL\nB. LM\nC. MN\nD. OP",
+"marks": [],
+"figures": []
+},
+{
+"label": "17",
+"top": 0.738,
+"bottom": 0.925,
+"text": "*Explanation of gas pressure increase.* When the volume of a gas is isothermally compressed to a smaller volume, the pressure exerted by the gas on the container walls increases. The best microscopic explanation for this pressure increase is that at the smaller volume\n\nA. the individual gas molecules are compressed.\nB. the gas molecules repel each other more strongly.\nC. the average velocity of gas molecules hitting the walls is greater.\nD. the frequency of collisions of gas molecules with the walls is greater.",
+"marks": [],
+"figures": []
+}
+]
+},
+"11": {
+"kind": "question",
+"paper_code": "N99/430/H(1)",
+"page_no": 11,
+"items": [
+{
+"label": "18",
+"top": 0.095,
+"bottom": 0.275,
+"text": "*Pressures of two gas samples.* Two identical vessels contain the same number of moles of CO$_2$ gas and H$_2$ gas at room temperature. Which **one** of the following is true of the gas pressures?\n\nA. The pressures in both containers will be the same.\nB. The CO$_2$ gas will be at a higher pressure than the H$_2$ gas.\nC. The H$_2$ gas will be at a higher pressure than the CO$_2$ gas.\nD. The pressures cannot be compared without more information.",
+"marks": [],
+"figures": []
+},
+{
+"label": "19",
+"top": 0.295,
+"bottom": 0.8,
+"text": "*Molecular speed distributions at different temperatures.* The **solid** curve in each diagram below represents the Maxwell-Boltzmann distribution of molecular speeds in a sample of gas at a particular temperature. In which of the diagrams does the **dotted** curve correctly represent the speed distribution if the temperature is increased?\n\nA. [Figure F1]\nB. [Figure F2]\nC. [Figure F3]\nD. [Figure F4]",
+"marks": [],
+"figures": [
+{
+"id": "F1",
+"kind": "graph",
+"top": 0.4,
+"bottom": 0.58,
+"left": 0.12,
+"right": 0.5,
+"description": "Axes f_v vs v. Solid Maxwell-Boltzmann curve with peak at moderate speed. Dotted curve is taller with peak at roughly the same or slightly lower speed, narrower, lying mostly above the solid curve. Label A."
+},
+{
+"id": "F2",
+"kind": "graph",
+"top": 0.4,
+"bottom": 0.58,
+"left": 0.56,
+"right": 0.95,
+"description": "Axes f_v vs v. Solid curve with peak at moderate speed. Dotted curve is lower, with peak shifted to higher speed and broader, long tail extending further right. Label B."
+},
+{
+"id": "F3",
+"kind": "graph",
+"top": 0.62,
+"bottom": 0.8,
+"left": 0.12,
+"right": 0.5,
+"description": "Axes f_v vs v. Solid curve with peak at moderate speed. Dotted curve is taller, narrower, with peak shifted to lower speed, falling off sooner than solid. Label C."
+},
+{
+"id": "F4",
+"kind": "graph",
+"top": 0.62,
+"bottom": 0.8,
+"left": 0.56,
+"right": 0.95,
+"description": "Axes f_v vs v. Solid curve with peak at moderate speed. Dotted curve has peak higher than the solid and shifted to higher speed, with tail extending further right. Label D."
+}
+]
+}
+]
+},
+"12": {
+"kind": "question",
+"paper_code": "N99/430/H(1)",
+"page_no": 12,
+"items": [
+{
+"label": "20",
+"top": 0.088,
+"bottom": 0.39,
+"text": "*Thermal expansion of long and short rods.* One iron rod is longer than another as shown. Both are at the same temperature.\n\n[Figure F1]\n\nTheir temperatures are now increased by the same amount. What will be true of the **changes in length** of the two rods?\n\nA. The changes will be the same.\nB. The change will be greater for the longer rod.\nC. The change will be greater for the shorter rod.\nD. Neither rod will change in length.",
+"marks": [],
+"figures": [
+{
+"id": "F1",
+"kind": "other",
+"top": 0.135,
+"bottom": 0.2,
+"left": 0.34,
+"right": 0.72,
+"description": "Two horizontal shaded rods, one above the other, left-aligned. The upper rod is longer than the lower rod."
+}
+]
+},
+{
+"label": "21",
+"top": 0.415,
+"bottom": 0.83,
+"text": "*Transverse wave: motion of a rope segment.* The diagram represents a transverse wave travelling from left to right along a rope, at a particular instant of time.\n\n[Figure F2]\n\nA segment of rope is marked P. Which diagram below best represents how P oscillates as the wave travels?\n\nA. [Figure F3]\nB. [Figure F4]\nC. [Figure F5]\nD. [Figure F6]",
+"marks": [],
+"figures": [
+{
+"id": "F2",
+"kind": "wave-diagram",
+"top": 0.475,
+"bottom": 0.65,
+"left": 0.21,
+"right": 0.85,
+"description": "Sinusoidal transverse wave on a rope with a crest at left, trough in the middle and another crest at right. Arrow labelled 'Direction of wave motion' points right. Point P is marked with a dot on the downward slope just right of the left crest."
+},
+{
+"id": "F3",
+"kind": "other",
+"top": 0.715,
+"bottom": 0.82,
+"left": 0.11,
+"right": 0.27,
+"description": "Option A: rope segment sloping downward to the right with a circle at the point; double-headed arrow vertical (up and down) through the point."
+},
+{
+"id": "F4",
+"kind": "other",
+"top": 0.715,
+"bottom": 0.82,
+"left": 0.33,
+"right": 0.5,
+"description": "Option B: same sloping rope with a double-headed arrow horizontal through the point."
+},
+{
+"id": "F5",
+"kind": "other",
+"top": 0.715,
+"bottom": 0.82,
+"left": 0.56,
+"right": 0.73,
+"description": "Option C: same sloping rope with a double-headed arrow along the rope's slope direction."
+},
+{
+"id": "F6",
+"kind": "other",
+"top": 0.715,
+"bottom": 0.82,
+"left": 0.79,
+"right": 0.95,
+"description": "Option D: same sloping rope with a double-headed arrow perpendicular to the rope's slope."
+}
+]
+}
+]
+},
+"13": {
+"kind": "question",
+"paper_code": "N99/430/H(1)",
+"page_no": 13,
+"items": [
+{
+"label": "22",
+"top": 0.092,
+"bottom": 0.425,
+"text": "*Wave pulse reaching a fixed end.* A wave pulse is propagating along a rope under tension. The end of the rope is fixed as shown.\n\n[Figure F1]\n\nWhat will happen to the pulse when it reaches the fixed end of the rope?\n\nA. It will be absorbed and disappear.\nB. It will be reflected, inverted.\nC. It will be reflected, but not inverted.\nD. It will stop, bunched against the wall.",
+"marks": [],
+"figures": [
+{
+"id": "F1",
+"kind": "wave-diagram",
+"top": 0.15,
+"bottom": 0.255,
+"left": 0.21,
+"right": 0.83,
+"description": "A rope under tension drawn horizontally with a single triangular/rounded wave pulse (hump) above the line, with an arrow above it pointing right showing direction of propagation. The right end of the rope is attached at a point to a fixed rectangular wall/block."
+}
+]
+},
+{
+"label": "23",
+"top": 0.452,
+"bottom": 0.852,
+"text": "*Standing wave.* A standing wave exists on a string fixed at each end. At one instant of time, the string is as shown. Two points on the rope are labelled P and Q.\n\n[Figure F2]\n\nWhich point will reach the equilibrium position (dashed line) first?\n\nA. P will reach the dashed line first.\nB. Q will reach the dashed line first.\nC. P and Q will reach the dashed line at the same time.\nD. Neither P nor Q ever reach the dashed line.",
+"marks": [],
+"figures": [
+{
+"id": "F2",
+"kind": "wave-diagram",
+"top": 0.505,
+"bottom": 0.675,
+"left": 0.24,
+"right": 0.76,
+"description": "A string fixed at both ends with a dotted horizontal equilibrium line. The string shape is one full wavelength of a sine curve: rising from the left end to a crest at P (above the line, left of centre), crossing the dashed line at the middle, going down to a trough in the right half, then rising to the right end. Point P is at the crest. Point Q is on the descending part between the crest and the middle crossing, above the dashed line, closer to the crossing."
+}
+]
+}
+]
+},
+"14": {
+"kind": "question",
+"paper_code": "N99/430/H(1)",
+"page_no": 14,
+"items": [
+{
+"label": "24",
+"top": 0.085,
+"bottom": 0.7,
+"text": "*Fringe pattern for several slits*\n\nWavefronts of coherent light are incident on two closely spaced slits as shown alongside, giving rise to a pattern of bright and dark fringes on a screen beyond.\n\n[Figure F1]\n\nSuppose more slits are added with the same spacing, as shown.\n\n[Figure F2]\n\nCompared to the original pattern, the new fringe pattern produced will have\n\nA. fringes spaced closer together.\nB. fringes spaced further apart.\nC. fringes spaced as before but more diffuse.\nD. fringes spaced as before but sharper.",
+"marks": [],
+"figures": [
+{
+"id": "F1",
+"kind": "apparatus",
+"top": 0.12,
+"bottom": 0.29,
+"left": 0.43,
+"right": 0.83,
+"description": "Plane wavefronts of coherent light (vertical lines with arrows pointing right, labelled 'Light') incident on a barrier with two closely spaced slits (labelled 'Two slits'), with a 'Distant screen' as a vertical line to the right."
+},
+{
+"id": "F2",
+"kind": "apparatus",
+"top": 0.32,
+"bottom": 0.49,
+"left": 0.43,
+"right": 0.83,
+"description": "Plane wavefronts of coherent light (labelled 'Light') incident on a barrier with several equally spaced slits (labelled 'Several slits'), with a 'Distant screen' as a vertical line to the right."
+}
+]
+},
+{
+"label": "25",
+"top": 0.69,
+"bottom": 0.89,
+"text": "*Resonant frequencies of a pipe.* An organ pipe is open at one end and closed at the other. If the fundamental frequency of the pipe is f, then the next resonance will be at frequency\n\nA. $\\frac{3}{2}f$\nB. $2f$\nC. $3f$\nD. $4f$",
+"marks": [],
+"figures": []
+}
+]
+},
+"15": {
+"kind": "question",
+"paper_code": "N99/430/H(1)",
+"page_no": 15,
+"items": [
+{
+"label": "26",
+"top": 0.095,
+"bottom": 0.29,
+"text": "*Sound with a wind blowing.* When sound travels in still air from a stationary source to a stationary listener, a certain frequency is heard. Suppose a strong wind now starts blowing from source to listener. The sound heard by the listener will\n\nA. increase in frequency.\nB. decrease in frequency.\nC. display beats.\nD. remain unchanged.",
+"marks": [],
+"figures": []
+},
+{
+"label": "27",
+"top": 0.315,
+"bottom": 0.915,
+"text": "*Electrostatic induction process for two spheres*\n\nTwo uncharged metal spheres R and S on insulating stands are touching as shown.\n\nA negatively charged rod is brought close to R.\n\nThe spheres are then separated.\n\nThe charged rod is removed.\n\n[Figure F1]\n\nWhich **one** of the following will be true after this process?\n\nA. Neither R nor S will be charged.\nB. R will be charged positively and S negatively.\nC. R will be charged negatively and S positively.\nD. Both R and S will be positively charged.",
+"marks": [],
+"figures": [
+{
+"id": "F1",
+"kind": "apparatus",
+"top": 0.35,
+"bottom": 0.72,
+"left": 0.52,
+"right": 0.83,
+"description": "Four stacked diagrams of two metal spheres R and S on insulating stands. 1) R and S touching, no rod. 2) R and S touching, with a negatively charged rod (marked with minus signs) held close to R on the left. 3) Negative rod still near R, spheres R and S separated with a gap. 4) Rod removed, spheres R and S separated."
+}
+]
+}
+]
+},
+"16": {
+"kind": "question",
+"paper_code": "N99/430/H(1)",
+"page_no": 16,
+"items": [
+{
+"label": "28",
+"top": 0.083,
+"bottom": 0.675,
+"text": "*Two charges – field, charge and force.* The diagram shows the field lines due to two small charged particles P and Q.\n\n[Figure F1]\n\nConsider the following statements:\n\nI. The charge on P is smaller than the charge on Q.\n\nII. The electrostatic force on P is smaller than the force on Q.\n\nWhich of these statements is/are true?\n\nA. Only I\nB. Only II\nC. Both I and II\nD. Neither I nor II",
+"marks": [],
+"figures": [
+{
+"id": "F1",
+"kind": "field-diagram",
+"top": 0.135,
+"bottom": 0.38,
+"left": 0.33,
+"right": 0.8,
+"description": "Field lines of two small charged particles P (left) and Q (right), drawn as small circles. All arrows point away from the particles, so both are positive. P has about 6 field lines, spreading out mainly to the left, up and down. Q, to the right of P, has many more lines (about 16) radiating in all directions, with the lines closer together. Lines from P and Q do not cross."
+}
+]
+},
+{
+"label": "29",
+"top": 0.69,
+"bottom": 0.9,
+"text": "*Accelerating two charged particles.* A helium nucleus $^{4}_{2}\\mathrm{He}$ and a proton $^{1}_{1}\\mathrm{H}$ are both accelerated from rest through the same potential difference. The ratio of the kinetic energy of the helium nucleus to that of the proton will be\n\nA. $1:2$\nB. $1:\\sqrt{2}$\nC. $\\sqrt{2}:1$\nD. $2:1$",
+"marks": [],
+"figures": []
+}
+]
+},
+"17": {
+"kind": "question",
+"paper_code": "N99/430/H(1)",
+"page_no": 17,
+"items": [
+{
+"label": "30",
+"top": 0.075,
+"bottom": 0.455,
+"text": "*Resistance wire configurations.* A length of resistance wire (**Figure I**) has resistance R.\n\n[Figure F1]\n\nIf the wire is cut in half and the two pieces connected in a circuit as shown in **Figure II**, what will be the effective resistance?\n\nA. $\\frac{R}{4}$\nB. $\\frac{R}{2}$\nC. $2R$\nD. $4R$",
+"marks": [],
+"figures": [
+{
+"id": "F1",
+"kind": "other",
+"top": 0.115,
+"bottom": 0.222,
+"left": 0.31,
+"right": 0.62,
+"description": "Figure I: a single length of resistance wire drawn as a zigzag line labelled R above it. Figure II: the two halves of the wire drawn side by side (one above the other) connected at both ends, i.e. in parallel, between two end leads."
+}
+]
+},
+{
+"label": "31",
+"top": 0.475,
+"bottom": 0.915,
+"text": "*Effect of switching in a resistor.* In the circuit shown below, the switch S is initially open.\n\n[Figure F2]\n\nIf the switch is now closed, how will the readings on the ammeter A and voltmeter V change, if at all?\n\n| | Ammeter reading | Voltmeter reading |\n|---|---|---|\n| A. | Increase | Remain the same |\n| B. | Increase | Decrease |\n| C. | Decrease | Remain the same |\n| D. | Decrease | Decrease |",
+"marks": [],
+"figures": [
+{
+"id": "F2",
+"kind": "circuit",
+"top": 0.5,
+"bottom": 0.71,
+"left": 0.3,
+"right": 0.72,
+"description": "Circuit: a battery and a resistor in series along the top branch, with an ammeter A on the left side. Below the ammeter are two parallel branches between the left and right sides: the upper branch has a resistor in series with a switch S (open), the lower branch has a single resistor. A voltmeter V is connected across the parallel combination (in a bottom branch from left to right side)."
+}
+]
+}
+]
+},
+"18": {
+"kind": "question",
+"paper_code": "N99/430/H(1)",
+"page_no": 18,
+"items": [
+{
+"label": "32",
+"top": 0.095,
+"bottom": 0.415,
+"text": "*Energy of an alpha particle approaching a nucleus.* An alpha particle approaches a gold nucleus along a straight line as shown in the sketch below.\n\n[Figure F1]\n\nWhich of the following graphs best represents the variation in the **kinetic energy** $K$ of the alpha particle as a function of its distance $s$ from the centre of the nucleus?\n\n[Figure F2]\n\nA. [Figure F2]\nB. [Figure F2]\nC. [Figure F2]\nD. [Figure F2]",
+"marks": [],
+"figures": [
+{
+"id": "F1",
+"kind": "other",
+"top": 0.15,
+"bottom": 0.205,
+"left": 0.37,
+"right": 0.69,
+"description": "Circle labelled Au on the left (gold nucleus), dotted line to the right with an arrow pointing left towards the nucleus, from a small circle labelled α (alpha particle) on the right."
+},
+{
+"id": "F2",
+"kind": "graph",
+"top": 0.285,
+"bottom": 0.42,
+"left": 0.17,
+"right": 0.88,
+"description": "Four K versus s graphs (K on vertical axis, s on horizontal axis), labelled A-D. A: curve starting on the K axis at a nonzero low value, rising concavely, flattening toward large s. B: curve starting at low K and rising increasingly steeply (convex) as s increases. C: straight line rising from low K at small s to higher K at large s. D: curve starting at high K, nearly flat, then falling increasingly steeply to zero at large s (quarter-circle shape)."
+}
+]
+},
+{
+"label": "33",
+"top": 0.447,
+"bottom": 0.86,
+"text": "*Magnetic forces on parallel wires.* The diagram represents the magnitude and direction of the magnetic forces on two parallel wires R and S carrying equal currents in opposite directions.\n\n[Figure F3]\n\nSuppose the current in wire R is now **doubled**, while that in S is unchanged. Which diagram below best represents the forces that now act on the two wires?\n\nA. [Figure F4]\nB. [Figure F5]\nC. [Figure F6]\nD. [Figure F7]",
+"marks": [],
+"figures": [
+{
+"id": "F3",
+"kind": "force-diagram",
+"top": 0.5,
+"bottom": 0.555,
+"left": 0.31,
+"right": 0.73,
+"description": "Wire R (current out of page, dot in circle) with a medium arrow pointing left; wire S (current into page, cross in circle) with an arrow of equal length pointing right."
+},
+{
+"id": "F4",
+"kind": "force-diagram",
+"top": 0.635,
+"bottom": 0.665,
+"left": 0.24,
+"right": 0.78,
+"description": "A: R has a long arrow pointing left; S has a short arrow pointing right."
+},
+{
+"id": "F5",
+"kind": "force-diagram",
+"top": 0.695,
+"bottom": 0.725,
+"left": 0.24,
+"right": 0.9,
+"description": "B: R has a short arrow pointing left; S has a long arrow pointing right."
+},
+{
+"id": "F6",
+"kind": "force-diagram",
+"top": 0.757,
+"bottom": 0.787,
+"left": 0.24,
+"right": 0.9,
+"description": "C: R has a long arrow pointing left; S has a long arrow pointing right, both longer than the original."
+},
+{
+"id": "F7",
+"kind": "force-diagram",
+"top": 0.82,
+"bottom": 0.85,
+"left": 0.24,
+"right": 0.78,
+"description": "D: R has a short arrow pointing left; S has a short arrow pointing right (equal length)."
+}
+]
+}
+]
+},
+"19": {
+"kind": "question",
+"paper_code": "N99/430/H(1)",
+"page_no": 19,
+"items": [
+{
+"label": "34",
+"top": 0.095,
+"bottom": 0.67,
+"text": "*Electromagnetic induction between two loops.* Two loops of wire are next to each other as shown below. There is a source of alternating emf connected to loop 1 and an ammeter in loop 2.\n\n[Figure F1]\n\nThe variation with time of the current in loop 1 is shown as the solid line in each of the graphs below. In which graph does the **thin** line (line 2) best represent the current in loop 2?\n\nA. [Figure F2]\nB. [Figure F3]\nC. [Figure F4]\nD. [Figure F5]",
+"marks": [],
+"figures": [
+{
+"id": "F1",
+"kind": "apparatus",
+"top": 0.155,
+"bottom": 0.31,
+"left": 0.4,
+"right": 0.62,
+"description": "Two overlapping circular wire loops side by side. Loop 1 (left) is labelled 1 and has an alternating emf source (~ symbol) connected in its left side. Loop 2 (right) is labelled 2 and has an ammeter (A) in its right side."
+},
+{
+"id": "F2",
+"kind": "graph",
+"top": 0.39,
+"bottom": 0.51,
+"left": 0.12,
+"right": 0.43,
+"description": "Option A. I against t axes. Line 1 (thick) is a sine wave starting at zero, positive peak, crossing zero at the half period, negative trough, back to zero. Line 2 is a flat horizontal line along the t axis labelled '2 (No current)'. Dotted vertical lines at the peaks and zero crossings."
+},
+{
+"id": "F3",
+"kind": "graph",
+"top": 0.39,
+"bottom": 0.51,
+"left": 0.59,
+"right": 0.9,
+"description": "Option B. Line 1 is a thick sine wave. Line 2 is a thin sine wave in phase with line 1 but smaller amplitude."
+},
+{
+"id": "F4",
+"kind": "graph",
+"top": 0.54,
+"bottom": 0.67,
+"left": 0.12,
+"right": 0.43,
+"description": "Option C. Line 1 is a thick sine wave. Line 2 is a thin sine wave of smaller amplitude, in antiphase (inverted: negative when line 1 is positive)."
+},
+{
+"id": "F5",
+"kind": "graph",
+"top": 0.54,
+"bottom": 0.67,
+"left": 0.59,
+"right": 0.9,
+"description": "Option D. Line 1 is a thick sine wave. Line 2 is a thin sine wave of smaller amplitude, shifted later in time (about a quarter period lag, starting negative near zero and peaking after line 1's peak)."
+}
+]
+}
+]
+},
+"20": {
+"kind": "question",
+"paper_code": "N99/430/H(1)",
+"page_no": 20,
+"items": [
+{
+"label": "35",
+"top": 0.095,
+"bottom": 0.8,
+"text": "*Ion paths in a spectrometer.* Singly-ionised carbon–12 ions injected into a mass spectrometer travel in an arc of a circle in the magnetic field, as shown by the **thick** line in the diagrams below.\n\n[Figure F1]\n\nSuppose that some of the ions are the heavier isotope carbon–14, injected with the same velocity, and also singly ionised. In which diagram does the **thin** line best represent the path travelled by the carbon–14 ions?\n\nA. Diagram A\nB. Diagram B\nC. Diagram C\nD. Diagram D",
+"marks": [],
+"figures": [
+{
+"id": "F1",
+"kind": "field-diagram",
+"top": 0.155,
+"bottom": 0.6,
+"left": 0.26,
+"right": 0.84,
+"description": "Four diagrams A, B, C, D, each a rectangular region filled with a grid of crosses (magnetic field into page). In each, an ion enters from the left near the bottom along a horizontal arrow and follows a thick semicircular arc curving upward and back to the left side near the top, labelled C-12. A thin line shows the C-14 path. A: C-12 and C-14 labelled; thin C-14 path has a smaller radius than the thick one (inside). B: thin C-14 path has a larger radius than thick, C-12 labelled, lying slightly outside/right. C: label 'C-12 and C14 (paths the same)'; only one path. D: C-12 and C-14 labelled; thin C-14 arc has a larger radius than the thick C-12 arc, extending further right."
+}
+]
+}
+]
+},
+"21": {
+"kind": "question",
+"paper_code": "N99/430/H(1)",
+"page_no": 21,
+"items": [
+{
+"label": "36",
+"top": 0.088,
+"bottom": 0.725,
+"text": "*Matching spectral lines to transitions.* Figure 1 below shows five energy levels of an atom, with five transitions indicated. Figure 2 shows four possible sets of spectral lines.\n\n[Figure F1]\n\n[Figure F2]\n\nWhich frequency spectrum in Figure 2 best corresponds to the transitions in Figure 1?\n\nA. Spectrum A\nB. Spectrum B\nC. Spectrum C\nD. Spectrum D",
+"marks": [],
+"figures": [
+{
+"id": "F1",
+"kind": "other",
+"top": 0.165,
+"bottom": 0.545,
+"left": 0.09,
+"right": 0.4,
+"description": "Figure 1: energy level diagram with five levels, from top: E5, E4, E3, E2, E1 (E1 at the bottom, far below the others). Five downward arrows: from E5 to E1, from E4 to E1, from E3 to E1, from E5 to E3 (short arrow), and from E5 to E2. Levels E5, E4 and E3 are close together, E2 is lower, E1 is much lower."
+},
+{
+"id": "F2",
+"kind": "other",
+"top": 0.15,
+"bottom": 0.545,
+"left": 0.45,
+"right": 0.92,
+"description": "Figure 2: four spectra A, B, C, D drawn as horizontal bands with vertical lines, on a frequency axis from low (left) to high (right). A: lines at five positions, three close at the low end, one in the middle-left, one at the far right. B: lines at the low end, middle, and three close together at the high end. C: three lines close at low end and two lines at the high end. D: two lines at the low end and three at the high end."
+}
+]
+},
+{
+"label": "37",
+"top": 0.745,
+"bottom": 0.925,
+"text": "*Implications of the photoelectric effect.* For what concept does the photoelectric effect provide experimental evidence?\n\nA. The particle nature of light\nB. Matter waves\nC. Energy levels in atoms\nD. Equivalence of mass and energy",
+"marks": [],
+"figures": []
+}
+]
+},
+"22": {
+"kind": "question",
+"paper_code": "N99/430/H(1)",
+"page_no": 22,
+"items": [
+{
+"label": "38",
+"top": 0.088,
+"bottom": 0.435,
+"text": "*Millikan experiment.* In a Millikan-type experiment, a tiny plastic sphere carrying charge Q remains stationary between parallel plates when there is a potential difference of 500 V between them. The sphere is replaced by another sphere of twice the mass and to keep it stationary the potential difference has to be adjusted to 2000 V.\n\n[Figure F1]\n\nWhat is the charge on the second sphere?\n\nA. $\\frac{Q}{2}$\nB. $Q$\nC. $2Q$\nD. $4Q$",
+"marks": [],
+"figures": [
+{
+"id": "F1",
+"kind": "apparatus",
+"top": 0.165,
+"bottom": 0.245,
+"left": 0.25,
+"right": 0.77,
+"description": "Two diagrams of parallel horizontal plates. Left: a sphere labelled 'm • Q' between the plates, with a potential difference of 500 V (arrows pointing up and down beside it). Right: a sphere labelled '2m ●' between the plates, with potential difference 2000 V (arrows up and down)."
+}
+]
+},
+{
+"label": "39",
+"top": 0.462,
+"bottom": 0.64,
+"text": "*Radioactive decay product.* A radioactive nuclide of atomic number Z emits an electron followed by a gamma ray. What is the atomic number of the new nuclide?\n\nA. $Z-4$\nB. $Z-2$\nC. $Z-1$\nD. $Z+1$",
+"marks": [],
+"figures": []
+},
+{
+"label": "40",
+"top": 0.662,
+"bottom": 0.87,
+"text": "*Comparative activities of two samples.* The half-life of cobalt–60 is 5.3 years, while that of strontium–90 is 28 years. Consider two samples containing **equal numbers of atoms** of each of these radioactive nuclides at a particular time. How will the activities (number of decays per unit time) of the samples compare at this time?\n\nA. The activities cannot be compared without more information.\nB. The activities will be equal.\nC. The activity of the cobalt–60 sample will be greater.\nD. The activity of the strontium–90 sample will be greater.",
+"marks": [],
+"figures": []
+}
+]
+}
+}

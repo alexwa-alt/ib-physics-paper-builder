@@ -1,0 +1,762 @@
+{
+"1": {
+"kind": "cover",
+"paper_code": "M99/430/H(1)",
+"page_no": null,
+"items": [],
+"figures": []
+},
+"2": {
+"kind": "question",
+"paper_code": "M99/430/H(1)",
+"page_no": 2,
+"items": [
+{
+"label": "1",
+"top": 0.115,
+"bottom": 0.548,
+"text": "To pull a tree stump out of the ground, two tractors pull on ropes as shown in the diagram below. The view is from the top.\n\n[Figure F1]\n\nWhich of the following is the best estimate for the magnitude of the **resultant** of these two forces?\n\nA. $0\\ \\mathrm{N}$\nB. $1000\\ \\mathrm{N}$\nC. $1500\\ \\mathrm{N}$\nD. $2000\\ \\mathrm{N}$",
+"marks": [],
+"figures": [
+{
+"id": "F1",
+"kind": "force-diagram",
+"top": 0.155,
+"bottom": 0.392,
+"left": 0.37,
+"right": 0.69,
+"description": "Top view of a tree stump (concentric circles) with two force arrows from it. One arrow points up and to the right (about 30° above horizontal), labelled 1000 N. The other arrow points straight down, labelled 1000 N. Stump labelled 'tree stump'. The angle between the forces is roughly 120°."
+}
+]
+},
+{
+"label": "2",
+"top": 0.585,
+"bottom": 0.762,
+"text": "An object, initially at rest, is subjected to a constant resultant force. Readings are taken of its velocity $v$ at different distances $s$ from its starting position.\n\nWhich one of the following graphs should be plotted to yield a straight-line graph?\n\nA. $s$ versus $v$\nB. $s$ versus $v^2$\nC. $s^2$ versus $v$\nD. $s^2$ versus $v^2$",
+"marks": [],
+"figures": []
+}
+]
+},
+"3": {
+"kind": "question",
+"paper_code": "M99/430/H(1)",
+"page_no": 3,
+"items": [
+{
+"label": "3",
+"top": 0.108,
+"bottom": 0.378,
+"text": "In order to determine the density of a certain type of wood, the following measurements were made on a **cube** of the wood.\n\nMass $= 493\\ \\mathrm{g}$\nLength of **each** side $= 9.3\\ \\mathrm{cm}$\n\nThe percentage uncertainty in the measurement of mass is $\\pm0.5\\%$ and the percentage uncertainty in the measurement of length is $\\pm1.0\\%$.\n\nThe best estimate for the uncertainty in the density is\n\nA. $\\pm0.5\\%$\nB. $\\pm1.5\\%$\nC. $\\pm3.0\\%$\nD. $\\pm3.5\\%$",
+"marks": [],
+"figures": []
+},
+{
+"label": "4",
+"top": 0.412,
+"bottom": 0.878,
+"text": "The graphs A to D below are plots of $\\log y$ against $\\log x$ in arbitrary units.\n\n[Figure F1]\n\nWhich one of the graphs best represents the variation of $y$, the electrostatic potential due to a positive point charge, with $x$, the distance from the point charge?",
+"marks": [],
+"figures": [
+{
+"id": "F1",
+"kind": "graph",
+"top": 0.445,
+"bottom": 0.832,
+"left": 0.18,
+"right": 0.86,
+"description": "Four graphs A-D of log y (vertical, marked 1 and 2) against log x (horizontal, marked 1 and 2), each on a grid. A: straight line with negative slope from (0,2) to (2,0), gradient -1. B: straight line from (0,2) to (1,0), gradient -2. C: straight line with positive slope from (0,0) to (2,2), gradient +1. D: steep negative line from (0,2) to about (0.5,0), gradient about -4."
+}
+]
+}
+]
+},
+"4": {
+"kind": "question",
+"paper_code": "M99/430/H(1)",
+"page_no": 4,
+"items": [
+{
+"label": "5",
+"top": 0.118,
+"bottom": 0.545,
+"text": "A tennis ball is dropped to the floor and bounces several times. Which one of the following graphs best shows its **speed** versus time?\n\n[Figure F1]\n\n[Figure F2]\n\n[Figure F3]\n\n[Figure F4]",
+"marks": [],
+"figures": [
+{
+"id": "F1",
+"kind": "graph",
+"top": 0.16,
+"bottom": 0.33,
+"left": 0.1,
+"right": 0.5,
+"description": "Graph A: speed versus time. Sawtooth: speed rises linearly from zero to a peak, then drops almost vertically to zero; this repeats three times with decreasing peak heights. Option letter A."
+},
+{
+"id": "F2",
+"kind": "graph",
+"top": 0.16,
+"bottom": 0.33,
+"left": 0.52,
+"right": 0.92,
+"description": "Graph B: speed versus time. Speed starts at a maximum and decreases linearly to zero, then jumps vertically to a lower value and decreases linearly to zero; repeats with lower peaks. Option letter B."
+},
+{
+"id": "F3",
+"kind": "graph",
+"top": 0.37,
+"bottom": 0.54,
+"left": 0.1,
+"right": 0.5,
+"description": "Graph C: speed versus time. Constant-speed horizontal steps: high constant speed, then drops to a lower constant speed, then lower again, then zero. Option letter C."
+},
+{
+"id": "F4",
+"kind": "graph",
+"top": 0.37,
+"bottom": 0.54,
+"left": 0.52,
+"right": 0.92,
+"description": "Graph D: speed versus time. Speed rises linearly from zero to a peak, drops vertically to a lower value, decreases linearly to zero, rises linearly to a lower peak, drops vertically, decreases to zero, then rises again. Option letter D."
+}
+]
+},
+{
+"label": "6",
+"top": 0.567,
+"bottom": 0.905,
+"text": "The diagram shows a train car that is loaded with fine sand.\n\n[Figure F5]\n\nIt is coasting at a constant speed along a long horizontal rail where frictional effects are negligible. A hole develops in the bottom of the car and sand starts spilling out onto the ground below at a constant rate. While the sand is spilling out the speed of the train car will\n\nA. increase uniformly.\nB. decrease uniformly.\nC. increase non-uniformly.\nD. remain constant.",
+"marks": [],
+"figures": [
+{
+"id": "F5",
+"kind": "apparatus",
+"top": 0.595,
+"bottom": 0.73,
+"left": 0.3,
+"right": 0.77,
+"description": "Train car on wheels on a horizontal rail, loaded with fine sand. An arrow labelled 'Direction of motion' points left above the car. A hole at the bottom right of the car lets sand spill onto the ground."
+}
+]
+}
+]
+},
+"5": {
+"kind": "question",
+"paper_code": "M99/430/H(1)",
+"page_no": 5,
+"items": [
+{
+"label": "7",
+"top": 0.113,
+"bottom": 0.372,
+"text": "Two $10\\ \\mathrm{kg}$ blocks on a smooth horizontal surface are tied together. They are accelerated by a horizontal force of $30\\ \\mathrm{N}$ which acts as shown below:\n\n[Figure F1]\n\nIf frictional effects are negligible, what is the tension in the connecting rope?\n\nA. $30\\ \\mathrm{N}$\nB. $15\\ \\mathrm{N}$\nC. $10\\ \\mathrm{N}$\nD. $0\\ \\mathrm{N}$",
+"marks": [],
+"figures": [
+{
+"id": "F1",
+"kind": "force-diagram",
+"top": 0.157,
+"bottom": 0.23,
+"left": 0.17,
+"right": 0.86,
+"description": "Two boxes each labelled 10 kg on a horizontal surface, joined by a horizontal line labelled 'Connecting rope' between them. A horizontal arrow labelled 30 N is attached to the right-hand block and points to the right."
+}
+]
+},
+{
+"label": "8",
+"top": 0.405,
+"bottom": 0.762,
+"text": "Sand is poured vertically on to a moving conveyor belt at a steady rate so that the mass of sand landing per unit time is $\\mu$. The conveyor belt maintains a constant speed of $v$. The sand slips on the conveyor belt until it also reaches the speed $v$.\n\n[Figure F2]\n\nThe minimum power required to keep the conveyor belt moving at constant speed while the sand is falling on it will be\n\nA. zero.\nB. $\\mu v$.\nC. $\\frac{1}{2}\\mu v^{2}$.\nD. $\\mu v^{2}$.",
+"marks": [],
+"figures": [
+{
+"id": "F2",
+"kind": "apparatus",
+"top": 0.465,
+"bottom": 0.61,
+"left": 0.36,
+"right": 0.65,
+"description": "Three downward arrows labelled 'sand' above a horizontal conveyor belt supported on two small wheels at the ends. A horizontal arrow pointing right labelled $v$ shows the belt's velocity. Caption below: 'conveyor belt'."
+}
+]
+}
+]
+},
+"6": {
+"kind": "question",
+"paper_code": "M99/430/H(1)",
+"page_no": 6,
+"items": [
+{
+"label": "9",
+"top": 0.115,
+"bottom": 0.292,
+"text": "Two freely moving objects collide and stick together. If they are still moving after the collision, which one of the following is correct?\n\n| | Total Kinetic Energy | Total Momentum |\n|---|---|---|\n| A. | remains unchanged | remains unchanged |\n| B. | remains unchanged | decreases |\n| C. | decreases | decreases |\n| D. | decreases | remains unchanged |",
+"marks": [],
+"figures": []
+},
+{
+"label": "10",
+"top": 0.332,
+"bottom": 0.681,
+"text": "A force $P$ directed up a plane, of angle $\\theta$ to the horizontal, prevents a block of mass $M$ from slipping down, as shown in the diagram.\n\n[Figure F1]\n\nIf the coefficient of static friction between the block and the plane is $\\mu$, the **minimum** magnitude of force $P$ required, is\n\nA. $Mg\\sin\\theta$\nB. $Mg(\\sin\\theta-\\mu\\cos\\theta)$\nC. $Mg(\\sin\\theta+\\mu\\cos\\theta)$\nD. $Mg(\\cos\\theta-\\mu\\sin\\theta)$",
+"marks": [],
+"figures": [
+{
+"id": "F1",
+"kind": "force-diagram",
+"top": 0.375,
+"bottom": 0.53,
+"left": 0.37,
+"right": 0.66,
+"description": "A rough inclined plane rising to the right at angle $\\theta$ to the horizontal line at the bottom. A block of mass $M$ rests on the incline. A force $P$ is drawn as an arrow directed up the plane, acting on the block's lower side. The angle $\\theta$ is marked at the bottom between the incline and the horizontal."
+}
+]
+},
+{
+"label": "11",
+"top": 0.718,
+"bottom": 0.876,
+"text": "Two different springs of equal unstretched lengths have spring constants $k_1$ and $k_2$. They hang vertically with masses $m_1$ and $m_2$ attached to them respectively. If the systems oscillate with equal periods, which one of the following is true?\n\nA. $m_1 k_2 = m_2 k_1$\nB. $m_1 k_1 = m_2 k_2$\nC. $m_1\\sqrt{k_1} = m_2\\sqrt{k_2}$\nD. $m_1\\sqrt{k_2} = m_2\\sqrt{k_1}$",
+"marks": [],
+"figures": []
+}
+]
+},
+"7": {
+"kind": "question",
+"paper_code": "M99/430/H(1)",
+"page_no": 7,
+"items": [
+{
+"label": "12",
+"top": 0.115,
+"bottom": 0.382,
+"text": "A planet X has half the radius of a planet Y but the same density as planet Y.\n\n[Figure F1]\n\nThe ratio $\\dfrac{\\text{acceleration of free fall at surface of planet X}}{\\text{acceleration of free fall at surface of planet Y}}$ will be\n\nA. $2:1$\nB. $1:2$\nC. $1:4$\nD. $1:1$",
+"marks": [],
+"figures": [
+{
+"id": "F1",
+"kind": "other",
+"top": 0.145,
+"bottom": 0.228,
+"left": 0.285,
+"right": 0.685,
+"description": "Two circles representing planets. A large circle labelled Y on the left and a smaller circle labelled X on the right, with X having half the radius of Y."
+}
+]
+},
+{
+"label": "13",
+"top": 0.418,
+"bottom": 0.822,
+"text": "Two identical satellites, $P$ and $Q$, are both in circular orbits about the same planet. The radius of orbit of satellite $P$ is less than that of satellite $Q$.\n\n[Figure F2]\n\nWhich one of the following comparisons is correct?\n\n| | Kinetic Energy of $P$ compared to Kinetic Energy of $Q$ | Potential Energy of $P$ compared to Potential Energy of $Q$ |\n|---|---|---|\n| A. | Greater | Less |\n| B. | Greater | Greater |\n| C. | Less | Less |\n| D. | Less | Greater |",
+"marks": [],
+"figures": [
+{
+"id": "F2",
+"kind": "other",
+"top": 0.455,
+"bottom": 0.625,
+"left": 0.4,
+"right": 0.62,
+"description": "A planet (central shaded circle) with two concentric dotted circular orbits around it. Satellite P is on the inner orbit (lower right of planet) and satellite Q is on the outer orbit (at top). Each satellite is drawn as a small circle with a dot, labelled P and Q."
+}
+]
+}
+]
+},
+"8": {
+"kind": "question",
+"paper_code": "M99/430/H(1)",
+"page_no": 8,
+"items": [
+{
+"label": "14",
+"top": 0.118,
+"bottom": 0.46,
+"text": "A mass on the end of a string is moving at a constant speed in a horizontal circle of constant radius as shown below.\n\n[Figure F1]\n\nAt any point in the motion which one of the following quantities is **zero**?\n\nA. Angular momentum\nB. Linear acceleration\nC. Linear momentum\nD. Angular acceleration",
+"marks": [],
+"figures": [
+{
+"id": "F1",
+"kind": "apparatus",
+"top": 0.165,
+"bottom": 0.32,
+"left": 0.37,
+"right": 0.65,
+"description": "A horizontal support bar at the top, with a string attached at its centre running down diagonally to the left to a small mass. The mass moves in a horizontal circle (drawn as a dotted ellipse) below the support. A curved arrow near the mass on the left shows the direction of motion."
+}
+]
+},
+{
+"label": "15",
+"top": 0.496,
+"bottom": 0.686,
+"text": "A small block of metal is taken out of boiling water, where it had come to equilibrium at $100\\,^\\circ\\mathrm{C}$, and placed into a calorimeter containing water at $0\\,^\\circ\\mathrm{C}$. The mass of the block is equal to the mass of cold water. The specific heat capacity of the metal is less than that of the water. Ignoring any transfer of thermal energy to the container, the equilibrium temperature of the block plus water will be\n\nA. less than $50\\,^\\circ\\mathrm{C}$.\nB. $50\\,^\\circ\\mathrm{C}$.\nC. more than $50\\,^\\circ\\mathrm{C}$.\nD. $100\\,^\\circ\\mathrm{C}$.",
+"marks": [],
+"figures": []
+}
+]
+},
+"9": {
+"kind": "question",
+"paper_code": "M99/430/H(1)",
+"page_no": 9,
+"items": [
+{
+"label": "16",
+"top": 0.115,
+"bottom": 0.515,
+"text": "A bimetallic strip is made of brass and iron as shown below. At room temperature, it is straight.\n\n[Figure F1]\n\nThe coefficients of linear expansion for brass and iron are given below:\n\n$\\alpha_{\\mathrm{brass}} = 2.4\\times10^{-5}\\ \\mathrm{K^{-1}}$\n$\\alpha_{\\mathrm{iron}} = 1.1\\times10^{-5}\\ \\mathrm{K^{-1}}$\n\nWhich one of the following correctly states what will happen when the temperature of the strip is increased or decreased?\n\n| | Temperature of strip increased | Temperature of strip decreased |\n|---|---|---|\n| A. | Bends down | Bends up |\n| B. | Bends down | Bends down |\n| C. | Bends up | Bends up |\n| D. | Bends up | Bends down |",
+"marks": [],
+"figures": [
+{
+"id": "F1",
+"kind": "other",
+"top": 0.15,
+"bottom": 0.23,
+"left": 0.31,
+"right": 0.71,
+"description": "A bimetallic strip drawn as a horizontal bar: the upper thin layer (light/white) is labelled Brass, the lower thicker black layer is labelled Iron, with arrows pointing from the labels to each layer."
+}
+]
+},
+{
+"label": "17",
+"top": 0.545,
+"bottom": 0.84,
+"text": "Three products are being considered as possible thermal insulators. The thicknesses and conductivities of the three products are as follows:\n\n| | Conductivity /arbitrary units | Thickness /arbitrary units |\n|---|---|---|\n| Product I | 12 | 4 |\n| Product II | 6 | 6 |\n| Product III | 4 | 2 |\n\nFor a given cross-sectional area, which product would make the best thermal insulator?\n\nA. Product I\nB. Product II\nC. Product III\nD. They would all give the same insulation.",
+"marks": [],
+"figures": []
+}
+]
+},
+"10": {
+"kind": "question",
+"paper_code": "M99/430/H(1)",
+"page_no": 10,
+"items": [
+{
+"label": "18",
+"top": 0.115,
+"bottom": 0.268,
+"text": "An ideal gas expands **isothermally**, absorbing a certain amount of energy, $Q$, in the process. It then returns to its original volume **adiabatically**. During the adiabatic process, the internal energy change of gas will be\n\nA. zero.\nB. smaller than $Q$.\nC. equal to $Q$.\nD. greater than $Q$.",
+"marks": [],
+"figures": []
+},
+{
+"label": "19",
+"top": 0.304,
+"bottom": 0.568,
+"text": "A transverse wave is travelling from left to right as shown below.\n\n[Figure F1]\n\nGiven only the above information, one can deduce that the direction of the oscillations **must** be\n\nA. up and down the paper.\nB. left and right on the paper.\nC. in and out of the paper.\nD. at right angles to the direction of wave travel.",
+"marks": [],
+"figures": [
+{
+"id": "F1",
+"kind": "other",
+"top": 0.36,
+"bottom": 0.4,
+"left": 0.29,
+"right": 0.72,
+"description": "A horizontal arrow pointing to the right, labelled 'Direction of wave travel'."
+}
+]
+},
+{
+"label": "20",
+"top": 0.607,
+"bottom": 0.745,
+"text": "When light hits the interface between a certain type of glass and air, the critical angle is $42°$. If the angle of incidence measured in the glass is equal to $45°$, the light will be\n\nA. totally internally reflected at $42°$.\nB. totally internally reflected at $45°$.\nC. refracted at less than $45°$.\nD. refracted at greater than $45°$.",
+"marks": [],
+"figures": []
+}
+]
+},
+"11": {
+"kind": "question",
+"paper_code": "M99/430/H(1)",
+"page_no": 11,
+"items": [
+{
+"label": "21",
+"top": 0.118,
+"bottom": 0.375,
+"text": "A sinusoidal transverse wave of amplitude, $A$, travelling in the positive $x$-direction, has a time period of $T$ and a wavelength of $\\lambda$.\n\nThe equation for this wave is\n\nA. $y = A\\sin 2\\pi\\left(\\frac{t}{T} - \\frac{x}{\\lambda}\\right)$\nB. $y = A\\sin 2\\pi(Tt - \\lambda x)$\nC. $y = A\\sin 2\\pi\\left(\\frac{t}{T} + \\frac{x}{\\lambda}\\right)$\nD. $y = A\\sin 2\\pi\\left(Tt + \\frac{x}{\\lambda}\\right)$",
+"marks": [],
+"figures": []
+},
+{
+"label": "22",
+"top": 0.395,
+"bottom": 0.536,
+"text": "Light from two sources can produce interference fringes on a screen provided that the two sources are coherent. The word **coherent** means that the two sources\n\nA. have the same amplitude.\nB. need to be closer together.\nC. have a fixed phase relationship.\nD. emit polarised light.",
+"marks": [],
+"figures": []
+},
+{
+"label": "23",
+"top": 0.574,
+"bottom": 0.795,
+"text": "A train approaches, and passes through, a station. During this period the velocity of the train is constant and the engine is continuously sounding its whistle. Which one of the following correctly describes what an observer on the platform will hear?\n\n| | Sound heard as the train is **approaching** the station | Sound heard as the train is **passing through** the station |\n|---|---|---|\n| A. | Constant frequency | Increasing frequency |\n| B. | Increasing frequency | Decreasing frequency |\n| C. | Decreasing frequency | Increasing frequency |\n| D. | Constant frequency | Decreasing frequency |",
+"marks": [],
+"figures": []
+}
+]
+},
+"12": {
+"kind": "question",
+"paper_code": "M99/430/H(1)",
+"page_no": 12,
+"items": [
+{
+"label": "24",
+"top": 0.118,
+"bottom": 0.445,
+"text": "Microwaves of wavelength $4.0\\ \\mathrm{cm}$ are emitted normally towards a reflecting surface and they are reflected back. A detector, which measures the net microwave intensity, moves along the line joining the emitter and reflector as shown below.\n\n[Figure F1]\n\nThe distance moved by the detector between one point of minimum intensity and **the next** minimum point will be\n\nA. $0.5\\ \\mathrm{cm}$\nB. $1.0\\ \\mathrm{cm}$\nC. $2.0\\ \\mathrm{cm}$\nD. $4.0\\ \\mathrm{cm}$",
+"marks": [],
+"figures": [
+{
+"id": "F1",
+"kind": "apparatus",
+"top": 0.178,
+"bottom": 0.285,
+"left": 0.26,
+"right": 0.8,
+"description": "A source of microwaves (a box with a horn) on the left emits microwaves along a horizontal dotted line toward a vertical reflecting surface on the right. A detector (small circle) lies on the line between them, with a double-headed arrow below it indicating it moves back and forth along the line. Labels: 'Source of microwaves', 'detector', 'reflecting surface'."
+}
+]
+},
+{
+"label": "25",
+"top": 0.478,
+"bottom": 0.655,
+"text": "A solid spherical conductor is electrically charged. Which one of the following combinations is true in respect of the electric potential and the electric field at all points **inside** the conductor.\n\n| | Potential | Field |\n|---|---|---|\n| A. | Zero | Constant but not zero |\n| B. | Constant but not zero | Zero |\n| C. | Zero | Zero |\n| D. | Constant but not zero | Constant but not zero |",
+"marks": [],
+"figures": []
+},
+{
+"label": "26",
+"top": 0.69,
+"bottom": 0.895,
+"text": "A sample of wire is coiled to make a solenoid, of length, $l$, and diameter, $D$. When a given current flows in the wire, the magnetic field strength in the solenoid is $B$.\n\nThe coils of this solenoid are now unwound and the **same sample of wire** is used to produce a new solenoid of half the diameter, $D/2$, and twice the length, $2l$. If the new solenoid carries the same current as before, the field strength in the solenoid will be\n\nA. $B/2$\nB. $B$\nC. $2B$\nD. $4B$",
+"marks": [],
+"figures": []
+}
+]
+},
+"13": {
+"kind": "question",
+"paper_code": "M99/430/H(1)",
+"page_no": 13,
+"items": [
+{
+"label": "27",
+"top": 0.126,
+"bottom": 0.323,
+"text": "An alternating voltage of **peak** value $300\\ \\mathrm{V}$ is applied across a $50\\ \\Omega$ resistor. The average power dissipated in watts will be\n\nA. zero\nB. $\\dfrac{(300)^2}{50}$\nC. $\\dfrac{(300)^2}{50\\sqrt{2}}$\nD. $\\dfrac{(300)^2}{50\\times 2}$",
+"marks": [],
+"figures": []
+},
+{
+"label": "28",
+"top": 0.348,
+"bottom": 0.7,
+"text": "The diagram shows two charges of magnitude $+Q$ and $-Q$. Which of the labelled arrows best shows the direction of the electric field at the point $X$?\n\n[Figure F1]\n\nA. I\nB. II\nC. III\nD. IV",
+"marks": [],
+"figures": [
+{
+"id": "F1",
+"kind": "field-diagram",
+"top": 0.395,
+"bottom": 0.58,
+"left": 0.35,
+"right": 0.72,
+"description": "Right triangle formed by dotted lines. Charge +Q at bottom left, charge -Q at bottom right (same horizontal level), and point X directly above -Q. Dotted lines join +Q to -Q (horizontal), -Q to X (vertical), and +Q to X (hypotenuse). Four arrows start at X: I points down and slightly left; II points down and to the right; III points up and to the right (away from the charges); IV points left and slightly up."
+}
+]
+}
+]
+},
+"14": {
+"kind": "question",
+"paper_code": "M99/430/H(1)",
+"page_no": 14,
+"items": [
+{
+"label": "29",
+"top": 0.113,
+"bottom": 0.475,
+"text": "In an experiment, identical new batteries were connected to each of the following combinations of identical bulbs. In which situation would the battery lose all its stored energy in the **shortest** amount of time?\n\n[Figure F1]\n\n[Figure F2]\n\n[Figure F3]\n\n[Figure F4]",
+"marks": [],
+"figures": [
+{
+"id": "F1",
+"kind": "circuit",
+"top": 0.175,
+"bottom": 0.3,
+"left": 0.3,
+"right": 0.48,
+"description": "Option A: a battery in series with a single bulb."
+},
+{
+"id": "F2",
+"kind": "circuit",
+"top": 0.175,
+"bottom": 0.3,
+"left": 0.56,
+"right": 0.74,
+"description": "Option B: a battery in series with two bulbs connected in series."
+},
+{
+"id": "F3",
+"kind": "circuit",
+"top": 0.33,
+"bottom": 0.475,
+"left": 0.3,
+"right": 0.48,
+"description": "Option C: a battery connected to two bulbs in parallel."
+},
+{
+"id": "F4",
+"kind": "circuit",
+"top": 0.33,
+"bottom": 0.475,
+"left": 0.56,
+"right": 0.74,
+"description": "Option D: a battery in series with one bulb, which is in series with a parallel combination of two bulbs."
+}
+]
+},
+{
+"label": "30",
+"top": 0.505,
+"bottom": 0.82,
+"text": "A circuit consists of a battery and three resistors as shown below. The currents at different parts of the circuit are labelled. Which of the following gives a correct relationship between currents?\n\n[Figure F5]\n\nA. $I_2 = I_3$\nB. $I_1 = I_2$\nC. $4I_3 = I_2$\nD. $4I_2 = I_3$",
+"marks": [],
+"figures": [
+{
+"id": "F5",
+"kind": "circuit",
+"top": 0.565,
+"bottom": 0.7,
+"left": 0.29,
+"right": 0.72,
+"description": "Battery in series with a 20 Ω resistor on the left side and a parallel combination: upper branch 20 Ω with current I2 to the right, lower branch 5 Ω with current I3 to the right. I1 is the current at the top wire near the battery, pointing left toward the 20 Ω resistor. I4 is the current on the right side, pointing upward."
+}
+]
+}
+]
+},
+"15": {
+"kind": "question",
+"paper_code": "M99/430/H(1)",
+"page_no": 15,
+"items": [
+{
+"label": "31",
+"top": 0.118,
+"bottom": 0.595,
+"text": "Currents flow in two wires $P$ and $Q$ as shown in the diagram.\n\n[Figure F1]\n\nWhich combination gives the correct field direction at $Q$ and the force on $Q$, due to the current in $P$?\n\n| | Direction of field at $Q$ due to current in $P$ | Direction of force on $Q$ due to current in $P$ |\n|---|---|---|\n| A. | into plane of paper | towards $P$ |\n| B. | out of plane of paper | towards $P$ |\n| C. | into plane of paper | away from $P$ |\n| D. | out of plane of paper | away from $P$ |",
+"marks": [],
+"figures": [
+{
+"id": "F1",
+"kind": "force-diagram",
+"top": 0.15,
+"bottom": 0.38,
+"left": 0.43,
+"right": 0.6,
+"description": "Two long parallel vertical wires labelled P (left) and Q (right). The current in P is upward (arrow pointing up); the current in Q is downward (arrow pointing down)."
+}
+]
+},
+{
+"label": "32",
+"top": 0.62,
+"bottom": 0.87,
+"text": "In the arrangement shown below, if the current in the straight wire is **increasing** with time, the current induced in the loop will be\n\n[Figure F2]\n\nA. zero.\nB. clockwise.\nC. anticlockwise.\nD. alternating.",
+"marks": [],
+"figures": [
+{
+"id": "F2",
+"kind": "apparatus",
+"top": 0.665,
+"bottom": 0.76,
+"left": 0.37,
+"right": 0.68,
+"description": "A horizontal straight wire labelled 'straight wire' with current I directed to the right. Below it is a circular loop of wire labelled 'Loop of wire', lying in the plane of the page."
+}
+]
+}
+]
+},
+"16": {
+"kind": "question",
+"paper_code": "M99/430/H(1)",
+"page_no": 16,
+"items": [
+{
+"label": "33",
+"top": 0.115,
+"bottom": 0.31,
+"text": "Oxygen-15 decays to nitrogen-15 with a half-life of approximately 2 minutes. A pure sample of oxygen-15, with a mass of $100\\ \\mathrm{g}$, is placed in an airtight container. After 4 minutes, the masses of oxygen and nitrogen in the container will be\n\n| | Mass of oxygen | Mass of nitrogen |\n|---|---|---|\n| A. | $0\\ \\mathrm{g}$ | $100\\ \\mathrm{g}$ |\n| B. | $25\\ \\mathrm{g}$ | $25\\ \\mathrm{g}$ |\n| C. | $50\\ \\mathrm{g}$ | $50\\ \\mathrm{g}$ |\n| D. | $25\\ \\mathrm{g}$ | $75\\ \\mathrm{g}$ |",
+"marks": [],
+"figures": []
+},
+{
+"label": "34",
+"top": 0.345,
+"bottom": 0.485,
+"text": "A radioactive nuclide ${}_{z}X$ undergoes a sequence of radioactive decays to form a new nuclide ${}_{z+2}Y$. The sequence of emitted radiations could be\n\nA. $\\beta, \\beta$.\nB. $\\alpha, \\beta, \\beta$.\nC. $\\alpha, \\alpha$.\nD. $\\alpha, \\beta, \\gamma$.",
+"marks": [],
+"figures": []
+},
+{
+"label": "35",
+"top": 0.525,
+"bottom": 0.665,
+"text": "Given that ${}^{238}\\mathrm{U}$ has a half-life of $4.5\\times10^{9}$ years, what is the probability that **a particular atom** of ${}^{238}\\mathrm{U}$ will have decayed after $9\\times10^{9}$ years?\n\nA. 0.25\nB. 0.5\nC. 0.75\nD. 1.0",
+"marks": [],
+"figures": []
+}
+]
+},
+"17": {
+"kind": "question",
+"paper_code": "M99/430/H(1)",
+"page_no": 17,
+"items": [
+{
+"label": "36",
+"top": 0.118,
+"bottom": 0.473,
+"text": "An oil drop of mass $m$ and charge $+3e$ is at rest between two parallel horizontal electrically charged plates as shown below.\n\n[Figure F1]\n\nIonising radiation causes the charge on the drop to change to $+2e$. The **resultant force** on the drop at this instant will be\n\nA. $\\frac{2}{3}mg$ downwards.\nB. $\\frac{1}{3}mg$ downwards.\nC. $\\frac{2}{3}mg$ upwards.\nD. $\\frac{1}{3}mg$ upwards.",
+"marks": [],
+"figures": [
+{
+"id": "F1",
+"kind": "field-diagram",
+"top": 0.165,
+"bottom": 0.252,
+"left": 0.35,
+"right": 0.69,
+"description": "Two parallel horizontal plates. The upper plate is negatively charged (row of minus signs below a line). The lower plate is positively charged (row of plus signs above a line). A small circle labelled 'charged oil drop' is between the plates."
+}
+]
+},
+{
+"label": "37",
+"top": 0.498,
+"bottom": 0.645,
+"text": "A radioactive sample decays with a half-life of approximately 1 hour. The best estimate for the time taken for the activity of the sample to decrease to $\\frac{1}{30}$th of its initial value is\n\nA. 3 hours.\nB. 5 hours.\nC. 15 hours.\nD. 30 hours.",
+"marks": [],
+"figures": []
+}
+]
+},
+"18": {
+"kind": "question",
+"paper_code": "M99/430/H(1)",
+"page_no": 18,
+"items": [
+{
+"label": "38",
+"top": 0.105,
+"bottom": 0.42,
+"text": "The diagram below shows possible transitions between three energy levels in the hydrogen atom. Which electron transition would be associated with the **emission** of a photon of the **shortest** wavelength?\n\n[Figure F1]\n\nA. I\nB. II\nC. III\nD. IV",
+"marks": [],
+"figures": [
+{
+"id": "F1",
+"kind": "other",
+"top": 0.165,
+"bottom": 0.31,
+"left": 0.36,
+"right": 0.73,
+"description": "Energy level diagram with three horizontal levels: 0 eV (top), -3.4 eV (middle), -13.6 eV (bottom). Four vertical arrows labelled I, II, III, IV. I: upward arrow from -13.6 eV to -3.4 eV. II: upward arrow from -13.6 eV to 0 eV. III: downward arrow from -3.4 eV to -13.6 eV. IV: downward arrow from 0 eV to -13.6 eV."
+}
+]
+}
+]
+},
+"19": {
+"kind": "question",
+"paper_code": "M99/430/H(1)",
+"page_no": 19,
+"items": [
+{
+"label": "39",
+"top": 0.108,
+"bottom": 0.857,
+"text": "The diagram below is a sketch of the apparatus used in the Franck and Hertz experiment. Helium at low pressure is trapped in the container. The values of anode current, $I$, were recorded for different values of potential difference between heater and grid, $V_{hg}$.\n\n[Figure F1]\n\nWhich one of the following graphs best represents the results obtained?\n\nA. [Figure F2]\nB. [Figure F3]\nC. [Figure F4]\nD. [Figure F5]",
+"marks": [],
+"figures": [
+{
+"id": "F1",
+"kind": "apparatus",
+"top": 0.17,
+"bottom": 0.42,
+"left": 0.23,
+"right": 0.8,
+"description": "Sketch of Franck-Hertz apparatus: an evacuated rounded container holding helium at low pressure (labelled with arrow). At left a heater (filament) connected to a variable voltage source V_hg (arrow through the cell symbol) at the top, whose other terminal connects to the grid, a dotted vertical line near the container's centre-right labelled 'grid'. At right inside the container is an anode plate, connected externally to a circuit containing an ammeter (A) and a cell, which connects back to the grid. Current I is marked with an arrow toward the anode plate's wire."
+},
+{
+"id": "F2",
+"kind": "graph",
+"top": 0.465,
+"bottom": 0.65,
+"left": 0.13,
+"right": 0.45,
+"description": "Graph A: I vs V_hg. Current rises linearly from a small negative V_hg intercept, curves over and then levels off to a constant horizontal plateau (saturation)."
+},
+{
+"id": "F3",
+"kind": "graph",
+"top": 0.465,
+"bottom": 0.65,
+"left": 0.52,
+"right": 0.82,
+"description": "Graph B: I vs V_hg. Current starts at zero and rises overall with a series of repeated peaks and dips (scalloped, with sharp drops after each peak), the general trend increasing with V_hg."
+},
+{
+"id": "F4",
+"kind": "graph",
+"top": 0.65,
+"bottom": 0.84,
+"left": 0.13,
+"right": 0.45,
+"description": "Graph C: I vs V_hg. Straight line through the origin with positive slope."
+},
+{
+"id": "F5",
+"kind": "graph",
+"top": 0.65,
+"bottom": 0.84,
+"left": 0.52,
+"right": 0.82,
+"description": "Graph D: I vs V_hg. Current starts at a high value on the I axis and oscillates up and down in a wave around a roughly constant level, no overall increase."
+}
+]
+}
+]
+},
+"20": {
+"kind": "question",
+"paper_code": "M99/430/H(1)",
+"page_no": 20,
+"items": [
+{
+"label": "40",
+"top": 0.115,
+"bottom": 0.285,
+"text": "The kinetic energies of two electrons are in the ratio $4:1$. Assuming any relativistic mass increase can be ignored, the respective de Broglie wavelengths of the electrons will be in the ratio\n\nA. $2:1$\nB. $1:2$\nC. $4:1$\nD. $1:4$",
+"marks": [],
+"figures": []
+}
+]
+}
+}

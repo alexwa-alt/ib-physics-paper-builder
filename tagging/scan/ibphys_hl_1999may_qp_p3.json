@@ -1,0 +1,730 @@
+{
+"1": {
+"kind": "cover",
+"paper_code": "M99/430/H(3)",
+"page_no": null,
+"items": []
+},
+"2": {
+"kind": "question",
+"paper_code": "M99/430/H(3)",
+"page_no": 2,
+"items": [
+{
+"label": "D1",
+"top": 0.168,
+"bottom": 0.93,
+"text": "This question is about blood flow.\n\n(a) Explain why the blood pressure at various points in the human body will depend on whether a person is standing vertically or lying down horizontally.\n\n(b) Two parallel arteries in the body, A and B, are of the same length and have the same pressure difference between their ends.\n\nArtery A has a diameter of $0.60\\ \\mathrm{mm}$ and Artery B has a diameter of $0.30\\ \\mathrm{mm}$.\n\nCalculate the ratios in A and B of the\n\n(b)(i) mean velocity of blood flow.\n\n(b)(ii) fluid flow resistance.\n\n(b)(iii) A and B supply blood to the muscles in the body. Explain any changes that might take place to the arteries during a period of intense exercise and why.",
+"marks": [
+[
+"(a)",
+3
+],
+[
+"(b)(i)",
+1
+],
+[
+"(b)(ii)",
+3
+],
+[
+"(b)(iii)",
+2
+]
+],
+"figures": []
+}
+]
+},
+"3": {
+"kind": "question",
+"paper_code": "M99/430/H(3)",
+"page_no": 3,
+"items": [
+{
+"label": "D2",
+"top": 0.115,
+"bottom": 0.455,
+"text": "This question is about scaling in mammals.\n\n(a) Explain, by making suitable estimates, why, under the same external conditions, a baby is at a much greater risk of dying from exposure to cold than an adult.\n\n(b) State **one** assumption that you have made in the above explanation.",
+"marks": [
+[
+"(a)",
+4
+],
+[
+"(b)",
+1
+]
+],
+"figures": []
+},
+{
+"label": "D3",
+"top": 0.485,
+"bottom": 0.945,
+"text": "This question is about human hearing.\n\n(a) Explain what is meant by *conductive* hearing loss.\n\n(b) A person with conductive hearing loss who uses an effective hearing aid will suffer little loss of hearing when taking part in a conversation.\n\nHowever, explain why such a person should be advised **not** to spend a lot of money on a 'Hi-Fi' music system.\n\n(c) A person has hearing loss of $40\\ \\mathrm{dB}$ at a frequency of $1000\\ \\mathrm{Hz}$. Estimate the least intensity of sound that the person can detect at this frequency.",
+"marks": [
+[
+"(a)",
+1
+],
+[
+"(b)",
+3
+],
+[
+"(c)",
+2
+]
+],
+"figures": []
+}
+]
+},
+"4": {
+"kind": "question",
+"paper_code": "M99/430/H(3)",
+"page_no": 4,
+"items": [
+{
+"label": "D4",
+"top": 0.108,
+"bottom": 0.845,
+"text": "This question is about x-rays.\n\n(a) Name **two** methods by which x-rays are attenuated when they interact with matter.\n\n(b) The graph below shows how the logarithm of the intensity of x-rays varies with the distance travelled in a certain metal.\n\n[Figure F1]\n\nCalculate values for:\n\n(b)(i) the linear attenuation coefficient.\n\n(b)(ii) the half-value thickness.",
+"marks": [
+[
+"(a)",
+2
+],
+[
+"(b)(i)",
+2
+],
+[
+"(b)(ii)",
+2
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "graph",
+"top": 0.32,
+"bottom": 0.565,
+"left": 0.21,
+"right": 0.66,
+"description": "Graph of ln(I) (vertical axis, 0 to 4, gridlines every 0.5) against x/mm (horizontal axis, 0 to 20, vertical gridlines at 0, 5, 10, 15, 20). A straight line decreasing from ln(I)=4 at x=0, through (5, 3), (10, 2), (15, 1), to ln(I)=0 at x=20."
+}
+]
+}
+]
+},
+"5": {
+"kind": "question",
+"paper_code": "M99/430/H(3)",
+"page_no": 5,
+"items": [
+{
+"label": "",
+"top": 0.105,
+"bottom": 0.345,
+"text": "(Question D4 continued)\n\n(c)(i) Explain how x-rays can cause damage to living tissues.\n\n(c)(ii) Give an example of the sort of damage that they might cause.",
+"marks": [
+[
+"(c)(i)",
+3
+],
+[
+"(c)(ii)",
+1
+]
+],
+"figures": []
+}
+]
+},
+"6": {
+"kind": "question",
+"paper_code": "M99/430/H(3)",
+"page_no": 6,
+"items": [
+{
+"label": "E1",
+"top": 0.172,
+"bottom": 0.53,
+"text": "This question is about models of the solar system.\n\n(a) The word for 'planet' comes from the Greek word for 'wanderer'. Explain briefly why the planets should be known as the 'wanderers'.\n\n(b) In what ways did Copernicus' model of the solar system differ from that of Ptolemy's model?",
+"marks": [
+[
+"(a)",
+2
+],
+[
+"(b)",
+3
+]
+],
+"figures": []
+}
+]
+},
+"7": {
+"kind": "question",
+"paper_code": "M99/430/H(3)",
+"page_no": 7,
+"items": [
+{
+"label": "",
+"top": 0.115,
+"bottom": 0.955,
+"text": "(Question E1 continued)\n\n(c)\nThe diagram below shows a section of the orbits of Earth and Mars about the Sun. Explain, with the aid of this diagram, or with the aid of your own diagram, how the Copernican model accounts for Mars being known as a 'wanderer'.\n\n[Figure F1]\n\nExplanation:\n\nSpace for your own diagram\n\nExplanation:",
+"marks": [
+[
+"(c)",
+4
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "other",
+"top": 0.2,
+"bottom": 0.445,
+"left": 0.16,
+"right": 0.58,
+"description": "Two concentric-looking circular orbits about the Sun. The Sun is a large filled black circle on the left, inside the smaller orbit (Earth's orbit). Earth is a small filled circle on the right side of the inner orbit, labelled 'Earth'. The larger circle is Mars's orbit, with Mars a small filled circle on its right side, labelled 'Mars'. Sun labelled 'Sun' below the Sun. Earth and Mars are shown at the same horizontal level, on the same side of the Sun."
+}
+]
+}
+]
+},
+"8": {
+"kind": "question",
+"paper_code": "M99/430/H(3)",
+"page_no": 8,
+"items": [
+{
+"label": "E2",
+"top": 0.108,
+"bottom": 0.585,
+"text": "This question is about Newton and Newtonian Mechanics.\n\n(a) Suggest why, although Newton was English, his *Principia Mathematica* was written in Latin.\n\n(b) In his *Principia* Newton refers to '*the quantity of matter*' of a body. What is the modern term for this?\n\n(c) In the 1930s an editorial appeared in the New York Times which stated that interplanetary rocket travel was impossible since in space a rocket would have no air against which to push and so therefore, would not be able to move. Explain, with reference to Newton's laws of motion, why this reasoning is incorrect.",
+"marks": [
+[
+"(a)",
+1
+],
+[
+"(b)",
+1
+],
+[
+"(c)",
+3
+]
+],
+"figures": []
+},
+{
+"label": "E3",
+"top": 0.627,
+"bottom": 0.842,
+"text": "This question is about the wave nature of matter.\n\n(a) Derive an expression for the momentum of a photon in terms of its associated wavelength and state how this expression is related to the de Broglie hypothesis.",
+"marks": [
+[
+"(a)",
+3
+]
+],
+"figures": []
+}
+]
+},
+"9": {
+"kind": "question",
+"paper_code": "M99/430/H(3)",
+"page_no": 9,
+"items": [
+{
+"label": "",
+"top": 0.13,
+"bottom": 0.39,
+"text": "(Question E3 continued)\n\n(b) In 1926 Davisson and Germer carried out an experiment in which they measured the de Broglie wavelength of electrons scattered from a nickel crystal.\n\nBy considering the momentum of electrons which have been accelerated through a potential difference of $1000\\ \\mathrm{V}$ show why Davisson and Germer elected to use a crystal to measure the wavelength of electrons.",
+"marks": [
+[
+"(b)",
+3
+]
+],
+"figures": []
+},
+{
+"label": "E4",
+"top": 0.405,
+"bottom": 0.955,
+"text": "This question is about the concept of entropy.\n\n(a) In what specific way did Lord Kelvin's interpretation of entropy differ from that of Boltzmann?\n\n(b) Based on Boltzmann's interpretation of entropy, Maxwell proposed his famous 'demon' thought experiment.\n\n(b)(i) Describe this experiment.\n\n(b)(ii) What does the experiment attempt to demonstrate?\n\n(b)(iii) Why does it not demonstrate what it attempted to demonstrate?",
+"marks": [
+[
+"(a)",
+2
+],
+[
+"(b)(i)",
+2
+],
+[
+"(b)(ii)",
+1
+],
+[
+"(b)(iii)",
+1
+]
+],
+"figures": []
+}
+]
+},
+"10": {
+"kind": "question",
+"paper_code": "M99/430/H(3)",
+"page_no": 10,
+"items": [
+{
+"label": "E5",
+"top": 0.108,
+"bottom": 0.56,
+"text": "This question is about conservation laws.\n\n(a) In the table below put a tick mark against the quantities that must always be conserved in any interaction between particles.\n\n[Figure F1]\n\n(b) Explain briefly why conservation laws are so useful when considering interactions between particles.",
+"marks": [
+[
+"(a)",
+2
+],
+[
+"(b)",
+2
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "table",
+"top": 0.198,
+"bottom": 0.353,
+"left": 0.19,
+"right": 0.763,
+"description": "Two-column table with five rows. Left column quantities: electric charge, strangeness, energy, mass, baryon number. Right column is empty, for tick marks."
+}
+]
+}
+]
+},
+"11": {
+"kind": "question",
+"paper_code": "M99/430/H(3)",
+"page_no": 11,
+"items": [
+{
+"label": "F1",
+"top": 0.115,
+"bottom": 0.76,
+"text": "This question is about stars and their spectra.\n\n(a) State **three** pieces of information about a star that may be obtained from its spectrum.\n\n(b) The system, β-Aurigae (Capella) is observed to have a spectrum which changes over time.\n\nThe diagram below shows the spectrum at three different times.\n\n[Figure F1]\n\nFor every line in spectrum A there are two lines in spectrum B, one at a slightly higher frequency and one at slightly lower frequency than in A. Spectrum C is the same as Spectrum A.",
+"marks": [
+[
+"(a)",
+3
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "other",
+"top": 0.44,
+"bottom": 0.67,
+"left": 0.1,
+"right": 0.75,
+"description": "Three rectangular spectra strips stacked vertically, each with vertical lines. A (labelled 'Day 1'): lines at about 4 positions pairs: near left edge, then lines forming bands at roughly x=232, 340, 397, 574, 628. B ('Day 53'): many more lines, each line of A split into two (one slightly higher, one slightly lower frequency), giving about 12 lines in total. C ('Day 105'): same pattern of lines as A."
+}
+]
+}
+]
+},
+"12": {
+"kind": "question",
+"paper_code": "M99/430/H(3)",
+"page_no": 12,
+"items": [
+{
+"label": "",
+"top": 0.115,
+"bottom": 0.87,
+"text": "(Question F1 continued)\n\n(i) Describe what type of system would give rise to this observed spectral sequence.\n\n(ii) Explain with the aid of diagram(s) how the system accounts for the observed spectral sequence.\n\nDiagram:\n\nExplanation:",
+"marks": [
+[
+"(i)",
+3
+],
+[
+"(ii)",
+6
+]
+],
+"figures": []
+}
+]
+},
+"13": {
+"kind": "question",
+"paper_code": "M99/430/H(3)",
+"page_no": 13,
+"items": [
+{
+"label": "F2",
+"top": 0.105,
+"bottom": 0.785,
+"text": "This question is about models of the universe.\n\n(a) One model of the universe **postulates** that it is *infinite* and *static* and that the *stars are uniformly distributed* throughout the universe.\n\nIt is a known **fact** that the apparent brightness of a star decreases with the inverse square of distance from the star.\n\nShow that the **postulates** and the **fact** lead to the prediction that the 'sky', as seen from Earth, would always be uniformly bright.\n\n(b) It is a **fact** the night sky is dark. What alternative **postulates** can be made regarding a model of the universe to explain this **fact**?",
+"marks": [
+[
+"(a)",
+5
+],
+[
+"(b)",
+3
+]
+]
+}
+],
+"figures": []
+},
+"14": {
+"kind": "question",
+"paper_code": "M99/430/H(3)",
+"page_no": 14,
+"items": [
+{
+"label": "F3",
+"top": 0.105,
+"bottom": 0.62,
+"text": "This question is about Stellar Evolution.\n\nThe supernova, SN1987A, which is in the Magellanic Cloud, was first observed in February 1987.\n\n(a)(i) What type of star would have produced the supernova?\n\n(a)(ii) Would the star that produced the supernova have been less or more massive than our Sun?\n\n(b) Some matter is ejected by the supernova.\n\n(b)(i) Explain what might happen to matter that is not ejected.\n\n(b)(ii) What property of the supernova determines its final fate?",
+"marks": [
+[
+"(a)(i)",
+1
+],
+[
+"(a)(ii)",
+1
+],
+[
+"(b)(i)",
+2
+],
+[
+"(b)(ii)",
+1
+]
+],
+"figures": []
+}
+]
+},
+"15": {
+"kind": "question",
+"paper_code": "M99/430/H(3)",
+"page_no": 15,
+"items": [
+{
+"label": "F4",
+"top": 0.113,
+"bottom": 0.575,
+"text": "This question is about Hubble's law and redshift.\n\n(a) A star is $1.65\\times10^{6}$ light years from Earth. Show that the recession speed of the star is about $25\\ \\mathrm{km\\,s^{-1}}$.\n(Hubble's constant $= 50\\ \\mathrm{km\\,s^{-1}\\,Mpc^{-1}}$)\n\n(b) The star emits light of wavelength $5.00\\times10^{-9}\\,\\mathrm{m}$. Calculate the value of this wavelength as measured by an observer on Earth.",
+"marks": [
+[
+"(a)",
+2
+],
+[
+"(b)",
+3
+]
+],
+"figures": []
+}
+]
+},
+"16": {
+"kind": "question",
+"paper_code": "M99/430/H(3)",
+"page_no": 16,
+"items": [
+{
+"label": "G1",
+"top": 0.175,
+"bottom": 0.88,
+"text": "OPTION G—RELATIVITY\n\nAnswer ALL questions in this option.\n\nThis question is about time and the concept of simultaneity on Special Relativity.\n\n(a) A person X observes two events which take place at the same position in her frame of reference. She measures one event taking place $1.00\\times10^{-7}\\ \\mathrm{s}$ after the other.\n\nAnother person Y observes the same two events but he measures them as taking place $1.01\\times10^{-7}\\ \\mathrm{s}$ after each other.\n\nCalculate the relative velocity of X and Y.\n\n(b) X now observes two events which take place at different locations. She observes the two events to take place simultaneously.\n\n(i) Explain, why observer Y will not observe these two events to be simultaneous. You may illustrate your answer by means of a suitable diagram.\n\nExplanation:",
+"marks": [
+[
+"(a)",
+3
+],
+[
+"(b)(i)",
+3
+]
+],
+"figures": []
+}
+]
+},
+"17": {
+"kind": "question",
+"paper_code": "M99/430/H(3)",
+"page_no": 17,
+"items": [
+{
+"label": "",
+"top": 0.115,
+"bottom": 0.285,
+"text": "(Question G1 continued)\n\n(ii) Explain whether or not it is possible to determine if the two events do actually take place simultaneously.",
+"marks": [
+[
+"(ii)",
+2
+]
+],
+"figures": []
+},
+{
+"label": "G2",
+"top": 0.312,
+"bottom": 0.96,
+"text": "This question is about gravity and gravitational redshift in General Relativity.\n\n(a) Newton postulated that a force of attraction, the so-called gravitational force, exists between all objects. How did Einstein account for the gravitational attraction between bodies?\n\n(b) Explain what is meant by 'gravitational redshift'.\n\n(c) Describe briefly one piece of experimental evidence for the existence of gravitational redshift.\n\n(d) The **wavelength** of light from a certain source is measured to be $300\\ \\mathrm{nm}$ in a laboratory on the ground floor of a building. The source is now moved to a laboratory on the top floor $90\\ \\mathrm{m}$ above the ground floor. By how much is the **frequency** shifted as measured by an observer on the ground floor? Comment on your answer.",
+"marks": [
+[
+"(a)",
+3
+],
+[
+"(b)",
+2
+],
+[
+"(c)",
+2
+],
+[
+"(d)",
+3
+]
+],
+"figures": []
+}
+]
+},
+"18": {
+"kind": "question",
+"paper_code": "M99/430/H(3)",
+"page_no": 18,
+"items": [
+{
+"label": "G3",
+"top": 0.115,
+"bottom": 0.955,
+"text": "This question is about relativistic dynamics.\n\n(a)\nElectrons are accelerated from rest through a potential difference of $1.8\\times10^{5}\\ \\mathrm{V}$. Calculate, as measured in the laboratory reference frame, the\n\n(a)(i)\nelectron mass.\n\n(a)(ii)\nelectron velocity.\n\n(a)(iii)\ntotal energy of an electron.\n\n(a)(iv)\nfinal momentum of an electron.\n\n(b)\nIf another beam of electrons were to be accelerated through the same potential but in the opposite direction to the first beam what would be the relative velocity of an electron in one beam with respect to an electron in the other beam?",
+"marks": [
+[
+"(a)(i)",
+3
+],
+[
+"(a)(ii)",
+3
+],
+[
+"(a)(iii)",
+2
+],
+[
+"(a)(iv)",
+2
+],
+[
+"(b)",
+2
+]
+],
+"figures": []
+}
+]
+},
+"19": {
+"kind": "question",
+"paper_code": "M99/430/H(3)",
+"page_no": 19,
+"items": [
+{
+"label": "H1",
+"top": 0.113,
+"bottom": 0.29,
+"text": "This question is about the formation of images in mirrors.\n\n(a)\nA student asks, \"How can an image formed by a plane mirror be virtual if I can see it?\"\n\nUsing suitable diagrams to illustrate your answer, explain to the student how he is able to see a virtual image.",
+"marks": [
+[
+"(a)",
+3
+]
+],
+"figures": []
+}
+]
+},
+"20": {
+"kind": "question",
+"paper_code": "M99/430/H(3)",
+"page_no": 20,
+"items": [
+{
+"label": "",
+"top": 0.145,
+"bottom": 0.92,
+"text": "(Question H1 continued)\n\n(b)(i) Explain why convex mirrors, rather than plane mirrors, are placed in shops in order to detect shoplifting.\n\n(b)(ii) State a disadvantage of convex mirrors as opposed to plane mirrors used in this way.\n\nA customer of height $1.8\\ \\mathrm{m}$ stands $2.5\\ \\mathrm{m}$ away from the convex mirror of radius of curvature $1.0\\ \\mathrm{m}$.\n\n(b)(iii) Find, either by scale drawing or calculation, the position and size of the image of the customer.\n\nScale drawing:\n\nCalculation:\n\n(b)(iv) State whether the image is real or virtual.",
+"marks": [
+[
+"(b)(i)",
+1
+],
+[
+"(b)(ii)",
+1
+],
+[
+"(b)(iii)",
+4
+],
+[
+"(b)(iv)",
+1
+]
+],
+"figures": []
+}
+]
+},
+"21": {
+"kind": "question",
+"paper_code": "M99/430/H(3)",
+"page_no": 21,
+"items": [
+{
+"label": "H2",
+"top": 0.108,
+"bottom": 0.86,
+"text": "This question is about the interference of light.\n\nAn experiment is set up in which light from a coherent source passes through two narrow slits to produce an interference pattern on a screen.\n\nSketch a diagram on the axes below to show the intensity distribution pattern of the interference pattern on the screen when\n\n(i) the slits are narrow compared to their separation.\n\n[Figure F1]\n\n(ii) the slit width is comparable to their separation.\n\n[Figure F2]",
+"marks": [
+[
+"(i)",
+2
+],
+[
+"(ii)",
+2
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "graph",
+"top": 0.285,
+"bottom": 0.535,
+"left": 0.14,
+"right": 0.78,
+"description": "Empty axes for sketching: vertical axis labelled 'intensity' with arrow up, horizontal double-headed arrow axis labelled 'Distance along the screen'. The vertical axis is at the centre. No curve drawn."
+},
+{
+"id": "F2",
+"kind": "graph",
+"top": 0.6,
+"bottom": 0.857,
+"left": 0.14,
+"right": 0.78,
+"description": "Empty axes for sketching: vertical axis labelled 'intensity' with arrow up, horizontal double-headed arrow axis labelled 'Distance along the screen'. The vertical axis is at the centre. No curve drawn."
+}
+]
+}
+]
+},
+"22": {
+"kind": "question",
+"paper_code": "M99/430/H(3)",
+"page_no": 22,
+"items": [
+{
+"label": "",
+"top": 0.115,
+"bottom": 0.255,
+"text": "(Question H2 continued)\n\n(iii) Explain briefly why the two intensity distributions that you have drawn are different.",
+"marks": [
+[
+"(iii)",
+2
+]
+],
+"figures": []
+},
+{
+"label": "H3",
+"top": 0.285,
+"bottom": 0.935,
+"text": "This question is about optical resolution.\n\n(a) A person is walking along the side of a long straight road at night. In the distance she sees the lights of an approaching car.\n\n(i) Explain why the two headlights of the approaching car appear to be a single source but as the car gets nearer the lights are seen as two separate sources.\n\n**In answering the next question you will be asked to make sensible estimates of certain quantities in order to obtain the required answer.**\n\n(ii) Estimate the distance that the car will be from the person when she first sees the headlights as two separate light sources.\n\nEstimates:\n\nCalculation:",
+"marks": [
+[
+"(a)(i)",
+4
+],
+[
+"(a)(ii) Estimates",
+3
+],
+[
+"(a)(ii) Calculation",
+3
+]
+],
+"figures": []
+}
+]
+},
+"23": {
+"kind": "question",
+"paper_code": "M99/430/H(3)",
+"page_no": 23,
+"items": [
+{
+"label": "H4",
+"top": 0.098,
+"bottom": 0.745,
+"text": "This question is about the polarisation of light.\n\nA person looks into a pond on a bright day as shown in the diagram below.\n\n[Figure F1]\n\n(a) Explain why the person will get a clearer view of the bottom of the pond if he wears Polaroid sunglasses than if he were to wear ordinary sunglasses.\n\n(b) At what angle to the normal should the person look in order to see the bottom of the pond most clearly? (Refractive index of water $= 1.3$)",
+"marks": [
+[
+"(a)",
+3
+],
+[
+"(b)",
+1
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "other",
+"top": 0.173,
+"bottom": 0.39,
+"left": 0.19,
+"right": 0.725,
+"description": "Boxed diagram of a pond scene. On the left a person stands on the bank, labelled 'person'. On the right a tree on the far bank. The sun, labelled 'sun', is high in the sky near the top right, beside the tree. In the middle is a pond with water surface, a fish and a water plant at the bottom, labelled 'pond'."
+}
+]
+}
+]
+}
+}

@@ -1,0 +1,931 @@
+{
+"1": {
+"kind": "cover",
+"paper_code": "N99/430/H(3)M",
+"page_no": null,
+"items": []
+},
+"2": {
+"kind": "markscheme",
+"paper_code": "N99/430/H(3)M",
+"page_no": 7,
+"items": [
+{
+"label": "D1",
+"top": 0.095,
+"bottom": 0.385,
+"text": "(a)\nHeat loss = $H_{loss}$ ~ (surface) area ~ $L^2$ [1]\nSo, $H_{loss}$ (Youlie) ~ $0.7^2\\,H_{loss}$ (father) = $0.5\\,H_{loss}$ (father) [1]\n[Assumes all else is 'equal'].\n[max 2 marks]\n\n(b)\nSurvival depends on rate of heat generation, $H_{gen}$, compared to rate of heat loss. [1]\n$H_{gen}$ ~ volume ~ $L^3$ [1]\nHence, $H_{gen}$ (Youlie) ~ $0.7^3\\,H_{gen}$ (father) = $0.34\\,H_{gen}$ (father) [1]\nSo Youlie losses heat relatively faster than she generates it $\\Rightarrow$ QED [1]\nOR\nRatio ($H_{gen}/H_{loss}$) (Youlie) ~ $0.7(H_{gen}/H_{loss})$ (father). [1]\n(ECF from (a))\n[Accept a non-quantitative answer as long as physical principles are discussed]\n[max 4 marks]",
+"marks": [
+[
+"(a)",
+2
+],
+[
+"(b)",
+4
+]
+],
+"figures": []
+},
+{
+"label": "D2",
+"top": 0.435,
+"bottom": 0.685,
+"text": "(a)\nAny two of the following:\nthe blood flow must be laminar/ streamlined/ not turbulent;\nblood is incompressible;\nviscosity is constant;\npulsing of the heart leads to expanding and contracting of arteries;\n$\\Rightarrow$ variable R / cross-sectional area\n[max 2 marks]\n\n(b)\nBlood flow rates (seriously) decreased by thickening; [1]\nBlood pressure goes up with thickening, to try and maintain blood flow (heart must work harder); [1]\nControl of blood flow rates\nreduced by hardening and thickening [1]\nmuscle bands around arteries must work harder to make changes to R [1]\nReference to $Q \\sim R^4\\Delta P$ [1]\n[max 5 marks]",
+"marks": [
+[
+"(a)",
+2
+],
+[
+"(b)",
+5
+]
+],
+"figures": []
+}
+]
+},
+"3": {
+"kind": "markscheme",
+"paper_code": "N99/430/H(3)M",
+"page_no": 8,
+"items": [
+{
+"label": "D3",
+"top": 0.1,
+"bottom": 0.375,
+"text": "(a) Subject listens to discrete test frequencies (one ear at a time)\nSound intensity is raised until subject reports (barely) discerning it\nSound intensity compared to 'normal' hearing: 0 dB\nOther stuff is also acceptable e.g. the process is subjective\n\n(b)(i) Presbycusis (hearing loss due to old age) – B\n– general, increasing decline at high frequencies\n\n(b)(ii) Otosclerosis (a form of conductive hearing loss) – C\n– broad-band/ uniform loss with frequency\n\n(b)(iii) Hearing loss associated with noise exposure must then be – A (although B is also acceptable)\n– localised dip (or broad high frequency damage)",
+"marks": [
+[
+"(a)",
+1
+],
+[
+"(a)",
+1
+],
+[
+"(a)",
+1
+],
+[
+"(a) max",
+3
+],
+[
+"(b)(i)",
+1
+],
+[
+"(b)(i)",
+1
+],
+[
+"(b)(ii)",
+1
+],
+[
+"(b)(ii)",
+1
+],
+[
+"(b)(iii)",
+1
+],
+[
+"(b) max",
+5
+]
+],
+"figures": []
+},
+{
+"label": "D4",
+"top": 0.415,
+"bottom": 0.86,
+"text": "(a) What? A radioactive nuclide (emitting $\\gamma$ or high energy $\\beta$) (in chemical combination) whose location in the body can be found / that can be traced.\nWhy? Any one of: can follow (biological) processes/ reactions; detect 'blockages'/ unusual concentrations; other....\n\n(b) Looking for gamma sources (for best detection) and an appropriate half-life.\n$^{223}$Fr: eliminated: $\\alpha$ & $\\beta$ emitter (nasty in the body) and/ or half-life too short.\n$^{90}$Sr: eliminated: NOT $\\gamma$ and/ accumulates in the body (nasty) / accept half-life too long ($\\Rightarrow$ larger doses for viable measurements)\n$^{99}$Tc: OK.\n[If just (guess?) $^{99}$Tc pay [1 mark] only (generous!)]\n\n(c)(i) It is the time for half of the radionuclide to be removed from the body by natural processes (any one of – sweat/ wastes; breathing, etc.)\n\n(c)(ii) 24 hr is 1 bio. half-life $\\Rightarrow \\frac{1}{2}$ of the material left and 2 radio half-lives $\\Rightarrow \\frac{1}{4}$ of the material left\nso amount of the material left $=\\frac{1}{8}$\n[So, if one half-life only is correct, they score [1 mark]]",
+"marks": [
+[
+"(a)",
+1
+],
+[
+"(a)",
+1
+],
+[
+"(a) max",
+2
+],
+[
+"(b)",
+1
+],
+[
+"(b)",
+1
+],
+[
+"(b)",
+1
+],
+[
+"(b) max",
+3
+],
+[
+"(c)(i)",
+1
+],
+[
+"(c)(i)",
+1
+],
+[
+"(c)(i) max",
+2
+],
+[
+"(c)(ii)",
+1
+],
+[
+"(c)(ii)",
+1
+],
+[
+"(c)(ii) max",
+2
+]
+],
+"figures": []
+}
+]
+},
+"4": {
+"kind": "markscheme",
+"paper_code": "N99/430/H(3)M",
+"page_no": 9,
+"items": [
+{
+"label": "E1",
+"top": 0.095,
+"bottom": 0.7,
+"text": "OPTION E — HISTORICAL PHYSICS\n\n(a) (Euclidean) geometry [max 1 mark]\n\n(b) ALL matter attracts ALL matter. [1]\nThe gravitational force extends beyond the 'Earth's sphere' / throughout the universe. [1]\n[max 2 marks]\n\n(c) Central force: acts along the 'line of centres' of interacting bodies. [1]\nInverse square law: is proportional to $1/R^2$, with R the distance between centres. [1]\n\nOR a diagram (of course):\n\n[Figure F1]\n\nand $F \\propto 1/R^2$\n[max 2 marks]\n\n(d)(i) Acceleration due to gravity at the Moon's orbit $= 9.81\\times(6.37\\times10^{6}/3.84\\times10^{8})^2$ [1]\n$= 9.81\\times(1/60)^2 = 0.0027\\ \\mathrm{m\\,s^{-2}}$ [1]\n[max 2 marks]\n\n(d)(ii) Centripetal acceleration required $= v^2/R = (2\\pi R/T)^2(1/R)$ [1]\n$= 4\\pi^2 R/T^2$\n$= 4\\pi^2\\times3.84\\times10^{8}/(27.3\\times24\\times3600)^2$ [1]\n$= 0.0027\\ \\mathrm{m\\,s^{-2}}$ [1]\n[max 3 marks]\n\n(d)(iii) They should be equal. [max 1 mark]\n\n[This has even more value if there has been a numerical error made and the two calculated results appear as NOT equal!]",
+"marks": [
+[
+"(a)",
+1
+],
+[
+"(b)",
+2
+],
+[
+"(c)",
+2
+],
+[
+"(d)(i)",
+2
+],
+[
+"(d)(ii)",
+3
+],
+[
+"(d)(iii)",
+1
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "force-diagram",
+"top": 0.3,
+"bottom": 0.4,
+"left": 0.3,
+"right": 0.74,
+"description": "Two bodies drawn as ellipses, separated by distance R (double-headed arrow below). Left body has arrow F pointing right toward the other; right body has arrow F pointing left toward the first; dotted line of centres between them."
+}
+]
+}
+]
+},
+"5": {
+"kind": "markscheme",
+"paper_code": "N99/430/H(3)M",
+"page_no": 10,
+"items": [
+{
+"label": "E2",
+"top": 0.095,
+"bottom": 0.8,
+"text": "(a)\nNote that this question is NOT about 'what is the mechanical equivalent of heat'!\n\nMayer's result would be inaccurate by the amount that 4186 J differs from\n$mgh = 1\\times9.8\\times365 = 3580\\ \\mathrm{J}$ [1]\n$\\Rightarrow$ % error $= (4186-3580)\\times100/4186 = 14.5\\ \\%$ [1]\n[max 2 marks]\n\n(b)(i)\nConservation of Energy [max 1 mark]\n\n(b)(ii)\nJoule conducted a number of different experiments (including electrical) and any one of these would suffice, but his most famous (which will presumably be the most common answer) was the 'paddle wheels in water' experiment. He made all sorts, including 'single' and 'double sided' arrangements.\n\nReasonable sketch conveying main idea. [1]\n\n2 - 3 labels for important features [1]\n(thermal insulation/ calorimeter, masses/ weights, water (?!), thermometer)\n\nMore labels/ details [1]\nNeeded to measure: distance masses fall through and temperature increase **need both** for [1 mark]\n[Hammer and lead sheet gets only [1 mark]]\n[max 4 marks]\n\n(b)(iii)\nMinimise:\nHeat losses from the water $\\Rightarrow$ heat losses reduce temperature increase [1] + [1]\nFrictional losses $\\Rightarrow$ reduce temperature increase [1] + [1]\nAlso acceptable\nKinetic energy of falling masses\n$\\Rightarrow$ significant KE reduces temperature increase [1] + [1]\nBUT\nUncertainties in the height through which the masses fall (would be negligible) [1 mark] only\n[max 4 marks]",
+"marks": [
+[
+"(a)",
+2
+],
+[
+"(b)(i)",
+1
+],
+[
+"(b)(ii)",
+4
+],
+[
+"(b)(iii)",
+4
+]
+],
+"figures": []
+},
+{
+"label": "E3",
+"top": 0.77,
+"bottom": 0.93,
+"text": "(a)\nudd [any THREE gets [1mark]] [max 2 marks]\n\n(b)(i)\nThe Weak Interaction [max 1 mark]\n\n(b)(ii)\nCharge $=-1$; Baryon No $=0$; Lepton No $=0$. [1 mark] for each [max 3 marks]\n\n(b)(iii)\nProton structure is uud, [1]\nso a d quark was transformed into an u quark (plus the $W^-$) [1]\n[max 2 marks]",
+"marks": [
+[
+"(a)",
+2
+],
+[
+"(b)(i)",
+1
+],
+[
+"(b)(ii)",
+3
+],
+[
+"(b)(iii)",
+2
+]
+],
+"figures": []
+}
+]
+},
+"6": {
+"kind": "markscheme",
+"paper_code": "N99/430/H(3)M",
+"page_no": 11,
+"items": [
+{
+"label": "F1",
+"top": 0.095,
+"bottom": 0.48,
+"text": "(a)\nRed giant [3]\nJupiter [2]\nSolar system [4]\nGalaxy [5]\nNeutron star [1]\n\nOne correct = 0\nTwo correct = 1\nThree correct = 2\nFour (and therefore five) correct = 3\n\n(b)(i) Its mass\n\n(b)(ii) In the red giant stage He 'burning' quickly goes to C and O burning. *[This is very fast (& happens (in layers/ shells))]* and blows off the outer layers forming planetary nebulas and leaving a bright central core which slowly cools down. It will become a white dwarf. *[All stars with a mass < 1.4 solar masses become white dwarfs.]*",
+"marks": [
+[
+"(a)",
+3
+],
+[
+"(b)(i)",
+1
+],
+[
+"(b)(ii)",
+4
+]
+],
+"figures": []
+}
+]
+},
+"7": {
+"kind": "markscheme",
+"paper_code": "N99/430/H(3)M",
+"page_no": 12,
+"items": [
+{
+"label": "F2",
+"top": 0.098,
+"bottom": 0.93,
+"text": "(a) Origin: absorption of parts of the emitted continuous spectrum by the outer atmospheres of stars\nWhat? composition of stars\nAlso, intensities give details of star class\n[Accept velocity, elements or compounds]\n\n(b)(i) Due to a relative velocity between the star and Earth.\nPlus **one** item of other related information:\nThe Doppler Effect as applied to electromagnetic radiation\nCan be a decrease or increase in $\\lambda$.\nThe [radial component] of the relative velocity of star and Earth can be determined.\n[This mark can also be awarded for info. given explicitly or implicitly in (ii), below]\n\n(b)(ii) [Mark this in conjunction with (i) above.]\nTo gain a mark here, between the two answers (to (b)(i) & (ii)) it should be clear that the radial component of the relative velocity of star and Earth can be determined.\n\n$\\Delta\\lambda$ is sufficiently small that the 'small shift' formula can be used: $\\Delta\\lambda/\\lambda \\approx v/c$\n$\\Rightarrow v \\approx 0.030\\,c$\n$= 9\\times10^{6}\\ \\mathrm{m\\,s^{-1}}$\n\n[Candidates can of course use the exact form $\\Rightarrow 1.03=\\sqrt{(1+v/c)/(1-v/c)}$\nLots of algebra: $1.03^2(1-v/c)=(1+v/c)$ $\\Rightarrow 0.609=2.61\\,(v/c)$\n$\\Rightarrow v=0.02955c=0.030c$]\n\n(c) For [2 marks], no great detail is required. [2 marks] for either of:\nVariable Doppler shift in the spectrum\nOR\nPeriodically varying brightness/ light curve due to eclipsing\nOR a diagram! [2 marks]\n\n[Figure F1]",
+"marks": [
+[
+"(a)",
+3
+],
+[
+"(b)(i)",
+2
+],
+[
+"(b)(ii)",
+4
+],
+[
+"(c)",
+2
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "graph",
+"top": 0.75,
+"bottom": 0.89,
+"left": 0.24,
+"right": 0.88,
+"description": "Graph of Brightness (vertical axis, arrow up) against Time (horizontal axis, arrow right). A flat high brightness level with periodic dips: a deep narrow dip, then a shallower dip, then flat, then another deep narrow dip, then returns to flat level."
+}
+]
+}
+]
+},
+"8": {
+"kind": "markscheme",
+"paper_code": "N99/430/H(3)M",
+"page_no": 13,
+"items": [
+{
+"label": "F3",
+"top": 0.095,
+"bottom": 0.87,
+"text": "(a)\n$\\lambda_p$ is the maximum in the 'spectral intensity'\n$T_1 > T_2 \\Rightarrow \\lambda_{p1} < \\lambda_{p2}$\n\nDiagram\n\n[Figure F1]\n\n(A good, well labelled diagram can gain [3 marks] but the temperatures must somehow be stated.)\n\n(b)\n$\\lambda_P = 2.90\\times10^{-3}/T = 2.90\\times10^{-3}/3 = 1\\times10^{-3}\\ \\mathrm{m}$.\n\nSpectral region: microwave\nTelescope: radio telescope\n\n(c)\nConfirmed the 'big-bang' hypothesis for the origin of the universe AND the subsequent expansion.\n\n[Figure F2]\n\n(d)\nNeed relative intensity measurements at, at least, two wavelengths in order to obtain a temperature. (Preferably on either side of the peak in the spectral intensity curve, $I_\\lambda$).\n\n[Accept that all wavelengths near the peak need to be measured in order to establish its position]\n\n(e)\nThe spectral intensity peak will continue to move to greater wavelengths / lower temperatures / lower energies.",
+"marks": [
+[
+"(a)",
+1
+],
+[
+"(a)",
+1
+],
+[
+"(a)",
+1
+],
+[
+"(a)",
+3
+],
+[
+"(b)",
+1
+],
+[
+"(b)",
+1
+],
+[
+"(b)",
+1
+],
+[
+"(b)",
+3
+],
+[
+"(c)",
+1
+],
+[
+"(c)",
+1
+],
+[
+"(c)",
+2
+],
+[
+"(d)",
+2
+],
+[
+"(e)",
+1
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "graph",
+"top": 0.19,
+"bottom": 0.31,
+"left": 0.35,
+"right": 0.69,
+"description": "Axes I_λ (vertical) vs λ (horizontal). Two curves: star 1 has a higher peak at shorter wavelength λp1; star 2 has a lower, broader peak at longer wavelength λp2. Dotted vertical lines from peaks to axis labelled λp1 and λp2 (λp1 < λp2). Curves labelled 'star 1' and 'star 2' with arrows; they converge at long wavelengths with star 1 slightly above."
+},
+{
+"id": "F2",
+"kind": "graph",
+"top": 0.58,
+"bottom": 0.68,
+"left": 0.39,
+"right": 0.7,
+"description": "Axes I_λ vs λ showing a single blackbody-like curve rising to a peak and falling with a long tail. Two vertical dashed lines, one on the rising side and one on the falling side of the peak, crossing the curve and the λ axis."
+}
+]
+}
+]
+},
+"9": {
+"kind": "markscheme",
+"paper_code": "N99/430/H(3)M",
+"page_no": 14,
+"items": [
+{
+"label": "G1",
+"top": 0.095,
+"bottom": 0.93,
+"text": "(a) [1 mark] per correct diagram (general shape/ direction) plus [1 mark] for correct 1 m AND 3 m horizontal displacement.\n\n[Figure F1]\n\n[max 4 marks]\n\n(b) $v_{B\\,rel\\,A} = +0.40c$ (to 'the right') – by 'inspection' [1]\n\n$v_{C\\,rel\\,A} = u_x' = (u_x - v)/(1 - u_x v/c^2)$ [1]\n\n[This identifies B with Frame of Ref. 'S' and A with S']\n[The same, with all + signs is acceptable]\n\n$= [+0.8 - (-0.4)]c\\,/\\,[1 - 0.8(-0.4)] = 0.91c$ [1]\n\nPositive result (velocity to 'the right') [1]\n[If the calculation is wrong, but there is a clear realisation (implicit or explicit) that the result must be > 0.80c and < c, pay [1 mark]]\n\n[max 4 marks]\n\n(c) $\\Delta t_B = \\gamma\\Delta t_A$ [1]\nwith $\\gamma = 1/\\sqrt{(1-(0.4c/c)^2)} = 1/\\sqrt{(1-0.16)} = 1.09$ [1]\n\n$\\Delta t_B = 1.09\\times0.5 = 0.545$ s [1]\n[If reference systems are confused ($t_B = t_A/\\gamma$) award [1 mark]]\n\n[max 3 marks]",
+"marks": [
+[
+"(a)",
+4
+],
+[
+"(b)",
+4
+],
+[
+"(c)",
+3
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "other",
+"top": 0.185,
+"bottom": 0.5,
+"left": 0.15,
+"right": 0.89,
+"description": "Three boxed diagrams of a falling object, each with a FLOOR line. With respect to observer A: object falls straight vertically down from top to floor. With respect to observer B: object follows a curved path from top, ending on the floor 1 m horizontally to the left of the starting vertical dotted line. With respect to observer C: object follows a wider curved path ending on the floor 3 m horizontally to the left of the starting vertical dotted line."
+}
+]
+}
+]
+},
+"10": {
+"kind": "markscheme",
+"paper_code": "N99/430/H(3)M",
+"page_no": 15,
+"items": [
+{
+"label": "(d)",
+"text": "This question calls for a sketch, however B should have a gradient $\\approx 0.4$ 'c' and\nC should have a gradient $> 0.8$ and $<$ 'c'.\n<u>Both</u> should have 'positive speeds'\n*[If the world lines of B and C are on the other side of 'c' but otherwise correct award [3 marks]]*\n\n[Figure F1]\n\n*[max 3 marks]*",
+"marks": [
+[
+"(d)",
+1
+],
+[
+"(d)",
+1
+],
+[
+"(d)",
+1
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "graph",
+"top": 0.2,
+"bottom": 0.39,
+"left": 0.36,
+"right": 0.67,
+"description": "Spacetime sketch with t vertical axis and x horizontal axis. Three lines from the origin: world line B (solid, steep arrow) reaching x = 0.4 at the top dotted horizontal level; world line C (solid arrow) less steep, reaching x of about 0.9; dotted line labelled \"c\" slightly to the right of/below C, reaching x = 1.0. Dotted vertical lines drop from the ends to the x axis at 0.4, ~0.9 and 1.0. A horizontal dotted line marks the common time level."
+}
+],
+"top": 0.1,
+"bottom": 0.4
+},
+{
+"label": "(e)",
+"text": "Qualitatively they would remain the same\nBut the ratios of the horizontal displacements would not be 3.\n\n*[Note that this has nothing to do with Lorentz contraction]*\n\n*[max 2 marks]*",
+"marks": [
+[
+"(e)",
+1
+],
+[
+"(e)",
+1
+]
+],
+"figures": [],
+"top": 0.42,
+"bottom": 0.49
+}
+]
+},
+"11": {
+"kind": "markscheme",
+"paper_code": "N99/430/H(3)M",
+"page_no": 16,
+"items": [
+{
+"label": "G2",
+"top": 0.095,
+"bottom": 0.67,
+"text": "(a)\n$\\Delta m = m_C - m_N = 1.68\\times10^{-4}\\ \\mathrm{u}$ [1]\n\n[The $\\beta$ is already included in the atomic masses given. If it is subtracted, $\\Delta m$ is $-$ve, which should set off some alarm bells!?]\n\n$\\Delta E = \\Delta m\\,c^2 = 1.68\\times10^{-4}\\times(940/1.008665)$ [1]\n(ECF from $\\Delta m$)\n\n$= 0.157\\ \\mathrm{MeV}$ [1]\n[max 3 marks]\n\n[Crazy conversion factor forced on candidates by data given in Data Booklet (one of three possible). Hopefully the candidates have something more sensible stored in their calculators!]\n\n(b)(i)\n$K_\\beta = 0.157/2\\ \\mathrm{MeV}\\Rightarrow$ Required ratio $= 0.0785/0.511$ [1]\n(ECF from (a))\n\n$= 0.154$ [1]\n[max 2 marks]\n\n(b)(ii)\n[(b)(i) implies that the calculation must be relativistic. Correct use of $\\frac12 mv^2$ pays + [1 mark] (generous at that!) $\\Rightarrow v = 1.66\\times10^{8}\\ \\mathrm{m/s}\\rightarrow$ more alarm bells!?]\n\n$K = (\\gamma-1)mc^2 \\Rightarrow K_\\beta/mc^2 = 0.153 = \\gamma-1$ [1]\n\n(ECF from (b)(i))\n\nalgebra: $\\gamma = 1.153 \\Rightarrow 1-v^2/c^2 = 1/1.153^2$ [1]\n$\\Rightarrow v/c = \\sqrt{[1-1/1.153^2]} = 0.498 \\Rightarrow v = 0.50c$ [1]\n[max 3 marks]",
+"marks": [
+[
+"(a)",
+3
+],
+[
+"(b)(i)",
+2
+],
+[
+"(b)(ii)",
+3
+]
+],
+"figures": []
+}
+]
+},
+"12": {
+"kind": "markscheme",
+"paper_code": "N99/430/H(3)M",
+"page_no": 17,
+"items": [
+{
+"label": "G3",
+"top": 0.085,
+"bottom": 0.88,
+"text": "(a)\nSpace-time is curved near the sun (*i.e.* near massive objects) and light, in taking the shortest space-time route, follows a curved path thus changing direction.\nOR\nA good diagram – the 'usual' 'contour diagram' (see below) plus some explanation as above.\n[Figure F1]\n[max 3 marks]\n\n(b)\nHe compared photographs showing the positions of some 'fixed stars' viewed normally (at night) and when their light passed close to the sun. (taken six months apart - see Figure 1).\nIn order to photograph them for the latter case, the sun had to be obscured by a total eclipse.\nDue to bending of their light paths, their apparent positions had moved 'out'; *i.e.* there was an apparent greater angular separation between them - see Figure 2.\n[Figure F2]\n[Figure F3]\n\nGive credit for any meaningful diagram:\nFigure 1 – up to [1 mark]\nFigure 2 – up to [2 marks]\n[max 3 marks]",
+"marks": [
+[
+"(a)",
+1
+],
+[
+"(a)",
+1
+],
+[
+"(a)",
+1
+],
+[
+"(a) OR diagram",
+2
+],
+[
+"(a) OR explanation",
+1
+],
+[
+"(b)",
+1
+],
+[
+"(b)",
+1
+],
+[
+"(b)",
+1
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "field-diagram",
+"top": 0.22,
+"bottom": 0.41,
+"left": 0.33,
+"right": 0.74,
+"description": "Contour/grid diagram of curved space-time: a distorted parallelogram grid with a massive sphere labelled M at the centre, grid lines bending around it. A thick curved arrow path starts at small mass m at lower left and curves around M toward upper right."
+},
+{
+"id": "F2",
+"kind": "ray-diagram",
+"top": 0.61,
+"bottom": 0.77,
+"left": 0.2,
+"right": 0.55,
+"description": "Fig. 1 (not to scale!): large circle representing the sun's surroundings with sun at centre. Two arrows come from the right labelled 'From same stars': 'with sun' ray passes near the sun, bent, and 'without sun' ray. Both end with dots on the circle at left."
+},
+{
+"id": "F3",
+"kind": "ray-diagram",
+"top": 0.62,
+"bottom": 0.77,
+"left": 0.58,
+"right": 0.87,
+"description": "Fig. 2: Sun in the centre, 'to Earth' arrows pointing left from upper and lower star positions on the right; dotted lines extend to the apparent positions (asterisks, moved 'out') further apart than the actual positions. Labels: 'to Earth', 'Sun', '* apparent position (moved \"out\")'."
+}
+]
+}
+]
+},
+"13": {
+"kind": "markscheme",
+"paper_code": "N99/430/H(3)M",
+"page_no": 18,
+"items": [
+{
+"label": "H1",
+"top": 0.095,
+"bottom": 0.93,
+"text": "(a) A diagram such as this plus a few (sensible) words of explanation (see below) pays full marks.\n\n[Figure F1]\n\nRays must be incident from the 'more dense' side. (refracted ray must bend away from the normal)\n\nCritical angle occurs when the angle of refraction is $90^\\circ$.\n\nDiagram: At least two rays should be shown, one of which must be at the critical angle.\n\n[Reference to $\\sin\\theta_c = n_1/n_2$ is not required here (but could be great).]\n\n[max 3 marks]\n\n(b) In TIR almost 100% of the energy is reflected.\nEven in the best mirrors > 50 % may not be reflected.\n\n[max 1 mark]\n\n(c) Full marks for this question requires a discussion about maximising the critical angles involved.\n\nA cladding is used to ensure that there is a well defined boundary from which TIR can take place. (The fibre must ultimately be placed in a protective jacket of some sort).\n\nANY reference to $\\sin\\theta_c = n_{clad}/n_{core}$, even implicitly\ne.g. $n_{clad}$ being only slightly less than $n_{core}$ means that the critical angle is large\n\n[typically > $75^\\circ$]\nThe idea is to maximise the critical angle, (yet preserve the boundary!), in order that only rays that are ~ parallel to the fibre axis pass down the fibre (thus 'laser optics' are used to produce such sources of light). This ensures that pulse spreading is minimised and hence volume of data transmitted maximised.\n\nAny discussion along similar lines.\n\n[max 3 marks]",
+"marks": [
+[
+"(a)",
+1
+],
+[
+"(a)",
+1
+],
+[
+"(a)",
+1
+],
+[
+"(a) max",
+3
+],
+[
+"(b)",
+1
+],
+[
+"(b) max",
+1
+],
+[
+"(c)",
+1
+],
+[
+"(c)",
+1
+],
+[
+"(c)",
+1
+],
+[
+"(c) max",
+3
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "ray-diagram",
+"top": 0.21,
+"bottom": 0.34,
+"left": 0.3,
+"right": 0.74,
+"description": "Boundary between material n1 (upper) and material n2 (lower). Several rays incident from below (n2 side) reach the boundary; one refracted ray leaves into n1 bending away from the normal, one ray at the critical angle θc travels along the boundary (90° refraction) with an arrow, and a ray beyond the critical angle undergoes total internal reflection (labelled TIR) heading down-right. A dotted normal and angle θc are marked."
+}
+]
+}
+]
+},
+"14": {
+"kind": "markscheme",
+"paper_code": "N99/430/H(3)M",
+"page_no": 19,
+"items": [
+{
+"label": "H2",
+"top": 0.095,
+"bottom": 0.83,
+"text": "(a)(i) The aim here is to test whether the alignment is correct - parallel to the edge where the two glass plates touch. *(The fringes should start with a dark fringe at this edge — not essential for [1 mark].)*\n\n[Figure F1]\n\n(ii) 'Caused by interference / superposition' only gets *[1 mark]*\nCorrect rays on diagram\n\n*Plus any one of the following (or other detail)*\n- rays partially reflected from the top and bottom of the air film boundaries.\n- as the air wedge increases in thickness, the path difference/ phase difference increases.\n- from one fringe (dark or light) to the next, the air wedge thickness has increased by $\\lambda/2$.\n- black edge occurs due to $\\pi$ phase shift on reflection (off lower interface) and the air film is very thin ($\\ll \\lambda$), so path difference $\\ll \\lambda$.\n\n[Figure F2]",
+"marks": [
+[
+"(a)(i)",
+1
+],
+[
+"(a)(ii)",
+1
+],
+[
+"(a)(ii)",
+1
+],
+[
+"(a)(ii)",
+1
+],
+[
+"(a)(ii) max",
+3
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "apparatus",
+"top": 0.19,
+"bottom": 0.4,
+"left": 0.23,
+"right": 0.78,
+"description": "Two glass plates forming an air wedge, lit from above by monochromatic light (three downward arrows) with an observer above. The top plate shows alternating dark and bright fringes parallel to the touching edge. Labels: observer, monochromatic light, glass plates, air wedge, thickness t at the open end."
+},
+{
+"id": "F2",
+"kind": "ray-diagram",
+"top": 0.61,
+"bottom": 0.73,
+"left": 0.22,
+"right": 0.78,
+"description": "Side view of the air wedge between two glass plates, with thickness t at the right end (shaded black near the edge). A ray is incident from above and two reflected rays go back up, labelled 'these two reflected rays interfere'. Labels: glass plates, air wedge, t."
+}
+]
+},
+{
+"label": "(b)",
+"top": 0.765,
+"bottom": 0.82,
+"text": "(b) Count the number of fringes along the length, $N$ *(these should be dark fringes - not essential)*\nthickness $= N \\times \\lambda/2$",
+"marks": [
+[
+"(b)",
+1
+],
+[
+"(b)",
+1
+],
+[
+"(b) max",
+2
+]
+],
+"figures": []
+}
+]
+},
+"15": {
+"kind": "markscheme",
+"paper_code": "N99/430/H(3)M",
+"page_no": 20,
+"items": [
+{
+"label": "",
+"top": 0.09,
+"bottom": 0.37,
+"text": "(c) There would be bright ('white') fringes tinged with colour.\n\nThis is because it is not possible to eliminate all wavelengths at the same position.\n\nWhenever one end of the spectrum suffers destructive interference another is close to constructive interference, so the fringes are tinged reddish and bluish.\n\nOR *any **one**, relevant, other detail*\n*e.g.* The 'touching edge' is still dark since all wavelengths suffer destructive interference when the air film is very thin ($\\ll\\lambda$).\n*[If they say that the bright fringes are multi-coloured because of the different wavelengths present in white light award [2 marks]. Fringes are coloured gets only [1 mark]]*\n\n(d) The 'wave' model.",
+"marks": [
+[
+"(c)",
+1
+],
+[
+"(c)",
+1
+],
+[
+"(c)",
+1
+],
+[
+"(c) max",
+3
+],
+[
+"(d) max",
+1
+]
+],
+"figures": []
+},
+{
+"label": "H3",
+"top": 0.42,
+"bottom": 0.62,
+"text": "(a) Spherical aberration is reduced. Discussion of 'circles of least confusion' is fine.\n\nDiagram correctly showing different focal points and / or circle of least confusion\n\n[Figure F1]\n\n[max 3 marks]",
+"marks": [
+[
+"(a)",
+1
+],
+[
+"(a)",
+1
+],
+[
+"(a)",
+1
+],
+[
+"(a) max",
+3
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "ray-diagram",
+"top": 0.5,
+"bottom": 0.59,
+"left": 0.33,
+"right": 0.72,
+"description": "Parallel rays from left pass through a convex lens, converging at slightly different focal points along the dashed axis, crossing near a dashed vertical line labelled 'plane showing circle of least confusion'."
+}
+]
+},
+{
+"label": "",
+"top": 0.65,
+"bottom": 0.79,
+"text": "(b) Focal length of the lens is 35.0 mm (film must be in the focal plane).\n\n(c) $1/f = 1/u + 1/v$\n$\\Rightarrow 1/v = 1/0.035 - 1/1.2 = 28.57 - 0.8333 = 27.74$ (ECF from (b))\n$\\Rightarrow v = 0.0361$ m\n$\\Rightarrow$ distance to move = 1.1 mm",
+"marks": [
+[
+"(b)",
+1
+],
+[
+"(b) max",
+1
+],
+[
+"(c)",
+1
+],
+[
+"(c)",
+1
+],
+[
+"(c)",
+1
+],
+[
+"(c) max",
+3
+]
+],
+"figures": []
+}
+]
+},
+"16": {
+"kind": "markscheme",
+"paper_code": "N99/430/H(3)M",
+"page_no": 21,
+"items": [
+{
+"label": "H4",
+"top": 0.095,
+"bottom": 0.495,
+"text": "(a)\nThe light passing through Sheet A is plane-polarised.\nThe transmission axis (or 'easy axis' or other acceptable synonym) of sheet B must be oriented at right angles to that of sheet A.\n\n[Statements such as 'sheet B is perpendicular to sheet A' are nonsense – [1 mark] only]\n\n[Discussion in terms of molecular alignment is acceptable (of course).]\n[Note that the 'transmission axis' is perpendicular to the molecular alignment].\n\n[max 3 marks]\n\n(b)\ncurve starts at 'zero'.\nmaxima and minima alternate every 90°\nnice (symmetric!) 'cos$^2$' shape\n\n[Figure F1]\n\n[max 3 marks]",
+"marks": [
+[
+"(a)",
+1
+],
+[
+"(a)",
+1
+],
+[
+"(a)",
+1
+],
+[
+"(a) max",
+3
+],
+[
+"(b)",
+1
+],
+[
+"(b)",
+1
+],
+[
+"(b)",
+1
+],
+[
+"(b) max",
+3
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "graph",
+"top": 0.345,
+"bottom": 0.48,
+"left": 0.26,
+"right": 0.8,
+"description": "Graph of intensity I (vertical axis) against θ (deg) horizontal axis, with ticks at 90, 180, 270, 360. The curve starts at zero at θ=0, rises smoothly to a maximum at 90, falls to zero at 180, rises to a maximum at 270, and falls to zero at 360, a symmetric cos² shaped curve with two humps."
+}
+]
+}
+]
+}
+}

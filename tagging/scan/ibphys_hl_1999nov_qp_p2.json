@@ -1,0 +1,761 @@
+{
+"1": {
+"kind": "cover",
+"paper_code": "N99/430/H(2)",
+"page_no": null,
+"items": []
+},
+"2": {
+"kind": "question",
+"paper_code": "N99/430/H(2)",
+"page_no": 2,
+"items": [
+{
+"label": "A1",
+"top": 0.145,
+"bottom": 0.905,
+"text": "This question is about the analysis of data from experiments involving the photoelectric effect.\n\nIn an experiment, (*experiment one*), the reverse potential (*stopping potential*) needed to stop the photoelectrons from a sample of lithium reaching the anode was recorded for three different frequencies of incident light. The experimental set-up is shown below.\n\n[Figure F1]\n\nA graph was then constructed as shown below. The three data points are labelled A, B and C.\n\n[Figure F2]",
+"marks": [],
+"figures": [
+{
+"id": "F1",
+"kind": "circuit",
+"top": 0.26,
+"bottom": 0.54,
+"left": 0.3,
+"right": 0.76,
+"description": "Photocell (evacuated tube) with lithium cathode on the left labelled 'Lithium' and anode on the right labelled 'anode'; incident light arrow pointing at the lithium. The anode connects through an ammeter (A) to a slider (potentiometer contact) on a potentiometer resistor. A voltmeter (V) is connected between the lithium side and the ammeter/slider junction. The potentiometer ends are connected across a cell/battery at the bottom, with the left side connected to the lithium."
+},
+{
+"id": "F2",
+"kind": "graph",
+"top": 0.6,
+"bottom": 0.88,
+"left": 0.17,
+"right": 0.9,
+"description": "Graph of stopping potential / V (vertical axis, 0.0 to 3.0 in steps of 0.5) against frequency / 10^14 Hz (horizontal axis, 0 to 15, marked at 0, 5, 10, 15) on a fine grid. Three data points only: A at about (7.0, 0.5), B at about (9.5, 1.65), C at about (11.8, 2.5). No line drawn."
+}
+]
+}
+]
+},
+"3": {
+"kind": "question",
+"paper_code": "N99/430/H(2)",
+"page_no": 3,
+"items": [
+{
+"label": "",
+"top": 0.088,
+"bottom": 0.78,
+"text": "(Question A1 continued)\n\n(a) Use the graph to predict the lowest frequency of incident light that could be used to produce photoelectrons from lithium.\n\n(b) The uncertainties in the experimental measurements are given below.\n\n- uncertainty in stopping potential measurements $= \\pm\\,0.1\\ \\mathrm{V}$\n- uncertainty in frequency measurements $= \\pm 10\\ \\%$\n\nUse this information to add appropriate error bars to the graph for points A and C.\n\n(c) Use the graph to find this experiment's value for the Planck constant, given that the charge on an electron is $1.60\\times10^{-19}\\ \\mathrm{C}$. There is **no** need to assess the error range in your answer.",
+"marks": [
+[
+"(a)",
+1
+],
+[
+"(b)",
+3
+],
+[
+"(c)",
+4
+]
+],
+"figures": []
+}
+]
+},
+"4": {
+"kind": "question",
+"paper_code": "N99/430/H(2)",
+"page_no": 4,
+"items": [
+{
+"label": "",
+"top": 0.085,
+"bottom": 0.56,
+"text": "(Question A1 continued)\n\n(d)\nA further experiment (*experiment two*) was undertaken using light of a **constant** frequency, $6.9\\times10^{14}\\ \\mathrm{Hz}$. This time, the value of the photoelectric current was measured at different applied voltages. The voltage across the photocell was varied from $-3\\ \\mathrm{V}$ to $+3\\ \\mathrm{V}$. The recorded photo current reached a maximum value of $50\\ \\mu\\mathrm{A}$ at voltages of $+2\\ \\mathrm{V}$ and above.\n\nUsing the information provided above (and the results from *experiment one*), **sketch** a graph of the expected results on the axes below.\n\n[Figure F1]",
+"marks": [
+[
+"(d)",
+4
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "graph",
+"top": 0.255,
+"bottom": 0.487,
+"left": 0.16,
+"right": 0.92,
+"description": "Blank grid for a sketch. Vertical axis: current / µA, labelled 50, 25, 0, -25, -50. Horizontal axis: voltage / V, marked -3, -2, -1, 0 (at the vertical axis), 2, 3 (arrow to the right). No curve drawn."
+}
+]
+},
+{
+"label": "(e)",
+"top": 0.518,
+"bottom": 0.81,
+"text": "(e)\n*Experiment two* was repeated, but this time with light of **half** the intensity. All other factors were kept the same. **Sketch** another graph to show the new expected results.\n\n[Figure F2]",
+"marks": [
+[
+"(e)",
+2
+]
+],
+"figures": [
+{
+"id": "F2",
+"kind": "graph",
+"top": 0.575,
+"bottom": 0.81,
+"left": 0.165,
+"right": 0.925,
+"description": "Blank grid for a sketch. Vertical axis: current / µA, labelled 50, 25, 0, -25, -50. Horizontal axis: voltage / V, marked -3, -2, -1, 0 (at the vertical axis), 2, 3 (arrow to the right). No curve drawn."
+}
+]
+}
+]
+},
+"5": {
+"kind": "question",
+"paper_code": "N99/430/H(2)",
+"page_no": 5,
+"items": [
+{
+"label": "A2",
+"top": 0.088,
+"bottom": 0.78,
+"text": "This question is about forces and motion.\n\nThe diagrams below show three different situations where an object is travelling at constant speed.\n\n(i) a *mass* attached to a parachute descending at constant **velocity**.\n(ii) a *car* travelling forward at constant **velocity**.\n(iii) a *pendulum bob* moving in a horizontal circle at constant **speed**.\n\n[Figure F1]\n\n(a) On the diagrams add **labelled** arrows to represent the main forces acting on the *mass*, the *car* and the *pendulum bob*.\n\n(b) Discuss how the forces acting in each case can result in the speed being constant.",
+"marks": [
+[
+"(a)",
+6
+],
+[
+"(b)",
+4
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "force-diagram",
+"top": 0.24,
+"bottom": 0.46,
+"left": 0.12,
+"right": 0.92,
+"description": "Three diagrams labelled (i), (ii), (iii). (i) A parachute canopy with two lines meeting at a shaded circular mass below; a downward arrow labelled v to the right of the mass. (ii) A car (side view with driver) with a horizontal arrow labelled v pointing right above it. (iii) A pendulum: a string hanging from a horizontal support bar at the top, ending in a black bob at lower left; below the bob a dotted horizontal ellipse (circular path seen in perspective) with an arrow labelled v along the front of the ellipse pointing right. No force arrows are drawn."
+}
+]
+}
+]
+},
+"6": {
+"kind": "question",
+"paper_code": "N99/430/H(2)",
+"page_no": 6,
+"items": [
+{
+"label": "A3",
+"top": 0.085,
+"bottom": 0.73,
+"text": "*This question is about the thermodynamics of a refrigerator.*\n\nIn principle, a refrigerator is a heat engine cycle working backwards, with energy taken from the refrigerator and released to the surroundings. The gas undergoes a cycle of processes. A typical cycle might be:\n\n(i) an adiabatic compression ($\\mathbf{A}\\to\\mathbf{B}$)\n(ii) a reduction in volume at constant pressure ($\\mathbf{B}\\to\\mathbf{C}$)\n(iii) an adiabatic expansion ($\\mathbf{C}\\to\\mathbf{D}$)\n(iv) an expansion at constant pressure ($\\mathbf{D}\\to\\mathbf{A}$)\n\n(a) Use the axes below to represent this cycle of thermodynamic processes. Label the points $\\mathbf{A}$, $\\mathbf{B}$, $\\mathbf{C}$ and $\\mathbf{D}$.\n\n[Figure F1]",
+"marks": [
+[
+"(a)",
+3
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "graph",
+"top": 0.38,
+"bottom": 0.72,
+"left": 0.15,
+"right": 0.75,
+"description": "Blank grid with vertical axis labelled 'Pressure' (arrow up) and horizontal axis labelled 'Volume' (arrow right). No scales or values. Grid of about 9 rows by many columns for sketching the cycle."
+}
+]
+}
+]
+},
+"7": {
+"kind": "question",
+"paper_code": "N99/430/H(2)",
+"page_no": 7,
+"items": [
+{
+"label": "",
+"top": 0.085,
+"bottom": 0.775,
+"text": "(Question A3 continued)\n\n(b) State in which of these processes is\n\n(i) energy taken from inside the refrigerator.\n\n(ii) energy released to the surroundings.\n\n(c) In this refrigerator, overall there is a flow of energy from a cold region to a warmer region each cycle. Explain why the refrigerator does not violate the second law of thermodynamics.\n\n(d) The refrigerator is in a room at a temperature of $25\\ ^\\circ\\mathrm{C}$ and the inside of the refrigerator is at a temperature of $0\\ ^\\circ\\mathrm{C}$. If the motor is working at a rate of $150\\ \\mathrm{W}$, calculate the theoretical maximum possible rate of extraction of heat from the refrigerator.\n\nThe coefficient of performance for a practical refrigerator is defined as:\n\n$$\\text{coefficient of performance} = \\frac{\\text{energy extracted from the cold source}}{\\text{work done by the motor}}$$",
+"marks": [
+[
+"(b)(i)",
+1
+],
+[
+"(b)(ii)",
+1
+],
+[
+"(c)",
+2
+],
+[
+"(d)",
+4
+]
+],
+"figures": []
+}
+]
+},
+"8": {
+"kind": "question",
+"paper_code": "N99/430/H(2)",
+"page_no": 8,
+"items": [
+{
+"label": "B1",
+"top": 0.085,
+"bottom": 0.835,
+"text": "This question is about radiation detection and the isotope thorium-230.\n\nThe diagram below shows the basic components of an 'ionisation chamber' for detecting radiation. It consists of a metal chamber containing air. The walls of the chamber are maintained at a potential of 400 V above earth. A metal probe inside the chamber is insulated from the walls of the chamber and is kept at earth potential. The meter labelled 'pA' is a sensitive ammeter (picoammeter).\n\n[Figure F1]\n\nA small amount of radioactive thorium-230 (an alpha emitter) is placed in the chamber as shown and the pA meter registers a small current.\n\n(a) Describe the processes that give rise to the current.",
+"marks": [
+[
+"(a)",
+3
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "apparatus",
+"top": 0.31,
+"bottom": 0.58,
+"left": 0.19,
+"right": 0.8,
+"description": "Ionisation chamber: a rectangular metal chamber labelled 'metal chamber' containing air (arrow labelled 'air'). Inside, at the bottom, a metal probe rises from an insulating plug in the base of the chamber, with an alpha source (dot) at its top. The chamber wall is connected to the + terminal of a 400 V supply. The - terminal connects through a picoammeter (circle labelled pA) to the probe, which is also connected to Earth (earth symbol labelled 'Earth'). Labels: metal chamber, alpha source, insulating plug, Earth, +, -, 400 V."
+}
+]
+}
+]
+},
+"9": {
+"kind": "question",
+"paper_code": "N99/430/H(2)",
+"page_no": 9,
+"items": [
+{
+"label": "",
+"top": 0.085,
+"bottom": 0.71,
+"text": "(Question B1 continued)\n\n(b) If the current is 50 pA, estimate the number of air molecules that are ionised in the chamber per second. You should state any assumptions.\n\nAssumption(s):\n\nEstimation:\n\n(c) The average number of alpha particles emitted each second is 1500 and each molecule of air has an average ionisation energy of 23 eV. Calculate\n\n(c)(i) the number of ionisations caused by each alpha particle before stopping.\n\n(c)(ii) the energy of an alpha particle.",
+"marks": [
+[
+"(b)",
+4
+],
+[
+"(c)(i)",
+2
+],
+[
+"(c)(ii)",
+2
+]
+],
+"figures": []
+}
+]
+},
+"10": {
+"kind": "question",
+"paper_code": "N99/430/H(2)",
+"page_no": 10,
+"items": [
+{
+"label": "",
+"top": 0.085,
+"bottom": 0.335,
+"text": "(Question B1 continued)\n\n(d)\nA detailed investigation of the decay mode of thorium-230 shows that the thorium nuclides can decay in one of three ways:\n\n- The emission of a high-energy $\\alpha$-particle alone.\n\nOR\n\n- The emission of a lower energy $\\alpha$-particle along with a photon of a particular frequency.\n\nOR\n\n- The emission of an even lower energy $\\alpha$-particle with a photon of higher frequency.\n\nExplain, with the aid of suitable diagrams, why these observations are consistent with the idea that **nuclei**, just like atoms, have discrete energy levels.",
+"marks": [
+[
+"(d)",
+5
+]
+],
+"figures": []
+}
+]
+},
+"11": {
+"kind": "question",
+"paper_code": "N99/430/H(2)",
+"page_no": 11,
+"items": [
+{
+"label": "",
+"top": 0.095,
+"bottom": 0.87,
+"text": "(Question B1 continued)\n\n(e) The half-life of thorium$-230$ is $8.0\\times10^{4}$ years and one year is $3.2\\times10^{7}\\ \\mathrm{s}$.\n\n(e)(i) Would you expect the current to diminish noticeably with time? Explain your answer.\n\n(e)(ii) Calculate the decay constant of thorium$-230$.\n\n(e)(iii) Calculate the mass of thorium$-230$ placed in the chamber.\n\n(f) Explain why there is a difference between the mass of a thorium nucleus and the sum of the masses of the individual nucleons that make up the thorium nucleus.",
+"marks": [
+[
+"(e)(i)",
+2
+],
+[
+"(e)(ii)",
+3
+],
+[
+"(e)(iii)",
+6
+],
+[
+"(f)",
+3
+]
+],
+"figures": []
+}
+]
+},
+"12": {
+"kind": "question",
+"paper_code": "N99/430/H(2)",
+"page_no": 12,
+"items": [
+{
+"label": "B2",
+"top": 0.085,
+"bottom": 0.72,
+"text": "*This question is about sound and light waves.*\n\nThe note played by a violin string depends on a number of factors. A violinist can change the note by adjusting its tension or by adjusting its length.\n\nA particular violin string has a length of $0.400\\ \\mathrm{m}$. It produces a note of fundamental frequency $440\\ \\mathrm{Hz}$, together with higher harmonics.\n\n(a) On the diagrams of the string below, sketch the pattern of vibration for the fundamental, and one of the harmonic modes.\n\n[Figure F1]\n\n(b) Calculate the wavelength of the fundamental on the string.\n\n(c) Calculate the frequency of the harmonic that you have drawn.",
+"marks": [
+[
+"(a)",
+2
+],
+[
+"(b)",
+1
+],
+[
+"(c)",
+1
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "wave-diagram",
+"top": 0.355,
+"bottom": 0.495,
+"left": 0.11,
+"right": 0.88,
+"description": "Two blank diagrams of a string, each drawn as a dashed horizontal line with a small open circle at each end (fixed ends). Left diagram labelled 'Fundamental', right diagram labelled 'Harmonic'. Nothing sketched yet; the student is to draw the vibration patterns."
+}
+]
+}
+]
+},
+"13": {
+"kind": "question",
+"paper_code": "N99/430/H(2)",
+"page_no": 13,
+"items": [
+{
+"label": "",
+"top": 0.085,
+"bottom": 0.49,
+"text": "(Question B2 continued)\n\n(d) The fundamental frequency of the string can be changed by adjusting its tension. If the mass of the string is $1.00\\ \\mathrm{g}$, calculate the tension to which it must be tightened in order to produce the fundamental note.\n\n(e) The violinist now wishes to play a note of fundamental frequency $524\\ \\mathrm{Hz}$ on the same string. This is done by using a finger to shorten the effective vibrating length of the string. Determine where on the string the finger must be placed in order to produce the new note.",
+"marks": [
+[
+"(d)",
+3
+],
+[
+"(e)",
+3
+]
+],
+"figures": []
+}
+]
+},
+"14": {
+"kind": "question",
+"paper_code": "N99/430/H(2)",
+"page_no": 14,
+"items": [
+{
+"label": "",
+"top": 0.075,
+"bottom": 0.9,
+"text": "(Question B2 continued)\n\n(f)\nWhen playing in an orchestra, players must ensure that their instruments are in tune with each other. If they do not, then **beats** may be heard when they try to play the same note. Describe what **beats** sound like, **and** explain how they are formed. (You can refer to the sketches below, and you may add to them if you wish.)\n\n[Figure F1]",
+"marks": [
+[
+"(f)",
+6
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "wave-diagram",
+"top": 0.185,
+"bottom": 0.695,
+"left": 0.165,
+"right": 0.89,
+"description": "Grid of squared graph paper containing two sinusoidal waveforms drawn one above the other. The top wave has about 11 cycles across the width (higher frequency). The second wave, below it, has about 10 cycles across the same width (slightly lower frequency). Below these is an empty grid area, intended for sketching the superposition of the two waves. No axis labels or values."
+}
+]
+}
+]
+},
+"15": {
+"kind": "question",
+"paper_code": "N99/430/H(2)",
+"page_no": 15,
+"items": [
+{
+"label": "",
+"top": 0.095,
+"bottom": 0.585,
+"text": "(Question B2 continued)\n\n(g) Young's double slit experiment demonstrated that light has wave properties.\n\n(i) Sketch the apparatus and describe Young's experiment.\n\n(ii) Sketch and label the pattern produced by red (monochromatic) light.",
+"marks": [
+[
+"(g)(i)",
+4
+],
+[
+"(g)(ii)",
+3
+]
+],
+"figures": []
+}
+]
+},
+"16": {
+"kind": "question",
+"paper_code": "N99/430/H(2)",
+"page_no": 16,
+"items": [
+{
+"label": "",
+"top": 0.085,
+"bottom": 0.61,
+"text": "(Question B2 continued)\n\n(iii) Explain why this pattern appears.\n\n(iv) Describe and explain how the pattern changes if white light is used.",
+"marks": [
+[
+"(iii)",
+3
+],
+[
+"(iv)",
+4
+]
+],
+"figures": []
+}
+]
+},
+"17": {
+"kind": "question",
+"paper_code": "N99/430/H(2)",
+"page_no": 17,
+"items": [
+{
+"label": "B3",
+"top": 0.088,
+"bottom": 0.82,
+"text": "*This question is about oscillations and momentum.*\n\n(a)\nA ball is dropped from rest from a height of 20 m onto a hard surface where it makes an elastic collision. If frictional losses are very small, it returns to its original height and continues to bounce up and down.\n\n(a)(i)\nShow that the time taken for the ball to reach the ground from its starting position is 2 s.\n\n(a)(ii)\nShow that the speed of the ball just before it hits the ground is $20\\ \\mathrm{m\\,s^{-1}}$.\n\n(a)(iii)\nUse the axes below to sketch a graph of how the **velocity** of the ball varies with time during several bounces.\n\n[Figure F1]",
+"marks": [
+[
+"(a)(i)",
+2
+],
+[
+"(a)(ii)",
+2
+],
+[
+"(a)(iii)",
+4
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "graph",
+"top": 0.545,
+"bottom": 0.82,
+"left": 0.205,
+"right": 0.83,
+"description": "Blank grid for sketching. Vertical axis: velocity / m s^-1, labelled values 20, 10, 0, -10, -20 (gridlines every 10). Horizontal axis: time / s with labelled values 2, 3, 4, 5, 6, 7, 8 and arrow pointing right. The origin is at the left with time 0 at the vertical axis. No curve drawn."
+}
+]
+}
+]
+},
+"18": {
+"kind": "question",
+"paper_code": "N99/430/H(2)",
+"page_no": 18,
+"items": [
+{
+"label": "",
+"top": 0.085,
+"bottom": 0.5,
+"text": "(Question B3 continued)\n\n(iv) Explain how the principle of the conservation of linear momentum applies to the situation of the ball falling towards the floor.\n\n(v) Is this bouncing motion an example of **simple harmonic motion**? Justify your answer.",
+"marks": [
+[
+"(iv)",
+2
+],
+[
+"(v)",
+3
+]
+],
+"figures": []
+},
+{
+"label": "(b)",
+"top": 0.51,
+"bottom": 0.885,
+"text": "(b) The diagram below shows a wooden block of mass $1.99\\ \\mathrm{kg}$ resting on a flat surface. It is about to be struck by a bullet of mass $10.0\\ \\mathrm{g}$ moving with a speed of $300\\ \\mathrm{m\\,s^{-1}}$. The coefficient of friction between the block and the surface is $0.40$.\n\n[Figure F1]\n\nThe bullet becomes embedded in the block.\n\n(b)(i) Calculate the speed with which the block moves off after being struck by the bullet.",
+"marks": [
+[
+"(b)(i)",
+2
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "apparatus",
+"top": 0.585,
+"bottom": 0.71,
+"left": 0.33,
+"right": 0.78,
+"description": "A bullet of mass 10.0 g moving to the right with speed 300 m s^-1 (arrow above it) approaches a wooden block of mass 1.99 kg resting on a flat horizontal surface. Label below the surface: coefficient of friction = 0.40."
+}
+]
+}
+]
+},
+"19": {
+"kind": "question",
+"paper_code": "N99/430/H(2)",
+"page_no": 19,
+"items": [
+{
+"label": "",
+"top": 0.115,
+"bottom": 0.41,
+"text": "(Question B3 continued)\n\n(b)(ii) Calculate the distance that the block moves along the table before coming to rest.",
+"marks": [
+[
+"(b)(ii)",
+5
+]
+],
+"figures": []
+},
+{
+"label": "",
+"top": 0.44,
+"bottom": 0.865,
+"text": "(c) A large horizontal turntable has a moment of inertia of $5\\times10^{-3}\\ \\mathrm{kg\\,m^{2}}$. It is free to rotate about its centre. It is doing so at 30 revolutions per minute, when a 50 g mass falls vertically onto it. The mass sticks to the turntable and the combined system now rotates at a constant 25 revolutions per minute.\n\n(c)(i) Calculate the original angular momentum.\n\n(c)(ii) Explain why the turntable slows down when the mass attaches to it.",
+"marks": [
+[
+"(c)(i)",
+3
+],
+[
+"(c)(ii)",
+2
+]
+],
+"figures": []
+}
+]
+},
+"20": {
+"kind": "question",
+"paper_code": "N99/430/H(2)",
+"page_no": 20,
+"items": [
+{
+"label": "",
+"top": 0.085,
+"bottom": 0.36,
+"text": "(Question B3 continued)\n\n(iii) Calculate the distance of the 50 g mass from the centre of the turntable.",
+"marks": [
+[
+"(iii)",
+5
+]
+],
+"figures": []
+}
+]
+},
+"21": {
+"kind": "question",
+"paper_code": "N99/430/H(2)",
+"page_no": 21,
+"items": [
+{
+"label": "B4",
+"top": 0.088,
+"bottom": 0.72,
+"text": "This question is about the structure and operation of a motor.\n\nBelow is a schematic diagram of a d. c. motor.\n\n[Figure F1]\n\n(a) With a battery connected as shown, the motor coil is observed to rotate **clockwise**.\n\n(i) Determine which are the N and S poles of the magnet and label them on the diagram.\n\n(ii) What is the purpose of the commutator? Explain how it achieves its purpose.",
+"marks": [
+[
+"(a)(i)",
+2
+],
+[
+"(a)(ii)",
+3
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "apparatus",
+"top": 0.18,
+"bottom": 0.43,
+"left": 0.19,
+"right": 0.65,
+"description": "Schematic of a d.c. motor. A horseshoe (U-shaped) magnet is drawn in grey with its two pole faces facing each other (left and right arms), each pole face showing a small square. A rectangular coil sits between the poles, connected to a split-ring commutator below it. Two carbon brushes touch the commutator, one on each side, connected by wires to a battery at the bottom; arrows on the wires show current direction: from the battery to the right, up to the right brush and into it, and from the left brush down the left wire back to the battery. Labels: magnet, coil, Commutator (split ring), carbon brushes."
+}
+]
+}
+]
+},
+"22": {
+"kind": "question",
+"paper_code": "N99/430/H(2)",
+"page_no": 22,
+"items": [
+{
+"label": "",
+"top": 0.085,
+"bottom": 0.885,
+"text": "(Question B4 continued)\n\n(b) A student wishes to study the electrical properties of a small d.c. motor while it is doing work. To do so, she arranges that the motor will raise a mass while she measures the circuit current and potential difference (p.d.) across the motor.\n\n(b)(i) On the diagram below, show how to connect the voltmeter and the ammeter in the circuit in order to measure the p.d. across the motor and the circuit current.\n\n[Figure F1]\n\nA $6.00\\ \\mathrm{kg}$ mass is fastened by a string to the shaft of the motor. The mass is raised slowly at a constant speed to a height of $0.80\\ \\mathrm{m}$ in $24\\ \\mathrm{s}$. During this time, the readings of the voltmeter and ammeter are $6.0\\ \\mathrm{V}$ and $0.50\\ \\mathrm{A}$ respectively.\n\n(b)(ii) Calculate the electrical power delivered to the motor.\n\n(b)(iii) Calculate the power delivered to the mass.\n\n(b)(iv) Calculate the efficiency of the motor.",
+"marks": [
+[
+"(b)(i)",
+2
+],
+[
+"(b)(ii)",
+3
+],
+[
+"(b)(iii)",
+3
+],
+[
+"(b)(iv)",
+2
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "circuit",
+"top": 0.235,
+"bottom": 0.385,
+"left": 0.37,
+"right": 0.71,
+"description": "Rectangular circuit loop. A cell/battery symbol (long line and short thick line) is in the top wire at the centre. A motor symbol (circle containing M) is in the bottom wire at the centre. The left and right sides are plain wires. No voltmeter or ammeter drawn; the student must add them."
+}
+]
+}
+]
+},
+"23": {
+"kind": "question",
+"paper_code": "N99/430/H(2)",
+"page_no": 23,
+"items": [
+{
+"label": "",
+"top": 0.085,
+"bottom": 0.915,
+"text": "(Question B4 continued)\n\n(c) The student now wishes to run this motor using the 230 V a.c. mains supply rather than a battery. She needs to transform the 230 V a.c. mains supply into a 6 V a.c. supply and then she needs to convert from a.c. to d.c.\n\n(c)(i) Explain the principles of how a transformer is able to produce a low voltage a.c. from a higher voltage a.c. supply.\n\n(c)(ii) If there are 690 turns on the primary of the transformer, calculate the number of turns on the secondary.",
+"marks": [
+[
+"(c)(i)",
+4
+],
+[
+"(c)(ii)",
+2
+]
+],
+"figures": []
+}
+]
+},
+"24": {
+"kind": "question",
+"paper_code": "N99/430/H(2)",
+"page_no": 24,
+"items": [
+{
+"label": "",
+"top": 0.085,
+"bottom": 0.545,
+"text": "(Question B4 continued)\n\n(d) With certain modifications it would, in principle, be possible to convert the d.c. motor into an a.c. generator.\n\n(i) Outline the main changes that would have to be made.",
+"marks": [
+[
+"(d)(i)",
+3
+]
+],
+"figures": []
+}
+]
+},
+"25": {
+"kind": "question",
+"paper_code": "N99/430/H(2)",
+"page_no": 25,
+"items": [
+{
+"label": "",
+"top": 0.115,
+"bottom": 0.67,
+"text": "(Question B4 continued)\n\n(ii) An a.c. generator built in this way produces a $10\\ \\mathrm{V}$ r.m.s. output if the coil is rotated 5 times per second. Determine what will happen if the same coil is rotated at 10 times per second. Complete the graph below, to show the new output.\n\n[Figure F1]",
+"marks": [
+[
+"(ii)",
+6
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "graph",
+"top": 0.222,
+"bottom": 0.512,
+"left": 0.282,
+"right": 0.79,
+"description": "Blank graph grid for sketching. Vertical axis labelled p.d. / V with marks at 10, 20, 30 above the origin and -10, -20, -30 below. Horizontal time axis labelled Time / s with marked values 0.1 and 0.2, located along the zero line. Axes cross near the left side of the grid. No curve is drawn."
+}
+]
+}
+]
+}
+}
