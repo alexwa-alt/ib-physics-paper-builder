@@ -40,10 +40,17 @@ def test_validate_cleans_and_normalises():
 
 @pytest.mark.parametrize("change,kind", [
     ({"difficulty": 5}, "mcq"), ({"summary": "short"}, "mcq"), ({"mcq_type": "weird"}, "mcq"),
-({"concepts": ["!!"]}, "mcq"), ({}, "structured")])
+({"concepts": ["!!"]}, "mcq")])
 def test_validate_rejects(change, kind):
     rec, why = r.validate_raw(good(**change), kind)
     assert rec is None and why
+
+
+def test_structured_slips_are_repaired():
+    rec, why = r.validate_raw(good(), "structured")                       # no parts: one part (a) is added
+    assert why is None and [p["label"] for p in rec["parts"]] == ["(a)"]
+    rec, why = r.validate_raw(good(parts=[part("", 2, []), part("", 1, [])]), "structured")   # blank labels
+    assert why is None and [p["label"] for p in rec["parts"]] == ["(a)", "(b)"]
 
 
 def test_unknown_command_term_becomes_other_and_bad_maths_dropped():
