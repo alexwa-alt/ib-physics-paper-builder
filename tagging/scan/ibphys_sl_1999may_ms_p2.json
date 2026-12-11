@@ -1,0 +1,450 @@
+{
+"1": {
+"kind": "cover",
+"paper_code": "M99/430/S(2)",
+"page_no": null,
+"items": []
+},
+"2": {
+"kind": "markscheme",
+"paper_code": "M99/430/S(2)",
+"page_no": 7,
+"items": [
+{
+"label": "A1",
+"top": 0.115,
+"bottom": 0.545,
+"text": "(a) Solution:\n- For fixed lights 25 mm on film represents 30 m on runway, so 1 mm on film represents $30/25 = 1.2$ m.\n\nMarking:\n- Knowing how to do it, i.e. method:\n- Details, i.e. measurement and arithmetic\n\n(b)(i) $v = 26/2 = 13\\ \\mathrm{mm\\,s^{-1}}$ on film.\nThus $V = 13\\times1.2 = 15.6\\ \\mathrm{m\\,s^{-1}}$ on runway.\n\n(b)(ii) $v' = 50/2 = 25\\ \\mathrm{mm\\,s^{-1}}$ on film\nThus $V' = 25\\times1.2 = 30\\ \\mathrm{m\\,s^{-1}}$ on runway\n\nMarking: since both parts do the same thing, mark for aspects overall, as follows:\n- Getting distance values off film\n- Time interval 2 s and getting $\\Delta s/\\Delta t$ values\n- Conversions to runway velocities\n\n(c) Solution:\n$\\Delta V = 30 - 15.6 = 14.4\\ \\mathrm{m\\,s^{-1}}$\n$\\Delta t = 6$ s\n$a = \\Delta V/\\Delta t = 14.4/3 = 2.4\\ \\mathrm{m\\,s^{-2}}$.",
+"marks": [
+[
+"(a)",
+1
+],
+[
+"(a)",
+1
+],
+[
+"(b)",
+1
+],
+[
+"(b)",
+1
+],
+[
+"(b)",
+1
+],
+[
+"(c)",
+1
+],
+[
+"(c)",
+1
+],
+[
+"(c)",
+1
+]
+],
+"figures": []
+},
+{
+"label": "A2",
+"top": 0.568,
+"bottom": 0.745,
+"text": "(a)(i) Right\n(ii) 4 m\n(iii) 5 cm\n(iv) 0.5 m moved in 0.1 s, i.e. $v = 0.5/0.1 = 5\\ \\mathrm{m\\,s^{-1}}$.\n(v) 0.8 s for 1 oscillation or wave, i.e. $f = 1/0.8 = 1.25$ Hz.\n\n(b)(i) Drawn upward\n(ii) Moves from 2 cm to 4.6 cm, i.e. $\\Delta s = 2.6$ cm.\nTime taken is $\\Delta t = 0.1$ s, so $v = \\Delta s/\\Delta t = 2.6/0.1 = 26\\ \\mathrm{cm\\,s^{-1}}$\n(iii) 0.8 s",
+"marks": [
+[
+"(a)(i)",
+1
+],
+[
+"(a)(ii)",
+1
+],
+[
+"(a)(iii)",
+1
+],
+[
+"(a)(iv)",
+1
+],
+[
+"(a)(v)",
+1
+],
+[
+"(b)(i)",
+1
+],
+[
+"(b)(ii)",
+1
+],
+[
+"(b)(ii)",
+1
+],
+[
+"(b)(iii)",
+1
+]
+],
+"figures": []
+},
+{
+"label": "A3",
+"top": 0.778,
+"bottom": 0.945,
+"text": "(a) ${}^{14}_{6}\\mathrm{C}\\to{}^{14}_{7}\\mathrm{N}+{}^{0}_{-1}\\mathrm{e}+v$\n\n(b)(i) Sample activity depends on both the probability of decay of a nucleus and the number present to decay. With time, as nuclei in the sample decay, there are fewer nuclei left to decay, and hence activity decreases even though the probability of individual decays remains the same.\n\n(ii) $52\\to13$ counts per minute is a factor of 4 decrease.\nThis will take two half-lives, or 11 600 years.",
+"marks": [
+[
+"(a)",
+2
+],
+[
+"(b)(i)",
+3
+],
+[
+"(b)(ii)",
+1
+],
+[
+"(b)(ii)",
+2
+]
+],
+"figures": []
+}
+]
+},
+"3": {
+"kind": "markscheme",
+"paper_code": "M99/430/S(2)",
+"page_no": 8,
+"items": [
+{
+"label": "B1",
+"top": 0.105,
+"bottom": 0.74,
+"text": "(a) *Solution and markscheme:*\n'General method marks' for grasping the 'whole picture' approach required, *i.e.* knowing there are two stages, that momentum conservation applies in the collision, work-energy applies in the skidding, and how they are connected via the combined velocity.\n\nThen the other marks for details of steps in each stage, as follows:\n\nCollision phase: Conservation of momentum:\n$m_v v_v = (m_v + m_c)\\,V$ (Eqn 1). 2 unknowns $v_v$ and $V$\n\nSkidding phase: Work-energy:\n$1/2\\,(m_v+m_c)\\,V^2 = F.d = 0.3\\,m_c g\\,d$ (Eqn 2).\n$V^2 = (\\mu\\,(3/8)\\,m_c\\,g\\,d)\\,/\\,1/2\\,(m_v+m_c)$\n$= (0.8 \\times 3/8 \\times 800 \\times 10 \\times 15)/(1/2 \\times 2000) = 36$\n$V = 6\\ \\mathrm{m\\,s^{-1}}$\n\nSubstituting this in Eqn 1:\n$v_v = V\\,(m_v+m_c)/m_v = 6 \\times (2000)/1200 = 10\\ \\mathrm{m\\,s^{-1}}$\n\n(b) *Safety belt:*\n(Use overall judgement in marking out of 3, but following may be a guide).\nBelt is no use in collision. Impact is from behind, the seat pushes her forward, belt plays no part. *[1 mark]*.\nHowever during the skidding, vehicles are decelerating *[1 mark]*, and seat belt would restrain her from continuing forward at constant velocity to hit steering wheel/windshield *[1 mark]*.\n\n*Headrest.*\n(Use overall judgement in marking out of 3, but following may be a guide).\nDuring collision, car and seat accelerated forward. If no headrest, seat pushes drivers body forward *[1 mark]*, but not head, which is 'left behind' so neck is bent back and 'whiplash' injury occurs to neck *[1 mark]*. Headrest plays no part in skidding phase however *[1 mark]*.",
+"marks": [
+[
+"(a) general",
+3
+],
+[
+"(a) collision",
+2
+],
+[
+"(a) skidding",
+3
+],
+[
+"(a) V",
+2
+],
+[
+"(a) v_v",
+2
+],
+[
+"(b) safety belt",
+3
+],
+[
+"(b) headrest",
+3
+]
+],
+"figures": []
+}
+]
+},
+"4": {
+"kind": "markscheme",
+"paper_code": "M99/430/S(2)",
+"page_no": 9,
+"items": [
+{
+"label": "B1",
+"top": 0.105,
+"bottom": 0.415,
+"text": "(a) Parabola shape.\n\n(b) Use judgement of understanding of approach, linking two connected phases.\n*Possible guideline as follows:*\n\n*Sliding on ramp: conservation of energy:*\n$1/2\\,mv^2 = mgh_1$\n$v^2 = 2gh_1$ or $v = \\sqrt{2gh_1}$\n\n*In the air: projectile motion:*\nVertical component of motion:\nTime to fall: $s = 1/2\\,at^2$\nSo $t^2 = 2s/a = 2h_2/g$, $t = \\sqrt{2h_2/g}$\n\nHorizontal component of motion:\n$x = vt = \\sqrt{2gh_1}\\times\\sqrt{2h_2/g} = 2\\sqrt{h_1h_2}$",
+"marks": [
+[
+"(a)",
+1
+],
+[
+"(b)",
+1
+],
+[
+"(b)",
+1
+],
+[
+"(b)",
+1
+],
+[
+"(b)",
+1
+],
+[
+"(b)",
+2
+]
+],
+"figures": []
+},
+{
+"label": "B2",
+"top": 0.435,
+"bottom": 0.93,
+"text": "(a) Current I is proportional to potential difference V, **or** equivalently resistance R is constant, independent of V and I.\n\n(b) Different ways of reasoning, so use judgement in marking answer and reasoning out of *[3 marks]*.\n\n*Answer*: A brightest, then B, then C and D equally.\n\n*One way of reasoning*:\nAll current goes through A, so brightest. It then splits, but more goes to B than to C and D since the latter two are in series and their path offers twice the resistance of path B. Hence B next brightest. Then C and D get equal currents and are equally bright, though dimmer than all the others.\n\n(c) Equivalent resistance of the circuit:\nC and D in series: $3+3=6$ ohms equivalent.\n6 ohms in parallel with 3: gives 2 ohms equivalent\nThis in series with A: $2+3=5$ ohms equivalent\n\n(d) Various ways of answering so use judgement out of *[4 marks]*.\n*One possible answer scheme:*\n\nTotal current is $15\\ \\mathrm{V}/5\\ \\mathrm{ohms} = 3\\ \\mathrm{A}$\n\nCurrent splits in ratio 2:1, so 1/3 or 1A goes to right branch, bulbs C and D.\n\nPD across D: $V = IR = 1\\times3 = 3\\ \\mathrm{V}$\n\nPower for D: $P = IV = 1\\ \\mathrm{A}\\times3\\ \\mathrm{V} = 3\\ \\mathrm{W}$.",
+"marks": [
+[
+"(a)",
+1
+],
+[
+"(b)",
+3
+],
+[
+"(c)",
+3
+],
+[
+"(d)",
+1
+],
+[
+"(d)",
+1
+],
+[
+"(d)",
+1
+],
+[
+"(d)",
+1
+]
+],
+"figures": []
+}
+]
+},
+"5": {
+"kind": "markscheme",
+"paper_code": "M99/430/S(2)M",
+"page_no": 10,
+"items": [
+{
+"label": "",
+"top": 0.105,
+"bottom": 0.205,
+"text": "(e)\n*Along these lines*:\nConduction electrons accelerate in electric field due to applied PD, gaining KE, *[1 mark]* but then collide with lattice atoms, losing their energy to them *[1 mark]*, which appears as increased vibration / thermal energy of the atoms, *i.e.* increased temperature *[1 mark]*.\nJudge overall.",
+"marks": [
+[
+"(e)",
+3
+]
+],
+"figures": []
+},
+{
+"label": "",
+"top": 0.228,
+"bottom": 0.262,
+"text": "(f)\nA greatest resistance, C and D least resistance.\nExplanation in terms of greater current, hotter, higher resistance etc.",
+"marks": [
+[
+"(f)",
+2
+],
+[
+"(f)",
+2
+]
+],
+"figures": []
+},
+{
+"label": "",
+"top": 0.282,
+"bottom": 0.418,
+"text": "(g)\n*Mark answer and reasoning together out of [3 marks]. Various ways of explaining; use judgement.*\n\n*Reasoning*: A, being hotter with higher resistance, has a relatively greater PD across it than in the simple ohmic case. *[1 mark]*. This leaves less PD across the parallel section (or, parallel section has relatively smaller resistance and PD than otherwise) *[1 mark]*. Thus D has smaller PD than in non-ohmic situation. *[1 mark]*.",
+"marks": [
+[
+"(g)",
+3
+]
+],
+"figures": []
+},
+{
+"label": "",
+"top": 0.433,
+"bottom": 0.473,
+"text": "(h)\nAmmeter in series with D.\nVoltmeter across bulb D.",
+"marks": [
+[
+"(h)",
+1
+],
+[
+"(h)",
+1
+]
+],
+"figures": []
+},
+{
+"label": "",
+"top": 0.488,
+"bottom": 0.597,
+"text": "(i)\nVoltmeter reading increases.\nVoltmeter now essentially reads the PD across bulb B. This is greater than was the PD across C or D before.\n(Furthermore, the PD across B increases when D burns out, since current through A decreases, so PD across A decreases so PD across B is larger than before — however do not require this answer!)",
+"marks": [
+[
+"(i)",
+2
+]
+],
+"figures": []
+},
+{
+"label": "B3",
+"top": 0.627,
+"bottom": 0.778,
+"text": "1. (a)\n'Heat gained' = 'heat lost' (in common though disputed terminology)\n\n$m_i s_i (0 - T_i) + m_i L_i + m_i s_w (T - 0) = m_w s_w (T_w - T)$\n\n$120\\times2.1\\times12 + 120\\,L_i + 120\\times4.2\\times15 = 400\\times4.2\\times7$\n\n(Here for simple numbers have kept masses in g and energies in kJ. Then $L_i$ value would be in $\\mathrm{kJ\\,g^{-1}}$. Alternatively, safe to put masses in kg and energies in J)",
+"marks": [
+[
+"(a)",
+1
+],
+[
+"(a)",
+4
+]
+],
+"figures": []
+},
+{
+"label": "",
+"top": 0.797,
+"bottom": 0.85,
+"text": "(b)\nTerms in the order above:\nHeat gained by ice warming + heat gained by ice melting + heat gained by melted ice warming = heat lost by water cooling",
+"marks": [
+[
+"(b)",
+4
+]
+],
+"figures": []
+},
+{
+"label": "",
+"top": 0.866,
+"bottom": 0.887,
+"text": "(c)\nNo heat exchange with the environment.",
+"marks": [
+[
+"(c)",
+1
+]
+],
+"figures": []
+}
+]
+},
+"6": {
+"kind": "markscheme",
+"paper_code": "M99/430/S(2)",
+"page_no": 11,
+"items": [
+{
+"label": "",
+"top": 0.105,
+"bottom": 0.265,
+"text": "(d) Otherwise heat will flow in from the environment, and temperature of mixture will increase.\n\n(e) Description in terms of energy provided to molecules, breaking break bonds between them. *i.e.* bringing them out of the intermolecular potential energy well.\n\nDuring process, energy supplied goes into increased PE of molecules, rather than increased KE, hence no temperature increase.",
+"marks": [
+[
+"(d)",
+1
+],
+[
+"(e)",
+2
+],
+[
+"(e)",
+2
+]
+]
+},
+{
+"label": "B3",
+"top": 0.285,
+"bottom": 0.96,
+"text": "2.\n(a) The heat flow will be the same through both layers — they are in series with no other path for heat to flow, so heat flow though one must continue through the other.\n\n(b) *Answer*: Less than across board.\n*Reasoning*:\n*Either:* Purely physical reasoning: To obtain the same heat flow rate, for equal thickness, there must be a greater temperature difference across the less conductive layer.\n*Or:* Reasoning from equation: $Q/t = k\\,\\Delta T/l$, which gives $\\Delta T = Q/t \\times l/k$, or $\\Delta T \\propto 1/k$ (if $Q/t$ and $l$ are constant). *i.e.* $\\Delta T$ larger for the smaller value of k.\n*([3 marks] either method)*\n\n(c) *Different approaches; two given below.*\n*Marking:* By judgement out of *[5 marks]*, looking for the main issues, *e.g.*\n\n**METHOD 1:**\nSince the heat flow rate $Q/t$, thickness L and area A are the same for both layers,\n$Q/t = k_w A\\,\\Delta T_w/L = k_B A\\,\\Delta T_B/L$\n$\\therefore k_w \\Delta T_w = k_B \\Delta T_B$\n$\\therefore \\Delta T_B/\\Delta T_w = k_w/k_B = 2/1$\n$\\therefore (25 - T)/(T-(-5)) = 2$ where T is the temp of the interface\n$\\therefore (25 - T) = 2(T+5)$\n$\\therefore T = 5\\ ^\\circ\\mathrm{C}$\n*(Note that this is closer to $-5\\ ^\\circ$C than $25\\ ^\\circ$C)*\n\n**METHOD 2:**\nThis is equivalent, but by thinking in terms of ratios one can do the problem mentally, as follows: *(Mark allocation is merely a guide – look for understanding if issues).*\nSince the ratio of the conductivities board : wood is 1:2 and heat flow rate is the same\nthe ratio of the temperature differences must be 2:1.\nThus the total temperature difference of $30^\\circ$ must be divided up in the ratio 2:1,\n*i.e.* as $20^\\circ$ in the board and $10^\\circ$ in the wood.\nThe interface temperature must thus be $5\\ ^\\circ\\mathrm{C}$.",
+"marks": [
+[
+"(a)",
+2
+],
+[
+"(b)",
+3
+],
+[
+"(c)",
+2
+],
+[
+"(c)",
+1
+],
+[
+"(c)",
+1
+],
+[
+"(c)",
+1
+],
+[
+"(c)",
+1
+],
+[
+"(c)",
+1
+],
+[
+"(c)",
+1
+],
+[
+"(c)",
+1
+],
+[
+"(c)",
+1
+]
+],
+"figures": []
+}
+]
+}
+}

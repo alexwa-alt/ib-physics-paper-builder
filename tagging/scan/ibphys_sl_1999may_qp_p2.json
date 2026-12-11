@@ -1,0 +1,465 @@
+{
+"1": {
+"kind": "cover",
+"paper_code": "M99/430/S(2)",
+"page_no": null,
+"items": [],
+"figures": []
+},
+"2": {
+"kind": "question",
+"paper_code": "M99/430/S(2)",
+"page_no": 2,
+"items": [
+{
+"label": "A1",
+"top": 0.112,
+"bottom": 0.93,
+"text": "This question is about determining the acceleration of an aeroplane on a runway.\n\nA jet aeroplane accelerates along the runway before takeoff at night. The regular flashes from the wing light on the moving aeroplane are photographed by a camera. There are also two fixed lights A and B alongside the runway, 30 m apart. The situation is shown in Figure 1.\n\n[Figure F1]\n\nThe moving wing light appears as a succession of spots R, S, T, U and V on the photographic film, as shown in Figure 2 below. The aeroplane is already moving by the time the first image R is recorded. The wing light flashes every 2.0 seconds. The photograph also records the images of the two fixed lights A and B.\n\n[Figure F2]\n\nBy making appropriate measurements on the photograph above, determine:\n\n(a) the distance on the runway represented by 1 mm on the film.",
+"marks": [
+[
+"(a)",
+2
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "other",
+"top": 0.29,
+"bottom": 0.49,
+"left": 0.14,
+"right": 0.71,
+"description": "Figure 1: Plan view (not to scale). A runway drawn as two horizontal lines. A jet aeroplane at the left with an arrow pointing to its 'Flashing wing light'. Two fixed lights A and B alongside the runway, 30 m apart (marked with a double arrow). A camera below, pointing toward the runway.",
+"caption": "Figure 1: Plan view (not to scale)"
+},
+{
+"id": "F2",
+"kind": "other",
+"top": 0.59,
+"bottom": 0.76,
+"left": 0.11,
+"right": 0.92,
+"description": "Figure 2: Photographic film record. A rectangle containing five spots in a horizontal row labelled R, S, T, U, V (increasing spacing from left to right) near the top, and two fixed lights A and B lower down, below T and between T and U, labelled 'fixed lights'. A is directly below T; B is to the right of A.",
+"caption": "Figure 2: Photographic film record."
+}
+]
+}
+]
+},
+"3": {
+"kind": "question",
+"paper_code": "M99/430/S(2)",
+"page_no": 3,
+"items": [
+{
+"label": "",
+"top": 0.12,
+"bottom": 0.5,
+"text": "(Question A1 continued)\n\n(b) the average velocity of the aeroplane between:\n\n(i) points R and S.\n\n(ii) points U and V.\n\n(c) the average acceleration of the aeroplane along the runway.",
+"marks": [
+[
+"(b)",
+3
+],
+[
+"(c)",
+3
+]
+],
+"figures": []
+}
+]
+},
+"4": {
+"kind": "question",
+"paper_code": "M99/430/S(2)",
+"page_no": 4,
+"items": [
+{
+"label": "A2",
+"top": 0.125,
+"bottom": 0.835,
+"text": "This question is about a transverse wave on a stretched spring.\n\nThe thicker line in the figure below shows part of a wave on a spring at time $t = 0$, while the thinner line shows the wave one tenth of a second later at time $t = 0.1\\ \\mathrm{s}$.\n\n[Figure F1]\n\n(a) For the wave, determine:\n\n(a)(i) the direction of wave travel.\n\n(a)(ii) the wavelength.\n\n(a)(iii) the wave amplitude.\n\n(a)(iv) the wave speed.\n\n(a)(v) the wave frequency.",
+"marks": [
+[
+"(a)(i)",
+1
+],
+[
+"(a)(ii)",
+1
+],
+[
+"(a)(iii)",
+1
+],
+[
+"(a)(iv)",
+1
+],
+[
+"(a)(v)",
+1
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "wave-diagram",
+"top": 0.215,
+"bottom": 0.402,
+"left": 0.125,
+"right": 0.93,
+"description": "Graph of displacement (cm, axis from -6 to 6) against distance (m, marked 1 to 6) with grid lines. Two sinusoidal waves: thicker line is the wave at t = 0, thinner line is the wave at t = 0.1 s. Thick wave starts at 0 displacement at distance 0, rising to a maximum of about +5 cm near 0.8-1 m, crossing zero at about 2 m (falling), minimum of about -5 cm near 3 m, crossing zero at about 4 m (rising), maximum near 5 m, zero near 6 m. Thin wave has the same shape shifted to the right (by about 0.5 m): zero near 1.5 m, maximum near 1.5-2 m, minimum near 3.5 m, etc. A point P is marked as a dot on the thick curve at about distance 1.8 m, displacement about +2.5 cm, on the falling part of the wave."
+}
+]
+}
+]
+},
+"5": {
+"kind": "question",
+"paper_code": "M99/430/S(2)",
+"page_no": 5,
+"items": [
+{
+"label": "",
+"top": 0.113,
+"bottom": 0.44,
+"text": "(Question A2 continued)\n\n(b) Consider the motion of an individual particle of the spring, labelled P on the diagram.\n\n(b)(i) Draw an arrow on the diagram to indicate the direction of motion of particle P at time t = 0.\n\n(b)(ii) Determine the average speed of particle P between times t = 0 and t = 0.1 s.\n\n(b)(iii) What is the period of oscillation of particle P?",
+"marks": [
+[
+"(b)(i)",
+1
+],
+[
+"(b)(ii)",
+2
+],
+[
+"(b)(iii)",
+1
+]
+],
+"figures": []
+}
+]
+},
+"6": {
+"kind": "question",
+"paper_code": "M99/430/S(2)",
+"page_no": 6,
+"items": [
+{
+"label": "A3",
+"top": 0.108,
+"bottom": 0.79,
+"text": "Radioactive carbon dating\n\nThe carbon in trees is mostly carbon-12, which is stable, but there is also a small proportion of carbon-14, which is radioactive. When a tree is cut down, the carbon-14 present in the wood at that time decays with a half-life of 5800 years.\n\n(a) Carbon-14 decays by beta-minus emission to nitrogen-14. Write the equation for this decay.\n\n(b) For an old wooden bowl from an archaeological site, the average count-rate of beta particles detected per kg of carbon is 13 counts per minute. The corresponding count rate from newly-cut wood is 52 counts per minute.\n\n(b)(i) Explain why the beta activity from the bowl diminishes with time, even though the probability of decay of any individual carbon-14 nucleus is constant.\n\n(b)(ii) Calculate the approximate age of the wooden bowl.",
+"marks": [
+[
+"(a)",
+2
+],
+[
+"(b)(i)",
+3
+],
+[
+"(b)(ii)",
+3
+]
+],
+"figures": []
+}
+]
+},
+"7": {
+"kind": "question",
+"paper_code": "M99/430/S(2)",
+"page_no": 7,
+"items": [
+{
+"label": "B1",
+"top": 0.115,
+"bottom": 0.935,
+"text": "1. This question is about the application of physics principles to a traffic accident.\n\nIn the accident, a moving van ran into the back of a car which was stationary with its handbrake on. The vehicles then moved straight onwards, remaining in contact, but came to rest after a certain distance.\n\n[Figure F1]\n\nSuppose you are brought in as a scientific consultant to determine the speed at which the van must have been travelling when it hit the car. You gather the following information.\n\n- There are skid marks on the road, 15 m long, made by the car's rear tyres after the collision, but no skid marks for the van.\n- The car's handbrake acts only on the rear wheels.\n- The frictional force on the car's skidding rear tyres is 30% of the car's weight.\n- The masses of the van and car are 1200 kg and 800 kg respectively.\n\n(a) Using this information and principles of physics, determine the speed of the van just before it hit the car. You may take $g = 10\\ \\mathrm{m\\,s^{-2}} = 10\\ \\mathrm{N\\,kg^{-1}}$.\n\n(Hint: there are two stages to consider, namely the collision and skidding to a halt after the collision.)",
+"marks": [
+[
+"(a)",
+12
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "other",
+"top": 0.285,
+"bottom": 0.365,
+"left": 0.22,
+"right": 0.83,
+"description": "A van on the left with an arrow above it pointing right (direction of motion), and a car stationary to the right of it, separated by a gap, both on a road."
+}
+]
+}
+]
+},
+"8": {
+"kind": "question",
+"paper_code": "M99/430/S(2)",
+"page_no": 8,
+"items": [
+{
+"label": "",
+"top": 0.13,
+"bottom": 0.29,
+"text": "",
+"marks": [],
+"figures": []
+},
+{
+"label": "",
+"top": 0.32,
+"bottom": 0.91,
+"text": "(b)\nThe driver sitting in the car was wearing a safety belt and had a headrest behind her head. Explain whether or not the safety belt and/or headrest could serve a protective function in this particular accident. Refer to the sequence of events and to principles of physics in your answers.\n\nSafety belt:\n\nHeadrest:",
+"marks": [
+[
+"(b) Safety belt",
+3
+],
+[
+"(b) Headrest",
+3
+]
+],
+"figures": []
+}
+]
+},
+"9": {
+"kind": "question",
+"paper_code": "M99/430/S(2)",
+"page_no": 9,
+"items": [
+{
+"label": "B1",
+"top": 0.115,
+"bottom": 0.79,
+"text": "2. A body slides with negligible friction from point A down a smooth curved ramp, starting from rest. The end of the ramp is horizontal at point B. The end of the ramp is a height $h_1$ below A and a height $h_2$ above the floor, as shown in the diagram.\n\n[Figure F1]\n\n(a) On the diagram above sketch in the shape of the path taken by the body after it leaves the ramp.\n\n(b) Show that the body will hit the floor at a distance d from point O given by $d = 2\\sqrt{h_1 h_2}$",
+"marks": [
+[
+"(a)",
+1
+],
+[
+"(b)",
+6
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "apparatus",
+"top": 0.185,
+"bottom": 0.43,
+"left": 0.25,
+"right": 0.78,
+"description": "A smooth curved ramp starts at point A (body shown at top left) and curves down to a horizontal end at point B. The vertical drop from A to B is labelled h1 (double-headed arrow, dashed level lines). Below B a vertical wall/support goes down to the floor at point O; the height from B to the floor is labelled h2 (double-headed arrow). The floor is a horizontal thick line extending to the right from O. The ramp's vertical left edge is at the left, with a rectangular support structure below the ramp."
+}
+]
+}
+]
+},
+"10": {
+"kind": "question",
+"paper_code": "M99/430/S(2)",
+"page_no": 10,
+"items": [
+{
+"label": "B2",
+"top": 0.108,
+"bottom": 0.885,
+"text": "Four bulb circuit\n\nFour identical light bulbs and a 15 V battery are connected in the circuit shown below. The battery has negligible internal resistance. Assume initially that the bulbs are *ohmic* and each has resistance $3\\,\\Omega$.\n\n[Figure F1]\n\n(a) What is meant by *ohmic* behaviour for a conductor?\n\n(b) How will the brightnesses of the four bulbs compare with each other? Give qualitative physical reasoning without any calculations.\n\n(c) Calculate the equivalent resistance of the circuit.",
+"marks": [
+[
+"(a)",
+1
+],
+[
+"(b)",
+3
+],
+[
+"(c)",
+3
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "circuit",
+"top": 0.215,
+"bottom": 0.39,
+"left": 0.17,
+"right": 0.75,
+"description": "Circuit with a 15 V battery on the left side. Bulb A (3 Ω) is in the top wire to the right of the battery. At a junction, bulb B (3 Ω) is connected vertically from the top wire down to the bottom wire. Further right, bulb C (3 Ω) is in the top wire, and bulb D (3 Ω) is connected vertically at the right end from the top wire to the bottom wire. So B is in parallel with the series pair C and D, and this combination is in series with A and the battery."
+}
+]
+}
+]
+},
+"11": {
+"kind": "question",
+"paper_code": "M99/430/S(2)",
+"page_no": 11,
+"items": [
+{
+"label": "",
+"top": 0.115,
+"bottom": 0.795,
+"text": "(Question B2 continued)\n\n(d) For bulb D calculate:\n\n(i) the current\n\n(ii) the potential difference\n\n(iii) the power.",
+"marks": [
+[
+"(d)",
+4
+]
+],
+"figures": []
+},
+{
+"label": "",
+"top": 0.555,
+"bottom": 0.795,
+"text": "(e) Because the bulb filaments get hot, the bulbs will *not* in fact have ohmic behaviour as assumed above. In terms of a simple microscopic model of electric conduction in a metal, explain why light bulb filaments become hot when electric current flows through them.",
+"marks": [
+[
+"(e)",
+3
+]
+],
+"figures": []
+}
+]
+},
+"12": {
+"kind": "question",
+"paper_code": "M99/430/S(2)",
+"page_no": 12,
+"items": [
+{
+"label": "",
+"top": 0.115,
+"bottom": 0.945,
+"text": "(Question B2 continued)\n\n(f) A consequence of non-ohmic behaviour is that the resistances of the bulbs will no longer be identical when used in this circuit. **Explain** which bulb(s) will have the greatest resistance when used in the circuit above, and which bulb(s) the least.\n\n(g) Explain how this will affect the potential difference across **bulb D**, compared to the ohmic case.\n\n(h) Sketch in on the original diagram how an ammeter and voltmeter should be connected in order to measure the actual current and potential difference for bulb D.\n\n(i) Suppose bulb D burns out (its filament breaks) while the voltmeter is connected across its socket. Will the voltmeter reading become zero, increase, decrease or remain unchanged? Explain.",
+"marks": [
+[
+"(f)",
+4
+],
+[
+"(g)",
+3
+],
+[
+"(h)",
+2
+],
+[
+"(i)",
+2
+]
+],
+"figures": []
+}
+]
+},
+"13": {
+"kind": "question",
+"paper_code": "M99/430/S(2)",
+"page_no": 13,
+"items": [
+{
+"label": "B3",
+"top": 0.115,
+"bottom": 0.745,
+"text": "1. This question is about determining the specific latent heat of fusion of ice.\n\nA student determines the specific latent heat of fusion of ice at home as follows. She takes some ice from the freezer, measures its mass and mixes it with a known mass of water in an insulating jug. She stirs until all the ice has melted and measures the final temperature of the mixture. She also measured the temperature in the freezer and the initial temperature of the water.\n\nShe records her measurements as follows:\n\n| | | |\n|---|---|---|\n| Mass of ice used | $m_i$ | $0.12\\ \\mathrm{kg}$ |\n| Initial temperature of ice | $T_i$ | $-12\\ ^\\circ\\mathrm{C}$ |\n| Initial mass of water | $m_w$ | $0.40\\ \\mathrm{kg}$ |\n| Initial temperature of water | $T_w$ | $22\\ ^\\circ\\mathrm{C}$ |\n| Final temperature of mixture | $T_f$ | $15\\ ^\\circ\\mathrm{C}$ |\n\nThe heat capacities of water and ice are $c_w = 4.2\\ \\mathrm{kJ\\,kg^{-1}\\,^\\circ C^{-1}}$ and $c_i = 2.1\\ \\mathrm{kJ\\,kg^{-1}\\,^\\circ C^{-1}}$ respectively.\n\n(a) Set up the appropriate equation, representing energy transfers during the process of coming to thermal equilibrium, that will enable them to solve for the specific latent heat $L_i$ of ice. Insert values into the equation from the data above, but do not solve the equation.",
+"marks": [
+[
+"(a)",
+5
+]
+],
+"figures": []
+}
+]
+},
+"14": {
+"kind": "question",
+"paper_code": "M99/430/S(2)",
+"page_no": 14,
+"items": [
+{
+"label": "",
+"top": 0.12,
+"bottom": 0.91,
+"text": "(Question B3 continued)\n\n(b) Explain the physical meaning of each *energy transfer term* in your equation (but not each symbol).\n\n(c) State an assumption you have made about the experiment, in setting up your equation in (a).\n\n(d) Why should she take the temperature of the mixture *immediately* after all the ice has melted?\n\n(e) Explain from the microscopic point of view, in terms of molecular behaviour, why the temperature of the ice does not increase while it is melting.",
+"marks": [
+[
+"(b)",
+4
+],
+[
+"(c)",
+1
+],
+[
+"(d)",
+1
+],
+[
+"(e)",
+4
+]
+],
+"figures": []
+}
+]
+},
+"15": {
+"kind": "question",
+"paper_code": "M99/430/S(2)",
+"page_no": 15,
+"items": [
+{
+"label": "B3",
+"top": 0.118,
+"bottom": 0.965,
+"text": "2. Two-layer cottage wall\n\nThe wall of a heated cottage is made of two layers of **equal thickness**, insulating board on the inside and wood on the outside, as shown below. The thermal conductivity of the board is **half** that of wood. In the steady state, with energy flowing steadily from inside to outside, the inside surface temperature of the board is $25\\ ^\\circ\\mathrm{C}$ and the outside surface temperature of the wood is $-5\\ ^\\circ\\mathrm{C}$.\n\n[Figure F1]\n\n(a) Will the rate of energy transfer be greatest through the wood layer, the board layer, or the same for both? Explain your reasoning.\n\n(b) Would you expect the **temperature difference** across the wood layer to be greater than, less than or equal to that across the board layer? Explain.\n\n(c) Calculate the temperature T at the interface between board and wood.",
+"marks": [
+[
+"(a)",
+2
+],
+[
+"(b)",
+3
+],
+[
+"(c)",
+5
+]
+],
+"figures": [
+{
+"id": "F1",
+"kind": "other",
+"top": 0.215,
+"bottom": 0.465,
+"left": 0.22,
+"right": 0.6,
+"description": "Cross-section of a wall: on the left 'Inside', a thin vertical line (board, labelled 'board') then a hatched thicker slab labelled 'wood', then 'Outside' on the right. An arrow labelled 'Interface' points to the boundary between board and wood at the top. Bottom arrows indicate temperatures: 25 °C at the inside surface of the board, T at the interface, and -5 °C at the outside surface of the wood."
+}
+]
+}
+]
+}
+}
