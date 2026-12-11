@@ -158,7 +158,16 @@ def cross_check(tags, mapping):
     return flags
 
 
-def derive_one(q, raw, check, mapping, now=""):
+BAND_TO_LEVEL = {1: 1, 2: 1, 3: 2, 4: 3, 5: 3}     # five bands to the older three levels the paper builders use
+
+
+def load_bands():
+    """{question id: band 1-5} from tagging/difficulty.json (scripts/rank_difficulty.py), or {} if it has not been run."""
+    p = ROOT / "tagging" / "difficulty.json"
+    return json.loads(p.read_text()) if p.exists() else {}
+
+
+def derive_one(q, raw, check, mapping, now="", bands=None):
     """One question's tags.json record from its raw record; None if the raw answer says it is unusable."""
     tags = canonical(raw["tags"], mapping.get("aliases"))
     if tags.get("unreadable"):
@@ -182,6 +191,10 @@ def derive_one(q, raw, check, mapping, now=""):
             codes.append(c)
     out = {"status": "done", "subpoints": codes[:3], "section_ok": True, "suggested_section": None,
            "difficulty": tags["difficulty"], "text": tags.get("text") or tags["summary"]}
+    band = (bands or {}).get(q.get("id"))
+    if band:                      # ranked within its topic: five bands; `difficulty` (1-3) follows it for the paper builders
+        out["band"] = band
+        out["difficulty"] = BAND_TO_LEVEL[band]
     if check["kind"] == "mcq":
         out["type"] = tags["mcq_type"]
     elif check.get("focus") == "theory":
@@ -270,6 +283,7 @@ def derive_bank(cfg, bank, mapping, now=""):
     qdata = load_json(paths["questions"]) or {}
     questions = qdata.get("questions", [])
     raws = raw_tags.load_raw(bank["id"])
+    bands = load_bands()
     syl = load_json(paths["syllabus"]) or {}
     check = {"kind": bank["kind"], "focus": bank.get("focus"),
              "valid_codes": {o["code"] for o in syl.get("objectives", [])} or None,
@@ -278,7 +292,7 @@ def derive_bank(cfg, bank, mapping, now=""):
     tags, skipped, flagged = {}, [], []
     for q in questions:
         raw = raws.get(q["id"])
-        rec = derive_one(q, raw, check, mapping, now) if raw else None
+        rec = derive_one(q, raw, check, mapping, now, bands) if raw else None
         if rec is None:
             skipped.append(q["id"])
             continue

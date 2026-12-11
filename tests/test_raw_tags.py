@@ -231,3 +231,12 @@ def test_file_under_sections_old_options():
     assert data["sections"][-1] == {"code": "5.3", "title": "C.3 Fibre optics", "chapter": 5, "legacy": True}
     d.file_under_sections(data, {"b": {"subpoints": []}}, mapping)    # tags change: unused old sections go away
     assert [c["num"] for c in data["chapters"]] == [1, 2] and len(data["sections"]) == 1
+
+
+def test_difficulty_band_sets_both_fields():
+    raw = {"model": "m", "tags": r.validate_raw(good(), "mcq")[0]}
+    q = {"id": "p1-1", "refs": [{"year": 2018}]}
+    check = {"kind": "mcq", "valid_codes": {"1.1", "1.2"}}
+    rec = d.derive_one(q, raw, check, MAPPING, "now", {"p1-1": 5})
+    assert rec["band"] == 5 and rec["difficulty"] == 3
+    assert "band" not in d.derive_one(q, raw, check, MAPPING, "now", {})      # not ranked yet: the old 1-3 tag stays

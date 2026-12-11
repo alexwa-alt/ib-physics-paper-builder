@@ -50,6 +50,11 @@
   const statusOK = (q, choice) => (STATUS_CHOICES[choice] || STATUS_CHOICES.current).includes(currencyOf(q));
   const hasCurrency = () => state.questions.some((q) => q.tag?.currency);
   const DIFF_LABEL = { 1: "Easier", 2: "Standard", 3: "Harder" };
+  // Five bands (tagging/difficulty.json): each question ranked against others on its topic. `tag.difficulty` stays 1-3 for the builders.
+  const BAND_LABEL = { 1: "Very easy", 2: "Easy", 3: "Medium", 4: "Hard", 5: "Very hard" };
+  const hasBands = () => state.questions.some((q) => q.tag?.band);
+  const diffKey = (q) => String(hasBands() ? q.tag.band : q.tag.difficulty);
+  const diffLabel = (q) => (hasBands() ? BAND_LABEL[q.tag.band] : DIFF_LABEL[q.tag.difficulty]) || "";
   const PAGE_SIZE = 40;
 
   const state = {
@@ -428,7 +433,7 @@
     $("#f-option-wrap").hidden = !options.length;
     $("#f-option").innerHTML = options.map((o) => chip("option", o, `Option ${o}`)).join("");
     $("#f-status-wrap").hidden = !hasCurrency();
-    $("#f-diffs").innerHTML = Object.entries(DIFF_LABEL).map(([k, v]) => chip("diffs", k, v)).join("");
+    $("#f-diffs").innerHTML = Object.entries(hasBands() ? BAND_LABEL : DIFF_LABEL).map(([k, v]) => chip("diffs", k, v)).join("");
 
     const years = [...new Set(state.questions.flatMap((q) => q.years))].sort();
     const opts = years.map((y) => `<option value="${y}">${state.review ? dayLabel(y) : y}</option>`).join("");
@@ -592,7 +597,7 @@
     if (f.types.size && !q.kinds.some((k) => f.types.has(k))) return false;
     if (!statusOK(q, f.status)) return false;
     if (f.option.size && !f.option.has(q.tag?.option || "")) return false;
-    if (f.diffs.size && !(q.tag && f.diffs.has(String(q.tag.difficulty)))) return false;
+    if (f.diffs.size && !(q.tag && f.diffs.has(diffKey(q)))) return false;
     if (f.subpoint && !(q.tag && q.tag.subpoints.includes(f.subpoint))) return false;
     if (!state.review && f.hidePaper && state.paper.includes(q.id)) return false;
     if (f.text) {
@@ -637,7 +642,7 @@
       return `<span class="tag" title="${esc(o ? o.text : "")}">${esc(c)}</span>`;
     }).join("") +
       q.kinds.map((k) => `<span class="tag">${esc(labels[k] || k)}</span>`).join("") +
-      `<span class="tag">${esc(DIFF_LABEL[q.tag.difficulty] || "")}</span>`;
+      `<span class="tag">${esc(diffLabel(q))}</span>`;
   }
 
   function msHTML(q) {
