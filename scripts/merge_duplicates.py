@@ -36,6 +36,7 @@ from pathlib import Path
 import numpy as np
 from PIL import Image
 
+ROOT_DIR = Path(__file__).resolve().parent.parent
 from common import bank_paths, get_bank, load_config, load_json, save_json, write_manifest
 
 TOKEN = re.compile(r"[a-z0-9]+")
@@ -229,6 +230,79 @@ def find_groups_structured(questions, page_inks, identical_page):
     return groups
 
 
+# ---------------------------------------------------------------- matching on the sidecar text
+TEXT_SIMILARITY = 0.95        # word-sequence similarity needed (difflib ratio); below this the wording or data differ
+DIGIT_MATCH = 0.90            # share of the digits of the shorter text that the other has too
+NOISE_WORDS = {"turn", "over", "question", "continued", "this", "continues", "following", "page"}
+
+
+def text_tokens(text):
+    """Lower-case words and numbers of a question's text; LaTeX markup, figure markers and the leading question number
+    are dropped so that a transcription from a scan and a text-layer copy of the same question compare alike."""
+    t = re.sub(r"\[Figure F\d+\]|\[F\d+\]", " ", text or "")
+    t = re.sub(r"\\[a-zA-Z]+", " ", t).lower()
+    toks = re.findall(r"[a-z]+|\d+", t)
+    if toks and toks[0].isdigit():
+        toks = toks[1:]
+    return [w for w in toks if w not in NOISE_WORDS]
+
+
+def find_groups_by_text(questions, texts, structured):
+    """Groups of questions whose sidecar text is the same question. texts: {question id: text}.
+    Multiple choice must have the same answer letter; structured questions the same total marks and option.
+    Returns (groups of ids, {first id: lowest similarity in its group}). Lowest id first in every group."""
+    import collections
+    import difflib
+    items = {}
+    for q in questions:
+        toks = text_tokens(texts.get(q["id"]))
+        if len(toks) >= 12:
+            key = ((q.get("total"), (q.get("option") or {}).get("letter")) if structured else q.get("answer"))
+            if key is not None and (not structured or key[0]):
+                items[q["id"]] = (key, toks, set(w for w in toks if len(w) > 2), collections.Counter(c for w in toks for c in w if c.isdigit()))
+    index = collections.defaultdict(list)
+    for qid, (_, _, words, _) in items.items():
+        for w in words:
+            index[w].append(qid)
+    parent = {i: i for i in items}
+
+    def find(x):
+        while parent[x] != x:
+            parent[x] = parent[parent[x]]
+            x = parent[x]
+        return x
+
+    worst = {}
+    for qid in sorted(items, key=lambda i: _id_number({"id": i})):
+        key, toks, words, digits = items[qid]
+        hits = collections.Counter()
+        for w in words:
+            if len(index[w]) <= 400:
+                for other in index[w]:
+                    if other != qid:
+                        hits[other] += 1
+        for other, n in hits.items():
+            okey, otoks, owords, odigits = items[other]
+            if okey != key or n < 0.6 * min(len(words), len(owords)) or find(other) == find(qid):
+                continue
+            if abs(len(toks) - len(otoks)) > 0.25 * max(len(toks), len(otoks)):
+                continue
+            small, big = (digits, odigits) if sum(digits.values()) <= sum(odigits.values()) else (odigits, digits)
+            tot = sum(small.values())
+            if tot and sum((small & big).values()) / tot < DIGIT_MATCH:
+                continue
+            ratio = difflib.SequenceMatcher(None, toks, otoks, autojunk=False).ratio()
+            if ratio >= TEXT_SIMILARITY:
+                a, b = sorted((find(qid), find(other)), key=lambda i: _id_number({"id": i}))
+                parent[b] = a
+                worst[a] = min(worst.get(a, 1.0), worst.pop(b, 1.0), ratio)
+    clusters = collections.defaultdict(list)
+    for i in items:
+        clusters[find(i)].append(i)
+    groups = [sorted(m, key=lambda i: _id_number({"id": i})) for m in clusters.values() if len(m) > 1]
+    return groups, {g[0]: worst.get(find(g[0]), 1.0) for g in groups}
+
+
 def merge(questions, tags, placements, groups):
     """Returns (new question list, removed ids). Tags and placements are edited in place."""
     by_id = {q["id"]: q for q in questions}
@@ -276,6 +350,9 @@ def main():
     ap.add_argument("--apply", action="store_true", help="write the change (default: report only)")
     ap.add_argument("--by-image", action="store_true",
                     help="match on the picture alone (use before tagging, when no question text exists yet)")
+    ap.add_argument("--by-text", action="store_true",
+                    help="match on the sidecar text (tagging/fulltext/<bank>.json), for repeats the picture check missed")
+    ap.add_argument("--report", help="write the groups (texts side by side) to this markdown file")
     args = ap.parse_args()
     cfg = load_config()
     structured = get_bank(cfg, args.bank).get("kind") == "structured"
@@ -294,7 +371,22 @@ def main():
                 or same_picture_scaled(pa, pb))
 
     before = qdata["questions"]
-    if structured:
+    if args.by_text:
+        side = load_json(ROOT_DIR / "tagging" / "fulltext" / f"{args.bank}.json", {})
+        texts = {i: v.get("text", "") for i, v in side.items()}
+        groups, worst = find_groups_by_text(before, texts, structured)
+        if args.report:
+            by = {q["id"]: q for q in before}
+            lines = [f"# Text duplicates in {args.bank}", "", f"{len(groups)} groups. Lowest id is kept.", ""]
+            for g in sorted(groups, key=lambda g: worst[g[0]]):
+                lines += [f"## {', '.join(g)}  (lowest similarity {worst[g[0]]:.2f})", ""]
+                for i in g:
+                    r = by[i]["refs"][0]
+                    lines.append(f"- `{i}` {r['paper']} Q{r['q']} {'(answer ' + str(by[i].get('answer')) + ')' if by[i].get('answer') else '(' + str(by[i].get('total')) + ' marks)'}: "
+                                 + " ".join((texts.get(i) or "").split())[:200])
+                lines.append("")
+            Path(args.report).write_text("\n".join(lines), encoding="utf-8")
+    elif structured:
         import tempfile
         tmp = Path(tempfile.mkdtemp())
         cache = {}
