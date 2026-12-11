@@ -53,7 +53,8 @@ QNUM_RE = re.compile(r"\d{1,2}\.")               # a bold "3." at the left margi
 # right on odd pages), so the crop is kept between LEFT_X and RIGHT_X.
 HEADER_Y, FOOTER_Y, LEFT_X, RIGHT_X = 60, 775, 36, 562
 PAD = 8
-# Markscheme table: landscape A4. Question number column ends near x=75, the Total column starts near x=748.
+# Markscheme table: landscape A4. Question number column ends near x=75, the Total column starts near x=748 (720-763 in practice; read from the
+# "Total" heading of each page, MS_TOTAL_X is only the fallback).
 MS_NUM_X, MS_TOTAL_X, MS_LEFT, MS_RIGHT = 75, 748, 44, 807
 # Print size recorded for each image (mm), scaled so mixed banks look consistent on the site.
 QP_SCALE, MS_SCALE = 0.82, 0.70
@@ -141,10 +142,14 @@ def check_cover(doc, first, last, meta, warnings, label):
 
 def check_level(doc, first, last, meta, warnings, label):
     """Warn when the cover or the markscheme's heading names the other level (an HL markscheme filed with an SL paper)."""
-    seen = set()
+    covers, headings = set(), set()          # "Standard level" on the cover; "Physics HL" in the Subject Details line
     for pno in range(first, min(first + 4, last + 1)):
         text = doc[pno].get_text()[:2500]
-        seen |= {"sl" if m.lower() in ("standard", "sl") else "hl" for rx in LEVEL_RES for m in rx.findall(text)}
+        for rx, found in zip(LEVEL_RES, (covers, headings)):
+            found |= {"sl" if m.lower() in ("standard", "sl") else "hl" for m in rx.findall(text)}
+    # The cover decides when it names a level: the IB's own heading is sometimes a typo (the 2025 May SL Paper 1B TZ2
+    # markscheme says "Physics HL" under a "Standard level" cover).
+    seen = covers or headings
     if seen - {meta["level"]}:
         other = "/".join(sorted(x.upper() for x in seen - {meta["level"]}))
         warnings.append(f"{label}: the file names {other} level but it is filed as {meta['level'].upper()} - "
@@ -302,9 +307,13 @@ def ms_segments(doc, first, last, warn):
     the question's first row (2024 papers repeat it on every row); rows without one carry on the question above."""
     out = {}
     cur = None
+    total_x = MS_TOTAL_X                      # where the Total column starts; it moves a little from file to file
     for pno, qword in ms_pages(doc, first, last):
         page = doc[pno]
         words = page.get_text("words")
+        heading = [w[0] for w in words if w[1] < 140 and w[4] == "Total"]
+        if heading:                           # pages that carry rows on have no heading: keep the last position
+            total_x = heading[0] - 8
         borders = table_borders(page)
         if qword is not None:
             below = [b for b in borders if b > qword[1] + 5]   # the border under the heading row, then the rows
@@ -324,7 +333,7 @@ def ms_segments(doc, first, last, warn):
             if cur is None:
                 continue                  # rows before question 1 (none expected)
             tot = [int(w[4].strip("[]")) for w in words
-                   if w[0] >= MS_TOTAL_X and y0 <= w[1] < y1 and re.fullmatch(r"\[?\d{1,2}\]?", w[4])]   # "2" or "[2]"
+                   if w[0] >= total_x and y0 <= w[1] < y1 and re.fullmatch(r"\[?\d{1,2}\]?", w[4])]   # "2" or "[2]"
             marks = tot[-1] if tot else 0
             if blocks and blocks[-1][0] == cur:
                 blocks[-1][2] = y1
