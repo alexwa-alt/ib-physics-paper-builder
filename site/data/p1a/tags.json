@@ -844,7 +844,11 @@
  },
  "p1a-101": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "3.2.4",
+   "4.2.2",
+   "4.3.6"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 3,
@@ -852,9 +856,9 @@
   "band": 4,
   "type": "conceptual",
   "era": "guide2025",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
    "permittivity_permeability_speed_of_light",
@@ -7241,7 +7245,11 @@
  },
  "p1a-345": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "5.2.7",
+   "5.2.8",
+   "5.2.9"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 3,
@@ -7249,9 +7257,9 @@
   "band": 5,
   "type": "calculation",
   "era": "guide2025",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "compton_scattering",
@@ -7770,9 +7778,9 @@
   "band": 4,
   "type": "calculation",
   "era": "guide2016",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "percentage_uncertainty",
@@ -8259,7 +8267,10 @@
  },
  "p1a-416": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "1.2.6",
+   "5.3.5"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -8267,9 +8278,9 @@
   "band": 2,
   "type": "conceptual",
   "era": "guide2016",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
    "fundamental_forces",
@@ -9319,7 +9330,11 @@
  },
  "p1a-453": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "2.1.16",
+   "4.1.4",
+   "4.2.2"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -9327,9 +9342,9 @@
   "band": 3,
   "type": "calculation",
   "era": "guide2016",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
    "sound_intensity",
@@ -10036,7 +10051,11 @@
  },
  "p1a-484": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "2.1.16",
+   "4.1.4",
+   "4.2.2"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 3,
@@ -10044,9 +10063,9 @@
   "band": 4,
   "type": "calculation",
   "era": "guide2016",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
    "intensity_amplitude_relation",
@@ -10348,7 +10367,9 @@
  },
  "p1a-493": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "2.5.2"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -10356,9 +10377,9 @@
   "band": 1,
   "type": "conceptual",
   "era": "guide2016",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
    "photovoltaic_cell",
@@ -10527,9 +10548,9 @@
   "band": 3,
   "type": "calculation",
   "era": "guide2016",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "numerical_answer"
@@ -10590,9 +10611,9 @@
   "band": 4,
   "type": "calculation",
   "era": "guide2016",
-  "currency": "partly",
-  "currency_share": 0.5,
-  "currency_why": "only partly covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "unit_analysis",
@@ -10814,7 +10835,11 @@
  },
  "p1a-507": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "1.2.7",
+   "4.2.3",
+   "5.3.8"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 3,
@@ -10822,9 +10847,9 @@
   "band": 4,
   "type": "conceptual",
   "era": "guide2016",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
    "pair_production",
@@ -10873,7 +10898,10 @@
  },
  "p1a-509": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "5.3.17",
+   "5.3.18"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 3,
@@ -10881,9 +10909,9 @@
   "band": 4,
   "type": "conceptual",
   "era": "guide2016",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "nuclear_energy_levels",
@@ -11524,9 +11552,9 @@
   "band": 3,
   "type": "calculation",
   "era": "guide2016",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "si_base_units",
@@ -12183,7 +12211,10 @@
  },
  "p1a-561": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "5.3.2",
+   "5.3.4"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -12191,9 +12222,9 @@
   "band": 1,
   "type": "conceptual",
   "era": "guide2016",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
    "unified_atomic_mass_unit",
@@ -12846,9 +12877,9 @@
   "band": 3,
   "type": "calculation",
   "era": "guide2016",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "uncertainty_propagation",
@@ -13543,7 +13574,11 @@
  },
  "p1a-602": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "5.3.7",
+   "5.3.8",
+   "5.3.9"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -13551,9 +13586,9 @@
   "band": 3,
   "type": "conceptual",
   "era": "guide2016",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
    "conservation_laws_particle_physics",
@@ -14172,7 +14207,10 @@
  },
  "p1a-622": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "1.1.4",
+   "1.3.6"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -14180,9 +14218,9 @@
   "band": 1,
   "type": "conceptual",
   "era": "guide2016",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
    "scalar_vector_distinction",
@@ -14776,9 +14814,9 @@
   "band": 2,
   "type": "conceptual",
   "era": "guide2016",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "scalar_vs_vector"
@@ -15412,9 +15450,9 @@
   "band": 2,
   "type": "conceptual",
   "era": "guide2016",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "parallax_error",
@@ -15866,7 +15904,11 @@
  },
  "p1a-696": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "2.5.13",
+   "2.5.14",
+   "2.5.5"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 3,
@@ -15874,9 +15916,9 @@
   "band": 4,
   "type": "calculation",
   "era": "guide2016",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
    "kirchhoff_voltage_law",
@@ -16499,7 +16541,10 @@
  },
  "p1a-715": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "1.3.10",
+   "2.5.12"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -16507,9 +16552,9 @@
   "band": 3,
   "type": "calculation",
   "era": "guide2016",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
    "transformer_efficiency",
@@ -16695,9 +16740,9 @@
   "band": 1,
   "type": "calculation",
   "era": "guide2016",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "significant_figures"
@@ -16725,9 +16770,9 @@
   "band": 2,
   "type": "calculation",
   "era": "guide2016",
-  "currency": "partly",
-  "currency_share": 0.5,
-  "currency_why": "only partly covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "percentage_uncertainty",
@@ -17081,7 +17126,11 @@
  },
  "p1a-738": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "2.5.13",
+   "2.5.14",
+   "2.5.5"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -17089,9 +17138,9 @@
   "band": 3,
   "type": "calculation",
   "era": "guide2016",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
    "kirchhoff_voltage_law",
@@ -17285,9 +17334,9 @@
   "band": 3,
   "type": "calculation",
   "era": "guide2016",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "fractional_uncertainty",
@@ -19306,7 +19355,11 @@
  },
  "p1a-810": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "1.2.7",
+   "4.2.3",
+   "5.3.8"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -19314,9 +19367,9 @@
   "band": 3,
   "type": "conceptual",
   "era": "guide2016",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
    "conservation_laws",
@@ -19873,7 +19926,11 @@
  },
  "p1a-827": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "5.2.1",
+   "5.2.2",
+   "5.2.3"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -19881,9 +19938,9 @@
   "band": 3,
   "type": "calculation",
   "era": "guide2016",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "photoelectric_effect",
@@ -19905,7 +19962,10 @@
  },
  "p1a-828": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "5.2.4",
+   "5.2.5"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -19913,9 +19973,9 @@
   "band": 1,
   "type": "conceptual",
   "era": "guide2016",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "wave_particle_duality",
@@ -19998,7 +20058,10 @@
  },
  "p1a-832": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "1.1.1",
+   "1.5.4"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -20006,9 +20069,9 @@
   "band": 2,
   "type": "graph_or_diagram",
   "era": "guide2016",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
    "relative_velocity",
@@ -20141,9 +20204,9 @@
   "band": 2,
   "type": "conceptual",
   "era": "guide2016",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "units_of_constant",
@@ -20539,7 +20602,10 @@
  },
  "p1a-862": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "1.1.1",
+   "1.5.4"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -20547,9 +20613,9 @@
   "band": 3,
   "type": "graph_or_diagram",
   "era": "guide2016",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "vector_subtraction",
@@ -21225,9 +21291,9 @@
   "band": 2,
   "type": "calculation",
   "era": "guide2016",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "percentage_uncertainty",
@@ -22948,7 +23014,10 @@
  },
  "p1a-951": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "4.2.10",
+   "4.3.6"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -22956,9 +23025,9 @@
   "band": 3,
   "type": "graph_or_diagram",
   "era": "guide2016",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
    "magnetic_field_of_long_straight_wire",
@@ -23082,7 +23151,11 @@
  },
  "p1a-957": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "5.3.7",
+   "5.3.8",
+   "5.3.9"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 3,
@@ -23090,9 +23163,9 @@
   "band": 4,
   "type": "conceptual",
   "era": "guide2016",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
    "conservation_laws_particle_physics",
@@ -23123,9 +23196,9 @@
   "band": 2,
   "type": "calculation",
   "era": "guide2016",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "percentage_uncertainty"
@@ -23150,9 +23223,9 @@
   "band": 4,
   "type": "calculation",
   "era": "guide2016",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "dimensional_analysis",
@@ -24455,9 +24528,9 @@
   "band": 3,
   "type": "calculation",
   "era": "guide2016",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "fractional_uncertainty_propagation",
@@ -24476,7 +24549,10 @@
  },
  "p1a-1002": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "5.2.4",
+   "5.2.5"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 3,
@@ -24484,9 +24560,9 @@
   "band": 4,
   "type": "calculation",
   "era": "guide2016",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "heisenberg_uncertainty_principle",
@@ -25339,7 +25415,10 @@
  },
  "p1a-1028": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "1.3.10",
+   "2.5.12"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 3,
@@ -25347,9 +25426,9 @@
   "band": 4,
   "type": "calculation",
   "era": "guide2016",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
    "transformer_turns_ratio",
@@ -25577,7 +25656,11 @@
  },
  "p1a-1035": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "5.3.7",
+   "5.3.8",
+   "5.3.9"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -25585,9 +25668,9 @@
   "band": 3,
   "type": "conceptual",
   "era": "guide2016",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
    "conservation_laws_nuclear",
@@ -25682,7 +25765,11 @@
  },
  "p1a-1038": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "5.2.1",
+   "5.2.2",
+   "5.2.3"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -25690,9 +25777,9 @@
   "band": 3,
   "type": "conceptual",
   "era": "guide2016",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "photoelectric_effect",
@@ -25796,9 +25883,9 @@
   "band": 2,
   "type": "calculation",
   "era": "guide2016",
-  "currency": "partly",
-  "currency_share": 0.5,
-  "currency_why": "only partly covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "percentage_uncertainty",
@@ -25828,9 +25915,9 @@
   "band": 4,
   "type": "calculation",
   "era": "guide2016",
-  "currency": "partly",
-  "currency_share": 0.5,
-  "currency_why": "only partly covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "dimensional_analysis",
@@ -26897,7 +26984,10 @@
  },
  "p1a-1097": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "5.3.8",
+   "5.3.9"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 3,
@@ -26905,9 +26995,9 @@
   "band": 5,
   "type": "graph_or_diagram",
   "era": "guide2016",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
    "feynman_diagram",
@@ -26964,9 +27054,9 @@
   "band": 3,
   "type": "calculation",
   "era": "guide2016",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "si_base_units",
@@ -26998,9 +27088,9 @@
   "band": 4,
   "type": "graph_or_diagram",
   "era": "guide2016",
-  "currency": "partly",
-  "currency_share": 0.5,
-  "currency_why": "only partly covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "terminal_velocity",
@@ -27606,7 +27696,10 @@
  },
  "p1a-1120": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "4.2.6",
+   "5.1.2"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -27614,9 +27707,9 @@
   "band": 3,
   "type": "conceptual",
   "era": "guide2016",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
    "charge_to_mass_ratio",
@@ -28167,7 +28260,10 @@
  },
  "p1a-1137": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "5.2.4",
+   "5.2.5"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -28175,9 +28271,9 @@
   "band": 1,
   "type": "conceptual",
   "era": "guide2016",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "quantum_tunnelling",
@@ -28197,7 +28293,10 @@
  },
  "p1a-1138": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "5.2.6",
+   "5.2.7"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -28205,9 +28304,9 @@
   "band": 2,
   "type": "conceptual",
   "era": "guide2016",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
    "photon_momentum",
@@ -28878,9 +28977,9 @@
   "band": 3,
   "type": "conceptual",
   "era": "guide2016",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "energy_density",
@@ -29622,7 +29721,10 @@
  },
  "p1a-1193": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "5.2.4",
+   "5.2.5"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -29630,9 +29732,9 @@
   "band": 2,
   "type": "conceptual",
   "era": "guide2016",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "paradigm_shift",
@@ -29687,7 +29789,11 @@
  },
  "p1a-1195": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "1.3.1",
+   "1.3.2",
+   "1.3.3"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -29695,9 +29801,9 @@
   "band": 1,
   "type": "conceptual",
   "era": "guide2016",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "energy_transfer",
@@ -30091,7 +30197,11 @@
  },
  "p1a-1207": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "5.2.1",
+   "5.2.2",
+   "5.2.3"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -30099,9 +30209,9 @@
   "band": 2,
   "type": "conceptual",
   "era": "guide2016",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "photoelectric_effect",
@@ -30158,7 +30268,10 @@
  },
  "p1a-1209": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "5.1.5",
+   "5.2.6"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -30166,9 +30279,9 @@
   "band": 2,
   "type": "calculation",
   "era": "guide2016",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "photon_energy",
@@ -30228,9 +30341,9 @@
   "band": 1,
   "type": "conceptual",
   "era": "guide2016",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "scalar_vs_vector"
@@ -30813,9 +30926,9 @@
   "band": 4,
   "type": "graph_or_diagram",
   "era": "guide2016",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "line_of_best_fit_uncertainty",
@@ -31519,7 +31632,10 @@
  },
  "p1a-1262": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "5.3.2",
+   "5.3.5"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -31527,9 +31643,9 @@
   "band": 3,
   "type": "conceptual",
   "era": "guide2016",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "binding_energy",
@@ -32164,9 +32280,9 @@
   "band": 2,
   "type": "calculation",
   "era": "guide2016",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "absolute_uncertainty",
@@ -33497,7 +33613,10 @@
  },
  "p1a-1321": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "1.1.4",
+   "1.2.3"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -33505,9 +33624,9 @@
   "band": 2,
   "type": "conceptual",
   "era": "guide2016",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
    "scalar_vector_quantities"
@@ -34044,7 +34163,10 @@
  },
  "p1a-1347": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "5.3.8",
+   "5.3.9"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -34052,9 +34174,9 @@
   "band": 3,
   "type": "conceptual",
   "era": "guide2016",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
    "charge_conservation",
@@ -34588,9 +34710,9 @@
   "band": 3,
   "type": "calculation",
   "era": "guide2016",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "fractional_uncertainty_propagation",
@@ -35276,7 +35398,10 @@
  },
  "p1a-1402": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "5.3.8",
+   "5.3.9"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 3,
@@ -35284,9 +35409,9 @@
   "band": 4,
   "type": "conceptual",
   "era": "guide2016",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
    "feynman_diagram",
@@ -35787,7 +35912,10 @@
  },
  "p1a-1418": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "5.2.4",
+   "5.2.5"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -35795,9 +35923,9 @@
   "band": 3,
   "type": "conceptual",
   "era": "guide2016",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "heisenberg_uncertainty_principle",
@@ -36521,9 +36649,9 @@
   "band": 3,
   "type": "calculation",
   "era": "guide2016",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "intensity_definition",
@@ -36582,9 +36710,9 @@
   "band": 3,
   "type": "calculation",
   "era": "guide2016",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "absolute_uncertainty_propagation",
@@ -37885,9 +38013,9 @@
   "band": 3,
   "type": "calculation",
   "era": "guide2016",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "uncertainty_propagation",
@@ -37918,9 +38046,9 @@
   "band": 4,
   "type": "graph_or_diagram",
   "era": "guide2016",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "gradient_uncertainty",
@@ -38630,7 +38758,10 @@
  },
  "p1a-1513": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "1.2.6",
+   "5.3.5"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -38638,9 +38769,9 @@
   "band": 2,
   "type": "conceptual",
   "era": "guide2016",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
    "fundamental_forces",
@@ -38761,7 +38892,11 @@
  },
  "p1a-1517": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "1.3.11",
+   "2.2.10",
+   "2.2.7"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -38769,9 +38904,9 @@
   "band": 1,
   "type": "conceptual",
   "era": "guide2016",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
    "fossil_fuel_depletion",
@@ -39264,9 +39399,9 @@
   "band": 3,
   "type": "calculation",
   "era": "guide2016",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "repeated_measurement_uncertainty",
@@ -40265,9 +40400,9 @@
   "band": 3,
   "type": "calculation",
   "era": "guide2016",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "percentage_uncertainty",
@@ -40702,7 +40837,11 @@
  },
  "p1a-1605": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "2.1.16",
+   "4.1.4",
+   "4.2.2"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 3,
@@ -40710,9 +40849,9 @@
   "band": 4,
   "type": "calculation",
   "era": "guide2016",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
    "intensity_amplitude_relation",
@@ -40909,7 +41048,10 @@
  },
  "p1a-1611": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "5.3.2",
+   "5.3.4"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -40917,9 +41059,9 @@
   "band": 1,
   "type": "conceptual",
   "era": "guide2016",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
    "unified_atomic_mass_unit"
@@ -41392,7 +41534,9 @@
  },
  "p1a-1625": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "2.5.12"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -41400,9 +41544,9 @@
   "band": 2,
   "type": "conceptual",
   "era": "guide2016",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
    "transformer",
@@ -41453,7 +41597,11 @@
  },
  "p1a-1627": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "5.2.1",
+   "5.2.2",
+   "5.2.3"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 3,
@@ -41461,9 +41609,9 @@
   "band": 4,
   "type": "calculation",
   "era": "guide2016",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "photoelectric_effect",
@@ -42265,9 +42413,9 @@
   "band": 3,
   "type": "calculation",
   "era": "guide2016",
-  "currency": "partly",
-  "currency_share": 0.5,
-  "currency_why": "only partly covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "uncertainty_propagation",
@@ -42832,7 +42980,10 @@
  },
  "p1a-1679": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "4.2.10",
+   "4.3.6"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -42840,9 +42991,9 @@
   "band": 2,
   "type": "calculation",
   "era": "guide2016",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
    "magnetic_field_of_current",
@@ -42970,7 +43121,11 @@
  },
  "p1a-1683": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "5.3.7",
+   "5.3.8",
+   "5.3.9"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -42978,9 +43133,9 @@
   "band": 3,
   "type": "conceptual",
   "era": "guide2016",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
    "conservation_laws_particle_physics",
@@ -43574,9 +43729,9 @@
   "band": 3,
   "type": "calculation",
   "era": "guide2016",
-  "currency": "partly",
-  "currency_share": 0.5,
-  "currency_why": "only partly covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "order_of_magnitude",
@@ -44371,7 +44526,11 @@
  },
  "p1a-1724": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "1.2.7",
+   "4.2.3",
+   "5.3.8"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -44379,9 +44538,9 @@
   "band": 3,
   "type": "conceptual",
   "era": "guide2016",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
    "conservation_laws",
@@ -44713,7 +44872,9 @@
  },
  "p1a-1734": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "2.5.12"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -44721,9 +44882,9 @@
   "band": 2,
   "type": "conceptual",
   "era": "guide2016",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
    "step_up_transformer",
@@ -44970,9 +45131,9 @@
   "band": 3,
   "type": "calculation",
   "era": "guide2016",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "percentage_uncertainty",
@@ -45477,9 +45638,9 @@
   "band": 2,
   "type": "graph_or_diagram",
   "era": "guide2016",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "percentage_uncertainty",
@@ -46669,7 +46830,10 @@
  },
  "p1a-1820": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "5.3.8",
+   "5.3.9"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 3,
@@ -46677,9 +46841,9 @@
   "band": 4,
   "type": "conceptual",
   "era": "guide2016",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
    "lepton_number_conservation",
@@ -46996,7 +47160,11 @@
  },
  "p1a-1830": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "4.1.14",
+   "4.1.6",
+   "4.1.7"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 3,
@@ -47004,9 +47172,9 @@
   "band": 4,
   "type": "calculation",
   "era": "guide2016",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "orbital_energy",
@@ -47191,7 +47359,11 @@
  },
  "p1a-1836": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "5.2.1",
+   "5.2.2",
+   "5.2.3"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 3,
@@ -47199,9 +47371,9 @@
   "band": 4,
   "type": "graph_or_diagram",
   "era": "guide2016",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "photoelectric_effect",
@@ -47948,9 +48120,9 @@
   "band": 3,
   "type": "calculation",
   "era": "guide2016",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "fractional_uncertainty",
@@ -48410,7 +48582,10 @@
  },
  "p1a-1955": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "4.2.10",
+   "4.3.6"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 3,
@@ -48418,9 +48593,9 @@
   "band": 4,
   "type": "graph_or_diagram",
   "era": "guide2016",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
    "magnetic_field_of_long_straight_wire",
@@ -48540,7 +48715,10 @@
  },
  "p1a-1959": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "1.2.6",
+   "5.3.5"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -48548,9 +48726,9 @@
   "band": 2,
   "type": "conceptual",
   "era": "guide2016",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
    "fundamental_forces",
@@ -49053,7 +49231,9 @@
  },
  "p1a-1974": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "2.5.12"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -49061,9 +49241,9 @@
   "band": 2,
   "type": "conceptual",
   "era": "guide2016",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
    "power_transmission_losses",
@@ -49285,9 +49465,9 @@
   "band": 3,
   "type": "calculation",
   "era": "guide2016",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "absolute_uncertainty_propagation",
@@ -49628,7 +49808,11 @@
  },
  "p1a-1991": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "2.1.16",
+   "4.1.4",
+   "4.2.2"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -49636,9 +49820,9 @@
   "band": 3,
   "type": "calculation",
   "era": "guide2016",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
    "inverse_square_law",
@@ -50043,7 +50227,10 @@
  },
  "p1a-2003": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "1.3.10",
+   "1.3.9"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -50051,9 +50238,9 @@
   "band": 3,
   "type": "conceptual",
   "era": "guide2016",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
    "wind_power",
@@ -50642,9 +50829,9 @@
   "band": 3,
   "type": "calculation",
   "era": "guide2016",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "order_of_magnitude",
@@ -50873,7 +51060,9 @@
  },
  "p1a-2037": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "2.1.16"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 3,
@@ -50881,9 +51070,9 @@
   "band": 4,
   "type": "calculation",
   "era": "guide2016",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
    "inverse_square_law_intensity",
@@ -51046,7 +51235,10 @@
  },
  "p1a-2047": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "4.2.6",
+   "5.1.2"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -51054,9 +51246,9 @@
   "band": 3,
   "type": "conceptual",
   "era": "guide2016",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
    "charge_to_mass_ratio",
@@ -51760,9 +51952,9 @@
   "band": 3,
   "type": "calculation",
   "era": "guide2016",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "fractional_uncertainty",
@@ -51789,9 +51981,9 @@
   "band": 3,
   "type": "conceptual",
   "era": "guide2016",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "fractional_uncertainty",
@@ -52294,7 +52486,10 @@
  },
  "p1a-2097": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "4.2.10",
+   "4.3.6"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -52302,9 +52497,9 @@
   "band": 3,
   "type": "graph_or_diagram",
   "era": "guide2016",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
    "magnetic_field_of_long_straight_wire",
@@ -52490,9 +52685,9 @@
   "band": 1,
   "type": "conceptual",
   "era": "guide2016",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "peer_review",
@@ -53066,9 +53261,9 @@
   "band": 3,
   "type": "graph_or_diagram",
   "era": "guide2009",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "random_and_systematic_error",
@@ -53122,7 +53317,11 @@
  },
  "p1a-2123": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "1.3.1",
+   "1.3.2",
+   "1.3.3"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -53130,9 +53329,9 @@
   "band": 2,
   "type": "conceptual",
   "era": "guide2009",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "energy_transfer",
@@ -53852,7 +54051,9 @@
  },
  "p1a-2145": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "2.5.12"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -53860,9 +54061,9 @@
   "band": 1,
   "type": "conceptual",
   "era": "guide2009",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
    "step_up_transformer",
@@ -54395,9 +54596,9 @@
   "band": 3,
   "type": "calculation",
   "era": "guide2009",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "order_of_magnitude_estimation",
@@ -54937,7 +55138,10 @@
  },
  "p1a-2177": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "5.2.5",
+   "5.2.6"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -54945,9 +55149,9 @@
   "band": 2,
   "type": "conceptual",
   "era": "guide2009",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "de_broglie_wavelength",
@@ -55669,7 +55873,11 @@
  },
  "p1a-2199": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "5.2.1",
+   "5.2.2",
+   "5.2.3"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -55677,9 +55885,9 @@
   "band": 1,
   "type": "conceptual",
   "era": "guide2009",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "photoelectric_effect",
@@ -55737,9 +55945,9 @@
   "band": 2,
   "type": "calculation",
   "era": "guide2009",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "unit_conversion",
@@ -56120,7 +56328,10 @@
  },
  "p1a-2228": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "2.2.5",
+   "2.5.2"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -56128,9 +56339,9 @@
   "band": 2,
   "type": "conceptual",
   "era": "guide2009",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
    "solar_energy_power_density",
@@ -56160,9 +56371,9 @@
   "band": 2,
   "type": "conceptual",
   "era": "guide2009",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "accuracy_vs_precision",
@@ -56510,7 +56721,10 @@
  },
  "p1a-2251": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "4.2.10",
+   "4.3.6"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -56518,9 +56732,9 @@
   "band": 2,
   "type": "graph_or_diagram",
   "era": "guide2009",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
    "magnetic_field_of_long_straight_wire",
@@ -58079,9 +58293,9 @@
   "band": 2,
   "type": "conceptual",
   "era": "guide2009",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "accuracy_vs_precision",
@@ -58617,7 +58831,9 @@
  },
  "p1a-2331": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "5.1.7"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 3,
@@ -58625,9 +58841,9 @@
   "band": 4,
   "type": "calculation",
   "era": "guide2009",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
    "nuclear_radius",
@@ -58656,9 +58872,9 @@
   "band": 4,
   "type": "calculation",
   "era": "guide2009",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "uncertainty_propagation",
@@ -59535,7 +59751,11 @@
  },
  "p1a-2358": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "5.2.1",
+   "5.2.2",
+   "5.2.3"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -59543,9 +59763,9 @@
   "band": 2,
   "type": "calculation",
   "era": "guide2009",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "photoelectric_effect",
@@ -59567,7 +59787,10 @@
  },
  "p1a-2359": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "5.2.5",
+   "5.2.6"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 3,
@@ -59575,9 +59798,9 @@
   "band": 4,
   "type": "calculation",
   "era": "guide2009",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "de_broglie_wavelength",
@@ -59598,7 +59821,10 @@
  },
  "p1a-2360": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "5.2.4",
+   "5.2.5"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -59606,9 +59832,9 @@
   "band": 2,
   "type": "conceptual",
   "era": "guide2009",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "schrodinger_model",
@@ -59762,7 +59988,11 @@
  },
  "p1a-2365": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "5.2.1",
+   "5.2.2",
+   "5.2.3"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -59770,9 +60000,9 @@
   "band": 1,
   "type": "conceptual",
   "era": "guide2009",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "quantum_efficiency",
@@ -59976,9 +60206,9 @@
   "band": 2,
   "type": "calculation",
   "era": "guide2009",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "absolute_uncertainty",
@@ -60937,7 +61167,10 @@
  },
  "p1a-2400": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "5.2.4",
+   "5.2.5"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -60945,9 +61178,9 @@
   "band": 1,
   "type": "conceptual",
   "era": "guide2009",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "schrodinger_model",
@@ -61063,7 +61296,10 @@
  },
  "p1a-2404": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "1.3.10",
+   "1.3.11"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -61071,9 +61307,9 @@
   "band": 3,
   "type": "conceptual",
   "era": "guide2009",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
    "energy_density_of_fuel",
@@ -61232,7 +61468,11 @@
  },
  "p1a-2409": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "5.2.1",
+   "5.2.2",
+   "5.2.3"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -61240,9 +61480,9 @@
   "band": 2,
   "type": "calculation",
   "era": "guide2009",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "photoelectric_effect",
@@ -61536,7 +61776,10 @@
  },
  "p1a-2426": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "2.5.5",
+   "4.2.16"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -61544,9 +61787,9 @@
   "band": 3,
   "type": "calculation",
   "era": "guide2009",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "electric_potential_energy_change",
@@ -62313,9 +62556,9 @@
   "band": 2,
   "type": "conceptual",
   "era": "guide2009",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "si_base_units",
@@ -62343,9 +62586,9 @@
   "band": 4,
   "type": "calculation",
   "era": "guide2009",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "percentage_uncertainty",
@@ -63450,7 +63693,10 @@
  },
  "p1a-2504": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "5.2.5",
+   "5.2.6"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 3,
@@ -63458,9 +63704,9 @@
   "band": 4,
   "type": "graph_or_diagram",
   "era": "guide2009",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "heisenberg_uncertainty_principle",
@@ -63640,7 +63886,11 @@
  },
  "p1a-2510": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "5.2.1",
+   "5.2.2",
+   "5.2.3"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -63648,9 +63898,9 @@
   "band": 2,
   "type": "conceptual",
   "era": "guide2009",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "photoelectric_effect",
@@ -64034,7 +64284,10 @@
  },
  "p1a-2529": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "4.2.10",
+   "4.3.6"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 3,
@@ -64042,9 +64295,9 @@
   "band": 4,
   "type": "graph_or_diagram",
   "era": "guide2009",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
    "magnetic_field_of_current",
@@ -64237,9 +64490,9 @@
   "band": 3,
   "type": "calculation",
   "era": "guide2009",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "percentage_uncertainty",
@@ -64304,9 +64557,9 @@
   "band": 2,
   "type": "calculation",
   "era": "guide2009",
-  "currency": "partly",
-  "currency_share": 0.5,
-  "currency_why": "only partly covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "terminal_velocity",
@@ -65206,7 +65459,10 @@
  },
  "p1a-2570": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "5.1.10",
+   "5.1.3"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -65214,9 +65470,9 @@
   "band": 3,
   "type": "graph_or_diagram",
   "era": "guide2009",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
    "particle_in_a_box",
@@ -65235,7 +65491,9 @@
  },
  "p1a-2571": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "5.1.7"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 3,
@@ -65243,9 +65501,9 @@
   "band": 4,
   "type": "calculation",
   "era": "guide2009",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
    "heisenberg_uncertainty_principle",
@@ -65560,9 +65818,9 @@
   "band": 2,
   "type": "calculation",
   "era": "guide2009",
-  "currency": "partly",
-  "currency_share": 0.5,
-  "currency_why": "only partly covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "percentage_uncertainty",
@@ -66517,7 +66775,10 @@
  },
  "p1a-2610": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "5.2.5",
+   "5.2.6"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 3,
@@ -66525,9 +66786,9 @@
   "band": 4,
   "type": "conceptual",
   "era": "guide2009",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "heisenberg_uncertainty_principle",
@@ -66892,9 +67153,9 @@
   "band": 2,
   "type": "conceptual",
   "era": "guide2009",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "si_base_units",
@@ -67255,7 +67516,10 @@
  },
  "p1a-2639": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "2.5.13",
+   "2.5.15"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -67263,9 +67527,9 @@
   "band": 3,
   "type": "conceptual",
   "era": "guide2009",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
    "light_dependent_resistor",
@@ -67416,7 +67680,9 @@
  },
  "p1a-2650": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "2.1.9"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -67424,9 +67690,9 @@
   "band": 3,
   "type": "conceptual",
   "era": "guide2009",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "heat_capacity",
@@ -67454,9 +67720,9 @@
   "band": 1,
   "type": "conceptual",
   "era": "guide2009",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "random_error",
@@ -67485,9 +67751,9 @@
   "band": 2,
   "type": "conceptual",
   "era": "guide2009",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "scalar_vs_vector",
@@ -67986,7 +68252,11 @@
  },
  "p1a-2680": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "2.2.10",
+   "2.2.3",
+   "2.2.7"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -67994,9 +68264,9 @@
   "band": 3,
   "type": "conceptual",
   "era": "guide2009",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
    "carbon_fixation",
@@ -68924,7 +69194,10 @@
  },
  "p1a-2708": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "5.2.5",
+   "5.2.6"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 3,
@@ -68932,9 +69205,9 @@
   "band": 4,
   "type": "calculation",
   "era": "guide2009",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "de_broglie_wavelength",
@@ -70466,7 +70739,10 @@
  },
  "p1a-2767": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "2.5.3",
+   "2.5.8"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -70474,9 +70750,9 @@
   "band": 1,
   "type": "conceptual",
   "era": "guide2009",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
    "ideal_ammeter",
@@ -70940,7 +71216,10 @@
  },
  "p1a-2781": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "5.2.5",
+   "5.2.6"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -70948,9 +71227,9 @@
   "band": 3,
   "type": "calculation",
   "era": "guide2009",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "electron_in_box",
@@ -71106,7 +71385,11 @@
  },
  "p1a-2786": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "2.2.10",
+   "2.2.4",
+   "2.2.7"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -71114,9 +71397,9 @@
   "band": 3,
   "type": "conceptual",
   "era": "guide2009",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "enhanced_greenhouse_effect",
@@ -71261,9 +71544,9 @@
   "band": 1,
   "type": "conceptual",
   "era": "guide2009",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "si_base_units",
@@ -71518,7 +71801,10 @@
  },
  "p1a-2799": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "2.1.1",
+   "2.1.8"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -71526,9 +71812,9 @@
   "band": 3,
   "type": "conceptual",
   "era": "guide2009",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
    "evaporation",
@@ -71858,7 +72144,10 @@
  },
  "p1a-2809": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "3.3.12",
+   "3.3.3"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -71866,9 +72155,9 @@
   "band": 2,
   "type": "conceptual",
   "era": "guide2009",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
    "resolution_of_microscope",
@@ -72602,9 +72891,9 @@
   "band": 2,
   "type": "conceptual",
   "era": "guide2009",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "order_of_magnitude",
@@ -73064,7 +73353,11 @@
  },
  "p1a-2855": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "2.2.10",
+   "2.2.4",
+   "2.2.7"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -73072,9 +73365,9 @@
   "band": 2,
   "type": "conceptual",
   "era": "guide2009",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "acid_rain",
@@ -73708,9 +74001,9 @@
   "band": 1,
   "type": "graph_or_diagram",
   "era": "guide2009",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "linear_graph_equation",
@@ -73737,9 +74030,9 @@
   "band": 3,
   "type": "calculation",
   "era": "guide2009",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "percentage_uncertainty",
@@ -74315,9 +74608,9 @@
   "band": 3,
   "type": "calculation",
   "era": "guide2009",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "energy_unit_conversion",
@@ -74538,7 +74831,9 @@
  },
  "p1a-2916": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "2.1.9"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 3,
@@ -74546,9 +74841,9 @@
   "band": 5,
   "type": "conceptual",
   "era": "guide2009",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "unit_analysis",
@@ -75003,7 +75298,11 @@
  },
  "p1a-2930": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "5.2.1",
+   "5.2.2",
+   "5.2.3"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -75011,9 +75310,9 @@
   "band": 2,
   "type": "calculation",
   "era": "guide2009",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "quantum_efficiency",
@@ -75041,9 +75340,9 @@
   "band": 1,
   "type": "graph_or_diagram",
   "era": "guide2009",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "linear_graph_interpretation",
@@ -75070,9 +75369,9 @@
   "band": 2,
   "type": "conceptual",
   "era": "guide2009",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "systematic_error",
@@ -75557,7 +75856,9 @@
  },
  "p1a-2955": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "1.3.11"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -75565,9 +75866,9 @@
   "band": 1,
   "type": "conceptual",
   "era": "guide2009",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
    "renewable_energy_sources",
@@ -75662,9 +75963,9 @@
   "band": 1,
   "type": "calculation",
   "era": "guide2009",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "powers_of_ten"
@@ -76607,7 +76908,10 @@
  },
  "p1a-2990": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "5.1.10",
+   "5.1.3"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -76615,9 +76919,9 @@
   "band": 3,
   "type": "graph_or_diagram",
   "era": "guide2009",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
    "quantized_energy_levels",
@@ -78077,7 +78381,9 @@
  },
  "p1a-3034": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "2.1.9"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -78085,9 +78391,9 @@
   "band": 2,
   "type": "conceptual",
   "era": "guide2009",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
    "specific_heat_capacity",
@@ -78108,7 +78414,9 @@
  },
  "p1a-3035": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "2.5.2"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -78116,9 +78424,9 @@
   "band": 1,
   "type": "conceptual",
   "era": "guide2009",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
    "solar_energy_conversion",
@@ -78306,9 +78614,9 @@
   "band": 2,
   "type": "conceptual",
   "era": "guide2009",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "accuracy_vs_precision",
@@ -78766,9 +79074,9 @@
   "band": 3,
   "type": "calculation",
   "era": "guide2009",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "uncertainty_propagation",
@@ -79309,9 +79617,9 @@
   "band": 3,
   "type": "calculation",
   "era": "guide2009",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "uncertainty_propagation",
@@ -80281,7 +80589,10 @@
  },
  "p1a-3130": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "5.2.4",
+   "5.2.5"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 3,
@@ -80289,9 +80600,9 @@
   "band": 5,
   "type": "calculation",
   "era": "guide2009",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "heisenberg_uncertainty_principle",
@@ -80413,7 +80724,9 @@
  },
  "p1a-3134": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "2.5.2"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -80421,9 +80734,9 @@
   "band": 2,
   "type": "conceptual",
   "era": "guide2009",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
    "photovoltaic_cell",
@@ -80589,7 +80902,11 @@
  },
  "p1a-3140": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "5.2.1",
+   "5.2.2",
+   "5.2.3"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -80597,9 +80914,9 @@
   "band": 2,
   "type": "calculation",
   "era": "guide2009",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "quantum_efficiency",
@@ -80618,7 +80935,10 @@
  },
  "p1a-3142": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "1.1.4",
+   "1.2.3"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -80626,9 +80946,9 @@
   "band": 2,
   "type": "conceptual",
   "era": "guide2009",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
    "scalar_vector_quantities"
@@ -81059,9 +81379,9 @@
   "band": 3,
   "type": "calculation",
   "era": "guide2009",
-  "currency": "partly",
-  "currency_share": 0.5,
-  "currency_why": "only partly covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "dimensional_analysis",
@@ -81090,9 +81410,9 @@
   "band": 3,
   "type": "calculation",
   "era": "guide2009",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "percentage_uncertainty",
@@ -82189,7 +82509,9 @@
  },
  "p1a-3205": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "1.3.11"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -82197,9 +82519,9 @@
   "band": 2,
   "type": "conceptual",
   "era": "guide2009",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
    "non_renewable_fuels",
@@ -82396,9 +82718,9 @@
   "band": 2,
   "type": "calculation",
   "era": "guide2009",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "energy_units",
@@ -83509,7 +83831,10 @@
  },
  "p1a-3244": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "1.3.1",
+   "1.3.10"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -83517,9 +83842,9 @@
   "band": 1,
   "type": "conceptual",
   "era": "guide2009",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
    "energy_degradation",
@@ -83746,9 +84071,9 @@
   "band": 2,
   "type": "calculation",
   "era": "guide2009",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "percentage_uncertainty",
@@ -84259,9 +84584,9 @@
   "band": 3,
   "type": "calculation",
   "era": "guide2009",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "uncertainty_propagation",
@@ -86067,9 +86392,9 @@
   "band": 1,
   "type": "conceptual",
   "era": "guide2009",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "si_base_units",
@@ -86099,9 +86424,9 @@
   "band": 3,
   "type": "calculation",
   "era": "guide2009",
-  "currency": "partly",
-  "currency_share": 0.5,
-  "currency_why": "only partly covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "percentage_uncertainty",
@@ -86640,7 +86965,9 @@
  },
  "p1a-3379": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "2.1.9"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 3,
@@ -86648,9 +86975,9 @@
   "band": 4,
   "type": "calculation",
   "era": "guide2009",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "unit_derivation",
@@ -86679,9 +87006,9 @@
   "band": 3,
   "type": "calculation",
   "era": "guide2009",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "unit_derivation",
@@ -87622,7 +87949,11 @@
  },
  "p1a-3409": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "5.2.1",
+   "5.2.2",
+   "5.2.3"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 3,
@@ -87630,9 +87961,9 @@
   "band": 4,
   "type": "conceptual",
   "era": "guide2009",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "photoelectric_effect",
@@ -88022,7 +88353,10 @@
  },
  "p1a-3421": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "5.1.2",
+   "5.3.7"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -88030,9 +88364,9 @@
   "band": 2,
   "type": "calculation",
   "era": "guide2009",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "order_of_magnitude",
@@ -89384,7 +89718,9 @@
  },
  "p1a-3462": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "1.1.8"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -89392,9 +89728,9 @@
   "band": 1,
   "type": "calculation",
   "era": "guide2009",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "vector_resolution",
@@ -89861,9 +90197,9 @@
   "band": 3,
   "type": "conceptual",
   "era": "guide2009",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "si_base_units",
@@ -89892,9 +90228,9 @@
   "band": 3,
   "type": "graph_or_diagram",
   "era": "guide2009",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "systematic_error",
@@ -90543,9 +90879,9 @@
   "band": 2,
   "type": "conceptual",
   "era": "guide2009",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "si_base_units",
@@ -91353,7 +91689,11 @@
  },
  "p1a-3546": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "1.2.15",
+   "4.2.2",
+   "5.1.11"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -91361,9 +91701,9 @@
   "band": 2,
   "type": "conceptual",
   "era": "guide2009",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "hydrogen_atom_model",
@@ -91416,7 +91756,11 @@
  },
  "p1a-3548": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "5.2.1",
+   "5.2.2",
+   "5.2.3"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 3,
@@ -91424,9 +91768,9 @@
   "band": 4,
   "type": "calculation",
   "era": "guide2009",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "photoelectric_effect",
@@ -91447,7 +91791,10 @@
  },
  "p1a-3549": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "5.2.4",
+   "5.2.5"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -91455,9 +91802,9 @@
   "band": 1,
   "type": "conceptual",
   "era": "guide2009",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "electron_diffraction",
@@ -91475,7 +91822,10 @@
  },
  "p1a-3550": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "5.2.5",
+   "5.2.6"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -91483,9 +91833,9 @@
   "band": 3,
   "type": "calculation",
   "era": "guide2009",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "de_broglie_wavelength",
@@ -91610,7 +91960,10 @@
  },
  "p1a-3554": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "5.4.1",
+   "5.4.3"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -91618,9 +91971,9 @@
   "band": 2,
   "type": "conceptual",
   "era": "guide2009",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
    "fuel_enrichment",
@@ -94095,9 +94448,9 @@
   "band": 3,
   "type": "calculation",
   "era": "guide1999",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "percentage_uncertainty",
@@ -96842,9 +97195,9 @@
   "band": 1,
   "type": "calculation",
   "era": "guide1999",
-  "currency": "partly",
-  "currency_share": 0.5,
-  "currency_why": "only partly covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "energy_unit_conversion",
@@ -97006,9 +97359,9 @@
   "band": 2,
   "type": "conceptual",
   "era": "guide1999",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "random_and_systematic_error",
@@ -97037,9 +97390,9 @@
   "band": 2,
   "type": "graph_or_diagram",
   "era": "guide1999",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "power_law",
@@ -98393,7 +98746,9 @@
  },
  "p1a-3795": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "1.1.8"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -98401,9 +98756,9 @@
   "band": 1,
   "type": "graph_or_diagram",
   "era": "guide1999",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "vector_components",
@@ -98864,9 +99219,9 @@
   "band": 3,
   "type": "calculation",
   "era": "guide1999",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "percentage_uncertainty",
@@ -100207,9 +100562,9 @@
   "band": 2,
   "type": "conceptual",
   "era": "guide1999",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "significant_figures",
@@ -100745,9 +101100,9 @@
   "band": 2,
   "type": "calculation",
   "era": "guide1999",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "percentage_uncertainty",
@@ -102670,9 +103025,9 @@
   "band": 3,
   "type": "calculation",
   "era": "guide1999",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "percentage_uncertainty",
@@ -102769,9 +103124,9 @@
   "band": 2,
   "type": "conceptual",
   "era": "guide1999",
-  "currency": "partly",
-  "currency_share": 0.5,
-  "currency_why": "only partly covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "energy_units",
@@ -102897,7 +103252,11 @@
  },
  "p1a-3971": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "4.1.14",
+   "4.1.6",
+   "4.1.7"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 3,
@@ -102905,9 +103264,9 @@
   "band": 4,
   "type": "graph_or_diagram",
   "era": "guide1999",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "orbital_energy",
@@ -103103,7 +103462,10 @@
  },
  "p1a-3977": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "2.4.11",
+   "2.4.12"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -103111,9 +103473,9 @@
   "band": 3,
   "type": "graph_or_diagram",
   "era": "guide1999",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
    "heat_pump_energy_transfer",
@@ -104307,9 +104669,9 @@
   "band": 2,
   "type": "conceptual",
   "era": "guide1999",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "energy_units",
@@ -104708,7 +105070,10 @@
  },
  "p1a-4033": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "5.3.2",
+   "5.3.4"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -104716,9 +105081,9 @@
   "band": 2,
   "type": "conceptual",
   "era": "guide1999",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
    "unified_atomic_mass_unit",
@@ -104781,9 +105146,9 @@
   "band": 2,
   "type": "calculation",
   "era": "guide1999",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "repeat_measurements",
@@ -104814,9 +105179,9 @@
   "band": 3,
   "type": "graph_or_diagram",
   "era": "guide1999",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "precision",
@@ -106110,9 +106475,9 @@
   "band": 2,
   "type": "conceptual",
   "era": "guide1999",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "si_base_units",
@@ -106140,9 +106505,9 @@
   "band": 2,
   "type": "calculation",
   "era": "guide1999",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "significant_figures",
@@ -106847,9 +107212,9 @@
   "band": 3,
   "type": "calculation",
   "era": "guide1999",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "uncertainty_propagation",
@@ -107112,7 +107477,11 @@
  },
  "p1a-4115": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "4.1.14",
+   "4.1.6",
+   "4.1.7"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 3,
@@ -107120,9 +107489,9 @@
   "band": 4,
   "type": "graph_or_diagram",
   "era": "guide1999",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "orbital_energy",
@@ -107310,7 +107679,10 @@
  },
  "p1a-4121": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "2.4.11",
+   "2.4.12"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -107318,9 +107690,9 @@
   "band": 3,
   "type": "graph_or_diagram",
   "era": "guide1999",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
    "heat_pump",
@@ -107809,7 +108181,10 @@
  },
  "p1a-4136": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "5.3.4",
+   "5.3.8"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -107817,9 +108192,9 @@
   "band": 2,
   "type": "conceptual",
   "era": "guide1999",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "artificial_transmutation",
@@ -108079,9 +108454,9 @@
   "band": 3,
   "type": "calculation",
   "era": "guide1999",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "order_of_magnitude_estimation",
@@ -108110,9 +108485,9 @@
   "band": 3,
   "type": "calculation",
   "era": "guide1999",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "percentage_uncertainty",
@@ -108208,9 +108583,9 @@
   "band": 3,
   "type": "conceptual",
   "era": "guide1999",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "systematic_error",
@@ -108959,9 +109334,9 @@
   "band": 1,
   "type": "conceptual",
   "era": "guide1999",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "si_base_units"
@@ -109487,7 +109862,10 @@
  },
  "p1a-4192": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "1.1.1",
+   "1.5.4"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -109495,9 +109873,9 @@
   "band": 2,
   "type": "calculation",
   "era": "guide1999",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
    "relative_velocity",
@@ -109908,7 +110286,9 @@
  },
  "p1a-4215": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "5.1.7"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -109916,9 +110296,9 @@
   "band": 2,
   "type": "conceptual",
   "era": "guide1999",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
    "nuclear_radius",
@@ -109947,9 +110327,9 @@
   "band": 3,
   "type": "conceptual",
   "era": "guide1999",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "zero_error",
@@ -109971,7 +110351,10 @@
  },
  "p1a-4217": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "1.1.4",
+   "1.2.3"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -109979,9 +110362,9 @@
   "band": 1,
   "type": "conceptual",
   "era": "guide1999",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
    "scalar_vector_quantities"
@@ -110460,9 +110843,9 @@
   "band": 3,
   "type": "calculation",
   "era": "guide1999",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "significant_figures",
@@ -110491,9 +110874,9 @@
   "band": 3,
   "type": "calculation",
   "era": "guide1999",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "uncertainty_propagation",
@@ -111819,9 +112202,9 @@
   "band": 3,
   "type": "calculation",
   "era": "guide1999",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "estimation_significant_figures"
@@ -112244,7 +112627,9 @@
  },
  "p1a-4310": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "4.2.10"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 3,
@@ -112252,9 +112637,9 @@
   "band": 5,
   "type": "graph_or_diagram",
   "era": "guide1999",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
    "solenoid_field",
@@ -112351,9 +112736,9 @@
   "band": 3,
   "type": "conceptual",
   "era": "guide1999",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "accuracy_vs_precision",
@@ -112417,9 +112802,9 @@
   "band": 4,
   "type": "calculation",
   "era": "guide1999",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "percentage_uncertainty",
@@ -113678,9 +114063,9 @@
   "band": 2,
   "type": "graph_or_diagram",
   "era": "guide1999",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "measurement_uncertainty",
@@ -113703,7 +114088,10 @@
  },
  "p1a-4356": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "1.1.4",
+   "1.2.3"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -113711,9 +114099,9 @@
   "band": 1,
   "type": "conceptual",
   "era": "guide1999",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
    "scalar_vector_quantities",
@@ -113744,9 +114132,9 @@
   "band": 3,
   "type": "calculation",
   "era": "guide1999",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "percentage_uncertainty",
@@ -114918,7 +115306,11 @@
  },
  "p1a-4393": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "1.2.7",
+   "4.2.3",
+   "5.3.8"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -114926,9 +115318,9 @@
   "band": 3,
   "type": "conceptual",
   "era": "guide1999",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
    "conservation_laws",
@@ -114958,9 +115350,9 @@
   "band": 2,
   "type": "conceptual",
   "era": "guide1999",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "si_base_units",
@@ -115569,9 +115961,9 @@
   "band": 2,
   "type": "calculation",
   "era": "guide1999",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "energy_unit_conversion",
@@ -115598,9 +115990,9 @@
   "band": 2,
   "type": "graph_or_diagram",
   "era": "guide1999",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "measurement_uncertainty",
@@ -116132,7 +116524,10 @@
  },
  "p1a-4453": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "5.3.2",
+   "5.3.4"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -116140,9 +116535,9 @@
   "band": 1,
   "type": "conceptual",
   "era": "guide1999",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
    "unified_atomic_mass_unit"
@@ -116161,7 +116556,10 @@
  },
  "p1a-4454": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "5.1.2",
+   "5.3.1"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -116169,9 +116567,9 @@
   "band": 3,
   "type": "calculation",
   "era": "guide1999",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
    "nuclear_mass_estimation",
@@ -116201,9 +116599,9 @@
   "band": 1,
   "type": "conceptual",
   "era": "guide1999",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "si_base_units",
@@ -116232,9 +116630,9 @@
   "band": 3,
   "type": "graph_or_diagram",
   "era": "guide1999",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "power_law_linearisation",
@@ -116322,7 +116720,10 @@
  },
  "p1a-4459": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "1.1.6",
+   "1.1.7"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 3,
@@ -116330,9 +116731,9 @@
   "band": 4,
   "type": "conceptual",
   "era": "guide1999",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "free_fall",
@@ -117519,9 +117920,9 @@
   "band": 2,
   "type": "conceptual",
   "era": "guide1999",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "significant_figures"
@@ -118157,9 +118558,9 @@
   "band": 3,
   "type": "calculation",
   "era": "guide1999",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "percentage_uncertainty",
@@ -118181,7 +118582,10 @@
  },
  "p1a-4526": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "1.1.8",
+   "1.2.4"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -118189,9 +118593,9 @@
   "band": 1,
   "type": "graph_or_diagram",
   "era": "guide1999",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
    "vector_addition",
@@ -119430,7 +119834,11 @@
  },
  "p1a-4563": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "1.2.7",
+   "1.3.1",
+   "5.3.4"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -119438,9 +119846,9 @@
   "band": 3,
   "type": "conceptual",
   "era": "guide1999",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
    "electron_positron_annihilation",
@@ -119461,7 +119869,10 @@
  },
  "p1a-4564": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "5.1.2",
+   "5.3.7"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -119469,9 +119880,9 @@
   "band": 2,
   "type": "calculation",
   "era": "guide1999",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "order_of_magnitude",
@@ -119500,9 +119911,9 @@
   "band": 2,
   "type": "calculation",
   "era": "guide1999",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "measurement_uncertainty",
@@ -119564,9 +119975,9 @@
   "band": 4,
   "type": "graph_or_diagram",
   "era": "guide1999",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "exponential_decay_linearisation",
@@ -119758,7 +120169,10 @@
  },
  "p1a-4573": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "1.3.4",
+   "1.4.1"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 3,
@@ -119766,9 +120180,9 @@
   "band": 4,
   "type": "calculation",
   "era": "guide1999",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
    "torque",
@@ -120849,7 +121263,10 @@
  },
  "p1a-4606": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "1.1.8",
+   "1.2.4"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -120857,9 +121274,9 @@
   "band": 2,
   "type": "graph_or_diagram",
   "era": "guide1999",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
    "vector_addition",
@@ -121465,9 +121882,9 @@
   "band": 2,
   "type": "calculation",
   "era": "guide1999",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "order_of_magnitude",
@@ -121496,9 +121913,9 @@
   "band": 2,
   "type": "conceptual",
   "era": "guide1999",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "si_prefixes",
@@ -121518,7 +121935,10 @@
  },
  "p1a-4637": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "1.1.4",
+   "1.2.3"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -121526,9 +121946,9 @@
   "band": 1,
   "type": "conceptual",
   "era": "guide1999",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
    "scalar_vector_quantities"
@@ -122118,9 +122538,9 @@
   "band": 1,
   "type": "conceptual",
   "era": "guide1999",
-  "currency": "partly",
-  "currency_share": 0.5,
-  "currency_why": "only partly covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "scalar_vs_vector",
@@ -122148,9 +122568,9 @@
   "band": 4,
   "type": "calculation",
   "era": "guide1999",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "order_of_magnitude_estimation",
@@ -122180,9 +122600,9 @@
   "band": 3,
   "type": "calculation",
   "era": "guide1999",
-  "currency": "partly",
-  "currency_share": 0.5,
-  "currency_why": "only partly covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "uncertainty_propagation",
@@ -123444,7 +123864,10 @@
  },
  "p1a-4703": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "1.2.6",
+   "5.3.5"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -123452,9 +123875,9 @@
   "band": 1,
   "type": "conceptual",
   "era": "guide1999",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
    "exchange_particles",
@@ -123481,9 +123904,9 @@
   "band": 1,
   "type": "conceptual",
   "era": "guide1999",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "scalar_vs_vector",
@@ -124021,9 +124444,9 @@
   "band": 1,
   "type": "calculation",
   "era": "guide1999",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "order_of_magnitude_estimation",
@@ -124054,9 +124477,9 @@
   "band": 1,
   "type": "calculation",
   "era": "guide1999",
-  "currency": "partly",
-  "currency_share": 0.5,
-  "currency_why": "only partly covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "energy_unit_conversion",
@@ -124083,9 +124506,9 @@
   "band": 2,
   "type": "calculation",
   "era": "guide1999",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "uncertainty_propagation",
@@ -125134,9 +125557,9 @@
   "band": 3,
   "type": "graph_or_diagram",
   "era": "guide1999",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "error_bars",
@@ -125202,9 +125625,9 @@
   "band": 3,
   "type": "calculation",
   "era": "guide1999",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "power_law_linearisation",
@@ -125270,9 +125693,9 @@
   "band": 4,
   "type": "graph_or_diagram",
   "era": "guide1999",
-  "currency": "partly",
-  "currency_share": 0.5,
-  "currency_why": "only partly covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "vector_subtraction",
@@ -126055,7 +126478,9 @@
  },
  "p1a-4794": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "4.2.10"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -126063,9 +126488,9 @@
   "band": 3,
   "type": "graph_or_diagram",
   "era": "guide1999",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
    "earth_magnetic_field",
@@ -126508,9 +126933,9 @@
   "band": 2,
   "type": "graph_or_diagram",
   "era": "guide1999",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "linearising_graphs",
@@ -127191,9 +127616,9 @@
   "band": 2,
   "type": "calculation",
   "era": "guide1999",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "speed_of_light",
@@ -127285,9 +127710,9 @@
   "band": 3,
   "type": "graph_or_diagram",
   "era": "guide1999",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "linearising_graphs",
@@ -127795,9 +128220,9 @@
   "band": 2,
   "type": "conceptual",
   "era": "guide1999",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "si_base_units",
@@ -127825,9 +128250,9 @@
   "band": 2,
   "type": "calculation",
   "era": "guide1999",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "density",
@@ -127890,9 +128315,9 @@
   "band": 2,
   "type": "conceptual",
   "era": "guide1999",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "random_error",
@@ -129082,7 +129507,11 @@
  },
  "p1a-4906": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "1.2.7",
+   "4.2.3",
+   "5.3.8"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -129090,9 +129519,9 @@
   "band": 3,
   "type": "conceptual",
   "era": "guide1999",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
    "conservation_laws",
@@ -129650,7 +130079,10 @@
  },
  "p1a-4937": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "5.1.2",
+   "5.3.7"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -129658,9 +130090,9 @@
   "band": 2,
   "type": "conceptual",
   "era": "guide1999",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
    "particle_masses",
@@ -129748,7 +130180,10 @@
  },
  "p1a-4940": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "2.5.11",
+   "2.5.8"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 3,
@@ -129756,9 +130191,9 @@
   "band": 5,
   "type": "calculation",
   "era": "guide1999",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "linearisation_exponential",
@@ -130937,7 +131372,10 @@
  },
  "p1a-4974": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "4.3.2",
+   "5.3.1"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 3,
@@ -130945,9 +131383,9 @@
   "band": 4,
   "type": "calculation",
   "era": "guide1999",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
    "mass_spectrometer",
@@ -131043,9 +131481,9 @@
   "band": 2,
   "type": "calculation",
   "era": "guide1999",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "order_of_magnitude",
@@ -131073,9 +131511,9 @@
   "band": 3,
   "type": "graph_or_diagram",
   "era": "guide1999",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "wave_dispersion_relation",
@@ -131095,7 +131533,10 @@
  },
  "p1a-4979": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "1.1.8",
+   "1.2.4"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -131103,9 +131544,9 @@
   "band": 3,
   "type": "graph_or_diagram",
   "era": "guide1999",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "vector_subtraction",
@@ -132416,9 +132857,9 @@
   "band": 1,
   "type": "calculation",
   "era": "guide1999",
-  "currency": "partly",
-  "currency_share": 0.5,
-  "currency_why": "only partly covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "energy_units",
@@ -132438,7 +132879,10 @@
  },
  "p1a-5020": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "1.1.4",
+   "1.2.3"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -132446,9 +132890,9 @@
   "band": 1,
   "type": "conceptual",
   "era": "guide1999",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
    "scalar_vector_quantities"
@@ -132955,7 +133399,10 @@
  },
  "p1a-5049": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "1.1.8",
+   "1.2.4"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -132963,9 +133410,9 @@
   "band": 3,
   "type": "graph_or_diagram",
   "era": "guide1999",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "vector_subtraction",
@@ -132993,9 +133440,9 @@
   "band": 3,
   "type": "graph_or_diagram",
   "era": "guide1999",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "line_of_best_fit",
@@ -133641,7 +134088,9 @@
  },
  "p1a-5077": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "5.1.7"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -133649,9 +134098,9 @@
   "band": 1,
   "type": "conceptual",
   "era": "guide1999",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
    "nuclear_radius",
@@ -133680,9 +134129,9 @@
   "band": 2,
   "type": "conceptual",
   "era": "guide1999",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "si_base_units",
@@ -133712,9 +134161,9 @@
   "band": 3,
   "type": "calculation",
   "era": "guide1999",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "percentage_uncertainty",
@@ -134801,7 +135250,11 @@
  },
  "p1a-5112": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "5.2.1",
+   "5.2.2",
+   "5.2.3"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -134809,9 +135262,9 @@
   "band": 3,
   "type": "graph_or_diagram",
   "era": "guide1999",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "photoelectric_effect",
@@ -134867,7 +135320,10 @@
  },
  "p1a-5114": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "5.2.1",
+   "5.2.6"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 3,
@@ -134875,9 +135331,9 @@
   "band": 4,
   "type": "conceptual",
   "era": "guide1999",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
    "x_ray_production",
@@ -134977,9 +135433,9 @@
   "band": 3,
   "type": "graph_or_diagram",
   "era": "guide1999",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "speed_of_sound_in_gas",
@@ -135001,7 +135457,10 @@
  },
  "p1a-5120": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "1.1.8",
+   "1.2.4"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -135009,9 +135468,9 @@
   "band": 3,
   "type": "graph_or_diagram",
   "era": "guide1999",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "vector_subtraction",
@@ -135369,7 +135828,11 @@
  },
  "p1a-5140": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "2.5.5",
+   "4.2.16",
+   "4.3.1"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -135377,9 +135840,9 @@
   "band": 3,
   "type": "calculation",
   "era": "guide1999",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "energy_gain_in_potential_difference",
@@ -137019,7 +137482,10 @@
  },
  "p1a-5275": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "1.2.6",
+   "5.3.5"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -137027,9 +137493,9 @@
   "band": 2,
   "type": "conceptual",
   "era": "guide1999",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
    "fundamental_forces",
@@ -137060,9 +137526,9 @@
   "band": 1,
   "type": "conceptual",
   "era": "guide1999",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "si_base_units",
@@ -139113,9 +139579,9 @@
   "band": 3,
   "type": "calculation",
   "era": "guide1999",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "percentage_uncertainty",
@@ -140220,9 +140686,9 @@
   "band": 2,
   "type": "calculation",
   "era": "guide1999",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
    "linearisation_exponential",
@@ -140506,7 +140972,10 @@
  },
  "p1a-5401": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "3.2.2",
+   "3.5.1"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 3,
@@ -140514,9 +140983,9 @@
   "band": 4,
   "type": "conceptual",
   "era": "guide1999",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
    "frequency_set_by_source",
