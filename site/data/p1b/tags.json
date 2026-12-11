@@ -516,7 +516,7 @@
   "suggested_section": null,
   "difficulty": 3,
   "text": "A student tests the Stefan-Boltzmann law using stellar data, completing a table, using a log-log graph's gradient and intercept, then concluding and suggesting improvements.",
-  "band": 5,
+  "band": 4,
   "skills": [
    "tables",
    "calculations",
@@ -1233,9 +1233,9 @@
   ],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 1,
   "text": "For a cell with internal resistance r connected to a variable resistor R, show that the gradient of the 1/I against R graph is 1/e. Then state the R-axis intercept.",
-  "band": 3,
+  "band": 2,
   "skills": [
    "graphs",
    "calculations"
@@ -1358,7 +1358,7 @@
   "suggested_section": null,
   "difficulty": 1,
   "text": "For a cell with emf e and internal resistance r in series with a variable resistor, show that the gradient of 1/I against R is 1/e and state the R-axis intercept.",
-  "band": 2,
+  "band": 1,
   "skills": [
    "graphs",
    "calculations"
@@ -1684,9 +1684,9 @@
   ],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 3,
   "text": "In a specific latent heat of vaporization experiment using an electric heater, the student explains why V and I stay constant and whether L is over- or underestimated because of heat losses. They then explain why subtracting results from two heating rates improves accuracy.",
-  "band": 3,
+  "band": 5,
   "skills": [
    "precautions",
    "conclusions"
@@ -2631,9 +2631,9 @@
   ],
   "section_ok": true,
   "suggested_section": null,
-  "difficulty": 2,
+  "difficulty": 3,
   "text": "Sound pulse echo times in closed tubes of different lengths are plotted against L with 9% uncertainty in t. Find the absolute uncertainty, draw an error bar and best fit, determine the speed of sound from the gradient, and compare with a student whose microphone is displaced 10 cm from the open end.",
-  "band": 3,
+  "band": 4,
   "skills": [
    "uncertainties",
    "graphs",
