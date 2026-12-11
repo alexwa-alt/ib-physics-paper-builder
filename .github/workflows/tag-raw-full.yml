@@ -18,7 +18,7 @@ on:
         description: "Spending cap in US dollars (blank = config.yaml); stops before sending if the estimate is higher"
         default: ""
       bank:
-        description: "Only this bank, e.g. physics-p1 (blank = all)"
+        description: "Only this bank, e.g. physics-p1a (blank = all)"
         default: ""
       trial:
         description: "Trial: only this many requests from each bank (blank = everything)"

@@ -16,8 +16,14 @@ union (Core + Extended) and the other questions are removed with their tags, pla
 Before any tagging there is no transcribed text, so add --by-image: the match then needs the same answer letter and a
 pixel-for-pixel identical picture (question number ignored). Run it again with text after tagging to catch the rest.
 
+Structured banks (1B, 2) have no answer letter or word-for-word text, so they are merged by picture alone and very
+strictly: the same option (or none), the same total marks, the same number of pages, and EVERY page pixel-for-pixel
+identical (question number ignored). The lowest id is kept; if it has no mark scheme but the repeat has one, it takes
+the repeat's. Mark schemes are never compared (their layout differs between papers).
+
 Usage:
-  python scripts/merge_duplicates.py --bank physics-p1 --by-image   # report only, before tagging
+  python scripts/merge_duplicates.py --bank physics-p1a --by-image   # report only, before tagging
+  python scripts/merge_duplicates.py --bank physics-p2               # structured bank: by picture, report only
   python scripts/merge_duplicates.py --bank chemistry-p2            # report only
   python scripts/merge_duplicates.py --bank chemistry-p2 --apply    # make the change
 """
@@ -194,6 +200,35 @@ def find_groups_by_image(questions, ink_of, identical):
     return groups
 
 
+def find_groups_structured(questions, page_inks, identical_page):
+    """Groups of structured questions that are the same question printed twice (see the module notes).
+    page_inks(question) -> list of cropped ink arrays, one per page; identical_page(question_a, question_b, i) -> bool."""
+    buckets = {}
+    for q in sorted(questions, key=_id_number):
+        if not q.get("pages") or not q.get("total"):
+            continue
+        key = (q["total"], len(q["pages"]), (q.get("option") or {}).get("letter"))
+        buckets.setdefault(key, []).append(q)
+    groups = []
+    for members in buckets.values():
+        clusters = []                                    # [signature of page 1, shape of page 1, [questions]]
+        for q in members:
+            inks = page_inks(q)
+            sig = signature(inks[0])
+            for c in clusters:
+                head = page_inks(c[2][0])
+                if (all(abs(a.shape[0] - b.shape[0]) <= SIZE_SLACK and abs(a.shape[1] - b.shape[1]) <= SIZE_SLACK
+                        for a, b in zip(head, inks))
+                        and bin(c[0] ^ sig).count("1") <= SIGNATURE_BITS
+                        and all(identical_page(c[2][0], q, i) for i in range(len(inks)))):
+                    c[2].append(q)
+                    break
+            else:
+                clusters.append([sig, inks[0].shape, [q]])
+        groups += [[m["id"] for m in c[2]] for c in clusters if len(c[2]) > 1]
+    return groups
+
+
 def merge(questions, tags, placements, groups):
     """Returns (new question list, removed ids). Tags and placements are edited in place."""
     by_id = {q["id"]: q for q in questions}
@@ -208,11 +243,31 @@ def merge(questions, tags, placements, groups):
             refs += [r for r in other["refs"] if (r["paper"], r["q"]) not in have]
             levels |= set(other.get("levels", []))
             removed.add(other_id)
+            if other.get("ms") and not keep.get("ms"):           # structured: the kept question lacked a mark scheme
+                keep["ms"], keep["ms_status"] = other["ms"], other.get("ms_status", "ok")
+                other["ms"] = []                                  # so its files are not deleted with the repeat
             tags.pop(other_id, None)
             placements.pop(other_id, None)
         keep["refs"] = sorted(refs, key=lambda r: r["sn"])
         keep["levels"] = sorted(levels, key=lambda l: ["sl", "hl"].index(l) if l in ("sl", "hl") else 9)
     return [q for q in questions if q["id"] not in removed], removed
+
+
+def update_id_map(path, bank_key, groups):
+    """Keep site/data/id_map.json (old id -> current id, written by merge_banks.py) true after a merge: an id that pointed
+    at a removed question now points at the one kept, and a removed id that was never renamed gets an entry of its own."""
+    m = load_json(path)
+    if m is None:
+        return
+    gone = {other: ids[0] for ids in groups for other in ids[1:]}
+    for table in m.values():
+        for old, new in table.items():
+            if new in gone:
+                table[old] = gone[new]
+    own = m.setdefault(bank_key, {})
+    for removed, kept in gone.items():
+        own.setdefault(removed, kept)
+    save_json(path, m)
 
 
 def main():
@@ -223,8 +278,7 @@ def main():
                     help="match on the picture alone (use before tagging, when no question text exists yet)")
     args = ap.parse_args()
     cfg = load_config()
-    if get_bank(cfg, args.bank).get("kind") != "mcq":
-        sys.exit("Only multiple-choice banks can be merged.")
+    structured = get_bank(cfg, args.bank).get("kind") == "structured"
     paths = bank_paths(cfg, args.bank)
     qdata = load_json(paths["questions"], {"questions": []})
     tags, placements = load_json(paths["tags"], {}), load_json(paths["placements"], {})
@@ -240,7 +294,27 @@ def main():
                 or same_picture_scaled(pa, pb))
 
     before = qdata["questions"]
-    if args.by_image:
+    if structured:
+        import tempfile
+        tmp = Path(tempfile.mkdtemp())
+        cache = {}
+
+        def page_inks(q):
+            if q["id"] not in cache:
+                cache[q["id"]] = [_ink(site / pg["image"]) for pg in q["pages"]]
+            return cache[q["id"]]
+
+        def identical_page(a, b, i):
+            paths = []
+            for q in (a, b):
+                p = tmp / f"{q['id']}_{i}.png"
+                if not p.exists():
+                    Image.fromarray((page_inks(q)[i] * 255).astype("uint8")).save(p)
+                paths.append(p)
+            return visually_identical(paths[0], paths[1], d["max_diff_pixels"], d["max_diff_per_patch"])
+
+        groups = find_groups_structured(before, page_inks, identical_page)
+    elif args.by_image:
         import tempfile
         tmp = Path(tempfile.mkdtemp())
         cache = {}
@@ -263,8 +337,10 @@ def main():
     else:
         groups = find_groups(before, tags, same_picture)
     papers = sum(len(q["refs"]) for q in before)      # counted before merging: merge() edits the questions in place
-    images = {q["id"]: q["image"] for q in before}
     kept, removed = merge(before, tags, placements, groups)
+    images = {q["id"]: [q["image"]] if q.get("image") else [] for q in before}
+    if structured:                           # every file a question owns (merge() has already handed adopted mark schemes to the kept question)
+        images = {q["id"]: [i["image"] for i in (q.get("pages") or []) + (q.get("ms") or [])] for q in before}
     print(f"{args.bank}: {len(groups)} groups -> {len(removed)} duplicate questions removed "
           f"({len(before)} -> {len(kept)}); paper references unchanged at {papers}")
     if not args.apply:
@@ -277,9 +353,10 @@ def main():
         if paths[key].exists():                  # an untagged bank has no such file: do not create an empty one
             save_json(paths[key], obj)
     for rid in removed:
-        f = site / images[rid]
-        if f.exists():
-            os.remove(f)
+        for name in images[rid]:
+            if (site / name).exists():
+                os.remove(site / name)
+    update_id_map(site / "data" / "id_map.json", args.bank.split("-", 1)[-1], groups)
     write_manifest(cfg)
 
 

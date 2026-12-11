@@ -19,7 +19,7 @@ import sys
 
 import pymupdf
 
-from common import bank_paths, config_outline, get_bank, load_config, save_json
+from common import bank_paths, bank_papers, config_outline, get_bank, load_config, save_json, split_allows
 from ingest_ib import (HEADER_Y, FOOTER_Y, MARK_RE, OPTION_RE, PAD, QP_SCALE, MS_SCALE, check_cover, check_level,
                        find_files, is_blank, open_pdfs, parse_id, render, wanted_paper)
 
@@ -204,7 +204,7 @@ def main():
 
     cfg = load_config()
     bank = get_bank(cfg, args.bank)
-    if bank["kind"] != "structured" or str(bank.get("paper")).upper() not in ("2", "3"):
+    if bank["kind"] != "structured" or not set(bank_papers(bank)) & {"2", "3"}:
         sys.exit("this reads Paper 2 and Paper 3 only")
     paths = bank_paths(cfg, bank["id"])
     dpi = cfg["render_dpi"]
@@ -249,6 +249,9 @@ def main():
             ref = f"{qp_id} {q}"
             if (qp_id, q) in have:
                 continue
+            opt = {"letter": q[0], "name": names.get(q[0], "")} if meta["component"] == "3" else None
+            if not split_allows(bank, meta["component"], opt):
+                continue                      # Paper 3 is shared: 1B takes questions with no option, Paper 2 those with one
             sn += 1
             qimgs, total = [], 0
             for k, (pno, y0, y1) in enumerate(regions[q], 1):
@@ -276,7 +279,6 @@ def main():
                 status = "ok"
                 if mark_sum != total:
                     warnings.append(f"{ref}: markscheme marks add up to {mark_sum}, paper's [n] marks add up to {total} - check")
-            opt = {"letter": q[0], "name": names.get(q[0], "")} if bank["paper"].upper() == "3" else None
             added.append({
                 "id": f'{bank.get("id_prefix", "p2-")}{sn}', "pages": qimgs, "ms": mimgs, "ms_status": status,
                 "total": total, "chapter": None, "section": None, "levels": [meta["level"]], "answer": None, "option": opt,

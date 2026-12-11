@@ -14,7 +14,7 @@ from pathlib import Path
 import pymupdf
 
 sys.path.insert(0, str(Path(__file__).parent))
-from common import load_config  # noqa: E402
+from common import bank_papers, load_config  # noqa: E402
 from ingest_ib import DIVIDER_RE, parse_id  # noqa: E402
 
 
@@ -23,7 +23,11 @@ def main():
     ap.add_argument("--pdf", required=True, nargs="+")
     args = ap.parse_args()
     cfg = load_config()
-    banks = {str(b.get("paper")).upper(): f"{s}-{k}" for s, v in cfg["subjects"].items() for k, b in v["banks"].items()}
+    banks = {}
+    for s, v in cfg["subjects"].items():
+        for k, b in v["banks"].items():
+            for p in bank_papers(b):
+                banks[p] = f"{banks[p]} and {s}-{k}" if p in banks else f"{s}-{k}"
 
     seen = {}
     for path in args.pdf:

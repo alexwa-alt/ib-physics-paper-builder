@@ -314,319 +314,6 @@
   "model": "claude-sonnet-5-5",
   "updated": ""
  },
- "p1b-15": {
-  "status": "done",
-  "subpoints": [
-   "2.1.2"
-  ],
-  "section_ok": true,
-  "suggested_section": null,
-  "difficulty": 2,
-  "text": "Students measure the density of a water sample from its volume and mass, with uncertainties. The question asks for a way to read the volume accurately, the density with its absolute uncertainty in kg m^-3, and whether the sample is pure at 35 °C using a density-temperature graph.",
-  "skills": [
-   "precautions",
-   "calculations",
-   "uncertainties",
-   "graphs",
-   "conclusions"
-  ],
-  "marks": 6,
-  "era": "guide2025",
-  "currency": "partly",
-  "currency_share": 0.67,
-  "currency_why": "parts (c) are not in the current guide",
-  "level_now": null,
-  "concepts": [
-   "density_measurement",
-   "percentage_uncertainty",
-   "significant_figures",
-   "meniscus_reading",
-   "water_density_temperature"
-  ],
-  "keywords": [
-   "density",
-   "uncertainty",
-   "measuring cylinder",
-   "meniscus",
-   "parallax",
-   "pure water"
-  ],
-  "old_topics": [
-   "1.2"
-  ],
-  "check": [],
-  "model": "claude-sonnet-5-5",
-  "updated": ""
- },
- "p1b-16": {
-  "status": "done",
-  "subpoints": [
-   "3.3.6"
-  ],
-  "section_ok": true,
-  "suggested_section": null,
-  "difficulty": 2,
-  "text": "Students investigate refraction in a semicircular glass block, reading angles from a protractor and completing a table. They then use a sin θr against sin θi graph to find the gradient, the maximum gradient line, and the refractive index with its uncertainty.",
-  "skills": [
-   "planning",
-   "precautions",
-   "readings",
-   "tables",
-   "calculations",
-   "graphs",
-   "uncertainties"
-  ],
-  "marks": 8,
-  "era": "guide2025",
-  "currency": "partly",
-  "currency_share": 0.88,
-  "currency_why": "only partly covered by the current guide",
-  "level_now": null,
-  "concepts": [
-   "snells_law",
-   "refractive_index_graphical",
-   "error_bars",
-   "max_min_gradient",
-   "protractor_reading"
-  ],
-  "keywords": [
-   "refraction",
-   "semicircular block",
-   "refractive index",
-   "protractor",
-   "best-fit line",
-   "uncertainty"
-  ],
-  "old_topics": [
-   "1.2",
-   "4.4"
-  ],
-  "check": [],
-  "model": "claude-sonnet-5-5",
-  "updated": ""
- },
- "p1b-17": {
-  "status": "done",
-  "subpoints": [],
-  "section_ok": true,
-  "suggested_section": null,
-  "difficulty": 2,
-  "text": "Students use a pair of coils and a magnetic needle to find the Earth's horizontal magnetic field. They choose the coil separation from field graphs, explain the axis orientation, and find BH from a 24° deflection.",
-  "skills": [
-   "graphs",
-   "conclusions",
-   "calculations"
-  ],
-  "marks": 6,
-  "era": "guide2025",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
-  "level_now": null,
-  "concepts": [
-   "helmholtz_coils",
-   "uniform_magnetic_field",
-   "earth_magnetic_field",
-   "vector_addition_of_fields",
-   "superposition_of_magnetic_fields"
-  ],
-  "keywords": [
-   "Helmholtz coils",
-   "Earth's magnetic field",
-   "magnetic needle",
-   "deflection",
-   "uniform field",
-   "superposition"
-  ],
-  "old_topics": [
-   "5.4"
-  ],
-  "check": [],
-  "model": "claude-sonnet-5-5",
-  "updated": ""
- },
- "p1b-18": {
-  "status": "done",
-  "subpoints": [
-   "2.5.9"
-  ],
-  "section_ok": true,
-  "suggested_section": null,
-  "difficulty": 2,
-  "text": "Resistivity of a wire is found from measured length, several diameter readings and resistance. Students outline the measurement method, choose instruments, find the mean diameter and the uncertainties, then calculate ρ with its uncertainty.",
-  "skills": [
-   "precautions",
-   "readings",
-   "calculations",
-   "uncertainties"
-  ],
-  "marks": 11,
-  "era": "guide2025",
-  "currency": "current",
-  "currency_share": 1.0,
-  "currency_why": "covered by the current guide",
-  "level_now": null,
-  "concepts": [
-   "resistivity",
-   "fractional_uncertainty",
-   "mean_value",
-   "uncertainty_propagation",
-   "measuring_instruments",
-   "significant_figures"
-  ],
-  "keywords": [
-   "resistivity",
-   "micrometer",
-   "uncertainty",
-   "significant figures",
-   "wire diameter",
-   "vernier"
-  ],
-  "old_topics": [
-   "1.2",
-   "5.1"
-  ],
-  "check": [],
-  "model": "claude-sonnet-5-5",
-  "updated": ""
- },
- "p1b-19": {
-  "status": "done",
-  "subpoints": [
-   "2.3.5",
-   "2.3.4"
-  ],
-  "section_ok": true,
-  "suggested_section": null,
-  "difficulty": 2,
-  "text": "Students test Boyle's law (PV = K) using pressure and volume data. They plot a missing P against 1/V point, draw a best-fit line, explain how the graph supports PV = K, determine K and its unit, and find the number of molecules at 291 K.",
-  "skills": [
-   "graphs",
-   "conclusions",
-   "calculations"
-  ],
-  "marks": 9,
-  "era": "guide2025",
-  "currency": "partly",
-  "currency_share": 0.89,
-  "currency_why": "only partly covered by the current guide",
-  "level_now": null,
-  "concepts": [
-   "boyles_law",
-   "ideal_gas_law",
-   "graph_plotting",
-   "line_of_best_fit",
-   "graph_gradient",
-   "number_of_molecules"
-  ],
-  "keywords": [
-   "ideal gas",
-   "P against 1/V",
-   "best-fit line",
-   "gradient",
-   "Boltzmann constant",
-   "Boyle's law"
-  ],
-  "old_topics": [
-   "1.2",
-   "3.2"
-  ],
-  "check": [],
-  "model": "claude-sonnet-5-5",
-  "updated": ""
- },
- "p1b-20": {
-  "status": "done",
-  "subpoints": [],
-  "section_ok": true,
-  "suggested_section": null,
-  "difficulty": 2,
-  "text": "Students use pressurized air to drive a nail into wood and record depth d against gauge pressure P. They discuss measurement and control variables, show non-proportionality, plot d against √P with an uncertainty bar, find the units of k and critique the method.",
-  "skills": [
-   "precautions",
-   "planning",
-   "readings",
-   "uncertainties",
-   "calculations",
-   "conclusions",
-   "graphs"
-  ],
-  "marks": 13,
-  "era": "guide2025",
-  "currency": "partly",
-  "currency_share": 0.62,
-  "currency_why": "parts (b)(iv), (c)(i), (c)(iii) are not in the current guide",
-  "level_now": null,
-  "concepts": [
-   "pressure",
-   "error_bars",
-   "linearising_data",
-   "dimensional_analysis",
-   "control_variables",
-   "proportionality_test"
-  ],
-  "keywords": [
-   "nail depth",
-   "pressure",
-   "uncertainty bar",
-   "linearization",
-   "SI units",
-   "control variable"
-  ],
-  "old_topics": [
-   "1.1",
-   "1.2"
-  ],
-  "check": [],
-  "model": "claude-sonnet-5-5",
-  "updated": ""
- },
- "p1b-21": {
-  "status": "done",
-  "subpoints": [
-   "3.3.11"
-  ],
-  "section_ok": true,
-  "suggested_section": null,
-  "difficulty": 2,
-  "text": "Students use a double-slit experiment with variable slit separation d to find wavelength. Questions cover reducing absolute uncertainty in fringe separation s, the effect of smaller d on fractional uncertainty, the graph variable to plot, and a result with an uncertainty given to appropriate significant figures.",
-  "skills": [
-   "uncertainties",
-   "planning",
-   "conclusions",
-   "graphs"
-  ],
-  "marks": 7,
-  "era": "guide2025",
-  "currency": "current",
-  "currency_share": 1.0,
-  "currency_why": "covered by the current guide",
-  "level_now": null,
-  "concepts": [
-   "double_slit_interference",
-   "fringe_separation",
-   "absolute_uncertainty",
-   "fractional_uncertainty",
-   "linearising_graphs",
-   "significant_figures"
-  ],
-  "keywords": [
-   "double slit",
-   "fringe separation",
-   "uncertainty",
-   "significant figures",
-   "linear graph",
-   "wavelength"
-  ],
-  "old_topics": [
-   "1.2",
-   "1.3",
-   "4.4"
-  ],
-  "check": [],
-  "model": "claude-sonnet-5-5",
-  "updated": ""
- },
  "p1b-22": {
   "status": "done",
   "subpoints": [
@@ -853,93 +540,6 @@
   "model": "claude-sonnet-5-5",
   "updated": ""
  },
- "p1b-27": {
-  "status": "done",
-  "subpoints": [],
-  "section_ok": true,
-  "suggested_section": null,
-  "difficulty": 2,
-  "text": "Density of a metal sphere is found from caliper diameter (with zero error) and mass. Asks for D, percentage uncertainties, a procedural improvement and the density with absolute uncertainty.",
-  "skills": [
-   "readings",
-   "calculations",
-   "uncertainties",
-   "precautions"
-  ],
-  "marks": 6,
-  "era": "guide2025",
-  "currency": "current",
-  "currency_share": 1.0,
-  "currency_why": "covered by the current guide",
-  "level_now": null,
-  "concepts": [
-   "zero_error",
-   "vernier_caliper_measurement",
-   "percentage_uncertainty",
-   "uncertainty_propagation_powers",
-   "density"
-  ],
-  "keywords": [
-   "digital caliper",
-   "zero error",
-   "percentage uncertainty",
-   "density",
-   "sphere"
-  ],
-  "old_topics": [
-   "1.2"
-  ],
-  "check": [],
-  "model": "claude-sonnet-5-5",
-  "updated": ""
- },
- "p1b-28": {
-  "status": "done",
-  "subpoints": [
-   "1.1.6",
-   "3.1.4",
-   "1.2.4"
-  ],
-  "section_ok": true,
-  "suggested_section": null,
-  "difficulty": 2,
-  "text": "A pen on an oscillating strip draws a sinusoidal trace on paper fixed to a cart accelerating from rest down an 8.0° ramp. Find the time from M to N using the 6.3 Hz frequency, then the cart's acceleration from the trace, and compare it with g sinθ.",
-  "skills": [
-   "calculations",
-   "readings",
-   "conclusions"
-  ],
-  "marks": 7,
-  "era": "guide2025",
-  "currency": "partly",
-  "currency_share": 0.86,
-  "currency_why": "only partly covered by the current guide",
-  "level_now": null,
-  "concepts": [
-   "simple_harmonic_motion",
-   "period_frequency_relation",
-   "uniform_acceleration",
-   "s_equals_half_a_t_squared",
-   "weight_component_on_incline",
-   "friction_losses"
-  ],
-  "keywords": [
-   "dynamics cart",
-   "incline",
-   "pen trace",
-   "oscillating strip",
-   "acceleration",
-   "friction"
-  ],
-  "old_topics": [
-   "2.1",
-   "2.2",
-   "4.1"
-  ],
-  "check": [],
-  "model": "claude-sonnet-5-5",
-  "updated": ""
- },
  "p1b-29": {
   "status": "done",
   "subpoints": [
@@ -987,100 +587,2273 @@
   "model": "claude-sonnet-5-5",
   "updated": ""
  },
- "p1b-30": {
+ "p1b-32": {
   "status": "done",
-  "subpoints": [
-   "1.2.5",
-   "1.1.9"
-  ],
+  "subpoints": [],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
-  "text": "Students find a liquid's density from the apparent mass loss of an immersed sphere (buoyancy), then find its viscosity from the terminal velocity of the sphere dropped in the liquid. The question asks about precision, buoyancy force and density, a line of best fit on a position-time graph, how to verify terminal velocity, a viscosity calculation with uncertainty in an appropriate number of significant figures and units, and a conclusion against a literature value.",
+  "text": "A rod oscillates and the largest displacement of each cycle is plotted against time with error bars. Students draw a best-fit line, find a percentage uncertainty, plot a point on an x against 1/t graph, and judge the range over which x = a/t holds.",
   "skills": [
-   "readings",
-   "calculations",
    "graphs",
-   "conclusions",
-   "uncertainties"
+   "uncertainties",
+   "calculations",
+   "conclusions"
   ],
-  "marks": 12,
-  "era": "guide2025",
-  "currency": "partly",
-  "currency_share": 0.83,
-  "currency_why": "parts (d) are not in the current guide",
+  "marks": 6,
+  "era": "guide2016",
+  "currency": "legacy",
+  "currency_share": 0.33,
+  "currency_why": "not covered by the current guide",
   "level_now": null,
   "concepts": [
-   "buoyancy",
-   "upthrust",
-   "terminal_velocity",
-   "viscous_drag",
-   "stokes_law",
-   "precision_of_instrument",
-   "line_of_best_fit",
-   "position_time_graph",
-   "uncertainty_propagation",
-   "significant_figures"
+   "damped_oscillation",
+   "error_bars",
+   "percentage_uncertainty",
+   "graph_linearisation",
+   "line_of_best_fit"
   ],
   "keywords": [
-   "buoyancy",
-   "viscosity",
-   "terminal velocity",
-   "Stokes' law",
-   "best fit line",
-   "precision",
-   "uncertainty",
-   "density of liquid",
-   "sphere in liquid",
-   "literature value"
+   "error bars",
+   "best fit",
+   "hypothesis testing",
+   "damping",
+   "reciprocal graph",
+   "percentage uncertainty"
   ],
-  "old_topics": [],
+  "old_topics": [
+   "1.2"
+  ],
   "check": [],
   "model": "claude-sonnet-5-5",
   "updated": ""
  },
- "p1b-31": {
+ "p1b-33": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "A travelling microscope is used to find the refractive index of a glass slide from three position readings. Students calculate n and its uncertainty, name and explain the effect of a zero error, and explain the effect of a thicker block.",
+  "skills": [
+   "calculations",
+   "uncertainties",
+   "conclusions"
+  ],
+  "marks": 9,
+  "era": "guide2016",
+  "currency": "partly",
+  "currency_share": 0.67,
+  "currency_why": "parts (a)(i), (b)(ii) are not in the current guide",
+  "level_now": null,
+  "concepts": [
+   "apparent_depth",
+   "refractive_index",
+   "uncertainty_propagation",
+   "systematic_error",
+   "zero_error"
+  ],
+  "keywords": [
+   "travelling microscope",
+   "refractive index",
+   "uncertainty",
+   "systematic error",
+   "apparent depth",
+   "significant figures"
+  ],
+  "old_topics": [
+   "1.2"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p1b-35": {
   "status": "done",
   "subpoints": [
-   "2.1.14"
+   "3.3.6"
   ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
-  "text": "A student tests the Stefan–Boltzmann law using stellar data, completing a table, linking the log–log graph gradient to the law, calculating σ from the intercept, concluding, and suggesting improvements to the temperature range.",
+  "text": "A travelling microscope is used to find the refractive index of a glass slide from apparent depth positions. Students calculate the value and its uncertainty, name a systematic error and its effect, and discuss using a thicker block.",
   "skills": [
    "calculations",
-   "tables",
-   "graphs",
-   "conclusions",
-   "planning"
+   "uncertainties",
+   "conclusions"
   ],
-  "marks": 8,
-  "era": "guide2025",
+  "marks": 9,
+  "era": "guide2016",
   "currency": "current",
   "currency_share": 0.94,
   "currency_why": "covered by the current guide",
   "level_now": null,
   "concepts": [
-   "stefan_boltzmann_law",
-   "log_log_graph",
-   "gradient_as_exponent",
-   "intercept_to_constant",
-   "luminosity",
-   "data_range"
+   "apparent_depth",
+   "refractive_index",
+   "uncertainty_propagation",
+   "zero_error",
+   "systematic_error",
+   "significant_figures"
   ],
   "keywords": [
-   "Stefan-Boltzmann",
-   "logarithm",
-   "stars",
+   "travelling microscope",
+   "refractive index",
+   "systematic error",
+   "uncertainty",
+   "significant figures"
+  ],
+  "old_topics": [
+   "1.1",
+   "1.2"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p1b-36": {
+  "status": "done",
+  "subpoints": [
+   "3.3.6"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "A student measures the refractive index of water from OX and OY lengths of refracted rays, with ±0.1 cm uncertainty. Parts cover percentage and fractional uncertainty, error bars, finding n from the graph gradient, and why the graph deviates at large OX.",
+  "skills": [
+   "uncertainties",
+   "calculations",
+   "graphs",
+   "conclusions"
+  ],
+  "marks": 8,
+  "era": "guide2016",
+  "currency": "partly",
+  "currency_share": 0.56,
+  "currency_why": "parts (b)(ii) are not in the current guide",
+  "level_now": null,
+  "concepts": [
+   "refractive_index",
+   "percentage_uncertainty",
+   "error_bars",
+   "graph_gradient",
+   "snells_law",
+   "small_angle_approximation"
+  ],
+  "keywords": [
+   "refractive index",
+   "error bars",
+   "uncertainty",
    "gradient",
+   "small angle"
+  ],
+  "old_topics": [
+   "1.2",
+   "4.4"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p1b-37": {
+  "status": "done",
+  "subpoints": [
+   "2.3.4",
+   "2.3.5"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "A sealed jar of air is cooled then warmed, and pressure against temperature is plotted. Students give the SI unit of the gradient, then sketch and explain the graph for a different ideal gas.",
+  "skills": [
+   "graphs",
+   "calculations",
+   "conclusions"
+  ],
+  "marks": 4,
+  "era": "guide2016",
+  "currency": "partly",
+  "currency_share": 0.75,
+  "currency_why": "parts (a) are not in the current guide",
+  "level_now": null,
+  "concepts": [
+   "pressure_temperature_law",
+   "ideal_gas_law",
+   "absolute_zero",
+   "si_base_units",
+   "graph_gradient"
+  ],
+  "keywords": [
+   "gas law",
+   "pressure-temperature graph",
+   "absolute zero",
+   "ideal gas",
+   "SI units",
+   "intercept"
+  ],
+  "old_topics": [
+   "1.1",
+   "3.2"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p1b-38": {
+  "status": "done",
+  "subpoints": [
+   "5.3.12",
+   "5.3.19"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 1,
+  "text": "A graph shows foam height decaying with time. Students read off the half and quarter times, then name another physics situation modelled the same way.",
+  "skills": [
+   "graphs",
+   "readings",
+   "conclusions"
+  ],
+  "marks": 3,
+  "era": "guide2016",
+  "currency": "partly",
+  "currency_share": 0.83,
+  "currency_why": "only partly covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "radioactive_decay_law",
+   "half_life",
+   "graph_reading",
+   "radioactive_decay_analogy"
+  ],
+  "keywords": [
+   "exponential decay",
+   "half-life",
+   "foam",
+   "graph",
+   "analogy",
+   "capacitor discharge"
+  ],
+  "old_topics": [
+   "12.2",
+   "7.1"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p1b-39": {
+  "status": "done",
+  "subpoints": [
+   "3.3.6"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Analyse student data for measuring the refractive index of water: percentage and fractional uncertainty, error bars, gradient of the graph, and why the graph deviates from a straight line.",
+  "skills": [
+   "uncertainties",
+   "calculations",
+   "graphs",
+   "conclusions"
+  ],
+  "marks": 8,
+  "era": "guide2016",
+  "currency": "partly",
+  "currency_share": 0.75,
+  "currency_why": "only partly covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "refractive_index",
+   "percentage_uncertainty",
+   "error_bars",
+   "graph_gradient",
+   "small_angle_approximation",
+   "snells_law"
+  ],
+  "keywords": [
+   "refractive index",
+   "uncertainty",
+   "error bars",
+   "gradient",
+   "Snell's law",
+   "small angle"
+  ],
+  "old_topics": [
+   "1.2",
+   "4.4"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p1b-42": {
+  "status": "done",
+  "subpoints": [
+   "2.3.5",
+   "2.3.8",
+   "2.3.4"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "A Boyle's law experiment with trapped air above oil: explain waiting for equilibrium, find the gradient b of a p vs 1/H graph with its unit, link to the ideal gas law, estimate moles, and explain why extrapolation is unreliable.",
+  "skills": [
+   "precautions",
+   "graphs",
+   "calculations",
+   "conclusions"
+  ],
+  "marks": 10,
+  "era": "guide2016",
+  "currency": "partly",
+  "currency_share": 0.7,
+  "currency_why": "parts (b) are not in the current guide",
+  "level_now": null,
+  "concepts": [
+   "boyles_law",
+   "ideal_gas_law",
+   "graph_gradient",
+   "isothermal_process",
+   "extrapolation_limits",
+   "amount_of_substance"
+  ],
+  "keywords": [
+   "Boyle's law",
+   "pressure",
+   "gradient",
+   "moles",
+   "ideal gas",
+   "extrapolation"
+  ],
+  "old_topics": [
+   "1.2",
+   "3.2"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p1b-43": {
+  "status": "done",
+  "subpoints": [
+   "3.1.6"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Calculate g from pendulum period and length with uncertainty to one significant figure, then read a T/T0 vs amplitude graph to find the maximum amplitude where the period is effectively independent of amplitude.",
+  "skills": [
+   "uncertainties",
+   "calculations",
+   "graphs",
+   "conclusions"
+  ],
+  "marks": 5,
+  "era": "guide2016",
+  "currency": "partly",
+  "currency_share": 0.8,
+  "currency_why": "only partly covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "simple_pendulum",
+   "uncertainty_propagation",
+   "fractional_uncertainty",
+   "amplitude_dependence_of_period",
+   "graph_reading"
+  ],
+  "keywords": [
+   "pendulum",
+   "g",
+   "uncertainty",
+   "amplitude",
+   "period"
+  ],
+  "old_topics": [
+   "1.2",
+   "4.1"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p1b-44": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Data on the maximum distance d a radio wave travels inside a conductor versus wavelength is analysed. Students suggest why the relation is non-linear, find uncertainties in d and d², and use a fitted line d² = a + bλ to find units and the distance for very high frequency waves.",
+  "skills": [
+   "graphs",
+   "conclusions",
+   "uncertainties",
+   "calculations"
+  ],
+  "marks": 8,
+  "era": "guide2016",
+  "currency": "legacy",
+  "currency_share": 0.38,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "uncertainty_propagation",
+   "linearising_graphs",
+   "fractional_uncertainty",
+   "si_base_units",
+   "graph_intercept",
+   "skin_depth"
+  ],
+  "keywords": [
+   "error bars",
+   "fractional uncertainty",
+   "best-fit line",
    "intercept",
-   "luminosity"
+   "fundamental units",
+   "linearisation"
   ],
   "old_topics": [
    "1.1",
    "1.2",
-   "8.2"
+   "1.3"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p1b-45": {
+  "status": "done",
+  "subpoints": [
+   "2.5.14"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "A circuit measures the internal resistance of a cell: the student labels the ammeter and voltmeter, finds the internal resistance from a V–I graph, and explains zero error and its effect.",
+  "skills": [
+   "readings",
+   "graphs",
+   "calculations",
+   "uncertainties",
+   "conclusions"
+  ],
+  "marks": 7,
+  "era": "guide2016",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "internal_resistance",
+   "vi_graph_gradient",
+   "zero_error",
+   "ammeter_voltmeter_placement"
+  ],
+  "keywords": [
+   "internal resistance",
+   "emf",
+   "zero error",
+   "ammeter",
+   "voltmeter",
+   "gradient"
+  ],
+  "old_topics": [
+   "1.2",
+   "5.3"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p1b-48": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Data on the maximum distance d travelled by a radio wave inside a conductor against wavelength are given. Students explain non-linearity, compute uncertainties in d and d², and interpret a d² vs λ line of best fit with units and an intercept.",
+  "skills": [
+   "graphs",
+   "conclusions",
+   "uncertainties",
+   "calculations"
+  ],
+  "marks": 8,
+  "era": "guide2016",
+  "currency": "legacy",
+  "currency_share": 0.38,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "uncertainty_propagation",
+   "linearising_graphs",
+   "error_bars",
+   "fundamental_units",
+   "graph_intercept"
+  ],
+  "keywords": [
+   "error bars",
+   "fractional uncertainty",
+   "line of best fit",
+   "intercept",
+   "SI units",
+   "linearisation"
+  ],
+  "old_topics": [
+   "1.1",
+   "1.2",
+   "1.3"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p1b-49": {
+  "status": "done",
+  "subpoints": [
+   "2.5.14",
+   "2.5.3"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Label ammeter and voltmeter in a circuit for measuring cell internal resistance, find r from a V-I graph, and explain the effect of a positive zero error on the ammeter.",
+  "skills": [
+   "readings",
+   "graphs",
+   "calculations",
+   "uncertainties",
+   "conclusions"
+  ],
+  "marks": 7,
+  "era": "guide2016",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "internal_resistance",
+   "emf",
+   "zero_error",
+   "vi_graph_gradient",
+   "ammeter_voltmeter_placement"
+  ],
+  "keywords": [
+   "internal resistance",
+   "zero error",
+   "V-I graph",
+   "ammeter",
+   "voltmeter",
+   "systematic error"
+  ],
+  "old_topics": [
+   "1.2",
+   "5.2"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p1b-50": {
+  "status": "done",
+  "subpoints": [
+   "2.1.9"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Draw a best-fit line for specific heat capacity of water vs temperature, find its gradient at 80 °C and state the unit. Then calculate the energy to heat 100 g of water from 75 to 85 °C and justify the significant figures using an uncertainty calculation.",
+  "skills": [
+   "graphs",
+   "calculations",
+   "uncertainties"
+  ],
+  "marks": 9,
+  "era": "guide2016",
+  "currency": "partly",
+  "currency_share": 0.44,
+  "currency_why": "parts (a), (b)(i), (b)(ii) are not in the current guide",
+  "level_now": null,
+  "concepts": [
+   "specific_heat_capacity",
+   "line_of_best_fit",
+   "graph_gradient",
+   "percentage_uncertainty",
+   "significant_figures",
+   "error_propagation"
+  ],
+  "keywords": [
+   "specific heat capacity",
+   "best-fit line",
+   "gradient",
+   "uncertainty",
+   "significant figures",
+   "water"
+  ],
+  "old_topics": [
+   "1.1",
+   "1.2",
+   "3.2"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p1b-51": {
+  "status": "done",
+  "subpoints": [
+   "2.5.14"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "For a cell with internal resistance r connected to a variable resistor R, show that the gradient of the 1/I against R graph is 1/e. Then state the R-axis intercept.",
+  "skills": [
+   "graphs",
+   "calculations"
+  ],
+  "marks": 3,
+  "era": "guide2016",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "internal_resistance",
+   "emf",
+   "linearising_graphs",
+   "graph_gradient",
+   "graph_intercept"
+  ],
+  "keywords": [
+   "internal resistance",
+   "emf",
+   "1/I vs R",
+   "gradient",
+   "intercept"
+  ],
+  "old_topics": [
+   "5.2"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p1b-52": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 1,
+  "text": "A student repeats a free-fall timing experiment to find g. She explains why repeating helps and judges whether the result 10.4±0.7 m/s² is accurate compared with 9.807±0.006 m/s².",
+  "skills": [
+   "conclusions",
+   "uncertainties"
+  ],
+  "marks": 3,
+  "era": "guide2016",
+  "currency": "partly",
+  "currency_share": 0.67,
+  "currency_why": "parts (a) are not in the current guide",
+  "level_now": null,
+  "concepts": [
+   "repeat_measurements",
+   "random_error",
+   "accuracy_vs_precision",
+   "uncertainty_range",
+   "free_fall_experiment"
+  ],
+  "keywords": [
+   "accuracy",
+   "random error",
+   "repeat readings",
+   "free fall",
+   "uncertainty"
+  ],
+  "old_topics": [
+   "1.2"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p1b-53": {
+  "status": "done",
+  "subpoints": [
+   "2.1.9"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Draw a best-fit line for the specific heat capacity vs temperature data, find the gradient at 80°C and its unit, then calculate the energy to heat water and justify the significant figures using uncertainties.",
+  "skills": [
+   "graphs",
+   "calculations",
+   "uncertainties"
+  ],
+  "marks": 9,
+  "era": "guide2016",
+  "currency": "partly",
+  "currency_share": 0.44,
+  "currency_why": "parts (a), (b)(i), (b)(ii) are not in the current guide",
+  "level_now": null,
+  "concepts": [
+   "line_of_best_fit",
+   "graph_gradient",
+   "specific_heat_capacity",
+   "uncertainty_propagation",
+   "significant_figures"
+  ],
+  "keywords": [
+   "specific heat capacity",
+   "best-fit",
+   "gradient",
+   "percentage uncertainty",
+   "significant figures"
+  ],
+  "old_topics": [
+   "1.2",
+   "3.2"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p1b-54": {
+  "status": "done",
+  "subpoints": [
+   "2.5.14"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "For a cell with emf e and internal resistance r in series with a variable resistor, show that the gradient of 1/I against R is 1/e and state the R-axis intercept.",
+  "skills": [
+   "graphs",
+   "calculations"
+  ],
+  "marks": 3,
+  "era": "guide2016",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "internal_resistance",
+   "linearising_graphs",
+   "emf"
+  ],
+  "keywords": [
+   "internal resistance",
+   "emf",
+   "1/I vs R",
+   "gradient",
+   "intercept"
+  ],
+  "old_topics": [
+   "5.2"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p1b-56": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Data analysis of a magnetized needle oscillating in field B: best-fit line, period with uncertainty, finding K in P=K/√B, linearising with P² vs 1/B, and unit of K.",
+  "skills": [
+   "graphs",
+   "readings",
+   "uncertainties",
+   "calculations"
+  ],
+  "marks": 9,
+  "era": "guide2016",
+  "currency": "partly",
+  "currency_share": 0.44,
+  "currency_why": "parts (a), (b)(iii), (c), (d) are not in the current guide",
+  "level_now": null,
+  "concepts": [
+   "data_analysis",
+   "uncertainty_propagation",
+   "linearising_graphs",
+   "magnetic_oscillation",
+   "line_of_best_fit"
+  ],
+  "keywords": [
+   "error bars",
+   "best fit",
+   "period",
+   "uncertainty",
+   "linearisation"
+  ],
+  "old_topics": [
+   "1.1",
+   "1.2"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p1b-57": {
+  "status": "done",
+  "subpoints": [
+   "2.5.14",
+   "2.5.11",
+   "2.5.15"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Design a circuit using a cell, ammeter and 10 ohm resistor to find the cell's internal resistance. Explain the effect of resistor heating and how a variable resistor improves accuracy.",
+  "skills": [
+   "planning",
+   "conclusions",
+   "graphs"
+  ],
+  "marks": 6,
+  "era": "guide2016",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "internal_resistance",
+   "emf",
+   "resistive_heating",
+   "experimental_design",
+   "ohmic_behaviour"
+  ],
+  "keywords": [
+   "internal resistance",
+   "emf",
+   "circuit diagram",
+   "variable resistor",
+   "heating effect"
+  ],
+  "old_topics": [
+   "5.2"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p1b-58": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "A sphere is dropped through a trapdoor and the fall time is measured. Find the distance fallen by its centre of mass with uncertainty, then g = 2s/t² with its absolute uncertainty.",
+  "skills": [
+   "calculations",
+   "uncertainties"
+  ],
+  "marks": 6,
+  "era": "guide2016",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "uncertainty_propagation",
+   "free_fall_g_measurement",
+   "suvat_equations",
+   "centre_of_mass_distance"
+  ],
+  "keywords": [
+   "acceleration due to gravity",
+   "uncertainty",
+   "free fall",
+   "trapdoor",
+   "percentage uncertainty"
+  ],
+  "old_topics": [
+   "1.2",
+   "2.1"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p1b-59": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 3,
+  "text": "A point source behind a spherical cover has I = P/4π(C+x)². Show K, read C and P from the 1/√I vs x graph, and explain the disadvantage of a graph of I vs 1/x².",
+  "skills": [
+   "calculations",
+   "graphs",
+   "conclusions"
+  ],
+  "marks": 9,
+  "era": "guide2016",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "inverse_square_law",
+   "linearising_graphs",
+   "graph_intercept_gradient",
+   "significant_figures"
+  ],
+  "keywords": [
+   "intensity",
+   "inverse square law",
+   "linearisation",
+   "graph gradient",
+   "intercept"
+  ],
+  "old_topics": [
+   "1.2"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p1b-60": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Data on the time for 10 oscillations of a magnetized needle against B, with error bars, is analysed. Tasks: best-fit line, period with uncertainty, finding K in P=K/√B, its unit, and a linearised graph.",
+  "skills": [
+   "graphs",
+   "readings",
+   "uncertainties",
+   "calculations"
+  ],
+  "marks": 9,
+  "era": "guide2016",
+  "currency": "partly",
+  "currency_share": 0.44,
+  "currency_why": "parts (a), (b)(iii), (c), (d) are not in the current guide",
+  "level_now": null,
+  "concepts": [
+   "uncertainty_propagation",
+   "graph_linearisation",
+   "line_of_best_fit",
+   "magnetic_field_oscillation",
+   "unit_deduction"
+  ],
+  "keywords": [
+   "error bars",
+   "best fit",
+   "linearise",
+   "period",
+   "uncertainty"
+  ],
+  "old_topics": [
+   "1.2",
+   "1.3"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p1b-62": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "A sphere is dropped through a measured distance to find g. Students find the distance fallen by the centre of mass with its uncertainty, then calculate g with its absolute uncertainty.",
+  "skills": [
+   "calculations",
+   "uncertainties"
+  ],
+  "marks": 6,
+  "era": "guide2016",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "free_fall_g_measurement",
+   "absolute_uncertainty",
+   "fractional_uncertainty_propagation",
+   "centre_of_mass_distance"
+  ],
+  "keywords": [
+   "acceleration due to gravity",
+   "uncertainty",
+   "trapdoor",
+   "free fall",
+   "propagation"
+  ],
+  "old_topics": [
+   "1.2",
+   "2.1"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p1b-64": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "A horizontal rod hung by two strings a distance d apart oscillates with T = c/(d√g). Students find the unit of c, justify timing 20 oscillations, draw a best-fit line on a T against 1/d graph, and determine g from the gradient.",
+  "skills": [
+   "calculations",
+   "uncertainties",
+   "graphs",
+   "conclusions"
+  ],
+  "marks": 10,
+  "era": "guide2016",
+  "currency": "legacy",
+  "currency_share": 0.2,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "dimensional_analysis",
+   "period_measurement",
+   "line_of_best_fit",
+   "graph_gradient",
+   "linearising_data",
+   "random_uncertainty"
+  ],
+  "keywords": [
+   "acceleration of free fall",
+   "torsional pendulum",
+   "best fit line",
+   "gradient",
+   "timing 20 oscillations",
+   "1/d graph"
+  ],
+  "old_topics": [
+   "1.1",
+   "1.2"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p1b-65": {
+  "status": "done",
+  "subpoints": [
+   "2.1.9"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "In a specific latent heat of vaporization experiment using an electric heater, the student explains why V and I stay constant and whether L is over- or underestimated because of heat losses. They then explain why subtracting results from two heating rates improves accuracy.",
+  "skills": [
+   "precautions",
+   "conclusions"
+  ],
+  "marks": 5,
+  "era": "guide2016",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "specific_latent_heat",
+   "heat_loss",
+   "electrical_heating",
+   "experimental_error",
+   "systematic_error"
+  ],
+  "keywords": [
+   "latent heat of vaporization",
+   "electric heater",
+   "heat losses",
+   "systematic error",
+   "two heating rates"
+  ],
+  "old_topics": [
+   "3.2"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p1b-66": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "A rod suspended by two strings oscillates with T = c/(d√g). Students find the unit of c, explain why timing 20 oscillations is more precise, draw a best-fit line on a T against 1/d graph, and use the gradient with c = 1.67 to find g.",
+  "skills": [
+   "calculations",
+   "uncertainties",
+   "graphs",
+   "conclusions"
+  ],
+  "marks": 10,
+  "era": "guide2016",
+  "currency": "legacy",
+  "currency_share": 0.2,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "dimensional_analysis",
+   "period_measurement_precision",
+   "line_of_best_fit",
+   "gradient_analysis",
+   "linearising_data",
+   "free_fall_acceleration_experiment"
+  ],
+  "keywords": [
+   "unit of constant",
+   "20 oscillations",
+   "line of best fit",
+   "gradient",
+   "T against 1/d",
+   "determine g"
+  ],
+  "old_topics": [
+   "1.2"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p1b-68": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "A two-mass pulley experiment gives g from a = g(m1-m2)/(m1+m2). The question asks for the percentage and absolute uncertainty in g, and for the advantage and disadvantage of using nearly equal masses.",
+  "skills": [
+   "uncertainties",
+   "calculations",
+   "conclusions"
+  ],
+  "marks": 9,
+  "era": "guide2016",
+  "currency": "partly",
+  "currency_share": 0.78,
+  "currency_why": "parts (b)(i) are not in the current guide",
+  "level_now": null,
+  "concepts": [
+   "uncertainty_propagation",
+   "atwood_machine",
+   "percentage_uncertainty",
+   "newtons_second_law"
+  ],
+  "keywords": [
+   "Atwood machine",
+   "uncertainty",
+   "pulley",
+   "acceleration of free fall"
+  ],
+  "old_topics": [
+   "1.2",
+   "2.2"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p1b-69": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Data of H³ against D² for paper cylinders is plotted with error bars and a best-fit line. The student must say why it supports H = cD^(2/3), find c with a unit, and identify a factor that determines c.",
+  "skills": [
+   "graphs",
+   "conclusions",
+   "calculations"
+  ],
+  "marks": 6,
+  "era": "guide2016",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "linearising_graphs",
+   "gradient_determination",
+   "error_bars",
+   "proportionality"
+  ],
+  "keywords": [
+   "best fit line",
+   "error bars",
+   "gradient",
+   "linearization",
+   "unit of constant"
+  ],
+  "old_topics": [
+   "1.2"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p1b-70": {
+  "status": "done",
+  "subpoints": [
+   "2.5.14"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "A student measures terminal pd V against current I for a cell and plots V against I with error bars on V only. Asks why there are no current error bars, how to find the emf with uncertainty from the graph, and how to get the internal resistance from the graph.",
+  "skills": [
+   "uncertainties",
+   "graphs",
+   "calculations"
+  ],
+  "marks": 6,
+  "era": "guide2016",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "emf_and_internal_resistance",
+   "error_bars",
+   "line_of_best_fit",
+   "graph_intercept_gradient",
+   "uncertainty_from_graph"
+  ],
+  "keywords": [
+   "internal resistance",
+   "emf",
+   "error bars",
+   "best fit line",
+   "intercept",
+   "gradient"
+  ],
+  "old_topics": [
+   "1.2",
+   "5.3"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p1b-71": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Fundamental frequency of a vibrating wire is plotted against tension. Asks to draw a best-fit line, find the unit of k in f²=kT, choose quantities to plot to verify it, and describe the expected graph.",
+  "skills": [
+   "graphs",
+   "calculations",
+   "conclusions"
+  ],
+  "marks": 5,
+  "era": "guide2016",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "linearising_graphs",
+   "line_of_best_fit",
+   "fundamental_units",
+   "standing_wave_string_tension"
+  ],
+  "keywords": [
+   "f squared",
+   "tension",
+   "linearise",
+   "best fit",
+   "SI units",
+   "straight line through origin"
+  ],
+  "old_topics": [
+   "1.1",
+   "1.2"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p1b-72": {
+  "status": "done",
+  "subpoints": [
+   "3.3.11"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Young's double-slit experiment with given uncertainties in s and D. Asks for the percentage uncertainty in wavelength and how to obtain a more reliable value.",
+  "skills": [
+   "uncertainties",
+   "calculations",
+   "planning",
+   "conclusions"
+  ],
+  "marks": 4,
+  "era": "guide2016",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "double_slit_interference",
+   "percentage_uncertainty",
+   "fringe_separation",
+   "reliability_of_results"
+  ],
+  "keywords": [
+   "double slit",
+   "percentage uncertainty",
+   "fringe separation",
+   "wavelength",
+   "reliability"
+  ],
+  "old_topics": [
+   "1.3",
+   "4.4"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p1b-78": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "A pendulum's period T is plotted against maximum bob speed v with error bars. Students judge linearity, find a fractional uncertainty, and determine the gradient b and the uncertainty in intercept a from a T vs v² graph.",
+  "skills": [
+   "graphs",
+   "conclusions",
+   "uncertainties",
+   "calculations"
+  ],
+  "marks": 8,
+  "era": "guide2016",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "parts (a), (c) are not in the current guide",
+  "level_now": null,
+  "concepts": [
+   "error_bars",
+   "linearisation",
+   "gradient_determination",
+   "intercept_uncertainty",
+   "fractional_uncertainty",
+   "pendulum_period"
+  ],
+  "keywords": [
+   "pendulum",
+   "error bars",
+   "line of best fit",
+   "fractional uncertainty",
+   "gradient",
+   "intercept"
+  ],
+  "old_topics": [
+   "1.2"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p1b-79": {
+  "status": "done",
+  "subpoints": [
+   "2.5.9",
+   "2.5.11"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Resistance of a wire versus length is measured with a series fixed resistor. Students find resistivity from the gradient, explain the resistor's role via power dissipation, and sketch the graph for a thicker wire.",
+  "skills": [
+   "calculations",
+   "graphs",
+   "conclusions"
+  ],
+  "marks": 7,
+  "era": "guide2016",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "resistivity",
+   "resistance_length_graph",
+   "heating_effect",
+   "series_resistors",
+   "significant_figures"
+  ],
+  "keywords": [
+   "resistivity",
+   "wire",
+   "gradient",
+   "power dissipation",
+   "diameter"
+  ],
+  "old_topics": [
+   "5.2"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p1b-80": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Analyse graphs of pendulum period against maximum bob speed and against v²: comment on non-linearity, find fractional uncertainty, gradient b with its unit, and uncertainty in intercept a.",
+  "skills": [
+   "graphs",
+   "uncertainties",
+   "calculations"
+  ],
+  "marks": 8,
+  "era": "guide2016",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "parts (a), (c) are not in the current guide",
+  "level_now": null,
+  "concepts": [
+   "graph_linearisation",
+   "error_bars",
+   "gradient_of_best_fit",
+   "intercept_uncertainty",
+   "simple_pendulum"
+  ],
+  "keywords": [
+   "error bars",
+   "line of best fit",
+   "fractional uncertainty",
+   "gradient",
+   "intercept",
+   "pendulum"
+  ],
+  "old_topics": [
+   "1.2"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p1b-81": {
+  "status": "done",
+  "subpoints": [
+   "2.5.9",
+   "2.5.11",
+   "2.5.12"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "A graph of resistance against wire length is given for a wire of known diameter. Students estimate the resistivity from the gradient, explain the advantage of a series resistor for the power dissipated in the wire, and sketch the graph for a thicker wire.",
+  "skills": [
+   "graphs",
+   "calculations",
+   "conclusions"
+  ],
+  "marks": 7,
+  "era": "guide2016",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "resistivity",
+   "resistance_length_graph",
+   "power_dissipation_heating",
+   "series_resistor_protection",
+   "gradient_analysis",
+   "significant_figures"
+  ],
+  "keywords": [
+   "resistivity",
+   "wire",
+   "gradient",
+   "heating effect",
+   "series resistor",
+   "diameter"
+  ],
+  "old_topics": [
+   "5.3"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p1b-82": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Analyse a graph of (Pi-Po) against 1/R for a soap bubble. Judge consistency with theory, find the gradient and γ with its units and uncertainty, and compare with the expected value.",
+  "skills": [
+   "graphs",
+   "conclusions",
+   "calculations",
+   "uncertainties"
+  ],
+  "marks": 9,
+  "era": "guide2016",
+  "currency": "legacy",
+  "currency_share": 0.33,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "linearisation",
+   "graph_gradient",
+   "error_bars",
+   "max_min_gradient",
+   "percentage_uncertainty",
+   "surface_tension"
+  ],
+  "keywords": [
+   "soap bubble",
+   "error bars",
+   "gradient",
+   "uncertainty",
+   "maximum gradient line",
+   "fundamental units"
+  ],
+  "old_topics": [
+   "1.1",
+   "1.2"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p1b-83": {
+  "status": "done",
+  "subpoints": [
+   "1.2.15",
+   "1.2.14"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "A student tests W = 4π²mr/T² using a rotating mass on a string through a tube, with a hanging weight supplying the centripetal force. Questions cover why W is varied, the effect of friction on the experimental mr, and the effect of repeats on random and systematic error.",
+  "skills": [
+   "planning",
+   "conclusions",
+   "uncertainties"
+  ],
+  "marks": 6,
+  "era": "guide2016",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "centripetal_force",
+   "random_error",
+   "systematic_error",
+   "friction_effects",
+   "experimental_design"
+  ],
+  "keywords": [
+   "centripetal force",
+   "random error",
+   "systematic error",
+   "repeat measurements",
+   "friction",
+   "period"
+  ],
+  "old_topics": [
+   "1.2",
+   "6.1"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p1b-84": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Soap bubble data plotted as (Pi-Po) against 1/R with error bars. Students judge consistency with theory, find the gradient and γ with its units and uncertainty, and compare with an expected value.",
+  "skills": [
+   "graphs",
+   "conclusions",
+   "calculations",
+   "uncertainties"
+  ],
+  "marks": 9,
+  "era": "guide2016",
+  "currency": "partly",
+  "currency_share": 0.44,
+  "currency_why": "parts (a), (b)(i), (b)(ii) are not in the current guide",
+  "level_now": null,
+  "concepts": [
+   "graph_linearisation",
+   "gradient_uncertainty",
+   "maximum_gradient_line",
+   "percentage_uncertainty",
+   "error_bars",
+   "surface_tension_units"
+  ],
+  "keywords": [
+   "soap bubble",
+   "gradient",
+   "uncertainty",
+   "error bars",
+   "max-min gradient",
+   "fundamental units"
+  ],
+  "old_topics": [
+   "1.2",
+   "1.3"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p1b-86": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "A standing-wave-on-a-wire experiment gives m = (μf²/g)λ². Deduce the unit of μ, draw a best-fit line, identify and explain a systematic error, find the gradient, then μ with percentage uncertainty.",
+  "skills": [
+   "calculations",
+   "graphs",
+   "conclusions",
+   "uncertainties"
+  ],
+  "marks": 8,
+  "era": "guide2016",
+  "currency": "legacy",
+  "currency_share": 0.25,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "standing_waves_on_string",
+   "unit_deduction",
+   "line_of_best_fit",
+   "systematic_error",
+   "percentage_uncertainty",
+   "graph_gradient"
+  ],
+  "keywords": [
+   "standing wave",
+   "linear density",
+   "systematic error",
+   "gradient",
+   "uncertainty"
+  ],
+  "old_topics": [
+   "1.1",
+   "1.2"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p1b-87": {
+  "status": "done",
+  "subpoints": [
+   "3.1.6"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "A student measures the period T of a simple pendulum of length L to find g. Questions cover controlled variables, the main error in T, timing 20 oscillations, the linearising graph, and the uncertainty in g.",
+  "skills": [
+   "planning",
+   "uncertainties",
+   "graphs",
+   "calculations"
+  ],
+  "marks": 7,
+  "era": "guide2016",
+  "currency": "current",
+  "currency_share": 0.93,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "simple_pendulum",
+   "control_variables",
+   "random_error_reaction_time",
+   "linearising_graphs",
+   "percentage_uncertainty"
+  ],
+  "keywords": [
+   "pendulum",
+   "period",
+   "uncertainty",
+   "reaction time",
+   "linearize",
+   "g measurement"
+  ],
+  "old_topics": [
+   "1.2",
+   "4.1"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p1b-88": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "A student studies how the maximum rebound force of a ball varies with gauge pressure. Tasks include a controlled variable, testing proportionality, plotting F^3 against Δp with error bars, and justifying a new hypothesis.",
+  "skills": [
+   "planning",
+   "calculations",
+   "conclusions",
+   "graphs",
+   "uncertainties"
+  ],
+  "marks": 11,
+  "era": "guide2016",
+  "currency": "partly",
+  "currency_share": 0.45,
+  "currency_why": "parts (b), (c)(i), (c)(ii), (d)(iii) are not in the current guide",
+  "level_now": null,
+  "concepts": [
+   "control_variables",
+   "proportionality_test",
+   "percentage_uncertainty",
+   "error_bars",
+   "linearising_graphs",
+   "significant_figures"
+  ],
+  "keywords": [
+   "rebound force",
+   "gauge pressure",
+   "error bars",
+   "proportionality",
+   "uncertainty",
+   "linearization"
+  ],
+  "old_topics": [
+   "1.2"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p1b-89": {
+  "status": "done",
+  "subpoints": [
+   "2.1.9"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "A hot metal cube is transferred into cooler water in an insulated vessel to find its specific heat capacity. Asks for another measurement, a way to reduce temperature uncertainty, and the effect of carried-over hot water.",
+  "skills": [
+   "planning",
+   "uncertainties",
+   "conclusions"
+  ],
+  "marks": 4,
+  "era": "guide2016",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "specific_heat_capacity",
+   "calorimetry",
+   "fractional_uncertainty",
+   "experimental_error"
+  ],
+  "keywords": [
+   "specific heat capacity",
+   "calorimetry",
+   "metal cube",
+   "uncertainty",
+   "heat loss"
+  ],
+  "old_topics": [
+   "1.2",
+   "3.2"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p1b-90": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "A standing wave on a wire under tension from hanging weights is analysed with m = (μf²/g)λ². Deduce the unit of μ, draw a best-fit line, identify and explain a systematic error, find the gradient, and estimate μ with its uncertainty.",
+  "skills": [
+   "calculations",
+   "graphs",
+   "conclusions",
+   "uncertainties"
+  ],
+  "marks": 8,
+  "era": "guide2016",
+  "currency": "legacy",
+  "currency_share": 0.25,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "standing_waves_on_string",
+   "unit_deduction",
+   "line_of_best_fit",
+   "systematic_error",
+   "percentage_uncertainty",
+   "linear_mass_density"
+  ],
+  "keywords": [
+   "standing wave",
+   "linear density",
+   "systematic error",
+   "gradient",
+   "uncertainty",
+   "best fit line"
+  ],
+  "old_topics": [
+   "1.1",
+   "1.2"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p1b-92": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "A student investigates how the maximum rebound force of a ball depends on gauge pressure. Parts cover controlled variables, testing proportionality, plotting F^3 against pressure, and uncertainty bars.",
+  "skills": [
+   "planning",
+   "calculations",
+   "conclusions",
+   "graphs",
+   "uncertainties"
+  ],
+  "marks": 11,
+  "era": "guide2016",
+  "currency": "partly",
+  "currency_share": 0.45,
+  "currency_why": "parts (b), (c)(i), (c)(ii), (d)(iii) are not in the current guide",
+  "level_now": null,
+  "concepts": [
+   "control_variables",
+   "proportionality_test",
+   "linearising_graphs",
+   "percentage_uncertainty",
+   "error_bars",
+   "significant_figures"
+  ],
+  "keywords": [
+   "pressure",
+   "rebound force",
+   "error bars",
+   "hypothesis",
+   "uncertainty"
+  ],
+  "old_topics": [
+   "1.1",
+   "1.2"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p1b-94": {
+  "status": "done",
+  "subpoints": [
+   "2.1.9",
+   "2.1.7"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "An aluminium block is heated electrically and its temperature-time graph with error bars is given. Students draw a best-fit line, explain why the temperature levels off, find the cooling rate from a second graph, then compute the specific heat capacity and its uncertainty.",
+  "skills": [
+   "graphs",
+   "conclusions",
+   "calculations",
+   "uncertainties"
+  ],
+  "marks": 11,
+  "era": "guide2016",
+  "currency": "partly",
+  "currency_share": 0.55,
+  "currency_why": "parts (a)(i), (a)(ii), (c) are not in the current guide",
+  "level_now": null,
+  "concepts": [
+   "specific_heat_capacity",
+   "line_of_best_fit",
+   "thermal_equilibrium_heat_loss",
+   "cooling_rate",
+   "uncertainty_propagation",
+   "significant_figures"
+  ],
+  "keywords": [
+   "aluminium block",
+   "specific heat capacity",
+   "error bars",
+   "best-fit",
+   "uncertainty",
+   "heater power"
+  ],
+  "old_topics": [
+   "1.2",
+   "3.1",
+   "3.2"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p1b-95": {
+  "status": "done",
+  "subpoints": [
+   "5.3.11",
+   "5.3.13"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "A graph shows the activity of a protactinium-234 sample decaying to a non-zero constant value. Suggest why, and estimate the half-life with explanation.",
+  "skills": [
+   "conclusions",
+   "graphs",
+   "calculations"
+  ],
+  "marks": 4,
+  "era": "guide2016",
+  "currency": "current",
+  "currency_share": 1.0,
+  "currency_why": "covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "background_radiation",
+   "half_life",
+   "radioactive_decay_graph"
+  ],
+  "keywords": [
+   "activity",
+   "half-life",
+   "background count",
+   "protactinium-234",
+   "decay graph"
+  ],
+  "old_topics": [
+   "7.1"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p1b-98": {
+  "status": "done",
+  "subpoints": [
+   "3.2.2"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Sound pulse echo times in closed tubes of different lengths are plotted against L with 9% uncertainty in t. Find the absolute uncertainty, draw an error bar and best fit, determine the speed of sound from the gradient, and compare with a student whose microphone is displaced 10 cm from the open end.",
+  "skills": [
+   "uncertainties",
+   "graphs",
+   "calculations",
+   "conclusions"
+  ],
+  "marks": 8,
+  "era": "guide2016",
+  "currency": "partly",
+  "currency_share": 0.44,
+  "currency_why": "parts (b), (d) are not in the current guide",
+  "level_now": null,
+  "concepts": [
+   "speed_of_sound",
+   "error_bars",
+   "line_of_best_fit",
+   "graph_gradient",
+   "systematic_error"
+  ],
+  "keywords": [
+   "speed of sound",
+   "error bar",
+   "best fit line",
+   "gradient",
+   "intercept"
+  ],
+  "old_topics": [
+   "1.2",
+   "4.1"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p1b-99": {
+  "status": "done",
+  "subpoints": [
+   "2.1.9"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Specific heat capacity of water is found from mass, temperature change and energy, each with uncertainties. Calculate c, its absolute uncertainty and the value to appropriate significant figures, then outline a systematic error and its effect.",
+  "skills": [
+   "calculations",
+   "uncertainties",
+   "conclusions"
+  ],
+  "marks": 7,
+  "era": "guide2016",
+  "currency": "partly",
+  "currency_share": 0.71,
+  "currency_why": "parts (b) are not in the current guide",
+  "level_now": null,
+  "concepts": [
+   "specific_heat_capacity",
+   "uncertainty_propagation",
+   "significant_figures",
+   "systematic_error"
+  ],
+  "keywords": [
+   "specific heat capacity",
+   "uncertainty",
+   "significant figures",
+   "systematic error",
+   "heat loss"
+  ],
+  "old_topics": [
+   "1.2",
+   "3.2"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p1b-100": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "A rod with two spheres oscillates in a horizontal plane (torsional pendulum). Students analyse T vs d with error bars, a hypothesis T²=Amd²+B, find A with units, and sketch T vs m.",
+  "skills": [
+   "conclusions",
+   "graphs",
+   "uncertainties",
+   "planning",
+   "calculations"
+  ],
+  "marks": 7,
+  "era": "guide2016",
+  "currency": "legacy",
+  "currency_share": 0.29,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "torsional_oscillation",
+   "control_variables",
+   "proportionality_graph",
+   "error_bars",
+   "fundamental_units",
+   "moment_of_inertia"
+  ],
+  "keywords": [
+   "torsional pendulum",
+   "error bars",
+   "control variables",
+   "period",
+   "fundamental units",
+   "sketch graph"
+  ],
+  "old_topics": [
+   "1.1",
+   "1.2"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p1b-101": {
+  "status": "done",
+  "subpoints": [
+   "2.1.9"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Calorimetry experiment with ice added to warm water to find latent heat of fusion. Parts cover uncertainties, showing L=3.2×10^5 J/kg, absolute uncertainty, and effect of ignoring container mass.",
+  "skills": [
+   "uncertainties",
+   "calculations",
+   "conclusions"
+  ],
+  "marks": 8,
+  "era": "guide2016",
+  "currency": "partly",
+  "currency_share": 0.75,
+  "currency_why": "parts (e) are not in the current guide",
+  "level_now": null,
+  "concepts": [
+   "specific_latent_heat",
+   "calorimetry",
+   "percentage_uncertainty",
+   "significant_figures",
+   "systematic_error"
+  ],
+  "keywords": [
+   "latent heat of fusion",
+   "ice",
+   "uncertainty",
+   "calorimetry",
+   "significant figures"
+  ],
+  "old_topics": [
+   "1.2",
+   "3.2"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p1b-106": {
+  "status": "done",
+  "subpoints": [],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "Students measure the resistance of a copper wire against temperature, with error bars. Draw the best-fit line for R = R0(1+αθ), find its gradient, and deduce α with a unit.",
+  "skills": [
+   "graphs",
+   "calculations"
+  ],
+  "marks": 7,
+  "era": "guide2016",
+  "currency": "legacy",
+  "currency_share": 0.0,
+  "currency_why": "not covered by the current guide",
+  "level_now": null,
+  "concepts": [
+   "resistance_temperature_dependence",
+   "line_of_best_fit",
+   "gradient_calculation",
+   "error_bars",
+   "temperature_coefficient_of_resistance"
+  ],
+  "keywords": [
+   "error bars",
+   "best fit",
+   "gradient",
+   "intercept",
+   "temperature coefficient"
+  ],
+  "old_topics": [
+   "1.2"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p1b-107": {
+  "status": "done",
+  "subpoints": [
+   "1.1.6"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "A multi-flash photograph of a ball falling from rest, with flashes every 0.050 s, is shown against a ruler. Students determine g, estimate its absolute uncertainty from a 5% uncertainty in t, and suggest a maximum flash duration.",
+  "skills": [
+   "readings",
+   "calculations",
+   "uncertainties",
+   "conclusions"
+  ],
+  "marks": 8,
+  "era": "guide2016",
+  "currency": "partly",
+  "currency_share": 0.75,
+  "currency_why": "parts (c) are not in the current guide",
+  "level_now": null,
+  "concepts": [
+   "free_fall",
+   "uniform_acceleration",
+   "multi_flash_photography",
+   "percentage_uncertainty",
+   "uncertainty_propagation_powers",
+   "flash_duration"
+  ],
+  "keywords": [
+   "multi-flash",
+   "free fall",
+   "ruler",
+   "uncertainty",
+   "acceleration due to gravity",
+   "strobe"
+  ],
+  "old_topics": [
+   "1.2",
+   "2.1"
+  ],
+  "check": [],
+  "model": "claude-sonnet-5-5",
+  "updated": ""
+ },
+ "p1b-109": {
+  "status": "done",
+  "subpoints": [
+   "1.1.6"
+  ],
+  "section_ok": true,
+  "suggested_section": null,
+  "difficulty": 2,
+  "text": "A multi-flash photograph of a ball falling beside a ruler, with flashes every 0.050 s, is used to find g. Students then estimate the uncertainty in g and suggest a maximum flash duration.",
+  "skills": [
+   "readings",
+   "calculations",
+   "uncertainties",
+   "conclusions"
+  ],
+  "marks": 8,
+  "era": "guide2016",
+  "currency": "partly",
+  "currency_share": 0.75,
+  "currency_why": "parts (c) are not in the current guide",
+  "level_now": null,
+  "concepts": [
+   "gravitational_acceleration",
+   "multi_flash_photography",
+   "uncertainty_propagation",
+   "suvat_equations"
+  ],
+  "keywords": [
+   "multi-flash",
+   "free fall",
+   "ruler",
+   "absolute uncertainty",
+   "flash duration"
+  ],
+  "old_topics": [
+   "1.2",
+   "2.1"
   ],
   "check": [],
   "model": "claude-sonnet-5-5",

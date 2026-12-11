@@ -1,4 +1,7 @@
 # Plan: importing the pre-2016 papers cheaply (December 2026)
+> **Update (December 2026):** the banks were reorganised into 1A, 1B and 2 (see `PLAN-bank-reorganisation.md`). The old Paper 1 questions
+> (2009-2024) now sit in `physics-p1a`, and the old Paper 3 (options only before 2016) in `physics-p2`; names below that mention
+> `physics-p1` or `physics-p3` mean those. The pre-2016 questions are not tagged yet, so they are hidden by the default Syllabus status filter.
 
 ## What I found (checked, not assumed)
 - The pre-2016 papers are **already in the release PDFs** (the 35 `ib_physics_compiled_part*.pdf` files made by the Apps Script).

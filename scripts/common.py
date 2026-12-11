@@ -56,6 +56,19 @@ def get_bank(cfg, bank_id):
     return bank
 
 
+def bank_papers(bank):
+    """The paper numbers (upper case, e.g. ["1A", "1"]) a bank's ingest script reads: `papers:` or the older `paper:`."""
+    papers = bank.get("papers") or [bank.get("paper", "2")]
+    return [str(p).upper() for p in papers]
+
+
+def split_allows(bank, component, option):
+    """Does the bank take this question of paper `component`? A bank can share a paper with another and take only
+    the questions with an option (paper_split: {"3": "option"}) or only those without (no_option)."""
+    rule = (bank.get("paper_split") or {}).get(str(component).upper())
+    return rule is None or (rule == "option") == bool(option)
+
+
 def config_outline(cfg, bank_id):
     """(chapters, sections) of the syllabus as written in config.yaml, in the shape questions.json keeps them:
     chapters [{num, title}], sections [{code, title, chapter}]. Empty lists if config.yaml has none."""

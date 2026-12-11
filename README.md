@@ -8,7 +8,15 @@
 
 1. Compile the papers in Google Drive with `scripts/apps_script/compile_papers.gs` and attach the `ib_physics_compiled_part*.pdf` files to one GitHub release of this repository.
 2. Actions tab > **1. Extract questions** > Run workflow. Leave **dry run** ticked the first time: nothing is saved, and the run's summary page lists every warning (a paper filed under the wrong session or level, a markscheme whose marks do not add up, an older layout that is not read yet). Fix those in Drive, compile again, then run it with dry run unticked.
-3. It fills five banks, with no AI and no secrets: `physics-p1a` (multiple choice, with answer letters), `physics-p1` (the old Paper 1, 2016-2024 syllabus, same layout), `physics-p1b`, `physics-p2` and `physics-p3` (2016-2024 papers only). Running again only adds what is new.
+3. It fills three banks, with no AI and no secrets. Running again only adds what is new.
+
+   | Bank | Site name | What it holds |
+   |---|---|---|
+   | `physics-p1a` | 1A Multiple Choice | Paper 1A (2025 syllabus) and the old Paper 1 (2016-2024), answer letters included |
+   | `physics-p1b` | 1B Data | Paper 1B, and the old Paper 3 Section A (experimental and data questions, no option) |
+   | `physics-p2` | 2 Structured | Paper 2, and the old Paper 3 Option questions (A Relativity, B Engineering physics, C Imaging, D Astrophysics) |
+
+   Older questions are not kept apart: each carries a **Syllabus status** (current, partly current or legacy) from the tagging, and the site's Syllabus status filter hides the legacy ones by default. Which papers a bank reads, and how Paper 3 is divided, are the `papers:` and `paper_split:` settings in `config.yaml`. `site/data/id_map.json` maps the ids from before the December 2026 reorganisation (`p1-12`, `p3-40`, `q76` ...) to the current ones (`scripts/merge_banks.py` made it).
 
 ## IB Physics: tagging (ready, waiting for questions)
 
@@ -20,7 +28,7 @@ Workflow **2. Tag questions with Gemini** (free tier; **2b** is the paid Claude 
 
 After workflow 1 has extracted questions, run workflow 2 again (untick that box). It files each new question under a Themes A-E topic, then tags it with learning objectives, a type (Paper 2) or skills (Papers 1B and 3), a difficulty and a plain-text version. The same question set at SL and at HL is marked as a repeat. Run it until the log says every question is tagged; once you trust it, remove the `#` marks on its schedule lines to run it hourly.
 
-Not done yet: the IB question generator (Core/Extended is still SL/HL-less in the schema and website) and Paper 3 for papers before 2016.
+Not done yet: the IB question generator (Core/Extended is still SL/HL-less in the schema and website) and the papers before 2016 (Paper 3 there numbers questions per option; see `PLAN-pre2016.md`).
 
 ---
 

@@ -4,11 +4,9 @@ name: 1. Extract questions
 #
 # It reads the compiled IB papers that the Apps Script (scripts/apps_script/compile_papers.gs) attached to a GitHub
 # release as ib_physics_compiled_part1.pdf, part2.pdf ... and splits them into question images:
-#   physics-p1a  Paper 1A multiple choice   scripts/ingest_ib_mcq.py   (answer letters come from the markscheme)
-#   physics-p1   Paper 1 (old, 2016-2024)    scripts/ingest_ib_mcq.py
-#   physics-p1b  Paper 1B data-based        scripts/ingest_ib.py
-#   physics-p2   Paper 2 structured         scripts/ingest_ib.py
-#   physics-p3   Paper 3 (2016-2024)        scripts/ingest_ib.py
+#   physics-p1a  1A Multiple Choice: Paper 1A + the old Paper 1 (2016-2024, legacy)   scripts/ingest_ib_mcq.py
+#   physics-p1b  1B Data: Paper 1B + Paper 3 Section A (no option)        scripts/ingest_ib.py
+#   physics-p2   2 Structured: Paper 2 + Paper 3 Option questions (A-D)   scripts/ingest_ib.py
 # No AI is used and no secrets are needed. Questions already in a bank are skipped, so running it again only adds what
 # is new (for example after a missing markscheme has been added and the papers compiled again). Tagging is a later step.
 #
@@ -19,9 +17,9 @@ on:
   workflow_dispatch:
     inputs:
       bank:
-        description: "Question bank to extract (all = the four IB banks, one after another)"
+        description: "Question bank to extract (all = the three IB banks, one after another)"
         type: choice
-        options: [all, physics-p1a, physics-p1, physics-p1b, physics-p2, physics-p3]
+        options: [all, physics-p1a, physics-p1b, physics-p2]
         default: all
       only:
         description: "Only papers whose id starts with this, e.g. ibphys_sl_2025may (empty = every paper)"
@@ -77,19 +75,16 @@ jobs:
           DRY: ${{ inputs.dry_run }}
         shell: bash          # with pipefail, so a failing script is not hidden by tee
         run: |
-          banks="$BANK"; [ "$BANK" = all ] && banks="physics-p1a physics-p1 physics-p1b physics-p2 physics-p3"
+          banks="$BANK"; [ "$BANK" = all ] && banks="physics-p1a physics-p1b physics-p2"
           opts=""; [ -n "$ONLY" ] && opts="$opts --only $ONLY"; [ -n "$FROM" ] && opts="$opts --from-year $FROM"; [ "$DRY" = true ] && opts="$opts --dry-run"
           pdfs=$(ls input/ib_physics_compiled_part*.pdf)
           failed=0
           for b in $banks; do
             script=scripts/ingest_ib.py; extra=""
-            { [ "$b" = physics-p1a ] || [ "$b" = physics-p1 ]; } && script=scripts/ingest_ib_mcq.py
-            if [ -n "$FROM" ] && [ "$FROM" -lt 2016 ]; then        # asking for years before 2016
-              case "$b" in
-                physics-p1a|physics-p1b) echo "$b has no papers before 2016" > "log-$b.txt"; continue ;;
-                physics-p2|physics-p3) script=scripts/ingest_ib_old.py; extra="--to-year 2015" ;;   # the older layouts; 2016+ are already in
-              esac
-            fi
+            [ "$b" = physics-p1a ] && script=scripts/ingest_ib_mcq.py
+            if [ -n "$FROM" ] && [ "$FROM" -lt 2016 ] && [ "$b" != physics-p1a ]; then    # asking for years before 2016
+              script=scripts/ingest_ib_old.py; extra="--to-year 2015"      # 1B and 2: the older Paper 2 / Paper 3 layouts
+            fi                                                              # (1A reads the old Paper 1 with its own script)
             echo "::group::$b"
             if python "$script" --bank "$b" --pdf $pdfs $opts $extra 2>&1 | tee "log-$b.txt"; then :; else failed=1; fi
             echo "::endgroup::"

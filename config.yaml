@@ -191,30 +191,24 @@ subjects:
         - {code: "5.4", title: "E.4 Fission"}
         - {code: "5.5", title: "E.5 Fusion and stars"}
     banks:
+      # Three banks. Each holds the current-syllabus papers AND the 2016-2024 papers, which the "Syllabus status" tag
+      # marks as legacy (or partly current) where the old content is no longer examined.
       p1a:
-        label: "Paper 1A"
+        label: "1A"
         long: "Multiple choice"
         kind: mcq
-        paper: "1A"            # which paper number scripts/ingest_ib_mcq.py reads for this bank
+        papers: ["1A", "1"]    # paper numbers scripts/ingest_ib_mcq.py reads for this bank: 1A (2025 syllabus) and the old Paper 1
+        id_prefix: "p1a-"
         release_asset: "ib_physics_compiled_part*.pdf"
         data_dir: data/p1a
         image_dir: images/p1a
         questions_per_request: 8
-      p1:
-        label: "Paper 1 (old)"
-        long: "Multiple choice (2016-2024 syllabus)"
-        kind: mcq
-        paper: "1"             # the old Paper 1 (SL 30 questions, HL 40); Paper 1A is the same paper in the new syllabus
-        id_prefix: "p1-"
-        release_asset: "ib_physics_compiled_part*.pdf"
-        data_dir: data/p1
-        image_dir: images/p1
-        questions_per_request: 8
       p1b:
-        label: "Paper 1B"
+        label: "1B"
         long: "Data-based questions"
         kind: structured
-        paper: "1B"            # which paper number scripts/ingest_ib.py reads for this bank (SL 20 marks)
+        papers: ["1B", "3"]    # Paper 3 only where a question has NO option (Section A: experimental / data)
+        paper_split: {"3": "no_option"}
         id_prefix: "p1b-"
         minutes_per_mark: 1.5
         release_asset: "ib_physics_compiled_part*.pdf"
@@ -222,25 +216,15 @@ subjects:
         image_dir: images/p1b
         questions_per_request: 2
       p2:
-        label: "Paper 2"
+        label: "2"
         long: "Structured questions"
         kind: structured
-        focus: theory          # tagged with question types (theory_types above); 1B and 3 are tagged with skills
-        paper: "2"             # which paper number scripts/ingest_ib.py reads for this bank
+        focus: theory          # tagged with question types (theory_types above); 1B is tagged with skills
+        papers: ["2", "3"]     # Paper 3 only where a question belongs to an Option (A-D)
+        paper_split: {"3": "option"}
         id_prefix: "p2-"
         minutes_per_mark: 1.5  # for the suggested time on the cover page (SL: 50 marks, HL: 90 marks)
         release_asset: "ib_physics_compiled_part*.pdf"   # all the parts made by scripts/apps_script/compile_papers.gs
         data_dir: data/p2
         image_dir: images/p2
-        questions_per_request: 2
-      p3:
-        label: "Paper 3"
-        long: "Experimental and option questions (2016-2024 syllabus only)"
-        kind: structured
-        paper: "3"             # which paper number scripts/ingest_ib.py reads for this bank (SL 35 marks, HL 45)
-        id_prefix: "p3-"
-        minutes_per_mark: 1.7
-        release_asset: "ib_physics_compiled_part*.pdf"
-        data_dir: data/p3
-        image_dir: images/p3
         questions_per_request: 2
