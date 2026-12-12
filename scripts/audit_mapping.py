@@ -112,6 +112,38 @@ def cmd_sample(args):
     return sample
 
 
+def cmd_extend(args):
+    """Add every demoted question not yet in the sample (so all of them get audited)."""
+    meta = json.loads(SAMPLE.read_text())
+    have = {i["id"] for i in meta["items"]}
+    add = [{"stratum": "demoted", "bank": b, "id": q} for b, q in sorted(strata().get("demoted", [])) if q not in have]
+    meta["items"] += add
+    SAMPLE.write_text(json.dumps(meta, indent=0))
+    print(f"added {len(add)} demoted questions; sample is now {len(meta['items'])}")
+
+
+PROMOTE_CONF = 0.7
+
+
+def cmd_promote(args):
+    """Re-promote demoted questions where the auditor found a confident link (full, or partial with confidence >= 0.7).
+    Writes tagging/mapping/promotions.json {id: [links]}, which derive_tags.py injects for a question with no usable link."""
+    rows = json.loads((AUDIT / "rows.json").read_text())
+    promo, kept = {}, 0
+    for r in rows:
+        if r["stratum"] != "demoted" or r["verdict"] != "missed_link":
+            continue
+        conf = float(r.get("confidence") or 0)
+        if r["covered"] == "full" or (r["covered"] == "partial" and conf >= PROMOTE_CONF):
+            promo[r["id"]] = [{"code": c, "coverage": r["covered"], "confidence": max(conf, 0.5), "note": "mapping audit"}
+                              for c in r["codes"][:3]]
+        else:
+            kept += 1
+    out = ROOT / "tagging" / "mapping" / "promotions.json"
+    out.write_text(json.dumps(dict(sorted(promo.items())), indent=0))
+    print(f"promoted {len(promo)} demoted questions; {kept} stay demoted (auditor links were low-confidence partial)")
+
+
 def cmd_free(args):
     """2025 papers: a link whose theme none of the question's concepts is ever linked to elsewhere (needs >= 3 other questions)."""
     concept_theme = collections.defaultdict(collections.Counter)
@@ -351,7 +383,7 @@ def cmd_report(args):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("step", choices=["sample", "free", "run", "report", "all"])
+    ap.add_argument("step", choices=["sample", "extend", "free", "run", "report", "promote", "all"])
     ap.add_argument("--model", default="claude-sonnet-5-5")
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--per-stratum", type=int)
@@ -359,7 +391,7 @@ def main():
     args = ap.parse_args()
     steps = ["sample", "free", "run", "report"] if args.step == "all" else [args.step]
     for s in steps:
-        {"sample": cmd_sample, "free": cmd_free, "run": cmd_run, "report": cmd_report}[s](args)
+        {"sample": cmd_sample, "extend": cmd_extend, "free": cmd_free, "run": cmd_run, "report": cmd_report, "promote": cmd_promote}[s](args)
         if args.dry_run and s == "run":
             break
 

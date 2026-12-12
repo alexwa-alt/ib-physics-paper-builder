@@ -54,6 +54,8 @@ def load_mapping(path=MAPPING):
     m["concept_links"] = {c: d for c, d in links.items() if d.get("coverage") in ("full", "partial") and d.get("codes")}
     m["skill_concepts"] = {c for c, d in links.items() if d.get("coverage") == "skill"}
     m["uncovered_concepts"] = {c for c, d in links.items() if d.get("coverage") == "none"}
+    pr = Path(path).parent / "promotions.json"          # demoted questions the mapping audit re-linked (scripts/audit_mapping.py promote)
+    m["promotions"] = json.loads(pr.read_text(encoding="utf-8")) if pr.exists() else {}
     SKILL_CONCEPTS.clear()
     SKILL_CONCEPTS.update(m["skill_concepts"])
     return m
@@ -214,6 +216,9 @@ def derive_one(q, raw, check, mapping, now="", bands=None):
     if tags.get("unreadable"):
         return None
     tags = with_concept_links(tags, mapping, (question_year(q) or 0) >= 2025)   # a 2025+ paper is the current guide by definition
+    promo = (mapping.get("promotions") or {}).get(q.get("id"))
+    if promo and not _best(links_for(tags, mapping), mapping.get("currency", {}).get("min_confidence", 0.5)):
+        tags = dict(tags, links=dict(tags.get("links") or {}, **{mapping["current_guide"]: promo}))
     year = question_year(q)
     era = era_of(year, mapping)
     parts = tags.get("parts") or []

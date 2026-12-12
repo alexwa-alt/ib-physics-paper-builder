@@ -3636,6 +3636,1106 @@
 "stratum": "guide1999:p2",
 "bank": "p2",
 "id": "p2-3015"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-1002"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-1018"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-1022"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-1028"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-1101"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-1113"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-1135"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-1136"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-1137"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-1171"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-1193"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-1212"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-1292"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-1293"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-1313"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-1316"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-1381"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-1402"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-1408"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-1414"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-1418"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-1465"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-1486"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-1487"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-1505"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-1530"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-1605"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-1618"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-1625"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-1683"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-1697"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-1713"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-1734"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-1812"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-1833"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-1834"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-1835"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-1838"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-1954"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-1975"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-1980"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-1981"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-2014"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-2015"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-2016"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-2104"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-2109"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-2121"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-2145"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-2151"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-2160"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-2178"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-2179"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-2180"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-2188"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-2226"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-2279"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-2280"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-2291"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-2294"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-2351"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-2360"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-2400"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-2487"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-2504"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-2539"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-2555"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-2556"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-2560"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-2579"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-2597"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-2604"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-2608"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-2614"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-2615"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-2653"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-2704"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-2738"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-2764"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-2781"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-2784"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-2787"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-2790"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-2824"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-2825"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-2828"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-2904"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-2923"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-2955"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-2986"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-3017"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-3018"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-3036"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-3067"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-3096"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-3130"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-3190"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-3211"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-3229"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-3249"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-3341"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-3381"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-3391"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-3397"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-3420"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-3435"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-3450"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-3453"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-3454"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-3460"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-3519"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-3536"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-3537"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-3626"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-3681"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-3789"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-3842"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-3860"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-3864"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-3889"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-3910"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-3922"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-3932"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-3964"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-4003"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-4068"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-409"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-4107"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-4177"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-4182"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-4220"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-4276"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-431"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-4310"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-436"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-4384"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-4388"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-4425"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-4517"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-453"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-4546"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-4555"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-4559"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-4579"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-4588"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-4758"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-4766"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-4783"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-4798"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-4809"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-4837"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-4840"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-4859"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-4916"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-4936"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-5016"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-503"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-5043"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-506"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-5114"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-5119"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-5338"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-5362"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-5388"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-539"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-5395"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-541"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-554"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-572"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-574"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-575"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-578"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-593"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-605"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-608"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-615"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-648"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-680"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-704"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-777"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-784"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-789"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-925"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-962"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-988"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-990"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-996"
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-997"
+},
+{
+"stratum": "demoted",
+"bank": "p2",
+"id": "p2-1051"
+},
+{
+"stratum": "demoted",
+"bank": "p2",
+"id": "p2-1102"
+},
+{
+"stratum": "demoted",
+"bank": "p2",
+"id": "p2-1131"
+},
+{
+"stratum": "demoted",
+"bank": "p2",
+"id": "p2-1202"
+},
+{
+"stratum": "demoted",
+"bank": "p2",
+"id": "p2-1206"
+},
+{
+"stratum": "demoted",
+"bank": "p2",
+"id": "p2-1480"
+},
+{
+"stratum": "demoted",
+"bank": "p2",
+"id": "p2-1586"
+},
+{
+"stratum": "demoted",
+"bank": "p2",
+"id": "p2-1763"
+},
+{
+"stratum": "demoted",
+"bank": "p2",
+"id": "p2-1844"
+},
+{
+"stratum": "demoted",
+"bank": "p2",
+"id": "p2-1851"
+},
+{
+"stratum": "demoted",
+"bank": "p2",
+"id": "p2-1961"
+},
+{
+"stratum": "demoted",
+"bank": "p2",
+"id": "p2-1972"
+},
+{
+"stratum": "demoted",
+"bank": "p2",
+"id": "p2-2084"
+},
+{
+"stratum": "demoted",
+"bank": "p2",
+"id": "p2-2111"
+},
+{
+"stratum": "demoted",
+"bank": "p2",
+"id": "p2-2349"
+},
+{
+"stratum": "demoted",
+"bank": "p2",
+"id": "p2-2402"
+},
+{
+"stratum": "demoted",
+"bank": "p2",
+"id": "p2-2603"
+},
+{
+"stratum": "demoted",
+"bank": "p2",
+"id": "p2-2608"
+},
+{
+"stratum": "demoted",
+"bank": "p2",
+"id": "p2-2927"
+},
+{
+"stratum": "demoted",
+"bank": "p2",
+"id": "p2-2932"
+},
+{
+"stratum": "demoted",
+"bank": "p2",
+"id": "p2-2995"
+},
+{
+"stratum": "demoted",
+"bank": "p2",
+"id": "p2-3163"
+},
+{
+"stratum": "demoted",
+"bank": "p2",
+"id": "p2-3185"
+},
+{
+"stratum": "demoted",
+"bank": "p2",
+"id": "p2-3186"
+},
+{
+"stratum": "demoted",
+"bank": "p2",
+"id": "p2-3349"
+},
+{
+"stratum": "demoted",
+"bank": "p2",
+"id": "p2-3381"
+},
+{
+"stratum": "demoted",
+"bank": "p2",
+"id": "p2-3387"
+},
+{
+"stratum": "demoted",
+"bank": "p2",
+"id": "p2-3459"
+},
+{
+"stratum": "demoted",
+"bank": "p2",
+"id": "p2-814"
+},
+{
+"stratum": "demoted",
+"bank": "p2",
+"id": "p2-852"
+},
+{
+"stratum": "demoted",
+"bank": "p2",
+"id": "p2-872"
+},
+{
+"stratum": "demoted",
+"bank": "p2",
+"id": "p2-953"
 }
 ]
 }
