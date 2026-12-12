@@ -32730,7 +32730,11 @@
  },
  "p2-852": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "2.1.15",
+   "2.1.16",
+   "5.5.6"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -32742,9 +32746,9 @@
   ],
   "marks": 5,
   "era": "guide2016",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
    "cepheid_variables",
@@ -44451,7 +44455,10 @@
  },
  "p2-1206": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "3.2.2",
+   "3.2.3"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 2,
@@ -44464,9 +44471,9 @@
   ],
   "marks": 10,
   "era": "guide2016",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
    "ultrasound_production",
@@ -88254,7 +88261,10 @@
  },
  "p2-2402": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "3.3.12",
+   "3.3.3"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 3,
@@ -88267,9 +88277,9 @@
   ],
   "marks": 10,
   "era": "guide1999",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
    "circular_aperture_diffraction",
@@ -95518,7 +95528,10 @@
  },
  "p2-2608": {
   "status": "done",
-  "subpoints": [],
+  "subpoints": [
+   "3.3.12",
+   "3.3.3"
+  ],
   "section_ok": true,
   "suggested_section": null,
   "difficulty": 1,
@@ -95530,9 +95543,9 @@
   ],
   "marks": 4,
   "era": "guide1999",
-  "currency": "legacy",
-  "currency_share": 0.0,
-  "currency_why": "not covered by the current guide",
+  "currency": "partly",
+  "currency_share": 0.5,
+  "currency_why": "only partly covered by the current guide",
   "level_now": null,
   "concepts": [
    "diffraction_limit",
