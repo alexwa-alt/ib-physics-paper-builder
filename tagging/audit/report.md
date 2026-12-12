@@ -1,6 +1,6 @@
 # Mapping audit
 
-725 questions audited by an independent Claude reader that was **not shown** the existing mapping (0 failed). 2025 papers are not sampled (see the free check at the end).
+945 questions audited by an independent Claude reader that was **not shown** the existing mapping (0 failed). 2025 papers are not sampled (see the free check at the end).
 
 Verdicts: **exact** = same objective; **same_topic** = same topic (e.g. A.2), different objective; **same_theme** = same theme letter only; **wrong_theme** = no theme in common; **agree_none** = both say not covered; **forced_link** = we link it, auditor says not covered; **missed_link** = we have no link, auditor found one.
 
@@ -8,7 +8,7 @@ Verdicts: **exact** = same objective; **same_topic** = same topic (e.g. A.2), di
 
 | stratum | in bank | audited | exact | same_topic | same_theme | wrong_theme | agree_none | forced_link | missed_link | right theme or better |
 |---|---|---|---|---|---|---|---|---|---|---|
-| demoted | 290 | 70 | 0 (0%) | 0 (0%) | 0 (0%) | 0 (0%) | 22 (31%) | 0 (0%) | 48 (68%) | 31% |
+| demoted | 290 | 290 | 0 (0%) | 0 (0%) | 0 (0%) | 0 (0%) | 107 (36%) | 0 (0%) | 183 (63%) | 36% |
 | unlinked | 1233 | 70 | 0 (0%) | 0 (0%) | 0 (0%) | 0 (0%) | 53 (75%) | 0 (0%) | 17 (24%) | 75% |
 | guide2016:p1a | 1185 | 80 | 80 (100%) | 0 (0%) | 0 (0%) | 0 (0%) | 0 (0%) | 0 (0%) | 0 (0%) | 100% |
 | guide2016:p1b | 36 | 25 | 25 (100%) | 0 (0%) | 0 (0%) | 0 (0%) | 0 (0%) | 0 (0%) | 0 (0%) | 100% |
@@ -26,17 +26,17 @@ Verdicts: **exact** = same objective; **same_topic** = same topic (e.g. A.2), di
 | same_topic | 81 | 1.2% |
 | same_theme | 12 | 0.2% |
 | wrong_theme | 0 | 0.0% |
-| agree_none | 1025 | 14.8% |
+| agree_none | 1041 | 15.0% |
 | forced_link | 48 | 0.7% |
-| missed_link | 498 | 7.2% |
+| missed_link | 482 | 6.9% |
 
 Among questions that have a link (about 5422 in the linked strata plus the demoted/unlinked ones), the figures above separate accuracy of links (exact / same_topic / same_theme / wrong_theme / forced_link) from accuracy of 'no link' (agree_none / missed_link).
 
 ## The demoted forced fits
 
-Of 70 audited, the auditor also found the current guide does NOT cover 22 (31%) (demotion was right); it found a link for 48 (68%) (demotion may have been too harsh).
+Of 290 audited, the auditor also found the current guide does NOT cover 107 (36%) (demotion was right); it found a link for 183 (63%) (demotion may have been too harsh).
 
-## Disagreements to review (72)
+## Disagreements to review (207)
 
 Full list with image paths: `tagging/audit/disagreements.csv`.
 
@@ -47,59 +47,59 @@ Full list with image paths: `tagging/audit/disagreements.csv`.
 - `p2-1816` [guide2009:p2] **forced_link**: ours ['E.3.8', 'E.3.9'] vs auditor none (none, 0.93): Quarks, Feynman diagrams, the weak interaction, gauge bosons and colour are particle physics content that the current guide no longer includes.
 - `p2-2210` [guide2009:p2] **forced_link**: ours ['E.3.7', 'E.3.8', 'E.3.9'] vs auditor none (none, 0.93): Quark content, strangeness, baryon number conservation and the range of the weak interaction (particle physics) are not in the current guide. E.3.9 on neutrinos does not address this content.
 - `p2-3015` [guide1999:p2] **forced_link**: ours ['C.5.4', 'E.5.4'] vs auditor ['B.1.16', 'C.5.4'] (none, 0.6): Olbers' paradox and the Big Bang cosmology are not in the current guide; only the inverse-square brightness and redshift ideas touch related objectives.
+- `p1a-1022` [demoted] **missed_link**: ours none vs auditor ['C.3.12', 'C.3.3'] (partial, 0.6): Resolution via diffraction at an aperture (Rayleigh criterion) is not named in the guide; only single-slit diffraction θ=λ/b and aperture diffraction are listed.
+- `p1a-1028` [demoted] **missed_link**: ours none vs auditor ['A.3.10', 'D.4.2', 'B.5.12'] (partial, 0.6): Efficiency and power calculation are covered, but transformer turns ratio and rms values are not named in the current guide.
+- `p1a-1101` [demoted] **missed_link**: ours none vs auditor ['B.3.1'] (partial, 0.55): The question tests SI base units, which no objective names; it can only be answered by using pressure = force/area (B.3.1).
+- `p1a-1135` [demoted] **missed_link**: ours none vs auditor ['B.5.8', 'B.5.5'] (partial, 0.6): Capacitance and capacitor discharge are no longer in the guide; only the V=IR step (B.5.8) and potential difference (B.5.5) are covered.
+- `p1a-1171` [demoted] **missed_link**: ours none vs auditor ['B.3.1', 'A.3.2'] (partial, 0.55): Units analysis (energy/volume = N/m² = pressure) relies on pressure P=F/A and work/energy, but no objective names units or dimensional analysis.
+- `p1a-1193` [demoted] **missed_link**: ours none vs auditor ['E.2.5', 'E.3.4', 'B.1.1'] (partial, 0.4): The question tests the nature-of-science idea of a paradigm shift, which the objective list does not name; only the physics topics it mentions (wave-particle duality, mass-energy equivalence, kinetic model) are covered.
+- `p1a-1212` [demoted] **missed_link**: ours none vs auditor ['A.1.4', 'A.1.2', 'A.1.1'] (partial, 0.55): Scalar vs vector classification is only implicit in the kinematics objectives (distance/displacement, acceleration); no objective names scalars and vectors explicitly.
+- `p1a-1292` [demoted] **missed_link**: ours none vs auditor ['C.2.2', 'C.1.3', 'C.2.4'] (partial, 0.5): The intensity ∝ amplitude² relationship is not stated in any current objective; only the general wave and amplitude concepts are covered.
 - `p1a-1305` [demoted] **missed_link**: ours none vs auditor ['A.3.9', 'A.3.8', 'B.1.2'] (partial, 0.55): Wind turbine power P=½ρπl²v³ is derived from kinetic energy and power concepts, but the wind-energy topic itself is no longer named in the guide.
+- `p1a-1381` [demoted] **missed_link**: ours none vs auditor ['A.2.7'] (partial, 0.55): The question tests uncertainty propagation for p=mv; momentum is in the guide (A.2.7) but no objective names uncertainty calculations.
+- `p1a-1408` [demoted] **missed_link**: ours none vs auditor ['C.3.9', 'C.3.7', 'C.3.6', 'C.3.8'] (partial, 0.6): Thin-film interference with phase change on reflection is not named in the current guide; only the general path-difference and constructive-interference conditions and refractive index are covered.
+- `p1a-1418` [demoted] **missed_link**: ours none vs auditor ['E.2.5', 'E.2.6', 'C.3.12', 'E.2.4'] (partial, 0.6): Heisenberg uncertainty principle is not listed in the current guide; the 1/d result can be reached via electron single-slit diffraction (θ=λ/b) with de Broglie wavelength, so only partly covered.
 - `p1a-1481` [demoted] **missed_link**: ours none vs auditor ['C.3.12', 'C.3.3'] (partial, 0.6): Rayleigh criterion for a circular aperture (1.22λ/d) and resolution are not named in the current guide; only single-slit diffraction θ=λ/b and diffraction through an aperture are covered.
+- `p1a-1605` [demoted] **missed_link**: ours none vs auditor ['C.2.3', 'B.1.16', 'C.2.2'] (partial, 0.55): Needs intensity ∝ amplitude² and the inverse-square law for sound; the guide only gives the inverse-square law for light (B.1.16) and sound waves generally (C.2.3), with no explicit wave-intensity/amplitude relation.
 - `p1a-1617` [demoted] **missed_link**: ours none vs auditor ['C.3.10', 'C.3.9', 'C.3.6', 'C.3.7'] (partial, 0.6): Thin-film interference with phase change on reflection is not explicitly named; the guide covers only the interference path-difference conditions and the refractive-index/wavelength relation.
+- `p1a-1618` [demoted] **missed_link**: ours none vs auditor ['C.3.12', 'E.5.6'] (partial, 0.4): Telescope resolution (angular separation = s/d) is the old resolution topic; only loosely related to single-slit diffraction and small-angle distance objectives in the current guide.
+- `p1a-1625` [demoted] **missed_link**: ours none vs auditor ['B.5.12', 'D.4.2'] (partial, 0.55): Transformers are not named in the current guide; only the I²R power-loss reasoning (B.5.12) and induction (D.4.2) relate to it.
 - `p1a-1820` [demoted] **missed_link**: ours none vs auditor ['E.3.9'] (partial, 0.55): Identifying the antineutrino relates to E.3.9, but the weak-interaction W boson exchange particles are no longer in the current guide.
 - `p1a-1831` [demoted] **missed_link**: ours none vs auditor ['B.5.12'] (partial, 0.5): The rms/ac concept is not in the current guide; only the P=I²R power relation is covered, which is how the equal-power argument is made.
+- `p1a-1838` [demoted] **missed_link**: ours none vs auditor ['E.3.7', 'E.2.5', 'E.3.6'] (partial, 0.5): Quantum tunnelling in alpha decay (wave function extending beyond the barrier) is not named in the current guide; only alpha decay and wave-particle duality are nearby.
 - `p1a-1968` [demoted] **missed_link**: ours none vs auditor ['C.3.10', 'C.3.7', 'C.3.6'] (partial, 0.6): Thin-film interference is not a named objective in the current guide; only the general path-difference conditions, superposition and wavelength in a medium apply.
+- `p1a-1975` [demoted] **missed_link**: ours none vs auditor ['B.5.12', 'D.4.5'] (partial, 0.5): RMS current of an alternating square wave is not named in the current guide; only the P=I²R power idea in B.5.12 connects to it, and D.4.5 touches AC generation.
+- `p1a-1980` [demoted] **missed_link**: ours none vs auditor ['E.3.20', 'E.3.7', 'E.3.19'] (partial, 0.5): Alpha-decay tunnelling through a potential barrier is not in the current guide; only the link between decay constant and decay probability (E.3.20) and alpha decay itself are covered.
+- `p1a-2015` [demoted] **missed_link**: ours none vs auditor ['D.4.5', 'B.5.3'] (partial, 0.6): Rectification with a diode and smoothing capacitor is not in the current guide; only the ac generator output (D.4.5) and circuit diagrams (B.5.3) are loosely related.
+- `p1a-2104` [demoted] **missed_link**: ours none vs auditor ['A.3.11'] (partial, 0.5): Classifying primary energy sources (nuclear, solar, fossil) is only loosely tied to the guide's energy density of fuel sources; the primary/secondary classification is not explicitly named.
+- `p1a-2109` [demoted] **missed_link**: ours none vs auditor ['C.3.12', 'C.3.3', 'C.3.13'] (partial, 0.6): Diffraction width scales with wavelength (θ=λ/b), but resolution and the Rayleigh criterion are not explicitly named in the current guide.
+- `p1a-2145` [demoted] **missed_link**: ours none vs auditor ['B.5.12', 'D.4.2'] (partial, 0.5): Transformers and transmission are not named in the guide; only the I²R power-loss reasoning and induction (D.4.2) relate to the question.
+- `p1a-2178` [demoted] **missed_link**: ours none vs auditor ['C.3.6', 'C.3.2'] (partial, 0.6): Brewster's angle (polarization by reflection) is no longer in the guide; only Snell's law/refraction is related, so coverage is partial.
+- `p1a-2180` [demoted] **missed_link**: ours none vs auditor ['B.5.5', 'D.2.16', 'E.1.10'] (partial, 0.5): The electronvolt is an energy unit tied to work per unit charge (W = qV), but the guide does not list it explicitly as an objective.
 - `p1a-2194` [demoted] **missed_link**: ours none vs auditor ['C.1.7', 'C.2.2', 'A.3.9'] (partial, 0.4): Wave power ∝ A² and energy being kinetic plus potential relate loosely to oscillation energy objectives, but the OWC wave-power content is no longer in the guide.
+- `p1a-2226` [demoted] **missed_link**: ours none vs auditor ['A.3.11'] (partial, 0.4): World energy source proportions are not explicitly in the current guide; only energy density of fuel sources (A.3.11) is loosely related.
+- `p1a-2279` [demoted] **missed_link**: ours none vs auditor ['C.3.12', 'C.3.3'] (partial, 0.6): Resolution via the Rayleigh criterion for a circular aperture (θ=1.22λ/D) is not explicitly in the guide; only single-slit diffraction θ=λ/b and diffraction through an aperture are listed.
+- `p1a-2294` [demoted] **missed_link**: ours none vs auditor ['A.3.11', 'B.2.5'] (partial, 0.5): Asks about wind as a source derived from solar energy; the current guide has no explicit renewable-sources objective, only loosely related energy-source and solar-constant objectives.
+- `p1a-2351` [demoted] **missed_link**: ours none vs auditor ['C.3.12', 'C.3.3'] (partial, 0.6): The Rayleigh criterion (resolution) is not in the current guide; only the underlying single-slit diffraction pattern (central maximum, first minimum) is covered.
+- `p1a-2539` [demoted] **missed_link**: ours none vs auditor ['B.2.10'] (partial, 0.5): Sea-level rise from thermal expansion of water is a consequence of the enhanced greenhouse effect and global warming; the current guide has no objective on thermal expansion or its effects, so only the climate context is covered.
+- `p1a-2555` [demoted] **missed_link**: ours none vs auditor ['C.3.12', 'C.3.3'] (partial, 0.6): Tests the Rayleigh criterion for resolution through a circular aperture (1.22λ/b); the current guide covers only single-slit diffraction θ=λ/b and aperture diffraction, not resolution or the 1.22 factor.
 - `p1a-2557` [demoted] **missed_link**: ours none vs auditor ['B.5.5', 'E.1.5', 'D.2.16'] (partial, 0.5): The electronvolt as a unit of energy (1.6e-19 J) relates to V=W/q, but no objective names the eV explicitly.
+- `p1a-2560` [demoted] **missed_link**: ours none vs auditor ['B.5.12', 'D.4.5'] (partial, 0.5): The question needs rms values and peak ac power, which no objective names; only the general P = IV power relation (B.5.12) and sinusoidal emf (D.4.5) are close.
 - `p1a-2575` [demoted] **missed_link**: ours none vs auditor ['A.3.9', 'A.3.10', 'A.3.8'] (partial, 0.6): Wind power scales as v^3 by combining kinetic energy, power as energy per time, and efficiency; the wind-turbine derivation itself is not named in the guide.
+- `p1a-2579` [demoted] **missed_link**: ours none vs auditor ['C.3.10', 'C.3.7', 'C.3.9'] (partial, 0.5): Pit depth of λ/4 gives destructive interference by path difference (superposition), but the CD digital storage context was dropped from the current guide.
+- `p1a-2604` [demoted] **missed_link**: ours none vs auditor ['B.5.12'] (partial, 0.55): The rms/AC concept is not in the current guide (AC was dropped); only the power dissipation P=I²R in B.5.12 is related.
+- `p1a-2608` [demoted] **missed_link**: ours none vs auditor ['E.2.6', 'E.2.5', 'C.4.1'] (partial, 0.6): Uses de Broglie p=h/λ with a standing-wave condition λ=2L, but the guide has no explicit particle-in-a-box or confinement objective.
 - `p1a-2610` [demoted] **missed_link**: ours none vs auditor ['E.2.6', 'E.2.5'] (partial, 0.7): Uses the Heisenberg uncertainty principle (not in the current guide) combined with the de Broglie wavelength λ=h/p, which is covered.
+- `p1a-2615` [demoted] **missed_link**: ours none vs auditor ['E.4.4', 'E.3.8', 'E.4.1'] (partial, 0.5): Plutonium breeding via neutron capture by U-238 is not explicitly in the guide; only nuclear reaction and decay equations and fission product topics are loosely related.
+- `p1a-2653` [demoted] **missed_link**: ours none vs auditor ['A.1.4', 'A.2.7', 'A.2.8', 'A.3.6'] (partial, 0.5): Scalar vs vector classification is only implicit in objectives on displacement vs distance, momentum, impulse and energy; none names it directly.
+- `p1a-2738` [demoted] **missed_link**: ours none vs auditor ['B.5.5', 'D.2.16', 'D.3.1'] (full, 0.6): Energy gained by a charge through a potential difference (W = qV) is covered; the electronvolt unit is only implicit.
+- `p1a-2764` [demoted] **missed_link**: ours none vs auditor ['C.3.12', 'C.3.3'] (partial, 0.6): The Rayleigh criterion for a circular aperture (resolution) is not explicitly in the current guide; only single-slit diffraction θ=λ/b and general diffraction are listed.
 - `p1a-2765` [demoted] **missed_link**: ours none vs auditor ['C.3.6', 'C.3.2'] (partial, 0.6): Brewster's angle/polarization is no longer in the guide; only the Snell's law refraction step (sin50/sin40 = tan50) is covered.
+- `p1a-2781` [demoted] **missed_link**: ours none vs auditor ['E.2.6', 'E.2.5', 'C.4.1'] (partial, 0.6): Uses de Broglie p=h/λ with standing-wave condition λ=2l; the electron-in-a-box model itself is not named in the guide.
+- `p1a-2824` [demoted] **missed_link**: ours none vs auditor ['A.3.11'] (partial, 0.4): Renewable vs non-renewable resource classification is not explicitly in the current guide; only the loosely related fuel energy density objective (A.3.11) applies.
+- `p1a-2825` [demoted] **missed_link**: ours none vs auditor ['A.3.9', 'A.3.8', 'A.3.11'] (partial, 0.55): Wind turbine power scaling (P ∝ area ∝ r²) uses kinetic energy and power concepts, but the guide has no explicit wind-power objective.
+- `p1a-2828` [demoted] **missed_link**: ours none vs auditor ['E.2.1'] (partial, 0.5): CCD pixel charge arises from the photoelectric effect (E.2.1, HL), but the CCD device itself is no longer in the guide.
 - `p1a-2857` [demoted] **missed_link**: ours none vs auditor ['A.3.1', 'B.2.1', 'B.2.5'] (partial, 0.45): Wind power's origin in solar energy is an old energy-sources topic; only general energy conservation and solar radiation objectives relate to it.
-- `p1a-2909` [demoted] **missed_link**: ours none vs auditor ['B.5.5', 'E.1.5', 'D.2.16'] (partial, 0.45): The question is an eV-to-joule unit conversion; no objective names the electronvolt directly, though potential difference as work per unit charge (V = W/q) is closely related.
-- `p1a-2921` [demoted] **missed_link**: ours none vs auditor ['D.4.2', 'D.4.1', 'A.3.10'] (partial, 0.6): Transformers are no longer explicitly in the guide; only the underlying flux linkage and Faraday induction (HL) and energy conservation or efficiency relate to the question.
-- `p1a-2976` [demoted] **missed_link**: ours none vs auditor ['C.3.12', 'C.3.3'] (partial, 0.55): Resolution via diffraction at an aperture (Rayleigh criterion) is not named in the current guide; only the underlying diffraction θ≈λ/b is covered.
-- `p1a-3033` [demoted] **missed_link**: ours none vs auditor ['E.4.4', 'E.4.1', 'E.3.8'] (partial, 0.5): Plutonium breeding by neutron capture on U-238 is a nuclear reactor topic; the current guide has no explicit objective on it, only related fission and decay-equation objectives.
-- `p1a-3112` [demoted] **missed_link**: ours none vs auditor ['C.2.2', 'C.2.1'] (partial, 0.5): The intensity–amplitude relation (I ∝ A²) is not explicitly named in the current guide; only general wave properties are covered.
-- `p1a-3340` [demoted] **missed_link**: ours none vs auditor ['E.2.6', 'E.2.5', 'C.4.1'] (partial, 0.6): Electron in a box uses de Broglie standing waves (max wavelength 2L); the model itself is not named in the guide, but de Broglie wavelength and standing waves are covered.
-- `p1a-3418` [demoted] **missed_link**: ours none vs auditor ['C.3.10', 'C.3.7', 'C.3.2'] (full, 0.7): Reflection from pit and land gives path difference 2×(x/10) = λ/2 for destructive interference, so λ = 2x/5; this uses the destructive interference condition, though the CD context is no longer named.
-- `p1a-3439` [demoted] **missed_link**: ours none vs auditor ['B.5.12', 'B.5.13'] (partial, 0.7): Resistor power and series combinations are covered, but the rms and peak ac power content is not in the current guide.
-- `p1a-3474` [demoted] **missed_link**: ours none vs auditor ['C.2.2', 'C.2.1'] (partial, 0.4): Wave intensity proportional to amplitude squared is not explicitly named in the current guide; only general wave properties and a loosely related SHM energy result are listed.
-- `p1a-3491` [demoted] **missed_link**: ours none vs auditor ['A.3.9'] (partial, 0.6): Deriving the watt in base units uses the power definition (A.3.9), but SI units and dimensional analysis are not named as an objective in the list.
-- `p1a-3614` [demoted] **missed_link**: ours none vs auditor ['C.3.7', 'C.2.3'] (partial, 0.6): Beats arise from superposition of sound waves of close frequencies; the guide has no explicit beats objective, so only superposition is covered.
-- `p1a-3616` [demoted] **missed_link**: ours none vs auditor ['C.3.7', 'C.3.8', 'C.3.9', 'C.3.10'] (partial, 0.6): Thin-film interference is not named in the current guide, but the question rests on superposition and interference of reflected light, which the guide does cover.
-- `p1a-3667` [unlinked] **missed_link**: ours none vs auditor ['B.4.1', 'B.4.11', 'B.4.12'] (partial, 0.6): Needs energy conservation (first law) for a refrigerator cycle, but coefficient of performance is not named in the current guide, which covers only heat engines and efficiency.
-- `p1a-3679` [demoted] **missed_link**: ours none vs auditor ['B.5.9', 'B.5.8', 'D.2.10'] (partial, 0.6): The resistance-and-current reasoning is covered, but the magnetic field of a solenoid (B=μ0nI) is not in the current guide.
-- `p1a-3680` [demoted] **missed_link**: ours none vs auditor ['D.4.2', 'B.5.12'] (partial, 0.5): Transformer turns-ratio and ideal power conservation are not explicitly in the guide; only Faraday induction and electrical power are related.
-- `p1a-3778` [demoted] **missed_link**: ours none vs auditor ['C.3.7', 'C.2.3'] (partial, 0.6): Beats arise from superposition of two sound waves of close frequencies; superposition is covered, but beats are not explicitly named in the current guide.
-- `p1a-3820` [demoted] **missed_link**: ours none vs auditor ['D.2.4', 'D.3.2'] (partial, 0.3): Cathode rays being electrons is an old atomic-physics fact not named in the current guide; only loosely related to charged particle or charge-quantization objectives.
-- `p1a-4125` [demoted] **missed_link**: ours none vs auditor ['C.3.7', 'C.2.3', 'C.2.2'] (partial, 0.6): Beats arise from superposition of two close frequencies, but the current guide does not explicitly name beats; superposition is the closest objective.
-- `p1a-4142` [demoted] **missed_link**: ours none vs auditor ['E.3.5'] (partial, 0.5): Comparing the strengths of all four fundamental interactions is not in the current guide; only the strong nuclear force (E.3.5) is mentioned.
-- `p1a-4145` [demoted] **missed_link**: ours none vs auditor ['A.2.1'] (partial, 0.5): Question assesses uncertainty propagation for a=F/m, a skill no objective names; only Newton's second law context is loosely related.
-- `p1a-4282` [demoted] **missed_link**: ours none vs auditor ['E.1.5', 'E.1.3', 'E.1.4'] (partial, 0.55): X-ray spectrum: the minimum wavelength follows from photon energy E=hf (partly covered), while characteristic lines come from discrete atomic energy levels; X-ray production itself is not in the guide.
-- `p1a-433` [demoted] **missed_link**: ours none vs auditor ['D.2.9'] (partial, 0.7): Field E=V/d between plates is covered (D.2.9), but capacitance is no longer in the current guide.
-- `p1a-4476` [demoted] **missed_link**: ours none vs auditor ['C.3.7', 'C.2.3'] (partial, 0.6): Beats arise from superposition of two sound waves of close frequency, but the current guide does not name beat frequency explicitly.
-- `p1a-4525` [unlinked] **missed_link**: ours none vs auditor ['A.1.6'] (partial, 0.5): The question tests uncertainty propagation, which no objective names; the only link is the free-fall equation s=ut+at²/2 (A.1.6).
-- `p1a-4704` [demoted] **missed_link**: ours none vs auditor ['D.2.6', 'A.1.3', 'A.3.2'] (partial, 0.5): The vector/scalar distinction is not an explicit objective; the question is only loosely covered through electric field strength (D.2.6) and displacement (A.1.3).
-- `p1a-484` [demoted] **missed_link**: ours none vs auditor ['B.1.16', 'B.1.15', 'C.2.4'] (partial, 0.5): Inverse-square law for intensity from a point source is covered (b=L/4πd²), but the I ∝ amplitude² relationship is not explicitly in the current guide.
-- `p1a-4868` [demoted] **missed_link**: ours none vs auditor ['B.1.2'] (partial, 0.6): Question assesses propagation of percentage uncertainties in density m/V; only the density relation appears in the objectives, not uncertainty handling.
-- `p1a-4897` [demoted] **missed_link**: ours none vs auditor ['D.4.2', 'D.4.5'] (partial, 0.6): Transformer operation relies on Faraday's law of induction, but the guide has no explicit objective on transformers, turns ratio or rms AC values.
-- `p1a-4952` [demoted] **missed_link**: ours none vs auditor ['A.2.6', 'A.4.2'] (partial, 0.4): Centre of gravity of an extended body is not explicitly named in the current guide; only loosely related to weight as a field force and torque/equilibrium.
-- `p1a-537` [demoted] **missed_link**: ours none vs auditor ['E.3.5'] (partial, 0.55): Quark confinement via the strong force is not in the current guide; only the strong nuclear force between nucleons (E.3.5) is named.
-- `p1a-5394` [demoted] **missed_link**: ours none vs auditor ['B.1.5', 'B.3.3', 'B.3.6'] (partial, 0.6): Link between temperature and molecular kinetic energy is covered, but the Maxwell-Boltzmann speed distribution itself is not named in the current guide.
-- `p1a-581` [demoted] **missed_link**: ours none vs auditor ['A.1.6'] (partial, 0.6): The question tests uncertainty propagation through a power law, which no objective names; only the free-fall equation of motion context (A.1.6) is in the list.
-- `p1a-652` [demoted] **missed_link**: ours none vs auditor ['D.2.10', 'D.3.4', 'A.1.3'] (partial, 0.4): The guide has no explicit scalar/vector objective; the vector nature of magnetic field is only implied by the magnetic field line and force-direction objectives.
-- `p1a-841` [demoted] **missed_link**: ours none vs auditor ['C.1.5', 'A.2.5'] (partial, 0.2): Only answer options are visible (units in terms of k); likely a spring constant or SHM units question, so the exact content is a guess.
-- `p1a-854` [demoted] **missed_link**: ours none vs auditor ['E.3.8', 'E.3.7', 'E.3.9'] (partial, 0.6): Beta-plus decay is covered by E.3.8, but Feynman diagrams, quark flavour changes and W bosons are not named in the current guide.
-- `p1a-859` [demoted] **missed_link**: ours none vs auditor ['A.3.11', 'A.3.1'] (partial, 0.5): Primary vs secondary energy sources was old Topic 8 content; the current guide only mentions energy density of fuel sources, so coverage is weak.
-- `p1a-991` [demoted] **missed_link**: ours none vs auditor ['C.3.10', 'C.3.7', 'C.3.6'] (partial, 0.6): Thin-film anti-reflection uses destructive interference and wavelength change in a medium, but phase change on reflection and thin films are not explicitly in the guide.
-- `p1b-68` [unlinked] **missed_link**: ours none vs auditor ['A.2.1', 'A.2.4', 'A.1.6'] (partial, 0.6): The Atwood machine dynamics are covered by Newton's laws and free-body analysis, but the uncertainty propagation that dominates the marks is not named in any objective.
-- `p2-1384` [unlinked] **missed_link**: ours none vs auditor ['C.3.6', 'C.2.2', 'C.2.4'] (partial, 0.6): Part (b) uses frequency being unchanged and wavelength reducing on refraction (covered); colour mixing and perception in (a) is not in the current guide.
-- `p2-1530` [unlinked] **missed_link**: ours none vs auditor ['B.1.16', 'E.5.5', 'E.5.4', 'B.1.15'] (partial, 0.75): Brightness/luminosity, HR diagram and stellar evolution are covered, but magnitudes, constellations/clusters, binary stars, the mass-luminosity relation and degeneracy pressure are not in the current guide.
-- `p2-1541` [unlinked] **missed_link**: ours none vs auditor ['A.2.7', 'E.3.4', 'D.2.16'] (partial, 0.6): Momentum conservation, mass-energy equivalence and W=qΔV apply, but pair production and relativistic momentum/energy (E²=p²c²+m²c⁴) are not in the current guide.
 
 ## Free check of the 2025 papers
 

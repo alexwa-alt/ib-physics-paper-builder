@@ -1,0 +1,208 @@
+{
+"p1a-2610": [
+{
+"code": "E.2.6",
+"coverage": "partial",
+"confidence": 0.7,
+"note": "mapping audit"
+},
+{
+"code": "E.2.5",
+"coverage": "partial",
+"confidence": 0.7,
+"note": "mapping audit"
+}
+],
+"p1a-2738": [
+{
+"code": "B.5.5",
+"coverage": "full",
+"confidence": 0.6,
+"note": "mapping audit"
+},
+{
+"code": "D.2.16",
+"coverage": "full",
+"confidence": 0.6,
+"note": "mapping audit"
+},
+{
+"code": "D.3.1",
+"coverage": "full",
+"confidence": 0.6,
+"note": "mapping audit"
+}
+],
+"p1a-3418": [
+{
+"code": "C.3.10",
+"coverage": "full",
+"confidence": 0.7,
+"note": "mapping audit"
+},
+{
+"code": "C.3.7",
+"coverage": "full",
+"confidence": 0.7,
+"note": "mapping audit"
+},
+{
+"code": "C.3.2",
+"coverage": "full",
+"confidence": 0.7,
+"note": "mapping audit"
+}
+],
+"p1a-3439": [
+{
+"code": "B.5.12",
+"coverage": "partial",
+"confidence": 0.7,
+"note": "mapping audit"
+},
+{
+"code": "B.5.13",
+"coverage": "partial",
+"confidence": 0.7,
+"note": "mapping audit"
+}
+],
+"p1a-433": [
+{
+"code": "D.2.9",
+"coverage": "partial",
+"confidence": 0.7,
+"note": "mapping audit"
+}
+],
+"p1a-4517": [
+{
+"code": "D.2.10",
+"coverage": "full",
+"confidence": 0.7,
+"note": "mapping audit"
+}
+],
+"p1a-4546": [
+{
+"code": "C.5.1",
+"coverage": "full",
+"confidence": 0.6,
+"note": "mapping audit"
+},
+{
+"code": "C.3.7",
+"coverage": "full",
+"confidence": 0.6,
+"note": "mapping audit"
+},
+{
+"code": "C.5.5",
+"coverage": "full",
+"confidence": 0.6,
+"note": "mapping audit"
+}
+],
+"p1a-4783": [
+{
+"code": "A.4.2",
+"coverage": "full",
+"confidence": 0.6,
+"note": "mapping audit"
+},
+{
+"code": "A.2.4",
+"coverage": "full",
+"confidence": 0.6,
+"note": "mapping audit"
+},
+{
+"code": "A.4.1",
+"coverage": "full",
+"confidence": 0.6,
+"note": "mapping audit"
+}
+],
+"p1a-4936": [
+{
+"code": "E.1.2",
+"coverage": "full",
+"confidence": 0.7,
+"note": "mapping audit"
+},
+{
+"code": "E.4.1",
+"coverage": "full",
+"confidence": 0.7,
+"note": "mapping audit"
+},
+{
+"code": "E.3.8",
+"coverage": "full",
+"confidence": 0.7,
+"note": "mapping audit"
+}
+],
+"p2-1206": [
+{
+"code": "C.2.2",
+"coverage": "partial",
+"confidence": 0.8,
+"note": "mapping audit"
+},
+{
+"code": "C.2.3",
+"coverage": "partial",
+"confidence": 0.8,
+"note": "mapping audit"
+}
+],
+"p2-2402": [
+{
+"code": "C.3.12",
+"coverage": "partial",
+"confidence": 0.7,
+"note": "mapping audit"
+},
+{
+"code": "C.3.3",
+"coverage": "partial",
+"confidence": 0.7,
+"note": "mapping audit"
+}
+],
+"p2-2608": [
+{
+"code": "C.3.12",
+"coverage": "partial",
+"confidence": 0.7,
+"note": "mapping audit"
+},
+{
+"code": "C.3.3",
+"coverage": "partial",
+"confidence": 0.7,
+"note": "mapping audit"
+}
+],
+"p2-852": [
+{
+"code": "B.1.16",
+"coverage": "partial",
+"confidence": 0.7,
+"note": "mapping audit"
+},
+{
+"code": "B.1.15",
+"coverage": "partial",
+"confidence": 0.7,
+"note": "mapping audit"
+},
+{
+"code": "E.5.6",
+"coverage": "partial",
+"confidence": 0.7,
+"note": "mapping audit"
+}
+]
+}

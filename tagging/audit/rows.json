@@ -16473,5 +16473,4274 @@
 "big_bang_model",
 "finite_age_of_universe"
 ]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-1002",
+"codes": [
+"E.2.5"
+],
+"covered": "none",
+"confidence": 0.8,
+"reason": "Heisenberg uncertainty principle (ΔxΔp ≥ h/4π) is not in the current guide; only loosely related to wave-particle duality.",
+"existing": [],
+"verdict": "agree_none",
+"currency": "legacy",
+"concepts": [
+"heisenberg_uncertainty_principle",
+"wave_particle_duality"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-1018",
+"codes": [
+"C.2.1"
+],
+"covered": "none",
+"confidence": 0.8,
+"reason": "Polarization and Malus's law (I = I0 cos²θ) are not in the current guide; C.2.1 on transverse waves is only a loose link.",
+"existing": [],
+"verdict": "agree_none",
+"currency": "legacy",
+"concepts": [
+"malus_law",
+"transverse_waves"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-1022",
+"codes": [
+"C.3.12",
+"C.3.3"
+],
+"covered": "partial",
+"confidence": 0.6,
+"reason": "Resolution via diffraction at an aperture (Rayleigh criterion) is not named in the guide; only single-slit diffraction θ=λ/b and aperture diffraction are listed.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"angular_resolution_rayleigh_criterion",
+"diffraction_limit_telescope"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-1028",
+"codes": [
+"A.3.10",
+"D.4.2",
+"B.5.12"
+],
+"covered": "partial",
+"confidence": 0.6,
+"reason": "Efficiency and power calculation are covered, but transformer turns ratio and rms values are not named in the current guide.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"transformer_turns_ratio",
+"transformer_efficiency",
+"electrical_power"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-1101",
+"codes": [
+"B.3.1"
+],
+"covered": "partial",
+"confidence": 0.55,
+"reason": "The question tests SI base units, which no objective names; it can only be answered by using pressure = force/area (B.3.1).",
+"existing": [],
+"verdict": "missed_link",
+"currency": "current",
+"concepts": [
+"si_base_units",
+"pressure"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-1113",
+"codes": [
+"C.2.1"
+],
+"covered": "none",
+"confidence": 0.7,
+"reason": "Polarization and Malus's law are not named in the current guide; only transverse waves (C.2.1) relates loosely.",
+"existing": [],
+"verdict": "agree_none",
+"currency": "legacy",
+"concepts": [
+"polarizing_filter",
+"malus_law",
+"unpolarised_light_intensity_halving"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-1135",
+"codes": [
+"B.5.8",
+"B.5.5"
+],
+"covered": "partial",
+"confidence": 0.6,
+"reason": "Capacitance and capacitor discharge are no longer in the guide; only the V=IR step (B.5.8) and potential difference (B.5.5) are covered.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"capacitor_charge_voltage",
+"capacitor_discharge",
+"ohms_law"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-1136",
+"codes": [
+"B.5.3"
+],
+"covered": "none",
+"confidence": 0.8,
+"reason": "Diode bridge rectification is from a dropped option topic; the current guide has no objective on diodes, so only circuit diagrams (B.5.3) is loosely related.",
+"existing": [],
+"verdict": "agree_none",
+"currency": "legacy",
+"concepts": [
+"diode_bridge_rectifier",
+"rectification",
+"diode_conduction_direction"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-1137",
+"codes": [
+"E.2.5"
+],
+"covered": "none",
+"confidence": 0.6,
+"reason": "Quantum tunnelling is not named in the current guide; only loosely related to matter's wave nature (E.2.5).",
+"existing": [],
+"verdict": "agree_none",
+"currency": "legacy",
+"concepts": [
+"quantum_tunnelling",
+"potential_barrier",
+"wave_particle_duality"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-1171",
+"codes": [
+"B.3.1",
+"A.3.2"
+],
+"covered": "partial",
+"confidence": 0.55,
+"reason": "Units analysis (energy/volume = N/m² = pressure) relies on pressure P=F/A and work/energy, but no objective names units or dimensional analysis.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "current",
+"concepts": [
+"energy_density",
+"pressure_units",
+"dimensional_analysis"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-1193",
+"codes": [
+"E.2.5",
+"E.3.4",
+"B.1.1"
+],
+"covered": "partial",
+"confidence": 0.4,
+"reason": "The question tests the nature-of-science idea of a paradigm shift, which the objective list does not name; only the physics topics it mentions (wave-particle duality, mass-energy equivalence, kinetic model) are covered.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"paradigm_shift",
+"wave_particle_duality",
+"mass_energy_equivalence"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-1212",
+"codes": [
+"A.1.4",
+"A.1.2",
+"A.1.1"
+],
+"covered": "partial",
+"confidence": 0.55,
+"reason": "Scalar vs vector classification is only implicit in the kinematics objectives (distance/displacement, acceleration); no objective names scalars and vectors explicitly.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "current",
+"concepts": [
+"scalar_vs_vector"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-1292",
+"codes": [
+"C.2.2",
+"C.1.3",
+"C.2.4"
+],
+"covered": "partial",
+"confidence": 0.5,
+"reason": "The intensity ∝ amplitude² relationship is not stated in any current objective; only the general wave and amplitude concepts are covered.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"intensity_amplitude_relation",
+"wave_energy_transfer"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-1293",
+"codes": [
+"C.2.1"
+],
+"covered": "none",
+"confidence": 0.8,
+"reason": "Polarizers and Malus's law intensity are not in the current guide; only transverse waves (C.2.1) is loosely related.",
+"existing": [],
+"verdict": "agree_none",
+"currency": "legacy",
+"concepts": [
+"polarization_of_light",
+"malus_law"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-1313",
+"codes": [
+"D.2.9"
+],
+"covered": "none",
+"confidence": 0.85,
+"reason": "Capacitance and energy stored in a capacitor are not in the current guide; only the parallel-plate field E=V/d is tangentially related.",
+"existing": [],
+"verdict": "agree_none",
+"currency": "legacy",
+"concepts": [
+"parallel_plate_capacitor",
+"capacitor_energy",
+"constant_potential_difference"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-1316",
+"codes": [
+"B.5.4",
+"B.5.5"
+],
+"covered": "none",
+"confidence": 0.8,
+"reason": "Capacitance (C=Q/V) is not in the current guide; only the I=Δq/Δt relationship is loosely related.",
+"existing": [],
+"verdict": "agree_none",
+"currency": "legacy",
+"concepts": [
+"capacitance",
+"charge_from_constant_current",
+"capacitor_charging"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-1381",
+"codes": [
+"A.2.7"
+],
+"covered": "partial",
+"confidence": 0.55,
+"reason": "The question tests uncertainty propagation for p=mv; momentum is in the guide (A.2.7) but no objective names uncertainty calculations.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "current",
+"concepts": [
+"fractional_uncertainty_propagation",
+"linear_momentum"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-1402",
+"codes": [
+"E.3.9",
+"E.3.8"
+],
+"covered": "none",
+"confidence": 0.8,
+"reason": "Feynman diagrams, W exchange particles and lepton number belong to the dropped Standard Model topic; only a loose link to neutrinos and beta decay remains.",
+"existing": [],
+"verdict": "agree_none",
+"currency": "legacy",
+"concepts": [
+"feynman_diagram",
+"weak_interaction",
+"charge_conservation"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-1408",
+"codes": [
+"C.3.9",
+"C.3.7",
+"C.3.6",
+"C.3.8"
+],
+"covered": "partial",
+"confidence": 0.6,
+"reason": "Thin-film interference with phase change on reflection is not named in the current guide; only the general path-difference and constructive-interference conditions and refractive index are covered.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"thin_film_interference",
+"phase_change_on_reflection"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-1414",
+"codes": [],
+"covered": "none",
+"confidence": 0.85,
+"reason": "Diode bridge rectification of AC is not in the current guide (old option content on AC/rectification); only generic circuit objectives are nearby.",
+"existing": [],
+"verdict": "agree_none",
+"currency": "legacy",
+"concepts": [
+"full_wave_rectification",
+"diode_bridge_rectifier"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-1418",
+"codes": [
+"E.2.5",
+"E.2.6",
+"C.3.12",
+"E.2.4"
+],
+"covered": "partial",
+"confidence": 0.6,
+"reason": "Heisenberg uncertainty principle is not listed in the current guide; the 1/d result can be reached via electron single-slit diffraction (θ=λ/b) with de Broglie wavelength, so only partly covered.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"heisenberg_uncertainty_principle",
+"single_slit_diffraction",
+"electron_diffraction"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-1465",
+"codes": [
+"C.2.1",
+"C.2.4"
+],
+"covered": "none",
+"confidence": 0.8,
+"reason": "Polarization and Malus's law (intensity through a polarizing filter) are not in the current guide; only transverse-wave nature is loosely related.",
+"existing": [],
+"verdict": "agree_none",
+"currency": "legacy",
+"concepts": [
+"polarization_of_light",
+"malus_law",
+"unpolarised_light_intensity_halving"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-1486",
+"codes": [],
+"covered": "none",
+"confidence": 0.85,
+"reason": "Diode bridge rectification is not in the current guide; it belonged to the old option/ac topic.",
+"existing": [],
+"verdict": "agree_none",
+"currency": "legacy",
+"concepts": [
+"diode_bridge_rectifier",
+"full_wave_rectification"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-1487",
+"codes": [
+"B.5.13"
+],
+"covered": "none",
+"confidence": 0.8,
+"reason": "Capacitor series/parallel combinations are not in the current guide; B.5.13 covers only resistors, the nearest analogue.",
+"existing": [],
+"verdict": "agree_none",
+"currency": "legacy",
+"concepts": [
+"capacitors_in_series",
+"capacitors_in_parallel",
+"capacitor_network_reduction"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-1505",
+"codes": [
+"C.2.1",
+"C.2.4"
+],
+"covered": "none",
+"confidence": 0.8,
+"reason": "Polarization and Malus's law (I = I0cos²θ) are not in the current guide; only transverse-wave objectives are loosely related.",
+"existing": [],
+"verdict": "agree_none",
+"currency": "legacy",
+"concepts": [
+"malus_law",
+"polarization_of_light",
+"unpolarised_light_intensity_halving"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-1530",
+"codes": [
+"E.2.5",
+"E.2.4"
+],
+"covered": "none",
+"confidence": 0.6,
+"reason": "The question tests the Schrödinger probability density |Ψ|² of an electron, which the current guide omits; only wave-particle duality is loosely related.",
+"existing": [],
+"verdict": "agree_none",
+"currency": "legacy",
+"concepts": [
+"probability_density",
+"wave_function"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-1605",
+"codes": [
+"C.2.3",
+"B.1.16",
+"C.2.2"
+],
+"covered": "partial",
+"confidence": 0.55,
+"reason": "Needs intensity ∝ amplitude² and the inverse-square law for sound; the guide only gives the inverse-square law for light (B.1.16) and sound waves generally (C.2.3), with no explicit wave-intensity/amplitude relation.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"intensity_amplitude_relation",
+"inverse_square_law",
+"sound_intensity_distance"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-1618",
+"codes": [
+"C.3.12",
+"E.5.6"
+],
+"covered": "partial",
+"confidence": 0.4,
+"reason": "Telescope resolution (angular separation = s/d) is the old resolution topic; only loosely related to single-slit diffraction and small-angle distance objectives in the current guide.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"angular_resolution",
+"small_angle_approximation"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-1625",
+"codes": [
+"B.5.12",
+"D.4.2"
+],
+"covered": "partial",
+"confidence": 0.55,
+"reason": "Transformers are not named in the current guide; only the I²R power-loss reasoning (B.5.12) and induction (D.4.2) relate to it.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"transformer",
+"power_transmission_losses"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-1683",
+"codes": [
+"E.3.8"
+],
+"covered": "none",
+"confidence": 0.8,
+"reason": "Quark composition, strangeness and baryon number conservation (particle physics) are not in the current guide; only nuclear-decay conservation in E.3.8 is loosely related.",
+"existing": [],
+"verdict": "agree_none",
+"currency": "legacy",
+"concepts": [
+"conservation_laws_particle_physics",
+"quark_composition",
+"strangeness"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-1697",
+"codes": [
+"E.3.4"
+],
+"covered": "none",
+"confidence": 0.6,
+"reason": "Pair production is not named in the current guide; only loosely related to mass-energy equivalence (E.3.4).",
+"existing": [],
+"verdict": "agree_none",
+"currency": "legacy",
+"concepts": [
+"pair_production",
+"mass_energy_equivalence"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-1713",
+"codes": [
+"C.2.1",
+"C.2.4"
+],
+"covered": "none",
+"confidence": 0.8,
+"reason": "Polarization and the intensity/amplitude relation through a polarizing filter (Malus's law) are not in the current guide; only transverse waves are mentioned, not polarization.",
+"existing": [],
+"verdict": "agree_none",
+"currency": "legacy",
+"concepts": [
+"polarization_of_light",
+"malus_law",
+"intensity_amplitude_relation"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-1734",
+"codes": [
+"B.5.12",
+"D.4.2"
+],
+"covered": "none",
+"confidence": 0.6,
+"reason": "Transformers and power transmission are not named in the current guide; only the I²R power-loss idea (B.5.12) is loosely related.",
+"existing": [],
+"verdict": "agree_none",
+"currency": "legacy",
+"concepts": [
+"step_up_transformer",
+"power_transmission_losses"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-1812",
+"codes": [
+"C.2.1",
+"C.2.4"
+],
+"covered": "none",
+"confidence": 0.8,
+"reason": "Polarization and Malus's law are not in the current guide; only transverse EM waves are loosely related.",
+"existing": [],
+"verdict": "agree_none",
+"currency": "legacy",
+"concepts": [
+"polarization",
+"malus_law",
+"unpolarized_light"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-1833",
+"codes": [
+"D.2.9"
+],
+"covered": "none",
+"confidence": 0.8,
+"reason": "Capacitance of parallel plates (dependence on area and separation) is no longer in the guide; only the parallel-plate field objective D.2.9 is loosely related.",
+"existing": [],
+"verdict": "agree_none",
+"currency": "legacy",
+"concepts": [
+"parallel_plate_capacitor",
+"capacitance_depends_on_area_and_separation"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-1834",
+"codes": [
+"D.2.9"
+],
+"covered": "none",
+"confidence": 0.8,
+"reason": "Capacitance and dielectric effects on charge and potential difference are not in the current guide; D.2.9 on parallel plates is only tangentially related.",
+"existing": [],
+"verdict": "agree_none",
+"currency": "legacy",
+"concepts": [
+"dielectric_insertion",
+"capacitor_charge_conservation",
+"capacitance_change"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-1835",
+"codes": [],
+"covered": "none",
+"confidence": 0.85,
+"reason": "Capacitor discharge, RC time constant and capacitor energy were in the old option/Topic 11 content; the current guide has no capacitor objectives.",
+"existing": [],
+"verdict": "agree_none",
+"currency": "legacy",
+"concepts": [
+"capacitor_discharge",
+"rc_time_constant",
+"capacitor_energy"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-1838",
+"codes": [
+"E.3.7",
+"E.2.5",
+"E.3.6"
+],
+"covered": "partial",
+"confidence": 0.5,
+"reason": "Quantum tunnelling in alpha decay (wave function extending beyond the barrier) is not named in the current guide; only alpha decay and wave-particle duality are nearby.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"quantum_tunnelling",
+"alpha_decay",
+"wave_function_extent"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-1954",
+"codes": [
+"C.2.1"
+],
+"covered": "none",
+"confidence": 0.8,
+"reason": "Polarization and Malus's law (I=I0cos²θ) are not listed in the current guide; C.2.1 on transverse waves is only the nearest match.",
+"existing": [],
+"verdict": "agree_none",
+"currency": "legacy",
+"concepts": [
+"malus_law",
+"unpolarised_light_intensity_halving"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-1975",
+"codes": [
+"B.5.12",
+"D.4.5"
+],
+"covered": "partial",
+"confidence": 0.5,
+"reason": "RMS current of an alternating square wave is not named in the current guide; only the P=I²R power idea in B.5.12 connects to it, and D.4.5 touches AC generation.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"rms_current",
+"square_wave_current"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-1980",
+"codes": [
+"E.3.20",
+"E.3.7",
+"E.3.19"
+],
+"covered": "partial",
+"confidence": 0.5,
+"reason": "Alpha-decay tunnelling through a potential barrier is not in the current guide; only the link between decay constant and decay probability (E.3.20) and alpha decay itself are covered.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"quantum_tunnelling",
+"alpha_decay",
+"potential_barrier"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-1981",
+"codes": [
+"A.1.2"
+],
+"covered": "none",
+"confidence": 0.6,
+"reason": "Assesses uncertainty propagation (adding absolute uncertainties in a difference), a skill no objective in the list names; only a tangential link to change in velocity.",
+"existing": [],
+"verdict": "agree_none",
+"currency": "current",
+"concepts": [
+"absolute_uncertainty_propagation",
+"percentage_uncertainty"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-2014",
+"codes": [
+"D.4.2",
+"D.4.5"
+],
+"covered": "none",
+"confidence": 0.7,
+"reason": "Transformers and rms values of AC are not named in the current guide; only loosely related to Faraday induction (D.4.2, D.4.5).",
+"existing": [],
+"verdict": "agree_none",
+"currency": "legacy",
+"concepts": [
+"ideal_transformer_turns_ratio",
+"peak_vs_rms_values"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-2015",
+"codes": [
+"D.4.5",
+"B.5.3"
+],
+"covered": "partial",
+"confidence": 0.6,
+"reason": "Rectification with a diode and smoothing capacitor is not in the current guide; only the ac generator output (D.4.5) and circuit diagrams (B.5.3) are loosely related.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"half_wave_rectification",
+"capacitor_discharge_rc"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-2016",
+"codes": [
+"B.5.12"
+],
+"covered": "none",
+"confidence": 0.8,
+"reason": "RC discharge and time constant (capacitors) are not in the current guide; only the P=I²R power relation is touched.",
+"existing": [],
+"verdict": "agree_none",
+"currency": "legacy",
+"concepts": [
+"capacitor_discharge_rc",
+"power_dissipation_in_resistor"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-2104",
+"codes": [
+"A.3.11"
+],
+"covered": "partial",
+"confidence": 0.5,
+"reason": "Classifying primary energy sources (nuclear, solar, fossil) is only loosely tied to the guide's energy density of fuel sources; the primary/secondary classification is not explicitly named.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"primary_energy_sources",
+"energy_source_classification"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-2109",
+"codes": [
+"C.3.12",
+"C.3.3",
+"C.3.13"
+],
+"covered": "partial",
+"confidence": 0.6,
+"reason": "Diffraction width scales with wavelength (θ=λ/b), but resolution and the Rayleigh criterion are not explicitly named in the current guide.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"rayleigh_criterion",
+"diffraction_resolution",
+"wavelength_dependence_of_diffraction"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-2121",
+"codes": [
+"A.2.6"
+],
+"covered": "none",
+"confidence": 0.6,
+"reason": "Assesses error bars, random/systematic error and proportionality of a graph, a skill no current objective names; only a weak link to weight as a field force.",
+"existing": [],
+"verdict": "agree_none",
+"currency": "current",
+"concepts": [
+"random_and_systematic_error",
+"weight_proportional_to_mass",
+"error_bars"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-2145",
+"codes": [
+"B.5.12",
+"D.4.2"
+],
+"covered": "partial",
+"confidence": 0.5,
+"reason": "Transformers and transmission are not named in the guide; only the I²R power-loss reasoning and induction (D.4.2) relate to the question.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"step_up_transformer",
+"power_transmission_losses",
+"high_voltage_transmission"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-2151",
+"codes": [
+"E.2.5"
+],
+"covered": "none",
+"confidence": 0.8,
+"reason": "The Schrödinger model and the wavefunction probability interpretation are not in the current guide, which has only the Bohr model and wave-particle duality.",
+"existing": [],
+"verdict": "agree_none",
+"currency": "legacy",
+"concepts": [
+"wavefunction_probability",
+"schrodinger_model"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-2160",
+"codes": [],
+"covered": "none",
+"confidence": 0.9,
+"reason": "CCD quantum efficiency (old imaging option) is not in the current guide; the photoelectric effect (E.2.1) is only a loose link.",
+"existing": [],
+"verdict": "agree_none",
+"currency": "legacy",
+"concepts": [
+"quantum_efficiency",
+"ccd",
+"photon_detection"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-2178",
+"codes": [
+"C.3.6",
+"C.3.2"
+],
+"covered": "partial",
+"confidence": 0.6,
+"reason": "Brewster's angle (polarization by reflection) is no longer in the guide; only Snell's law/refraction is related, so coverage is partial.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"brewster_angle",
+"polarization",
+"refractive_index"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-2179",
+"codes": [
+"C.2.1"
+],
+"covered": "none",
+"confidence": 0.85,
+"reason": "Polarization and Malus's law (I = I0cos²θ) are not in the current guide; only transverse waves (C.2.1) is loosely related.",
+"existing": [],
+"verdict": "agree_none",
+"currency": "legacy",
+"concepts": [
+"malus_law",
+"polarizing_filter",
+"unpolarized_light_intensity"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-2180",
+"codes": [
+"B.5.5",
+"D.2.16",
+"E.1.10"
+],
+"covered": "partial",
+"confidence": 0.5,
+"reason": "The electronvolt is an energy unit tied to work per unit charge (W = qV), but the guide does not list it explicitly as an objective.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"electronvolt",
+"energy_units"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-2188",
+"codes": [
+"E.2.5",
+"E.1.11"
+],
+"covered": "none",
+"confidence": 0.7,
+"reason": "The Schrödinger model and the probability being proportional to the amplitude squared is no longer in the guide; only the Bohr model and wave-particle duality remain, which are tangential.",
+"existing": [],
+"verdict": "agree_none",
+"currency": "legacy",
+"concepts": [
+"probability_density",
+"schrodinger_model"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-2226",
+"codes": [
+"A.3.11"
+],
+"covered": "partial",
+"confidence": 0.4,
+"reason": "World energy source proportions are not explicitly in the current guide; only energy density of fuel sources (A.3.11) is loosely related.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"world_energy_sources",
+"fossil_fuels"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-2279",
+"codes": [
+"C.3.12",
+"C.3.3"
+],
+"covered": "partial",
+"confidence": 0.6,
+"reason": "Resolution via the Rayleigh criterion for a circular aperture (θ=1.22λ/D) is not explicitly in the guide; only single-slit diffraction θ=λ/b and diffraction through an aperture are listed.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"angular_resolution_rayleigh_criterion",
+"diffraction_limit_telescope"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-2280",
+"codes": [
+"C.2.1",
+"C.3.2"
+],
+"covered": "none",
+"confidence": 0.8,
+"reason": "Polarization by reflection (Brewster angle) is no longer in the 2025 guide; only transverse waves and boundary reflection are tangentially related.",
+"existing": [],
+"verdict": "agree_none",
+"currency": "legacy",
+"concepts": [
+"polarization",
+"plane_polarization",
+"brewster_angle"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-2291",
+"codes": [
+"E.2.5"
+],
+"covered": "none",
+"confidence": 0.65,
+"reason": "The question assesses the Schrödinger wave function probability interpretation, which the current guide does not name; only wave-particle duality (E.2.5) is loosely related.",
+"existing": [],
+"verdict": "agree_none",
+"currency": "legacy",
+"concepts": [
+"wave_function_probability",
+"electron_wave_nature"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-2294",
+"codes": [
+"A.3.11",
+"B.2.5"
+],
+"covered": "partial",
+"confidence": 0.5,
+"reason": "Asks about wind as a source derived from solar energy; the current guide has no explicit renewable-sources objective, only loosely related energy-source and solar-constant objectives.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"solar_energy_sources",
+"stellar_fusion_energy"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-2351",
+"codes": [
+"C.3.12",
+"C.3.3"
+],
+"covered": "partial",
+"confidence": 0.6,
+"reason": "The Rayleigh criterion (resolution) is not in the current guide; only the underlying single-slit diffraction pattern (central maximum, first minimum) is covered.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"rayleigh_criterion",
+"diffraction_limit",
+"circular_aperture_diffraction"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-2360",
+"codes": [
+"E.2.5",
+"E.1.11"
+],
+"covered": "none",
+"confidence": 0.6,
+"reason": "The Schrödinger model and wavefunctions are not in the current guide; only wave-particle duality and the Bohr model are nearby.",
+"existing": [],
+"verdict": "agree_none",
+"currency": "legacy",
+"concepts": [
+"schrodinger_model",
+"wavefunction",
+"wave_particle_duality"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-2400",
+"codes": [
+"E.2.5",
+"E.1.10"
+],
+"covered": "none",
+"confidence": 0.6,
+"reason": "The Schrödinger model and wave functions are no longer in the guide; only wave-particle duality and the Bohr model are nearby.",
+"existing": [],
+"verdict": "agree_none",
+"currency": "legacy",
+"concepts": [
+"schrodinger_model",
+"wave_function",
+"wave_particle_duality"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-2487",
+"codes": [
+"C.2.1"
+],
+"covered": "none",
+"confidence": 0.8,
+"reason": "Polarization and optical activity (rotation of the plane of polarization by sugar solution) are not named in the current guide; C.2.1 on transverse waves is only loosely related.",
+"existing": [],
+"verdict": "agree_none",
+"currency": "legacy",
+"concepts": [
+"polarization",
+"optical_activity",
+"malus_law"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-2504",
+"codes": [
+"E.2.5",
+"E.2.6"
+],
+"covered": "none",
+"confidence": 0.6,
+"reason": "The Heisenberg uncertainty principle and wave functions are not in the current guide; only wave-particle duality is loosely related.",
+"existing": [],
+"verdict": "agree_none",
+"currency": "legacy",
+"concepts": [
+"heisenberg_uncertainty_principle",
+"wave_packet_localisation",
+"de_broglie_wavelength"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-2539",
+"codes": [
+"B.2.10"
+],
+"covered": "partial",
+"confidence": 0.5,
+"reason": "Sea-level rise from thermal expansion of water is a consequence of the enhanced greenhouse effect and global warming; the current guide has no objective on thermal expansion or its effects, so only the climate context is covered.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"thermal_expansion",
+"sea_level_rise"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-2555",
+"codes": [
+"C.3.12",
+"C.3.3"
+],
+"covered": "partial",
+"confidence": 0.6,
+"reason": "Tests the Rayleigh criterion for resolution through a circular aperture (1.22λ/b); the current guide covers only single-slit diffraction θ=λ/b and aperture diffraction, not resolution or the 1.22 factor.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"rayleigh_criterion",
+"circular_aperture_diffraction",
+"angular_resolution"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-2556",
+"codes": [
+"C.2.1",
+"C.2.4"
+],
+"covered": "none",
+"confidence": 0.8,
+"reason": "Polarization and Malus's law (I = I0 cos²θ) were dropped from the current guide; only the transverse-wave objective is loosely related.",
+"existing": [],
+"verdict": "agree_none",
+"currency": "legacy",
+"concepts": [
+"malus_law",
+"plane_polarized_light",
+"polarizer_angle"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-2560",
+"codes": [
+"B.5.12",
+"D.4.5"
+],
+"covered": "partial",
+"confidence": 0.5,
+"reason": "The question needs rms values and peak ac power, which no objective names; only the general P = IV power relation (B.5.12) and sinusoidal emf (D.4.5) are close.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"peak_vs_rms_values",
+"ac_power"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-2579",
+"codes": [
+"C.3.10",
+"C.3.7",
+"C.3.9"
+],
+"covered": "partial",
+"confidence": 0.5,
+"reason": "Pit depth of λ/4 gives destructive interference by path difference (superposition), but the CD digital storage context was dropped from the current guide.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"thin_film_interference",
+"laser_reading",
+"path_difference"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-2597",
+"codes": [],
+"covered": "none",
+"confidence": 0.9,
+"reason": "Optical activity and polarization are not in the current guide; it was an old option topic.",
+"existing": [],
+"verdict": "agree_none",
+"currency": "legacy",
+"concepts": [
+"polarization",
+"optical_activity"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-2604",
+"codes": [
+"B.5.12"
+],
+"covered": "partial",
+"confidence": 0.55,
+"reason": "The rms/AC concept is not in the current guide (AC was dropped); only the power dissipation P=I²R in B.5.12 is related.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"rms_current",
+"power_dissipation_in_resistor"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-2608",
+"codes": [
+"E.2.6",
+"E.2.5",
+"C.4.1"
+],
+"covered": "partial",
+"confidence": 0.6,
+"reason": "Uses de Broglie p=h/λ with a standing-wave condition λ=2L, but the guide has no explicit particle-in-a-box or confinement objective.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"particle_in_a_box",
+"de_broglie_wavelength",
+"standing_wave_quantization"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-2614",
+"codes": [
+"A.3.11"
+],
+"covered": "none",
+"confidence": 0.6,
+"reason": "Asks for the ranking of world energy use by source, which is not named in the current guide; only the energy density objective A.3.11 is loosely related.",
+"existing": [],
+"verdict": "agree_none",
+"currency": "legacy",
+"concepts": [
+"world_energy_consumption",
+"energy_resource_comparison"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-2615",
+"codes": [
+"E.4.4",
+"E.3.8",
+"E.4.1"
+],
+"covered": "partial",
+"confidence": 0.5,
+"reason": "Plutonium breeding via neutron capture by U-238 is not explicitly in the guide; only nuclear reaction and decay equations and fission product topics are loosely related.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"neutron_capture",
+"nuclear_transmutation",
+"beta_decay"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-2653",
+"codes": [
+"A.1.4",
+"A.2.7",
+"A.2.8",
+"A.3.6"
+],
+"covered": "partial",
+"confidence": 0.5,
+"reason": "Scalar vs vector classification is only implicit in objectives on displacement vs distance, momentum, impulse and energy; none names it directly.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "current",
+"concepts": [
+"scalar_vs_vector",
+"scalar_quantities"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-2704",
+"codes": [
+"D.4.5",
+"B.5.12"
+],
+"covered": "none",
+"confidence": 0.8,
+"reason": "RMS values of alternating voltage are not in the current guide; D.4.5 (sinusoidal emf) and B.5.12 are only tangentially related.",
+"existing": [],
+"verdict": "agree_none",
+"currency": "legacy",
+"concepts": [
+"rms_value",
+"peak_value",
+"sinusoidal_ac"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-2738",
+"codes": [
+"B.5.5",
+"D.2.16",
+"D.3.1"
+],
+"covered": "full",
+"confidence": 0.6,
+"reason": "Energy gained by a charge through a potential difference (W = qV) is covered; the electronvolt unit is only implicit.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"electronvolt",
+"work_done_on_charge",
+"electric_potential_difference"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-2764",
+"codes": [
+"C.3.12",
+"C.3.3"
+],
+"covered": "partial",
+"confidence": 0.6,
+"reason": "The Rayleigh criterion for a circular aperture (resolution) is not explicitly in the current guide; only single-slit diffraction θ=λ/b and general diffraction are listed.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"rayleigh_criterion",
+"circular_aperture_diffraction",
+"angular_resolution"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-2781",
+"codes": [
+"E.2.6",
+"E.2.5",
+"C.4.1"
+],
+"covered": "partial",
+"confidence": 0.6,
+"reason": "Uses de Broglie p=h/λ with standing-wave condition λ=2l; the electron-in-a-box model itself is not named in the guide.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"electron_in_box",
+"de_broglie_wavelength",
+"standing_wave_boundary_conditions"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-2784",
+"codes": [
+"A.3.11",
+"E.4.1"
+],
+"covered": "none",
+"confidence": 0.6,
+"reason": "Asks for the percentage of world energy supplied by nuclear power, a factual recall item that no current objective covers (A.3.11 and E.4.1 are only loosely related).",
+"existing": [],
+"verdict": "agree_none",
+"currency": "legacy",
+"concepts": [
+"nuclear_power_share",
+"world_energy_consumption"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-2787",
+"codes": [],
+"covered": "none",
+"confidence": 0.8,
+"reason": "The coefficient of volume expansion (thermal expansion of materials) is not named in any current objective; B.1 covers heat capacity, latent heat and conduction, and B.3 covers gases, but neither addresses this.",
+"existing": [],
+"verdict": "agree_none",
+"currency": "legacy",
+"concepts": [
+"coefficient_of_volume_expansion",
+"thermal_expansion"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-2790",
+"codes": [],
+"covered": "none",
+"confidence": 0.9,
+"reason": "CCD/digital camera quantum efficiency and pixels is from an old option topic that the current guide no longer contains.",
+"existing": [],
+"verdict": "agree_none",
+"currency": "legacy",
+"concepts": [
+"quantum_efficiency",
+"photon_detection",
+"ccd_sensitivity"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-2824",
+"codes": [
+"A.3.11"
+],
+"covered": "partial",
+"confidence": 0.4,
+"reason": "Renewable vs non-renewable resource classification is not explicitly in the current guide; only the loosely related fuel energy density objective (A.3.11) applies.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"non_renewable_energy",
+"rate_of_formation_vs_consumption"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-2825",
+"codes": [
+"A.3.9",
+"A.3.8",
+"A.3.11"
+],
+"covered": "partial",
+"confidence": 0.55,
+"reason": "Wind turbine power scaling (P ∝ area ∝ r²) uses kinetic energy and power concepts, but the guide has no explicit wind-power objective.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"wind_power_scaling",
+"swept_area"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-2828",
+"codes": [
+"E.2.1"
+],
+"covered": "partial",
+"confidence": 0.5,
+"reason": "CCD pixel charge arises from the photoelectric effect (E.2.1, HL), but the CCD device itself is no longer in the guide.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"ccd_pixel_charge",
+"photoelectric_release"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-2904",
+"codes": [
+"C.2.2",
+"C.2.1",
+"C.1.9"
+],
+"covered": "partial",
+"confidence": 0.6,
+"reason": "Wave intensity proportional to amplitude squared is not explicitly named in the guide; only the related wave and SHM-energy objectives touch it.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"wave_intensity",
+"intensity_amplitude_relation"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-2923",
+"codes": [
+"E.2.5"
+],
+"covered": "none",
+"confidence": 0.8,
+"reason": "The Heisenberg uncertainty principle is not named in any current objective; wave-particle duality (E.2.5) is only loosely related.",
+"existing": [],
+"verdict": "agree_none",
+"currency": "legacy",
+"concepts": [
+"uncertainty_principle",
+"position_momentum_pair"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-2955",
+"codes": [
+"A.3.11"
+],
+"covered": "none",
+"confidence": 0.6,
+"reason": "Renewable vs non-renewable energy resources are not named in the current guide; only energy density of fuel sources (A.3.11) is a loose link.",
+"existing": [],
+"verdict": "agree_none",
+"currency": "legacy",
+"concepts": [
+"renewable_energy_sources",
+"non_renewable_fuels"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-2986",
+"codes": [
+"D.4.2",
+"D.4.1"
+],
+"covered": "partial",
+"confidence": 0.6,
+"reason": "Transformers (turns ratio, AC) are not named in the current guide; only the underlying Faraday induction principle (HL) is covered.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"ideal_transformer",
+"turns_ratio",
+"frequency_conservation_in_ac"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-3017",
+"codes": [
+"C.3.12",
+"C.3.3",
+"C.2.2"
+],
+"covered": "partial",
+"confidence": 0.6,
+"reason": "Resolution (Rayleigh criterion) is not named in the current guide, but the dependence of diffraction on wavelength and aperture width is covered by single-slit diffraction θ=λ/b.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"diffraction_limit",
+"rayleigh_criterion",
+"wavelength_frequency_relation"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-3018",
+"codes": [
+"C.2.1"
+],
+"covered": "none",
+"confidence": 0.8,
+"reason": "Polarization (polarizers, Malus's law) is not named in any objective of the current guide; C.2.1 on transverse waves is only a loose link.",
+"existing": [],
+"verdict": "agree_none",
+"currency": "legacy",
+"concepts": [
+"polarization_of_light",
+"malus_law",
+"unpolarised_light_intensity_halving"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-3036",
+"codes": [
+"C.2.2",
+"A.3.9"
+],
+"covered": "none",
+"confidence": 0.6,
+"reason": "Wave-power scaling (P ∝ A²v) for an ocean-wave converter comes from the dropped Energy Sources option; no current objective covers wave power or amplitude-power dependence.",
+"existing": [],
+"verdict": "agree_none",
+"currency": "legacy",
+"concepts": [
+"wave_power_scaling",
+"wave_energy_converter"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-3067",
+"codes": [
+"C.2.2",
+"A.3.9"
+],
+"covered": "none",
+"confidence": 0.6,
+"reason": "Wave power scaling with amplitude squared and wave speed (ocean-wave energy converter, old energy-sources option) is not named in the current guide.",
+"existing": [],
+"verdict": "agree_none",
+"currency": "legacy",
+"concepts": [
+"wave_power_scaling",
+"wave_energy_transfer"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-3096",
+"codes": [
+"B.1.2"
+],
+"covered": "none",
+"confidence": 0.6,
+"reason": "Thermal volume expansion coefficient is not named in the current guide; only loosely related to density/temperature objectives.",
+"existing": [],
+"verdict": "agree_none",
+"currency": "legacy",
+"concepts": [
+"thermal_expansion",
+"coefficient_of_volume_expansion",
+"sea_level_rise"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-3130",
+"codes": [
+"E.2.5",
+"E.2.6"
+],
+"covered": "none",
+"confidence": 0.6,
+"reason": "The Heisenberg uncertainty principle is not in the current guide; only wave-particle duality and h units are loosely related.",
+"existing": [],
+"verdict": "agree_none",
+"currency": "legacy",
+"concepts": [
+"heisenberg_uncertainty_principle",
+"planck_constant_units",
+"wave_particle_duality"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-3190",
+"codes": [
+"C.2.1",
+"C.2.4"
+],
+"covered": "none",
+"confidence": 0.6,
+"reason": "Polarization and Malus's law are not in the current guide; only the transverse nature of EM waves is tangentially related.",
+"existing": [],
+"verdict": "agree_none",
+"currency": "legacy",
+"concepts": [
+"polarisation_of_unpolarised_light",
+"malus_law"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-3211",
+"codes": [
+"A.3.8",
+"A.3.2"
+],
+"covered": "partial",
+"confidence": 0.5,
+"reason": "Asks for the SI base units of energy (kg m² s⁻²); the guide has no objective on units, though energy expressions like Ek=mv²/2 allow it to be derived.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "current",
+"concepts": [
+"energy_units",
+"si_base_units"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-3229",
+"codes": [
+"C.3.6",
+"C.3.2"
+],
+"covered": "partial",
+"confidence": 0.5,
+"reason": "Polarization and Brewster's angle are no longer in the guide; only the related refraction/reflection objectives apply.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"brewster_angle",
+"polarization"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-3249",
+"codes": [
+"B.5.5",
+"D.2.4"
+],
+"covered": "none",
+"confidence": 0.8,
+"reason": "Capacitance and CCD pixels are not in the current guide; only charge quantization and potential difference touch it tangentially.",
+"existing": [],
+"verdict": "agree_none",
+"currency": "legacy",
+"concepts": [
+"capacitance",
+"capacitor_charge",
+"charge_quantization"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-3341",
+"codes": [
+"E.2.5"
+],
+"covered": "none",
+"confidence": 0.8,
+"reason": "The Heisenberg uncertainty principle and conjugate quantities are not in the current guide; only wave-particle duality is loosely related.",
+"existing": [],
+"verdict": "agree_none",
+"currency": "legacy",
+"concepts": [
+"heisenberg_uncertainty_principle",
+"dimensional_analysis",
+"momentum_position_conjugates"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-3381",
+"codes": [
+"A.3.8",
+"D.1.8"
+],
+"covered": "partial",
+"confidence": 0.4,
+"reason": "This is a units/dimensional-analysis question, which no objective names; the closest links are energy per unit mass (kinetic energy, gravitational potential), so coverage is only partial.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "current",
+"concepts": [
+"unit_derivation",
+"specific_energy"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-3391",
+"codes": [
+"C.1.9",
+"C.2.2",
+"C.2.4"
+],
+"covered": "partial",
+"confidence": 0.4,
+"reason": "Intensity proportional to amplitude squared is not stated explicitly in the current guide; it is only implied via SHM energy ∝ amplitude² (HL) and general wave properties.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"wave_intensity",
+"amplitude_squared_proportionality"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-3397",
+"codes": [
+"C.2.1"
+],
+"covered": "none",
+"confidence": 0.85,
+"reason": "Polarization and Malus's law (unpolarized light through two polarizers) are not in the current guide; only transverse waves are mentioned in C.2.1.",
+"existing": [],
+"verdict": "agree_none",
+"currency": "legacy",
+"concepts": [
+"malus_law",
+"polarization",
+"unpolarized_light_intensity"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-3420",
+"codes": [],
+"covered": "none",
+"confidence": 0.85,
+"reason": "Capacitance and CCD pixels (Q=CV) were part of a dropped option topic; no current objective covers capacitors or CCDs.",
+"existing": [],
+"verdict": "agree_none",
+"currency": "legacy",
+"concepts": [
+"capacitor_charge",
+"charge_quantization"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-3435",
+"codes": [
+"C.3.12",
+"C.3.3"
+],
+"covered": "partial",
+"confidence": 0.6,
+"reason": "Resolution and the Rayleigh criterion are not named in the current guide; only single-slit diffraction (θ=λ/b) and diffraction through an aperture are covered, which gives partial support.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"diffraction_limit",
+"wavelength_dependence_of_diffraction"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-3450",
+"codes": [
+"E.2.6",
+"C.4.1",
+"E.2.5"
+],
+"covered": "partial",
+"confidence": 0.6,
+"reason": "Electron-in-a-box needs the de Broglie wavelength and standing-wave conditions, but the box model itself is not in the current guide.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"electron_in_box",
+"standing_wave_quantization",
+"de_broglie_wavelength"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-3453",
+"codes": [
+"A.3.11"
+],
+"covered": "none",
+"confidence": 0.6,
+"reason": "Recall of the world's renewable energy share is not in the current guide; the nearest objective, A.3.11 on energy density of fuels, is only loosely related.",
+"existing": [],
+"verdict": "agree_none",
+"currency": "legacy",
+"concepts": [
+"renewable_energy_share",
+"global_energy_supply"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-3454",
+"codes": [
+"C.2.2"
+],
+"covered": "none",
+"confidence": 0.6,
+"reason": "Wave power proportional to A²v for ocean-wave converters is from the old energy-sources option; no current objective covers wave power or intensity-amplitude dependence.",
+"existing": [],
+"verdict": "agree_none",
+"currency": "legacy",
+"concepts": [
+"wave_power_scaling",
+"wave_energy_density",
+"amplitude_squared_dependence"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-3460",
+"codes": [],
+"covered": "none",
+"confidence": 0.85,
+"reason": "CCD quantum efficiency and pixel capacitance (V=Q/C) belonged to the dropped digital technology option; no current objective names CCDs or capacitors.",
+"existing": [],
+"verdict": "agree_none",
+"currency": "legacy",
+"concepts": [
+"ccd_photon_detection",
+"quantum_efficiency",
+"capacitance"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-3519",
+"codes": [
+"B.1.9",
+"B.2.1"
+],
+"covered": "partial",
+"confidence": 0.5,
+"reason": "Surface heat capacity (J m^-2 K^-1) from the old climate-model content is not named in the current guide; only specific heat capacity (Q=mcΔT) is, so coverage is partial.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"surface_heat_capacity",
+"heat_capacity_units"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-3536",
+"codes": [
+"C.3.12",
+"C.3.3"
+],
+"covered": "partial",
+"confidence": 0.6,
+"reason": "Resolution of a circular aperture (Rayleigh criterion, θ=1.22λ/b) is not in the guide; only single-slit diffraction θ=λ/b and aperture diffraction are, giving roughly the same answer.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"angular_resolution",
+"diffraction_limit",
+"radio_telescope"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-3537",
+"codes": [
+"C.3.2",
+"C.3.6"
+],
+"covered": "partial",
+"confidence": 0.6,
+"reason": "Brewster angle/polarization is no longer in the guide; only the reflection and refraction geometry is covered.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"brewster_angle",
+"reflection_and_refraction",
+"snells_law"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-3626",
+"codes": [
+"B.5.5",
+"E.1.10",
+"E.1.5"
+],
+"covered": "partial",
+"confidence": 0.5,
+"reason": "The eV as an energy unit follows from V=W/q and appears in atomic energy-level objectives, but no objective names it explicitly.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"electronvolt",
+"energy_units"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-3681",
+"codes": [
+"B.5.12"
+],
+"covered": "partial",
+"confidence": 0.6,
+"reason": "Power P=IV is covered, but rms/peak values of alternating current are not named in the current guide.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"rms_current_and_power",
+"peak_vs_rms_values"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-3789",
+"codes": [
+"E.1.3",
+"E.1.6",
+"E.1.4"
+],
+"covered": "partial",
+"confidence": 0.6,
+"reason": "Characteristic lines relate to discrete atomic energy levels and spectra identifying elements, but X-ray production and the cutoff wavelength are not in the current guide.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"continuous_x_ray_spectrum",
+"characteristic_x_ray_spectrum",
+"cutoff_wavelength"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-3842",
+"codes": [
+"B.1.1",
+"B.1.6",
+"B.1.5"
+],
+"covered": "partial",
+"confidence": 0.55,
+"reason": "Thermal expansion explained by the asymmetric interatomic potential curve is not named in the guide; it relates only loosely to molecular theory of solids and intermolecular potential energy.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"interatomic_potential",
+"thermal_expansion",
+"asymmetric_potential_well"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-3860",
+"codes": [
+"E.1.5",
+"E.1.4",
+"E.1.3"
+],
+"covered": "partial",
+"confidence": 0.55,
+"reason": "Characteristic lines relate to discrete energy levels and E=hf, but X-ray tube spectra and the cutoff wavelength (eV=hc/λ) are not named in the current guide.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"x_ray_production",
+"cutoff_wavelength",
+"characteristic_x_rays"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-3864",
+"codes": [
+"B.1.2"
+],
+"covered": "partial",
+"confidence": 0.6,
+"reason": "The question tests significant figures in a density calculation; only the density formula (B.1.2) appears in the list, and no objective names significant figures or uncertainties.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "current",
+"concepts": [
+"significant_figures",
+"density"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-3889",
+"codes": [
+"D.3.5",
+"D.4.5"
+],
+"covered": "partial",
+"confidence": 0.55,
+"reason": "Commutator and d.c. motor operation are not named in the current guide; only the underlying force on a current-carrying conductor in a magnetic field (D.3.5) is related.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"commutator",
+"dc_motor_operation",
+"current_reversal"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-3910",
+"codes": [
+"B.1.1"
+],
+"covered": "none",
+"confidence": 0.7,
+"reason": "Thermal expansion of a solid (hole in a heated sheet) is not named in any current objective; only a loose link to molecular theory of solids.",
+"existing": [],
+"verdict": "agree_none",
+"currency": "legacy",
+"concepts": [
+"thermal_expansion_of_hole",
+"thermal_expansion_uniform_material"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-3922",
+"codes": [
+"A.3.10",
+"B.5.12",
+"A.3.1",
+"D.4.2"
+],
+"covered": "partial",
+"confidence": 0.55,
+"reason": "Transformers are not named in the current guide, but the answer follows from power P=IV, efficiency and energy conservation, with Faraday's law as the nearest induction objective.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"power_conservation_transformer",
+"transformer_turns_ratio"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-3932",
+"codes": [
+"E.1.5",
+"E.1.4",
+"E.1.3"
+],
+"covered": "partial",
+"confidence": 0.5,
+"reason": "X-ray tube spectrum with a cutoff wavelength set by the accelerating voltage is not explicitly in the guide; only photon emission and discrete energy levels (E=hf) relate to it.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"bremsstrahlung_continuous_spectrum",
+"characteristic_x_rays",
+"cutoff_wavelength"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-3964",
+"codes": [
+"A.3.8"
+],
+"covered": "partial",
+"confidence": 0.6,
+"reason": "The question assesses propagation of percentage uncertainties, which no objective names; only the kinetic energy formula Ek = mv²/2 (A.3.8) is in the guide.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "current",
+"concepts": [
+"percentage_uncertainty",
+"kinetic_energy"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-4003",
+"codes": [
+"E.3.9",
+"E.3.8",
+"E.3.7"
+],
+"covered": "partial",
+"confidence": 0.6,
+"reason": "Beta-minus decay needs an antineutrino to balance lepton number (E.3.9). The guide does not state lepton or baryon number conservation explicitly, so coverage is partial.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"lepton_number_conservation",
+"conservation_laws",
+"beta_decay"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-4068",
+"codes": [
+"E.1.5",
+"E.2.3",
+"E.2.1"
+],
+"covered": "partial",
+"confidence": 0.5,
+"reason": "X-ray spectrum (minimum wavelength gives eV=hc/λ) is not explicitly in the guide; only photon energy E=hf and particle nature of light relate to it.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"x_ray_production",
+"cutoff_wavelength",
+"accelerating_potential_difference"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-409",
+"codes": [
+"C.2.1"
+],
+"covered": "none",
+"confidence": 0.7,
+"reason": "This is a Malus's law question on polarization with two polarizers; the current guide lists no polarization objective, and C.2.1 on transverse waves is only a loose link.",
+"existing": [],
+"verdict": "agree_none",
+"currency": "legacy",
+"concepts": [
+"malus_law",
+"polarization",
+"transverse_waves"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-4107",
+"codes": [
+"B.5.12"
+],
+"covered": "partial",
+"confidence": 0.55,
+"reason": "Assesses propagation of percentage uncertainties (a skill not named in the objectives) using the power formula P=I²R from B.5.12.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "current",
+"concepts": [
+"uncertainty_propagation",
+"percentage_uncertainty"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-4177",
+"codes": [
+"E.1.5",
+"D.2.16",
+"E.2.3"
+],
+"covered": "partial",
+"confidence": 0.55,
+"reason": "X-ray tube spectra are not in the current guide; only the underlying eV = hf energy relation (photon energy, work done on a charge by a potential difference) is covered.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"x_ray_production",
+"photon_energy_from_electron_kinetic_energy",
+"cutoff_wavelength"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-4182",
+"codes": [
+"E.3.9"
+],
+"covered": "none",
+"confidence": 0.8,
+"reason": "Classifying leptons, quarks and bosons (standard model) is no longer in the current guide; only neutrino existence is mentioned (E.3.9).",
+"existing": [],
+"verdict": "agree_none",
+"currency": "legacy",
+"concepts": [
+"leptons",
+"particle_classification",
+"neutrino"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-4220",
+"codes": [
+"A.2.1",
+"A.2.6",
+"D.1.4"
+],
+"covered": "partial",
+"confidence": 0.5,
+"reason": "Tests that mass is invariant while weight changes, touching Newton's laws and gravitational force, but the explicit gravitational vs inertial mass distinction is not named in the guide.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"inertial_mass",
+"gravitational_mass"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-4276",
+"codes": [
+"D.4.2",
+"D.4.4"
+],
+"covered": "partial",
+"confidence": 0.55,
+"reason": "Transformer operation and the turns-ratio relation are not named in the current guide; only the Faraday induction principle behind them (HL) is covered.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"transformer_turns_ratio",
+"ac_frequency_unchanged"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-431",
+"codes": [
+"B.5.12",
+"D.4.5"
+],
+"covered": "partial",
+"confidence": 0.6,
+"reason": "The rms ac current and power calculation is not named in the current guide; only the underlying P=IV relation and the sinusoidal emf idea are covered.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"rms_value",
+"average_power_ac",
+"peak_to_rms_conversion"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-4310",
+"codes": [
+"D.2.10"
+],
+"covered": "partial",
+"confidence": 0.5,
+"reason": "Solenoid field from a current and superposition with Earth's field are not explicitly in the guide; only magnetic field lines (D.2.10) is nearby.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"solenoid_field",
+"magnetic_field_superposition",
+"earth_magnetic_field"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-436",
+"codes": [
+"E.2.5",
+"E.2.6"
+],
+"covered": "none",
+"confidence": 0.8,
+"reason": "The Heisenberg uncertainty principle and wave-function probability density are not in the current guide; wave-particle duality (E.2.5) is only tangentially related.",
+"existing": [],
+"verdict": "agree_none",
+"currency": "legacy",
+"concepts": [
+"heisenberg_uncertainty_principle",
+"probability_density",
+"localisation_and_momentum_spread"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-4384",
+"codes": [
+"A.3.10",
+"A.3.1",
+"D.4.2"
+],
+"covered": "partial",
+"confidence": 0.55,
+"reason": "Ideal transformer power equality is energy conservation/efficiency (100%), but transformers themselves are not named in the current guide.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"ideal_transformer_power",
+"energy_conservation"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-4388",
+"codes": [
+"E.1.5",
+"E.1.3",
+"E.1.4"
+],
+"covered": "partial",
+"confidence": 0.55,
+"reason": "X-ray spectra (cut-off wavelength from eV=hc/λ, characteristic lines from discrete energy levels) are not named in the guide; only the underlying photon/energy-level ideas are covered.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"x_ray_production",
+"characteristic_x_ray_spectrum",
+"continuous_x_ray_spectrum"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-4425",
+"codes": [
+"A.3.9",
+"A.3.2"
+],
+"covered": "partial",
+"confidence": 0.6,
+"reason": "Converting kWh to J uses energy = power × time (A.3.9), but the kilowatt-hour unit is not named in any objective.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "current",
+"concepts": [
+"energy_unit_conversion",
+"power_energy_relation"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-4517",
+"codes": [
+"D.2.10"
+],
+"covered": "full",
+"confidence": 0.7,
+"reason": "Identifying the magnetic field line pattern of a solenoid falls under magnetic field lines (D.2.10); the guide does not name solenoids specifically.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"solenoid_field",
+"magnetic_field_lines"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-453",
+"codes": [
+"C.2.3",
+"B.1.16",
+"C.2.2"
+],
+"covered": "partial",
+"confidence": 0.55,
+"reason": "Wave intensity depending on amplitude squared and inverse square of distance is not explicitly in the guide; only the inverse-square law for brightness (B.1.16) and the general nature of sound waves are covered.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"sound_intensity",
+"inverse_square_law",
+"intensity_amplitude_relation"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-4546",
+"codes": [
+"C.5.1",
+"C.3.7",
+"C.5.5"
+],
+"covered": "full",
+"confidence": 0.6,
+"reason": "Doppler shift of sound from moving sources combined with superposition of two frequencies (beats, f1-f2); beats not explicitly named but covered by superposition.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"beats",
+"doppler_effect_moving_source"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-4555",
+"codes": [
+"D.4.5",
+"B.5.12"
+],
+"covered": "none",
+"confidence": 0.6,
+"reason": "RMS values for ac current are not named in the current guide; only the nearby sinusoidal emf in rotating coils (D.4.5) and resistor power (B.5.12) are related.",
+"existing": [],
+"verdict": "agree_none",
+"currency": "legacy",
+"concepts": [
+"rms_current",
+"sinusoidal_ac"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-4559",
+"codes": [
+"E.1.5",
+"E.1.4",
+"E.1.3"
+],
+"covered": "partial",
+"confidence": 0.5,
+"reason": "X-ray tube spectrum (cut-off wavelength from eV=hc/λ, characteristic lines from atomic transitions) is not named in the current guide; only the photon energy and energy-level ideas are covered.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"bremsstrahlung_cutoff_wavelength",
+"characteristic_x_ray_spectrum",
+"x_ray_tube_operation"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-4579",
+"codes": [
+"B.1.3",
+"B.1.2"
+],
+"covered": "partial",
+"confidence": 0.4,
+"reason": "The question tests thermometric properties and water's anomalous volume behaviour, which the guide does not name; only temperature scales and density are loosely related.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"density_anomaly_water",
+"thermometric_property"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-4588",
+"codes": [
+"C.3.7",
+"C.2.3"
+],
+"covered": "partial",
+"confidence": 0.6,
+"reason": "Beats come from superposition of two sound waves of close frequency, but the guide does not name beats explicitly.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"beats",
+"superposition_of_sound"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-4758",
+"codes": [
+"C.3.7",
+"C.2.3"
+],
+"covered": "partial",
+"confidence": 0.6,
+"reason": "Beats arise from superposition of two close-frequency sound waves; the guide covers superposition but does not name beats.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"beats",
+"superposition"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-4766",
+"codes": [
+"B.5.12",
+"D.4.5"
+],
+"covered": "partial",
+"confidence": 0.6,
+"reason": "Average AC power and rms values are not named in the current guide; only the P = V²/R relation (B.5.12) and sinusoidal emf (D.4.5) are related.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"rms_value",
+"average_power_ac"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-4783",
+"codes": [
+"A.4.2",
+"A.2.4",
+"A.4.1"
+],
+"covered": "full",
+"confidence": 0.6,
+"reason": "Equilibrium of a suspended body (concurrent forces, zero torque) locates the centre of gravity, which is covered by rotational equilibrium and free-body analysis.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"centre_of_gravity",
+"equilibrium_suspension"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-4798",
+"codes": [
+"B.5.12",
+"B.5.4"
+],
+"covered": "partial",
+"confidence": 0.5,
+"reason": "RMS current of an alternating square wave is not named in the current guide (AC and rms dropped). It can be reasoned from the power dissipated in a resistor, P=I²R, which is the closest objective.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"rms_current",
+"square_wave",
+"mean_power_equivalence"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-4809",
+"codes": [],
+"covered": "none",
+"confidence": 0.7,
+"reason": "The question tests linearising an equation to plot a straight-line graph. This is a generic graph skill that no objective names, and the sound and gas context is incidental.",
+"existing": [],
+"verdict": "agree_none",
+"currency": "current",
+"concepts": [
+"linearising_graphs",
+"speed_of_sound_in_gas"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-4837",
+"codes": [
+"A.1.2",
+"C.2.4"
+],
+"covered": "partial",
+"confidence": 0.4,
+"reason": "Order-of-magnitude estimate using speed = distance/time for light; the estimation skill itself is not named in the current guide, only the underlying speed concept.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "current",
+"concepts": [
+"speed_of_light",
+"order_of_magnitude"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-4840",
+"codes": [],
+"covered": "none",
+"confidence": 0.8,
+"reason": "Linearising an equation for a straight-line graph is a graphing/mathematical skill with no named objective in the current guide.",
+"existing": [],
+"verdict": "agree_none",
+"currency": "current",
+"concepts": [
+"linearising_graphs",
+"drag_force_speed_dependence"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-4859",
+"codes": [
+"B.5.5",
+"D.2.16"
+],
+"covered": "partial",
+"confidence": 0.5,
+"reason": "The electronvolt is the energy gained by an electron across 1 V (W=qV), but the eV unit itself is not explicitly named in the guide.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"electronvolt",
+"energy_units"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-4916",
+"codes": [
+"D.1.4",
+"A.2.1",
+"D.1.2"
+],
+"covered": "partial",
+"confidence": 0.5,
+"reason": "Gravitational vs inertial mass equivalence is not explicitly in the guide; only related ideas (mass vs weight, gravitational field strength, inertia) are covered.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"inertial_mass",
+"gravitational_mass_vs_weight",
+"gravitational_field_strength_moon"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-4936",
+"codes": [
+"E.1.2",
+"E.4.1",
+"E.3.8"
+],
+"covered": "full",
+"confidence": 0.7,
+"reason": "Neutron capture changes the nucleon number by +1 and leaves the proton number unchanged. This is judged with nuclear notation and conservation of A and Z in nuclear reactions, such as neutron-induced fission.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"neutron_capture",
+"nuclear_notation"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-5016",
+"codes": [
+"E.3.7",
+"E.3.8",
+"E.3.9"
+],
+"covered": "partial",
+"confidence": 0.6,
+"reason": "Question asks which fundamental interaction (weak) causes beta-plus decay; the guide covers beta decay but not the weak interaction or the exchange-force classification.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"fundamental_interactions",
+"beta_plus_decay"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-503",
+"codes": [
+"D.4.2",
+"D.4.4"
+],
+"covered": "partial",
+"confidence": 0.6,
+"reason": "Transformer energy losses (eddy currents, flux linkage) are not named in the current guide; only the underlying Faraday and Lenz induction ideas are covered.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"transformer_energy_losses",
+"eddy_currents",
+"magnetic_flux_linkage"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-5043",
+"codes": [
+"D.3.5"
+],
+"covered": "partial",
+"confidence": 0.5,
+"reason": "DC motor commutator is not named in the guide; only the underlying force on a current-carrying conductor in a magnetic field (D.3.5) relates.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"commutator",
+"dc_motor",
+"current_reversal"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-506",
+"codes": [
+"B.5.13"
+],
+"covered": "none",
+"confidence": 0.6,
+"reason": "Capacitor combinations are not in the current guide; only resistor series/parallel combinations (B.5.13) are, which is an analogous but different topic.",
+"existing": [],
+"verdict": "agree_none",
+"currency": "legacy",
+"concepts": [
+"capacitor_combination",
+"capacitors_series_parallel"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-5114",
+"codes": [
+"E.1.5",
+"E.1.3",
+"E.1.4"
+],
+"covered": "partial",
+"confidence": 0.55,
+"reason": "X-ray spectrum is not named in the guide; only the underlying ideas (E=hf, discrete energy-level transitions giving fixed characteristic lines) are covered, not the minimum-wavelength cutoff.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"x_ray_production",
+"minimum_wavelength",
+"characteristic_x_ray_spectrum"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-5119",
+"codes": [],
+"covered": "none",
+"confidence": 0.6,
+"reason": "The question tests graph linearisation of a given formula, a skill no current objective names, and the sound-speed context is incidental.",
+"existing": [],
+"verdict": "agree_none",
+"currency": "current",
+"concepts": [
+"speed_of_sound_in_gas",
+"linearising_graphs"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-5338",
+"codes": [
+"B.1.2"
+],
+"covered": "partial",
+"confidence": 0.6,
+"reason": "Density m/V is covered by B.1.2, but propagating percentage uncertainties is a skill that no objective in the list names.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "current",
+"concepts": [
+"percentage_uncertainty",
+"mass_density",
+"cube_volume_uncertainty"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-5362",
+"codes": [
+"B.5.12",
+"D.4.5"
+],
+"covered": "partial",
+"confidence": 0.6,
+"reason": "Only the resistor power formula P=V²/R is in the guide; the rms and average-power treatment of AC is not named in any objective.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"rms_voltage",
+"average_power_ac"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-5388",
+"codes": [
+"B.5.15"
+],
+"covered": "none",
+"confidence": 0.6,
+"reason": "Question tests linearising an exponential relationship (ln I vs 1/T), a graphing skill not named in any objective; thermistor context is only tangential.",
+"existing": [],
+"verdict": "agree_none",
+"currency": "current",
+"concepts": [
+"linearisation_exponential",
+"thermistor_temperature_dependence",
+"straight_line_graph_variables"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-539",
+"codes": [
+"A.3.11"
+],
+"covered": "partial",
+"confidence": 0.4,
+"reason": "Primary vs secondary energy sources is an old topic; the current guide only touches fuel sources and energy density, so coverage is loose.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"primary_energy_sources",
+"energy_conversion_devices"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-5395",
+"codes": [
+"B.1.1"
+],
+"covered": "none",
+"confidence": 0.7,
+"reason": "Linear thermal expansion of solids is not named in any current objective; only a loose link to molecular theory of solids.",
+"existing": [],
+"verdict": "agree_none",
+"currency": "legacy",
+"concepts": [
+"linear_thermal_expansion",
+"temperature_change_and_length"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-541",
+"codes": [
+"A.3.2",
+"B.5.5",
+"B.5.12"
+],
+"covered": "partial",
+"confidence": 0.5,
+"reason": "Asks for the SI base units of energy (the joule); the guide has no explicit objective on SI units, only energy/work and electrical energy objectives that relate loosely.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "current",
+"concepts": [
+"si_base_units",
+"dimensional_analysis",
+"electrical_energy"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-554",
+"codes": [
+"C.2.1",
+"C.2.4"
+],
+"covered": "none",
+"confidence": 0.8,
+"reason": "Polarization and Malus's law are no longer in the current guide; only transverse-wave objectives are loosely related.",
+"existing": [],
+"verdict": "agree_none",
+"currency": "legacy",
+"concepts": [
+"polarization",
+"malus_law",
+"transmitted_intensity"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-572",
+"codes": [
+"B.5.12",
+"D.4.5"
+],
+"covered": "partial",
+"confidence": 0.6,
+"reason": "Power in a resistor is covered (B.5.12), but rms/peak values of ac are not explicitly in the current guide; only the sinusoidal emf of a rotating coil (HL) is nearby.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"rms_current",
+"average_power_ac"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-574",
+"codes": [
+"A.3.1",
+"B.5.12",
+"B.5.5"
+],
+"covered": "partial",
+"confidence": 0.6,
+"reason": "Capacitors are not in the current guide; the answer rests on energy conservation and heating in a resistor, which are covered.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"capacitor_charging_energy",
+"energy_conservation_rc_circuit"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-575",
+"codes": [
+"B.5.4",
+"B.5.5"
+],
+"covered": "partial",
+"confidence": 0.6,
+"reason": "Charge from I=Δq/Δt is covered, but the capacitance definition C=Q/V (capacitors) is not in the current guide.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"capacitance",
+"charge_current_relation"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-578",
+"codes": [
+"E.2.5"
+],
+"covered": "none",
+"confidence": 0.7,
+"reason": "Probability density from the squared wave function (Schrödinger model) is not in the current guide; only wave-particle duality is loosely related.",
+"existing": [],
+"verdict": "agree_none",
+"currency": "legacy",
+"concepts": [
+"wave_function",
+"probability_density"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-593",
+"codes": [
+"C.2.1",
+"C.2.4"
+],
+"covered": "none",
+"confidence": 0.6,
+"reason": "Polarizers and Malus's law are no longer named in the current guide; only transverse EM waves are loosely related.",
+"existing": [],
+"verdict": "agree_none",
+"currency": "legacy",
+"concepts": [
+"malus_law",
+"polarization_of_light",
+"unpolarised_light_intensity_halving"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-605",
+"codes": [
+"E.1.3"
+],
+"covered": "partial",
+"confidence": 0.5,
+"reason": "Nature-of-science question on paradigm shifts; only the atomic spectra link (discrete energy levels, E.1.3) maps to an objective, while the paradigm-shift concept itself is not an objective.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"nature_of_science_paradigm_shift",
+"atomic_spectra"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-608",
+"codes": [
+"C.3.12",
+"C.3.3"
+],
+"covered": "partial",
+"confidence": 0.6,
+"reason": "Resolution of two sources through a circular aperture (Rayleigh criterion) is not named in the current guide; only the related diffraction spreading θ=λ/b (C.3.12) and diffraction through an aperture (C.3.3) are covered.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"diffraction_limit",
+"circular_aperture_diffraction"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-615",
+"codes": [
+"B.5.13",
+"B.5.5"
+],
+"covered": "none",
+"confidence": 0.8,
+"reason": "Capacitors in series (charge and p.d. across capacitors) is not in the current guide; only loosely related to series-circuit ideas.",
+"existing": [],
+"verdict": "agree_none",
+"currency": "legacy",
+"concepts": [
+"capacitors_in_series",
+"charge_conservation_in_series",
+"capacitance"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-648",
+"codes": [
+"A.3.11",
+"B.5.2",
+"A.3.1"
+],
+"covered": "partial",
+"confidence": 0.4,
+"reason": "Classifying primary versus secondary energy sources is not named in the current guide; only loosely related to fuel energy density and chemical cells.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"primary_vs_secondary_energy_sources",
+"energy_storage"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-680",
+"codes": [
+"E.1.3",
+"E.1.4"
+],
+"covered": "partial",
+"confidence": 0.6,
+"reason": "The answer is atomic spectra as evidence for discrete energy levels (E.1.3), but the paradigm-shift nature-of-science framing is not a listed objective.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"paradigm_shift",
+"atomic_spectra"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-704",
+"codes": [
+"A.3.11"
+],
+"covered": "partial",
+"confidence": 0.5,
+"reason": "Classifying energy sources as renewable or non-renewable relates loosely to energy density of fuel sources (A.3.11), but the current guide has no objective on renewable classification itself.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"renewable_energy_sources",
+"non_renewable_energy"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-777",
+"codes": [
+"C.3.10",
+"C.3.9",
+"C.3.6"
+],
+"covered": "partial",
+"confidence": 0.6,
+"reason": "Thin-film interference uses path difference and wavelength in a medium, but thin films and phase change on reflection are not explicitly in the current guide.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"thin_film_interference",
+"phase_change_on_reflection",
+"path_difference"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-784",
+"codes": [
+"D.4.2",
+"D.4.1"
+],
+"covered": "partial",
+"confidence": 0.55,
+"reason": "Transformer turns ratio and current relation are not named in the current guide; only the underlying Faraday induction (D.4.2) is related.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"ideal_transformer_turns_ratio",
+"alternating_current_amplitude"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-789",
+"codes": [
+"E.2.5"
+],
+"covered": "none",
+"confidence": 0.7,
+"reason": "Quantum tunnelling through a potential barrier is not in the current guide; only wave-particle duality is loosely related.",
+"existing": [],
+"verdict": "agree_none",
+"currency": "legacy",
+"concepts": [
+"quantum_tunnelling",
+"barrier_width_effect",
+"barrier_height_effect"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-925",
+"codes": [
+"D.4.2",
+"D.4.4",
+"A.3.1"
+],
+"covered": "partial",
+"confidence": 0.5,
+"reason": "Transformer turns and current ratio is not named in the current guide; only the underlying induction (Faraday's law) and energy conservation are covered.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"transformer_turns_ratio",
+"transformer_current"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-962",
+"codes": [
+"B.3.1",
+"B.3.5"
+],
+"covered": "partial",
+"confidence": 0.5,
+"reason": "Tests SI base units and homogeneity of equations (not named in the guide); only the pressure/temperature gas context touches B.3.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "current",
+"concepts": [
+"dimensional_analysis",
+"pressure_units"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-988",
+"codes": [
+"C.1.6",
+"C.1.3"
+],
+"covered": "partial",
+"confidence": 0.6,
+"reason": "Period depends on effective pendulum length to the centre of mass (C.1.6), but the extended-body aspect goes beyond the simple pendulum.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"physical_pendulum",
+"centre_of_mass"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-990",
+"codes": [
+"C.3.12",
+"C.3.3"
+],
+"covered": "partial",
+"confidence": 0.6,
+"reason": "Resolution of two sources via circular aperture diffraction (Rayleigh criterion, 1.22λ/b) is not explicitly in the guide; only single-slit diffraction θ=λ/b and aperture diffraction are.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"rayleigh_criterion",
+"diffraction_limit"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-996",
+"codes": [
+"B.5.13"
+],
+"covered": "none",
+"confidence": 0.8,
+"reason": "Capacitance and capacitors in series are not in the current guide; only loosely related to series circuit and potential difference ideas.",
+"existing": [],
+"verdict": "agree_none",
+"currency": "legacy",
+"concepts": [
+"capacitors_in_series",
+"capacitor_charge_equals_cv"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p1a",
+"id": "p1a-997",
+"codes": [
+"B.5.8",
+"B.5.14",
+"B.5.12"
+],
+"covered": "partial",
+"confidence": 0.6,
+"reason": "Capacitor discharge (RC circuits) is not in the current guide; only the V=IR and internal-resistance aspects map to B.5.8/B.5.14.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"capacitor_discharge",
+"exponential_decay_of_current",
+"initial_current_at_discharge"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p2",
+"id": "p2-1051",
+"codes": [
+"E.5.4"
+],
+"covered": "none",
+"confidence": 0.8,
+"reason": "Type Ia supernova standard candles and r-process nucleosynthesis are old Option D astrophysics content not in the current guide; only loosely related to stellar evolution (E.5.4).",
+"existing": [],
+"verdict": "agree_none",
+"currency": "legacy",
+"concepts": [
+"type_ia_supernova",
+"standard_candle",
+"chandrasekhar_limit"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p2",
+"id": "p2-1102",
+"codes": [
+"E.3.4",
+"D.2.16",
+"A.5.9"
+],
+"covered": "partial",
+"confidence": 0.6,
+"reason": "Rest mass and total relativistic energy are not explicit in the guide; only mass-energy equivalence (E=mc²) and the work done by a potential difference apply.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"rest_mass",
+"relativistic_total_energy",
+"mass_energy_equivalence"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p2",
+"id": "p2-1131",
+"codes": [
+"C.3.5",
+"C.3.2"
+],
+"covered": "partial",
+"confidence": 0.4,
+"reason": "Optic fibre attenuation and pulse broadening from scattering is not named in the current guide; only total internal reflection and wave behaviour at boundaries relate to it.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"optical_fibre_attenuation",
+"scattering_in_fibre",
+"pulse_broadening"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p2",
+"id": "p2-1202",
+"codes": [
+"C.3.2"
+],
+"covered": "none",
+"confidence": 0.8,
+"reason": "Image formation by curved mirrors and magnification (old Option C imaging) is not in the current guide; only general reflection is listed.",
+"existing": [],
+"verdict": "agree_none",
+"currency": "legacy",
+"concepts": [
+"concave_mirror_ray_diagram",
+"real_image_formation",
+"magnification"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p2",
+"id": "p2-1206",
+"codes": [
+"C.2.2",
+"C.2.3"
+],
+"covered": "partial",
+"confidence": 0.8,
+"reason": "Medical imaging (ultrasound production, A/B scans, reflection coefficient) is no longer in the guide; only the v=fλ wavelength/frequency part and the nature of sound waves are covered.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"ultrasound_production",
+"a_scan_b_scan",
+"reflection_coefficient"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p2",
+"id": "p2-1480",
+"codes": [],
+"covered": "none",
+"confidence": 0.8,
+"reason": "Needs relativistic energy-momentum relation (E²=p²c²+m²c⁴) and relativistic energy conservation in particle decay, which the current guide's A.5 does not include.",
+"existing": [],
+"verdict": "agree_none",
+"currency": "legacy",
+"concepts": [
+"relativistic_total_energy",
+"relativistic_energy_momentum_relation",
+"energy_conservation"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p2",
+"id": "p2-1586",
+"codes": [
+"C.2.3"
+],
+"covered": "none",
+"confidence": 0.85,
+"reason": "Intensity level in dB, hearing damage and tinnitus come from the dropped human physiology/hearing option; only the general nature of sound waves (C.2.3) is loosely related.",
+"existing": [],
+"verdict": "agree_none",
+"currency": "legacy",
+"concepts": [
+"sound_intensity",
+"decibel_scale",
+"hearing_damage"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p2",
+"id": "p2-1763",
+"codes": [
+"C.2.1",
+"C.2.4"
+],
+"covered": "none",
+"confidence": 0.7,
+"reason": "Polarization and Malus's law are not in the current guide; only transverse wave nature is loosely related.",
+"existing": [],
+"verdict": "agree_none",
+"currency": "legacy",
+"concepts": [
+"polarization",
+"malus_law",
+"polarizer_transmission_axis"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p2",
+"id": "p2-1844",
+"codes": [
+"D.1.13",
+"B.1.2",
+"D.1.4"
+],
+"covered": "partial",
+"confidence": 0.6,
+"reason": "Black holes are not in the current guide, but the Schwarzschild radius calculation reduces to escape speed set equal to c (D.1.13) plus density = m/V (B.1.2).",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"schwarzschild_radius",
+"black_hole_density",
+"escape_speed"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p2",
+"id": "p2-1851",
+"codes": [
+"B.1.5",
+"E.3.4"
+],
+"covered": "partial",
+"confidence": 0.5,
+"reason": "Early-universe pair production threshold is not in the guide, but the calculation uses E=mc² and kinetic energy–temperature (kT) relations.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"pair_production",
+"early_universe_temperature",
+"mass_energy_equivalence"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p2",
+"id": "p2-1961",
+"codes": [
+"B.1.16",
+"B.1.15"
+],
+"covered": "partial",
+"confidence": 0.6,
+"reason": "Olbers' paradox and Newton's infinite static universe model are not in the current guide; only the inverse-square apparent brightness idea (b=L/4πd²) used in the argument is covered.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"olbers_paradox",
+"inverse_square_law_brightness",
+"infinite_static_universe"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p2",
+"id": "p2-1972",
+"codes": [
+"D.2.16",
+"A.5.6"
+],
+"covered": "partial",
+"confidence": 0.6,
+"reason": "Only the energy gain qΔV is covered (D.2.16); relativistic momentum and energy (E²=p²c²+m²c⁴) are not in the current guide.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"relativistic_momentum",
+"relativistic_total_energy",
+"work_done_by_potential_difference"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p2",
+"id": "p2-2084",
+"codes": [
+"B.5.15",
+"B.5.13",
+"B.5.8"
+],
+"covered": "partial",
+"confidence": 0.6,
+"reason": "Op-amp comparator content is not in the current guide; only the potential divider and thermistor (variable resistance) reasoning maps to B.5 objectives.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"op_amp_comparator",
+"thermistor",
+"potential_divider"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p2",
+"id": "p2-2111",
+"codes": [
+"A.5.6",
+"D.2.16",
+"A.3.8"
+],
+"covered": "partial",
+"confidence": 0.6,
+"reason": "The question needs relativistic total energy E=γmc² and the speed limit c, which the guide does not list; only the Lorentz factor γ (A.5.6) and work done through a potential difference (D.2.16) are covered.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"relativistic_total_energy",
+"lorentz_factor",
+"speed_limit_c"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p2",
+"id": "p2-2349",
+"codes": [
+"D.1.4",
+"A.2.1",
+"A.2.6"
+],
+"covered": "partial",
+"confidence": 0.5,
+"reason": "The answer uses F=ma and g=F/m to show equal acceleration, but the equivalence of gravitational and inertial mass (a general relativity option topic) is not named in the current guide.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"equivalence_principle",
+"gravitational_mass",
+"inertial_mass"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p2",
+"id": "p2-2402",
+"codes": [
+"C.3.12",
+"C.3.3"
+],
+"covered": "partial",
+"confidence": 0.7,
+"reason": "Single-slit diffraction (θ=λ/b) and diffraction through an aperture are covered, but the circular-aperture 1.22 factor and the Rayleigh criterion/resolution are not in the current guide.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"circular_aperture_diffraction",
+"rayleigh_criterion",
+"resolution"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p2",
+"id": "p2-2603",
+"codes": [
+"A.5.6",
+"E.3.4",
+"A.5.10"
+],
+"covered": "partial",
+"confidence": 0.55,
+"reason": "Relativistic total energy E=γmc² is not named in the guide; only the γ factor (A.5.6) and rest-mass energy (E.3.4) are covered.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"relativistic_total_energy",
+"lorentz_factor",
+"rest_mass_energy"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p2",
+"id": "p2-2608",
+"codes": [
+"C.3.12",
+"C.3.3"
+],
+"covered": "partial",
+"confidence": 0.7,
+"reason": "Diffraction at an aperture and the single-slit pattern are covered, but the Rayleigh criterion and resolution of two sources are not named in the current guide.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"diffraction_limit",
+"rayleigh_criterion",
+"resolution"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p2",
+"id": "p2-2927",
+"codes": [
+"D.2.16",
+"A.5.6",
+"E.3.4"
+],
+"covered": "partial",
+"confidence": 0.6,
+"reason": "The potential-difference step (D.2.16) and mass-energy equivalence (E.3.4) are in the guide, but relativistic momentum and total energy are not.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"relativistic_momentum",
+"relativistic_total_energy",
+"accelerating_potential_difference"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p2",
+"id": "p2-2932",
+"codes": [
+"C.3.10",
+"C.3.2",
+"C.3.7",
+"C.3.9"
+],
+"covered": "partial",
+"confidence": 0.6,
+"reason": "Thin-film interference (phase change on reflection, 2nt path difference) is not named in the current guide; only general interference conditions and reflection at boundaries are covered.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"thin_film_interference",
+"phase_change_on_reflection",
+"destructive_interference"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p2",
+"id": "p2-2995",
+"codes": [
+"C.3.10",
+"C.3.7",
+"C.3.9",
+"C.3.2"
+],
+"covered": "partial",
+"confidence": 0.6,
+"reason": "Uses the path-difference conditions for interference, but thin-film phase changes on reflection and colour effects are not in the current guide.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"thin_film_interference",
+"phase_change_on_reflection",
+"path_difference"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p2",
+"id": "p2-3163",
+"codes": [
+"E.2.5",
+"E.2.4",
+"E.2.6"
+],
+"covered": "none",
+"confidence": 0.6,
+"reason": "The Heisenberg uncertainty principle (ΔxΔp ≥ h/4π) is not named in the current guide; wave–particle duality and electron diffraction are only loosely related.",
+"existing": [],
+"verdict": "agree_none",
+"currency": "legacy",
+"concepts": [
+"heisenberg_uncertainty_principle",
+"single_slit_diffraction",
+"momentum_uncertainty"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p2",
+"id": "p2-3185",
+"codes": [
+"B.1.14",
+"B.1.12",
+"B.1.2"
+],
+"covered": "partial",
+"confidence": 0.4,
+"reason": "Old option question on surface-area-to-volume scaling of heat loss between animals; the current guide only touches on heat transfer proportional to area, with no scaling objective.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"scaling_surface_area_to_volume",
+"rate_of_energy_loss",
+"scaling_with_mass"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p2",
+"id": "p2-3186",
+"codes": [
+"C.2.3"
+],
+"covered": "none",
+"confidence": 0.9,
+"reason": "Biomedical physics of the ear (cochlea, middle ear, hearing loss in dB) was in a dropped option; only the nature of sound waves in C.2.3 touches it.",
+"existing": [],
+"verdict": "agree_none",
+"currency": "legacy",
+"concepts": [
+"human_ear_structure",
+"cochlea_frequency_discrimination",
+"hearing_loss_decibel"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p2",
+"id": "p2-3349",
+"codes": [
+"E.3.4",
+"A.2.12",
+"A.2.7"
+],
+"covered": "partial",
+"confidence": 0.6,
+"reason": "Needs relativistic energy-momentum relation E²=p²c²+m²c⁴ which is not in the guide; only mass-energy equivalence and momentum/energy conservation in a decay are covered.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"relativistic_energy_momentum_relation",
+"energy_conservation",
+"particle_decay"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p2",
+"id": "p2-3381",
+"codes": [
+"D.2.16"
+],
+"covered": "none",
+"confidence": 0.8,
+"reason": "Relativistic momentum and energy (E²=p²c²+m²c⁴) are not in the current guide; only the incidental work W=qΔV is covered.",
+"existing": [],
+"verdict": "agree_none",
+"currency": "legacy",
+"concepts": [
+"relativistic_momentum",
+"relativistic_total_energy",
+"work_done_by_potential_difference"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p2",
+"id": "p2-3387",
+"codes": [
+"C.3.9",
+"C.3.10",
+"C.3.8",
+"C.3.7"
+],
+"covered": "partial",
+"confidence": 0.6,
+"reason": "Thin-film interference is not explicitly in the guide, but the answer rests on superposition, coherence and path-difference conditions for interference.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"thin_film_interference",
+"path_difference",
+"phase_change_on_reflection"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p2",
+"id": "p2-3459",
+"codes": [
+"E.3.12",
+"E.3.11",
+"E.3.22"
+],
+"covered": "partial",
+"confidence": 0.6,
+"reason": "Half-life calculation with integer half-lives is covered, but the biological/effective half-life concept from the old medical option is not in the guide.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"effective_half_life",
+"biological_half_life",
+"radioactive_decay_law"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p2",
+"id": "p2-814",
+"codes": [
+"C.3.6",
+"C.3.5",
+"C.3.2"
+],
+"covered": "partial",
+"confidence": 0.55,
+"reason": "Graded-index fibres and waveguide dispersion are no longer in the guide; only the underlying refraction and refractive-index ideas overlap.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"graded_index_fibre",
+"waveguide_dispersion",
+"refraction"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p2",
+"id": "p2-852",
+"codes": [
+"B.1.16",
+"B.1.15",
+"E.5.6"
+],
+"covered": "partial",
+"confidence": 0.7,
+"reason": "Part (a) uses b = L/4πd² (covered), but part (b) on Cepheid variables as standard candles and the period-luminosity relation is not in the current guide.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"cepheid_variables",
+"standard_candle",
+"period_luminosity_relation"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p2",
+"id": "p2-872",
+"codes": [
+"A.2.7",
+"A.2.12",
+"E.3.4"
+],
+"covered": "partial",
+"confidence": 0.6,
+"reason": "Decay at rest uses momentum conservation (explosion-like), but the relativistic momentum γmv needed is not in the current guide.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"relativistic_momentum",
+"relativistic_total_energy",
+"particle_decay"
+]
+},
+{
+"stratum": "demoted",
+"bank": "p2",
+"id": "p2-953",
+"codes": [
+"D.1.13",
+"A.5.10"
+],
+"covered": "partial",
+"confidence": 0.6,
+"reason": "Event horizon/Schwarzschild radius and gravitational time dilation are general relativity, absent from the current guide; only the escape-speed calculation and generic time dilation relate loosely.",
+"existing": [],
+"verdict": "missed_link",
+"currency": "legacy",
+"concepts": [
+"event_horizon",
+"schwarzschild_radius",
+"gravitational_time_dilation"
+]
 }
 ]
