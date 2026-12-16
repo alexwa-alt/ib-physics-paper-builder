@@ -48,6 +48,11 @@ on:
         type: choice
         options: ["no", "live", "batch"]
         default: "no"
+      current_only:
+        description: "Templates only: only questions tagged current (examined under the 2025 guide)"
+        type: choice
+        options: ["no", "yes"]
+        default: "no"
       classes:
         description: "Templates only: question classes (A = no figure, W = picture put into words, K = picture kept; e.g. A,W)"
         default: "A"
@@ -138,10 +143,11 @@ jobs:
           SOLVE: ${{ inputs.solve }}
           CLASSES: ${{ inputs.classes }}
           REPAIRS: ${{ inputs.repairs }}
+          CURRENT_ONLY: ${{ inputs.current_only }}
         run: |
           python -m pytest -q tests/test_alternatives_template.py
           python scripts/alternatives_template_pilot.py --bank "$BANK" --questions "$NUMBERS" --variants "$VARIANTS" --effort "$EFFORT" --max-usd "$MAX_USD" \
-            --offset "$OFFSET" --ids "$IDS" --solve "$SOLVE" --repairs "$REPAIRS" --classes "$CLASSES" $([ "$MODE" = batch ] && echo --batch) \
+            --offset "$OFFSET" --ids "$IDS" --solve "$SOLVE" --repairs "$REPAIRS" --classes "$CLASSES" $([ "$MODE" = batch ] && echo --batch) $([ "$CURRENT_ONLY" = yes ] && echo --current-only) \
             $([ "$STORE" = yes ] && echo --store-out pilot-store.json) --name "$NAME" | tee pilot.log
       - name: Run the pilot
         if: ${{ inputs.merge_from == '' && inputs.template == 'no' }}
