@@ -22,17 +22,20 @@ from alternatives import generate, verify  # noqa: E402
 from common import SITE, bank_paths, get_bank, load_config, load_json  # noqa: E402
 
 OUT = Path(__file__).resolve().parent.parent / "pilot-reports"
-HARD_CAP_USD = 3.0       # no run may spend more than this, whatever was asked
+HARD_CAP_USD = 3.0       # no run may spend more than this, unless --hard-cap raises it (bulk filling)
 
 
-def candidates(cfg=None, bank="physics-p1a"):
+def candidates(cfg=None, bank="physics-p1a", current_only=False):
     """Paper 2 questions of the bank with a checked text version and no picture: (numeric ones, the others)."""
     paths = bank_paths(cfg or load_config(), bank)
     qs = {q["id"]: q for q in load_json(paths["questions"], {"questions": []})["questions"]}
     texts = load_json(paths["data"] / "mcq_text.json", {})
+    tags = load_json(paths["tags"], {}) if current_only else {}
     numeric, other = [], []
     for qid, t in texts.items():
         q = qs.get(qid)
+        if current_only and (tags.get(qid) or {}).get("currency") != "current":
+            continue
         if not q or not q.get("answer") or q.get("reserved") or q.get("generated") or len(t.get("options", [])) != 4:
             continue
         item = {"id": qid, "stem": t["stem"], "options": t["options"], "answer": q["answer"]}
@@ -42,6 +45,23 @@ def candidates(cfg=None, bank="physics-p1a"):
         else:
             other.append(item)
     return numeric, other
+
+
+def tried_before():
+    """{(kind, id)} of every question an earlier report in pilot-reports/ already paid for (written, failed or judged not applicable),
+    so a bulk fill never pays twice for the same question and kind."""
+    done = set()
+    for f in OUT.glob("alternatives*.json"):
+        try:
+            d = json.loads(f.read_text(encoding="utf-8"))
+        except ValueError:
+            continue
+        rows = d.get("rows") if isinstance(d, dict) else None
+        for r in rows or []:
+            if isinstance(r, dict) and r.get("kind") in ("numbers", "context") and r.get("id", "").startswith("p1a-") \
+                    and (r.get("applicable") is not None):
+                done.add((r["kind"], r["id"]))
+    return done
 
 
 def spread(items, k):
@@ -60,6 +80,9 @@ def main():
     ap.add_argument("--context", type=int, default=10, help="questions for the new-context test")
     ap.add_argument("--variants", type=int, default=2, help="variants wanted per question")
     ap.add_argument("--effort", default="medium", choices=["low", "medium", "high"])
+    ap.add_argument("--current-only", action="store_true", help="only questions tagged current (examined under the 2025 guide)")
+    ap.add_argument("--skip-tried", action="store_true", help="leave out questions an earlier report in pilot-reports/ already paid for")
+    ap.add_argument("--hard-cap", type=float, default=HARD_CAP_USD, help="highest --max-usd allowed (bulk filling)")
     ap.add_argument("--max-usd", type=float, default=2.0, help="stop starting new questions once this much is spent")
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--bank", default="physics-p1a", help="the multiple-choice bank (physics-p1a)")
@@ -74,13 +97,14 @@ def main():
         for k, v in json.loads(Path(args.request).read_text()).items():
             if k in ("numbers", "context", "variants", "max_usd", "effort", "name", "e2e"):
                 setattr(args, k, type(getattr(args, k))(v))
-    args.max_usd = min(args.max_usd, HARD_CAP_USD)
+    args.max_usd = min(args.max_usd, max(args.hard_cap, 0.0))
     cfg = load_config()
     ab = cfg["ai_build"]
-    numeric, other = candidates(cfg, args.bank)
+    numeric, other = candidates(cfg, args.bank, args.current_only)
     subject = {"physics": "Physics", "chemistry": "Chemistry", "biology": "Biology"}.get(get_bank(cfg, args.bank).get("subject"), "Physics")
-    plan = [("numbers", q) for q in spread(numeric, args.numbers)] + \
-           [("context", q) for q in spread(numeric[1::2] + other, args.context)]
+    tried = tried_before() if args.skip_tried else set()
+    plan = [("numbers", q) for q in spread([q for q in numeric if ("numbers", q["id"]) not in tried], args.numbers)] + \
+           [("context", q) for q in spread([q for q in numeric[1::2] + other if ("context", q["id"]) not in tried], args.context)]
     prices = ab["prices"]
     est = len(plan) * (0.05 + 0.02 * args.variants)
     print(f"{len(numeric)} numeric and {len(other)} other candidate questions. Sample: {args.numbers} numbers + {args.context} "

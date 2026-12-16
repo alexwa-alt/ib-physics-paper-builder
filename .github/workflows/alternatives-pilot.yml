@@ -34,6 +34,19 @@ on:
       max_usd:
         description: "Spending cap in US dollars (it stops starting new questions once this is spent)"
         default: "2"
+      current_only:
+        description: "Only questions tagged current (examined under the 2025 guide)"
+        type: choice
+        options: ["no", "yes"]
+        default: "no"
+      skip_tried:
+        description: "Skip questions an earlier report already paid for (use for bulk filling)"
+        type: choice
+        options: ["no", "yes"]
+        default: "no"
+      hard_cap:
+        description: "Highest spending cap allowed (default 3; raise only for bulk filling)"
+        default: "3"
       name:
         description: "Report file name (without extension)"
         default: "alternatives-pilot"
@@ -50,6 +63,9 @@ jobs:
     concurrency:
       group: data-writes
       cancel-in-progress: false
+    defaults:
+      run:
+        shell: bash          # bash with pipefail: a failed script must fail the run even when piped through tee
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -70,13 +86,17 @@ jobs:
           NAME: ${{ inputs.name }}
           BANK: ${{ inputs.bank }}
           STORE: ${{ inputs.store }}
+          CURRENT_ONLY: ${{ inputs.current_only }}
+          SKIP_TRIED: ${{ inputs.skip_tried }}
+          HARD_CAP: ${{ inputs.hard_cap }}
           EVENT: ${{ github.event_name }}
         run: |
           if [ "$EVENT" = "push" ]; then
             python scripts/alternatives_pilot.py --request pilot-requests/alternatives.json | tee pilot.log
           else
             python scripts/alternatives_pilot.py --bank "$BANK" --numbers "$NUMBERS" --context "$CONTEXT" --variants "$VARIANTS" \
-              --effort "$EFFORT" --max-usd "$MAX_USD" --name "$NAME" $([ "$STORE" = yes ] && echo --store-out pilot-store.json) | tee pilot.log
+              --effort "$EFFORT" --max-usd "$MAX_USD" --name "$NAME" --hard-cap "$HARD_CAP" \
+              $([ "$CURRENT_ONLY" = yes ] && echo --current-only) $([ "$SKIP_TRIED" = yes ] && echo --skip-tried) $([ "$STORE" = yes ] && echo --store-out pilot-store.json) | tee pilot.log
           fi
       - name: Show the report
         run: |
