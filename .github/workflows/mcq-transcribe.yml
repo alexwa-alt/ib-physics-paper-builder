@@ -16,6 +16,11 @@ on:
         description: "Only this many questions, spread evenly through the bank (blank = all of them, about 1,800)"
         required: false
         default: "120"
+      numeric:
+        description: "Only questions whose four options are plain numbers (the ones New numbers can rewrite; about 240 in 1A)"
+        type: choice
+        options: ["no", "yes"]
+        default: "no"
       max_usd:
         description: "Spending cap in US dollars (it stops before sending if the estimate is higher, and part-way if the real cost passes it)"
         default: "1.5"
@@ -47,11 +52,12 @@ jobs:
         env:
           CLAUDE_API_KEY: ${{ secrets.CLAUDE_API_KEY }}
           LIMIT: ${{ inputs.limit }}
+          NUMERIC: ${{ inputs.numeric }}
           EFFORT: ${{ inputs.effort }}
           MAX_USD: ${{ inputs.max_usd }}
         run: |
           set -o pipefail
-          python scripts/mcq_transcribe.py run --bank physics-p1a --max-usd "$MAX_USD" --effort "$EFFORT" ${LIMIT:+--limit "$LIMIT"} | tee run.log
+          python scripts/mcq_transcribe.py run --bank physics-p1a --max-usd "$MAX_USD" --effort "$EFFORT" ${LIMIT:+--limit "$LIMIT"} $([ "$NUMERIC" = yes ] && echo --numeric) | tee run.log
       - name: Summary
         if: always()
         run: tail -20 run.log >> "$GITHUB_STEP_SUMMARY" || true

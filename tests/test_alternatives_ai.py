@@ -215,14 +215,14 @@ def test_small_changes_are_fine_when_one_quantity_changes_clearly_and_the_answer
     assert problems == []
 
 
-def test_other_subjects_get_their_own_rules_and_physics_is_unchanged():
+def test_the_physics_rules_are_the_ib_ones_and_protect_data_booklet_values():
     from alternatives import prompts
     assert prompts.numbers_rules("Physics") is prompts.NUMBERS_RULES and prompts.context_rules("Physics") is prompts.CONTEXT_RULES
-    chem = prompts.numbers_rules("Chemistry")
-    assert "Physics" not in chem and "g = 10" not in chem and "Relative atomic masses" in chem
-    assert "Physics" not in prompts.numbers_rules("Biology") and "BIOLOGY:" in prompts.numbers_rules("Biology")
-    assert "recall" in prompts.context_rules("Chemistry") and "Physics" not in prompts.context_rules("Biology")
-    assert "Physics" not in prompts.solve_rules("Chemistry") and prompts.solve_rules("Physics") is prompts.SOLVE_RULES
+    for text in (prompts.NUMBERS_RULES, prompts.CONTEXT_RULES, prompts.SOLVE_RULES):
+        assert "IB Diploma" in text and "Cambridge" not in text and "IGCSE" not in text
+    assert "DATA BOOKLET VALUES ARE CONSTANTS" in prompts.NUMBERS_RULES and "9.81" in prompts.NUMBERS_RULES
+    assert "g = 10 N/kg" not in prompts.NUMBERS_RULES and "14-16" not in prompts.CONTEXT_RULES
+    assert prompts.solve_rules("Physics") is prompts.SOLVE_RULES
 
 
 def test_digits_inside_chemical_formulas_are_not_old_values_in_chemistry():

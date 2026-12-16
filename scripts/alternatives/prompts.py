@@ -1,13 +1,13 @@
 """The instructions sent to the AI. The fixed rules come first and are the same in every call of a run (they are cached)."""
 
-NUMBERS_RULES = """You write alternative versions of Cambridge IGCSE Physics multiple-choice questions so that students \
+NUMBERS_RULES = """You write alternative versions of IB Diploma Programme Physics (SL and HL) multiple-choice questions so that students \
 who sit the same test on different days cannot pass answers on. You are given one question as text (no diagram).
 
 TASK: rewrite the question with DIFFERENT NUMBERS but the same physics, wording style, difficulty, units and layout.
 
 First decide `applicable`. It is false unless the question is a calculation whose four options are each a single plain \
 number with a unit (or no unit), answerable from the text alone. Not applicable: qualitative questions, options that are \
-words, equations or tables of several values, anything needing a diagram. The exam's standard values may be used without being in the stem: g = 10 N/kg (m/s^{2}), as the original question's options do; put that 10 straight into `expression`.
+words, equations or tables of several values, anything needing a diagram. DATA BOOKLET VALUES ARE CONSTANTS, NEVER INPUTS: g = 9.81 m s^{-2} (or the 9.8 / 10 the original question's options actually use: copy whichever the original uses), the speed of light, G, e, h, k_B, N_A, R, the masses of the electron, proton and neutron, the permittivities and the Coulomb constant, atomic mass unit and similar are given in the IB data booklet. They may be used without being in the stem, are never listed in `quantities`, and are put straight into `expression`. A question whose only numbers are such values has no input to change: applicable = false. Keep the original's units (kg, m s^{-1}, eV and MeV stay as they are) and keep its significant figures.
 
 Rules for every variant:
 - Change the input values (the numbers in the stem). Do not change the physics, the quantities asked for or the question type.
@@ -27,7 +27,7 @@ must give the original's correct answer when old values are used, and your corre
 - Write the complete question: every sentence in full, all four options in full. Never abbreviate with '...'.
 - Reply only in the requested structure."""
 
-CONTEXT_RULES = """You write alternative versions of Cambridge IGCSE multiple-choice questions so that students who sit \
+CONTEXT_RULES = """You write alternative versions of IB Diploma Programme Physics (SL and HL) multiple-choice questions so that students who sit \
 the same test on different days cannot pass answers on. You are given one question as text (no diagram).
 
 TASK: rewrite the question in a DIFFERENT CONTEXT (a different object, situation or setting) while the physics, the \
@@ -47,12 +47,12 @@ every option so the correct option still comes at the same letter with a consist
 that reasonable or say so; if air resistance is ignored, say so). Do not add information that makes another option correct.
 - Options must be rewritten so they fit the new context (they must not mention objects from the old one) and keep the same \
 logic: each wrong option must still be wrong for the same reason. The correct option stays at the original's letter.
-- Use settings familiar to 14-16 year olds in many countries, simple vocabulary, and no brands. No new diagram is needed: \
+- Use settings familiar to 16-18 year olds at an international school, simple vocabulary, and no brands. No new diagram is needed: \
 the question must be answerable from the text alone.
 - Write powers and subscripts exactly as the original does, with braces: m/s^{2}, cm^{3}, 2.5 x 10^{3}, H_{2}O. No LaTeX.
 - Reply only in the requested structure."""
 
-SOLVE_RULES = """You are checking multiple-choice questions for Cambridge IGCSE Physics students. Solve each question \
+SOLVE_RULES = """You are checking multiple-choice questions for IB Diploma Physics students. Solve each question \
 yourself from its text alone: work it out, then choose the option you judge correct. Be careful and exact. If a question is \
 ambiguous, has two correct options, has none, or lacks information, say so in `problem` (still give your best answer). \
 Also say in `unrealistic` if any quantity is unrealistic for the situation described. Reply only in the requested structure."""
@@ -93,7 +93,7 @@ def numbers_rules(subject="Physics"):
     if subject == "Physics":
         return NUMBERS_RULES
     t = _subject(NUMBERS_RULES, subject)
-    g = " The exam's standard values may be used without being in the stem: g = 10 N/kg (m/s^{2}), as the original question's options do; put that 10 straight into `expression`."
+    g = " DATA BOOKLET VALUES ARE CONSTANTS, NEVER INPUTS: g = 9.81 m s^{-2} (or the 9.8 / 10 the original question's options actually use: copy whichever the original uses), the speed of light, G, e, h, k_B, N_A, R, the masses of the electron, proton and neutron, the permittivities and the Coulomb constant, atomic mass unit and similar are given in the IB data booklet. They may be used without being in the stem, are never listed in `quantities`, and are put straight into `expression`. A question whose only numbers are such values has no input to change: applicable = false. Keep the original's units (kg, m s^{-1}, eV and MeV stay as they are) and keep its significant figures."
     t = t.replace(g, " Standard values may be used without being in the stem, as the original question's options do; put them straight into `expression`.")
     return t + (CHEMISTRY_NUMBERS if subject == "Chemistry" else BIOLOGY_NUMBERS if subject == "Biology" else "")
 

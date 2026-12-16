@@ -189,6 +189,26 @@ Make Alternatives. Enrich only its questions; write variants; review and accept;
 rate and every change a teacher made. *Gate:* the reserve is used only to fix what this finds. Anything left at the monthly reset
 is simply not spent: nothing in this plan needs spending to "use up" the credit.
 
+## 24-hour version (agreed 16 December 2026: 1A first, then Paper 2, 1B left out, the owner does the checking)
+
+The credit resets in 24 hours, so the trials are compressed and run back to back. Spend only what a trial needs; unspent credit is fine.
+
+| Step | What | Ceiling | Status |
+|---|---|---|---|
+| 0 | Port the backend, tests green | $0 | **Done** (526 tests pass; 22 skipped with a stated reason: they check Cambridge data) |
+| 1 | Adapt the 1A text reader and prompts to IB (data-booklet constants, level, age) | $0 | **Done** |
+| 2a | Workflow **13a**, `numeric` = yes, `limit` = 120: read the numeric 1A questions into checked text | $1.5 | Waiting for someone to click Run workflow |
+| 2b | Workflow **13a**, `numeric` = no, `limit` = 100: more questions, for the new-context test | $1.0 | After 2a, once its cost per question is known |
+| 3 | Workflow **13b**: 1A new numbers and new context, 10 + 10 questions (`store` = no the first time) | $3 | After 2a and 2b |
+| 4 | Read about 30 Paper 2 questions into text with `enrich_claude` (pilot box), then adapt IB marking | $3 | After 3 |
+| 5 | Workflow **13c**: Paper 2 structured, about 15 class-A questions | $4 | After 4; the owner reads every mark scheme |
+| 6 | One fix-and-rerun round, then stop | $3 | If the pass rate or a mark scheme needs it |
+
+Facts found while porting, for planning: only **241** of the 4,177 1A questions are numeric with plain-text options (the New numbers
+candidates), 1,805 are readable as text in all, and the other 2,372 have diagram or table options and stay pictures. Workflows are
+numbered 13a to 13c because 9a and 9b are already the difficulty jobs here. The Cambridge repo's `physics-p2` was *multiple choice*;
+here `physics-p2` is *structured* and 1A is `physics-p1a`: every default was changed by hand.
+
 ## Standing rules for every trial
 
 - One trial at a time. Report written to `pilot-reports/alternatives-<bank>-trial<N>.md` (private repo) before the next trial.

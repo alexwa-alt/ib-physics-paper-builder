@@ -15,7 +15,7 @@ from . import prompts, schema, verify
 
 SPARE = "not needed (enough variants already)"
 REPAIR_EFFORT = "high"
-PROMPT_VERSION = 1           # bump when prompts.py changes meaning: cached variants of an older version are marked "older"
+PROMPT_VERSION = 101           # bump when prompts.py changes meaning: cached variants of an older version are marked "older"
 
 
 def fixed(text):
