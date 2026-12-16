@@ -1,0 +1,860 @@
+{
+ "stats": {
+  "questions": 100,
+  "valid": 10,
+  "variants": 56,
+  "usd": 2.142,
+  "batch": true,
+  "outcomes": {
+   "solver disagrees": 59,
+   "template rejected": 16,
+   "valid": 10,
+   "could not make variants": 9,
+   "not applicable": 5,
+   "valid, not checked": 1
+  }
+ },
+ "rows": [
+  {
+   "id": "p2-19",
+   "status": "solver disagrees on (b)(i)",
+   "rounds": 1,
+   "variants": 6,
+   "problems": [],
+   "params": 6
+  },
+  {
+   "id": "p2-38",
+   "status": "solver disagrees on (c), (d)(i)",
+   "rounds": 1,
+   "variants": 6,
+   "problems": [],
+   "params": 9
+  },
+  {
+   "id": "p2-41",
+   "status": "solver disagrees on (a)(i), (a)(ii), (a)(iii), (c)",
+   "rounds": 2,
+   "variants": 6,
+   "problems": [],
+   "params": 5
+  },
+  {
+   "id": "p2-58",
+   "status": "solver disagrees on (a)(i), (a)(ii), (c)",
+   "rounds": 2,
+   "variants": 6,
+   "problems": [],
+   "params": 5
+  },
+  {
+   "id": "p2-75",
+   "status": "solver disagrees on (a)(i)",
+   "rounds": 1,
+   "variants": 6,
+   "problems": [],
+   "params": 5
+  },
+  {
+   "id": "p2-87",
+   "status": "solver disagrees on (a)(ii), (a)(iii), (b)(i)",
+   "rounds": 1,
+   "variants": 6,
+   "problems": [],
+   "params": 4
+  },
+  {
+   "id": "p2-97",
+   "status": "solver disagrees on (a)(ii), (b)(i)",
+   "rounds": 1,
+   "variants": 6,
+   "problems": [],
+   "params": 4
+  },
+  {
+   "id": "p2-109",
+   "status": "solver disagrees on (b)(ii)",
+   "rounds": 1,
+   "variants": 6,
+   "problems": [],
+   "params": 3
+  },
+  {
+   "id": "p2-114",
+   "status": "template rejected: part (b)(i): with the original's values the text has the numbers [-3.0, 0.0, 6.400000000000001e+23],",
+   "rounds": 2,
+   "variants": 0,
+   "problems": [
+    "part (b)(i): with the original's values the text has the numbers [-3.0, 0.0, 6.400000000000001e+23], the original had [0.0, 6.400000000000001e+23]",
+    "part (b)(ii): with the original's values the text has the numbers [-1.0, 89000.0], the original had [89000.0]",
+    "part (c)(i): with the original's values the text has the numbers [-2.0, 604.0], the original had [600.0]"
+   ],
+   "params": 3
+  },
+  {
+   "id": "p2-118",
+   "status": "solver disagrees on (a)",
+   "rounds": 1,
+   "variants": 6,
+   "problems": [],
+   "params": 3
+  },
+  {
+   "id": "p2-122",
+   "status": "solver disagrees on (b)(i), (b)(ii)",
+   "rounds": 2,
+   "variants": 6,
+   "problems": [],
+   "params": 3
+  },
+  {
+   "id": "p2-132",
+   "status": "template rejected: part (c)(i): with the original's values the working gives 5.659e-05, which the original's mark schem",
+   "rounds": 2,
+   "variants": 0,
+   "problems": [
+    "part (c)(i): with the original's values the working gives 5.659e-05, which the original's mark scheme does not show"
+   ],
+   "params": 5
+  },
+  {
+   "id": "p2-137",
+   "status": "solver disagrees on (c)(i)",
+   "rounds": 2,
+   "variants": 2,
+   "problems": [],
+   "params": 3
+  },
+  {
+   "id": "p2-150",
+   "status": "solver disagrees on (a), (b), (c)(ii)",
+   "rounds": 1,
+   "variants": 6,
+   "problems": [],
+   "params": 7
+  },
+  {
+   "id": "p2-189",
+   "status": "solver disagrees on (d)(i), (d)(ii)",
+   "rounds": 1,
+   "variants": 6,
+   "problems": [],
+   "params": 8
+  },
+  {
+   "id": "p2-192",
+   "status": "solver disagrees on (b)",
+   "rounds": 2,
+   "variants": 6,
+   "problems": [],
+   "params": 2
+  },
+  {
+   "id": "p2-201",
+   "status": "solver disagrees on (b)(ii), (d)(i)",
+   "rounds": 1,
+   "variants": 6,
+   "problems": [],
+   "params": 5
+  },
+  {
+   "id": "p2-207",
+   "status": "valid",
+   "rounds": 1,
+   "variants": 6,
+   "problems": [],
+   "params": 5
+  },
+  {
+   "id": "p2-210",
+   "status": "solver disagrees on (b)",
+   "rounds": 2,
+   "variants": 6,
+   "problems": [],
+   "params": 2
+  },
+  {
+   "id": "p2-216",
+   "status": "solver disagrees on (a), (b)(i)",
+   "rounds": 2,
+   "variants": 6,
+   "problems": [],
+   "params": 8
+  },
+  {
+   "id": "p2-237",
+   "status": "solver disagrees on (d)(ii)",
+   "rounds": 1,
+   "variants": 6,
+   "problems": [],
+   "params": 6
+  },
+  {
+   "id": "p2-254",
+   "status": "solver disagrees on (b), (c)(ii), (d)",
+   "rounds": 1,
+   "variants": 6,
+   "problems": [],
+   "params": 7
+  },
+  {
+   "id": "p2-291",
+   "status": "solver disagrees on (a)(iii), (c)",
+   "rounds": 1,
+   "variants": 6,
+   "problems": [],
+   "params": 3
+  },
+  {
+   "id": "p2-318",
+   "status": "solver disagrees on (a), (b), (c)(ii), (d)(ii)",
+   "rounds": 1,
+   "variants": 6,
+   "problems": [],
+   "params": 7
+  },
+  {
+   "id": "p2-324",
+   "status": "template rejected: part (b)(iii): with the original's values the text has the numbers [-105.0, -1.0, 4.7, 5.0, 9.0, 20.",
+   "rounds": 2,
+   "variants": 0,
+   "problems": [
+    "part (b)(iii): with the original's values the text has the numbers [-105.0, -1.0, 4.7, 5.0, 9.0, 20.0], the original had [-10.0, 5.0, 470000.0, 9e+20]",
+    "with the original's values the opening text has the numbers [3.8, 4.4, 11.0, 26.0], the original had [440000000000.0001, 3.8e+26]: every number of the opening text is either the same plain number or a placeholder"
+   ],
+   "params": 5
+  },
+  {
+   "id": "p2-335",
+   "status": "solver disagrees on (b)",
+   "rounds": 1,
+   "variants": 2,
+   "problems": [],
+   "params": 4
+  },
+  {
+   "id": "p2-338",
+   "status": "solver disagrees on (a)(i)",
+   "rounds": 2,
+   "variants": 6,
+   "problems": [],
+   "params": 5
+  },
+  {
+   "id": "p2-357",
+   "status": "solver disagrees on (b)(ii), (d)(i), (d)(ii)",
+   "rounds": 1,
+   "variants": 6,
+   "problems": [],
+   "params": 5
+  },
+  {
+   "id": "p2-370",
+   "status": "valid",
+   "rounds": 1,
+   "variants": 6,
+   "problems": [],
+   "params": 4
+  },
+  {
+   "id": "p2-376",
+   "status": "solver disagrees on (b)(i)",
+   "rounds": 1,
+   "variants": 6,
+   "problems": [],
+   "params": 3
+  },
+  {
+   "id": "p2-381",
+   "status": "solver disagrees on (c)",
+   "rounds": 2,
+   "variants": 6,
+   "problems": [],
+   "params": 4
+  },
+  {
+   "id": "p2-387",
+   "status": "solver disagrees on (b)(ii)",
+   "rounds": 1,
+   "variants": 3,
+   "problems": [],
+   "params": 1
+  },
+  {
+   "id": "p2-400",
+   "status": "solver disagrees on (a)(ii), (b)(i)",
+   "rounds": 1,
+   "variants": 6,
+   "problems": [],
+   "params": 6
+  },
+  {
+   "id": "p2-408",
+   "status": "solver disagrees on (b)(i)",
+   "rounds": 1,
+   "variants": 6,
+   "problems": [],
+   "params": 5
+  },
+  {
+   "id": "p2-417",
+   "status": "could not make variants: most of the original's numbers are still there (4.0026, 5, 13, 79, 88): change the inputs",
+   "rounds": 1,
+   "variants": 0,
+   "problems": [],
+   "params": 6
+  },
+  {
+   "id": "p2-424",
+   "status": "valid",
+   "rounds": 1,
+   "variants": 6,
+   "problems": [],
+   "params": 5
+  },
+  {
+   "id": "p2-430",
+   "status": "solver disagrees on (b)(i)",
+   "rounds": 1,
+   "variants": 6,
+   "problems": [],
+   "params": 2
+  },
+  {
+   "id": "p2-440",
+   "status": "solver disagrees on (b)",
+   "rounds": 2,
+   "variants": 6,
+   "problems": [],
+   "params": 2
+  },
+  {
+   "id": "p2-444",
+   "status": "solver disagrees on (c)(ii), (c)(iv)",
+   "rounds": 1,
+   "variants": 6,
+   "problems": [],
+   "params": 5
+  },
+  {
+   "id": "p2-446",
+   "status": "valid",
+   "rounds": 1,
+   "variants": 6,
+   "problems": [],
+   "params": 3
+  },
+  {
+   "id": "p2-458",
+   "status": "not applicable: The only number is the mass factor, which the original gives in words as 'tripled'. Changing it woul",
+   "rounds": 2,
+   "variants": 0,
+   "problems": [
+    "part (b): with the original's values the text has the numbers [3.0], the original had []"
+   ],
+   "params": 0
+  },
+  {
+   "id": "p2-468",
+   "status": "solver disagrees on (a)(ii), (b)(i), (b)(ii)",
+   "rounds": 1,
+   "variants": 6,
+   "problems": [],
+   "params": 6
+  },
+  {
+   "id": "p2-489",
+   "status": "could not make variants: the parts must be exactly Part1(a), Part1(a)(i), Part1(a)(ii), Part1(b), Part1(b)(i), Part1(b)(ii), Part2(a), Part2(a)(i), Part2(a)(ii), Part2(b), Part2(c), Part2(d), Par",
+   "rounds": 2,
+   "variants": 0,
+   "problems": [],
+   "params": 9
+  },
+  {
+   "id": "p2-521",
+   "status": "could not make variants: constraints too tight (draws rejected: 1500 too close to the original)",
+   "rounds": 1,
+   "variants": 0,
+   "problems": [],
+   "params": 1
+  },
+  {
+   "id": "p2-537",
+   "status": "template rejected: part (a): with the original's values the text has the numbers [-1.0, 18.0, 1500.0, 2000.0], the orig",
+   "rounds": 2,
+   "variants": 0,
+   "problems": [
+    "part (a): with the original's values the text has the numbers [-1.0, 18.0, 1500.0, 2000.0], the original had [18.0, 1500.0, 2000.0]"
+   ],
+   "params": 3
+  },
+  {
+   "id": "p2-543",
+   "status": "template rejected: part (b): with the original's values the text has the numbers [-3.0, -1.0, -1.0, -1.0, 0.13, 1.0], t",
+   "rounds": 2,
+   "variants": 0,
+   "problems": [
+    "part (b): with the original's values the text has the numbers [-3.0, -1.0, -1.0, -1.0, 0.13, 1.0], the original had [0.13, 1.0, 12.0, 32.0, 800.0, 990.0]"
+   ],
+   "params": 6
+  },
+  {
+   "id": "p2-567",
+   "status": "valid",
+   "rounds": 1,
+   "variants": 6,
+   "problems": [],
+   "params": 2
+  },
+  {
+   "id": "p2-584",
+   "status": "template rejected: part (c): with the original's values the text has the numbers [-1.0, -1.0, 16.0, 45.0, 60.0, 2000.0]",
+   "rounds": 2,
+   "variants": 0,
+   "problems": [
+    "part (c): with the original's values the text has the numbers [-1.0, -1.0, 16.0, 45.0, 60.0, 2000.0], the original had [16.0, 45.0, 60.0, 2000.0]"
+   ],
+   "params": 4
+  },
+  {
+   "id": "p2-591",
+   "status": "template rejected: part (c): with the original's values the text has the numbers [-1.0, -1.0, 0.37, 1.5, 1.8], the orig",
+   "rounds": 2,
+   "variants": 0,
+   "problems": [
+    "part (c): with the original's values the text has the numbers [-1.0, -1.0, 0.37, 1.5, 1.8], the original had [0.37, 1.5, 1.8]"
+   ],
+   "params": 5
+  },
+  {
+   "id": "p2-604",
+   "status": "could not make variants: constraints too tight (draws rejected: 1500 too close to the original)",
+   "rounds": 1,
+   "variants": 0,
+   "problems": [],
+   "params": 3
+  },
+  {
+   "id": "p2-617",
+   "status": "valid, not checked (no calculation part could be compared with the solver's answers)",
+   "rounds": 1,
+   "variants": 6,
+   "problems": [],
+   "params": 6
+  },
+  {
+   "id": "p2-624",
+   "status": "solver disagrees on (b)(i)",
+   "rounds": 1,
+   "variants": 6,
+   "problems": [],
+   "params": 4
+  },
+  {
+   "id": "p2-651",
+   "status": "valid",
+   "rounds": 1,
+   "variants": 6,
+   "problems": [],
+   "params": 1
+  },
+  {
+   "id": "p2-668",
+   "status": "template rejected: part Part 1 (d): with the original's values the text has the numbers [-1.0, 1.3, 8.0, 52.0, 74.0], t",
+   "rounds": 2,
+   "variants": 0,
+   "problems": [
+    "part Part 1 (d): with the original's values the text has the numbers [-1.0, 1.3, 8.0, 52.0, 74.0], the original had [1.3, 8.0, 52.0, 74.0]",
+    "part Part 1 (e): with the original's values the text has the numbers [0.12, 4.0, 19.0], the original had [0.12, 4.0, 20.0]"
+   ],
+   "params": 9
+  },
+  {
+   "id": "p2-670",
+   "status": "valid",
+   "rounds": 1,
+   "variants": 6,
+   "problems": [],
+   "params": 1
+  },
+  {
+   "id": "p2-686",
+   "status": "solver disagrees on (b)",
+   "rounds": 2,
+   "variants": 6,
+   "problems": [],
+   "params": 3
+  },
+  {
+   "id": "p2-696",
+   "status": "solver disagrees on (d)(i), (e), (h)",
+   "rounds": 2,
+   "variants": 6,
+   "problems": [],
+   "params": 8
+  },
+  {
+   "id": "p2-728",
+   "status": "template rejected: part (b): with the original's values the text has the numbers [-1.0, -1.0, -1.0, 600.0, 4200.0, 3300",
+   "rounds": 2,
+   "variants": 0,
+   "problems": [
+    "part (b): with the original's values the text has the numbers [-1.0, -1.0, -1.0, 600.0, 4200.0, 330000.0], the original had [600.0, 4200.0, 330000.0]"
+   ],
+   "params": 5
+  },
+  {
+   "id": "p2-755",
+   "status": "solver disagrees on (a)",
+   "rounds": 1,
+   "variants": 6,
+   "problems": [],
+   "params": 2
+  },
+  {
+   "id": "p2-779",
+   "status": "template rejected: part (a)(ii): with the original's values the working gives 1260, which the original's mark scheme do",
+   "rounds": 2,
+   "variants": 0,
+   "problems": [
+    "part (a)(ii): with the original's values the working gives 1260, which the original's mark scheme does not show",
+    "part (f)(i): with the original's values the working gives 2000, which the original's mark scheme does not show",
+    "part (f)(iii): with the original's values the working gives 1.193e+04, which the original's mark scheme does not show"
+   ],
+   "params": 14
+  },
+  {
+   "id": "p2-802",
+   "status": "solver disagrees on (b)",
+   "rounds": 2,
+   "variants": 6,
+   "problems": [],
+   "params": 3
+  },
+  {
+   "id": "p2-819",
+   "status": "solver disagrees on (b)",
+   "rounds": 2,
+   "variants": 6,
+   "problems": [],
+   "params": 2
+  },
+  {
+   "id": "p2-835",
+   "status": "not applicable: Part (e) requires the student to draw the present position and evolutionary path of Alpha Centauri A",
+   "rounds": 1,
+   "variants": 0,
+   "problems": [],
+   "params": 0
+  },
+  {
+   "id": "p2-858",
+   "status": "solver disagrees on (b)(ii)",
+   "rounds": 1,
+   "variants": 6,
+   "problems": [],
+   "params": 4
+  },
+  {
+   "id": "p2-874",
+   "status": "solver disagrees on (a)(ii), (c)(i), (c)(ii)",
+   "rounds": 1,
+   "variants": 6,
+   "problems": [],
+   "params": 6
+  },
+  {
+   "id": "p2-906",
+   "status": "template rejected: part (d): with the original's values the working gives -0.81, which the original's mark scheme does ",
+   "rounds": 2,
+   "variants": 0,
+   "problems": [
+    "part (d): with the original's values the working gives -0.81, which the original's mark scheme does not show"
+   ],
+   "params": 3
+  },
+  {
+   "id": "p2-920",
+   "status": "could not make variants: constraints too tight (draws rejected: 1500 too close to the original)",
+   "rounds": 1,
+   "variants": 0,
+   "problems": [],
+   "params": 2
+  },
+  {
+   "id": "p2-931",
+   "status": "could not make variants: constraints too tight (draws rejected: 1500 too close to the original)",
+   "rounds": 1,
+   "variants": 0,
+   "problems": [],
+   "params": 2
+  },
+  {
+   "id": "p2-937",
+   "status": "solver disagrees on (b)(i), (b)(ii), (c), (d)(ii)",
+   "rounds": 2,
+   "variants": 6,
+   "problems": [],
+   "params": 4
+  },
+  {
+   "id": "p2-951",
+   "status": "solver disagrees on (b)(i)",
+   "rounds": 2,
+   "variants": 6,
+   "problems": [],
+   "params": 2
+  },
+  {
+   "id": "p2-978",
+   "status": "solver disagrees on (b)(i)",
+   "rounds": 2,
+   "variants": 6,
+   "problems": [],
+   "params": 2
+  },
+  {
+   "id": "p2-1018",
+   "status": "not applicable: The question depends on a spacetime diagram. Part (a) asks the student to plot a point on the axes, ",
+   "rounds": 1,
+   "variants": 0,
+   "problems": [],
+   "params": 0
+  },
+  {
+   "id": "p2-1034",
+   "status": "solver disagrees on (a)(ii)",
+   "rounds": 1,
+   "variants": 6,
+   "problems": [],
+   "params": 1
+  },
+  {
+   "id": "p2-1039",
+   "status": "solver disagrees on (b)",
+   "rounds": 2,
+   "variants": 6,
+   "problems": [],
+   "params": 3
+  },
+  {
+   "id": "p2-1050",
+   "status": "could not make variants: the question has 5 distinct numbers but the original (with its picture) had 9: state every value the picture showed (the original's were 25, 100, 1000, 3000, 5000, 6000),",
+   "rounds": 2,
+   "variants": 0,
+   "problems": [],
+   "params": 4
+  },
+  {
+   "id": "p2-1091",
+   "status": "solver disagrees on (a)(i)",
+   "rounds": 1,
+   "variants": 6,
+   "problems": [],
+   "params": 2
+  },
+  {
+   "id": "p2-1123",
+   "status": "not applicable: Parts (a)(ii) and (b)(i) require the student to draw the x' axis and plot event E on the spacetime d",
+   "rounds": 1,
+   "variants": 0,
+   "problems": [],
+   "params": 0
+  },
+  {
+   "id": "p2-1154",
+   "status": "solver disagrees on (c), (e)",
+   "rounds": 1,
+   "variants": 6,
+   "problems": [],
+   "params": 3
+  },
+  {
+   "id": "p2-1158",
+   "status": "solver disagrees on (b), (d)(iii)",
+   "rounds": 2,
+   "variants": 6,
+   "problems": [],
+   "params": 7
+  },
+  {
+   "id": "p2-1184",
+   "status": "solver disagrees on (a), (b)",
+   "rounds": 1,
+   "variants": 6,
+   "problems": [],
+   "params": 3
+  },
+  {
+   "id": "p2-1207",
+   "status": "template rejected: with the original's values Table 1 does not give the original's numbers",
+   "rounds": 2,
+   "variants": 0,
+   "problems": [
+    "with the original's values Table 1 does not give the original's numbers"
+   ],
+   "params": 6
+  },
+  {
+   "id": "p2-1291",
+   "status": "template rejected: part (b): 3 marks but 4 mark points",
+   "rounds": 2,
+   "variants": 0,
+   "problems": [
+    "part (b): 3 marks but 4 mark points"
+   ],
+   "params": 3
+  },
+  {
+   "id": "p2-1369",
+   "status": "could not make variants: most of the original's numbers are still there (5, 6, 12): change the inputs",
+   "rounds": 1,
+   "variants": 0,
+   "problems": [],
+   "params": 2
+  },
+  {
+   "id": "p2-1386",
+   "status": "solver disagrees on (b)",
+   "rounds": 2,
+   "variants": 6,
+   "problems": [],
+   "params": 2
+  },
+  {
+   "id": "p2-1392",
+   "status": "valid",
+   "rounds": 1,
+   "variants": 6,
+   "problems": [],
+   "params": 3
+  },
+  {
+   "id": "p2-1425",
+   "status": "not applicable: The question is purely descriptive and has no numerical input values that can be varied, so it canno",
+   "rounds": 1,
+   "variants": 0,
+   "problems": [],
+   "params": 0
+  },
+  {
+   "id": "p2-1439",
+   "status": "solver disagrees on (a)(ii), (c)",
+   "rounds": 2,
+   "variants": 6,
+   "problems": [],
+   "params": 4
+  },
+  {
+   "id": "p2-1484",
+   "status": "solver disagrees on (b)(i), (d)(i)",
+   "rounds": 2,
+   "variants": 6,
+   "problems": [],
+   "params": 7
+  },
+  {
+   "id": "p2-1495",
+   "status": "solver disagrees on (b)(ii), (b)(iii)",
+   "rounds": 1,
+   "variants": 6,
+   "problems": [],
+   "params": 3
+  },
+  {
+   "id": "p2-1516",
+   "status": "template rejected: parameter E: decimals must be 0 to 6",
+   "rounds": 2,
+   "variants": 0,
+   "problems": [
+    "parameter E: decimals must be 0 to 6"
+   ],
+   "params": 7
+  },
+  {
+   "id": "p2-1540",
+   "status": "solver disagrees on (f)",
+   "rounds": 2,
+   "variants": 6,
+   "problems": [],
+   "params": 2
+  },
+  {
+   "id": "p2-1554",
+   "status": "could not make variants: constraints too tight (draws rejected: 1500 too close to the original)",
+   "rounds": 1,
+   "variants": 0,
+   "problems": [],
+   "params": 3
+  },
+  {
+   "id": "p2-1579",
+   "status": "valid",
+   "rounds": 2,
+   "variants": 2,
+   "problems": [],
+   "params": 3
+  },
+  {
+   "id": "p2-1620",
+   "status": "solver disagrees on (b)",
+   "rounds": 2,
+   "variants": 6,
+   "problems": [],
+   "params": 3
+  },
+  {
+   "id": "p2-1644",
+   "status": "solver disagrees on (a)(ii), (b)(i)",
+   "rounds": 2,
+   "variants": 6,
+   "problems": [],
+   "params": 3
+  },
+  {
+   "id": "p2-1672",
+   "status": "solver disagrees on (c)(i), (e)(i), (e)(ii)",
+   "rounds": 1,
+   "variants": 6,
+   "problems": [],
+   "params": 4
+  },
+  {
+   "id": "p2-1691",
+   "status": "template rejected: part (d)(i): with the original's values the text has the numbers [1.0000000000000001e+24], the origi",
+   "rounds": 2,
+   "variants": 0,
+   "problems": [
+    "part (d)(i): with the original's values the text has the numbers [1.0000000000000001e+24], the original had [10.0, 23.0]",
+    "part (d)(ii): with the original's values the text has the numbers [1e+17], the original had [10.0, 16.0]"
+   ],
+   "params": 3
+  },
+  {
+   "id": "p2-1884",
+   "status": "valid",
+   "rounds": 1,
+   "variants": 6,
+   "problems": [],
+   "params": 3
+  },
+  {
+   "id": "p2-2501",
+   "status": "solver disagrees on (c)(i), (c)(ii)",
+   "rounds": 1,
+   "variants": 6,
+   "problems": [],
+   "params": 2
+  },
+  {
+   "id": "p2-3000",
+   "status": "template rejected: part (b): with the original's values the text has the numbers [], the original had [1.0, 2.0]",
+   "rounds": 2,
+   "variants": 0,
+   "problems": [
+    "part (b): with the original's values the text has the numbers [], the original had [1.0, 2.0]"
+   ],
+   "params": 7
+  }
+ ]
+}
