@@ -159,9 +159,10 @@ def looks_numeric(old):
     return bool(p) and all(verify.parse_number(o) for o in p[1]) and bool(verify.numbers_in(p[0]))
 
 
-def candidates(key, numeric=False):
+def candidates(key, numeric=False, current=False):
     """Questions worth sending: an answer letter, and an earlier reading that is plain text with four clear options.
-    numeric=True keeps only those whose options are plain numbers (the new-numbers candidates)."""
+    numeric=True keeps only those whose options are plain numbers (the new-numbers candidates).
+    current=True keeps only questions the tagging marks as current (still examined under the 2025 guide)."""
     d, qs, tags = load_bank(key)
     done, rejected = read_json(d / TEXT_FILE), read_json(d / REJECT_FILE)
     out = []
@@ -169,6 +170,8 @@ def candidates(key, numeric=False):
         if q["id"] in done or q["id"] in rejected or q.get("answer") not in list("ABCD"):
             continue
         old = (tags.get(q["id"]) or {}).get("text", "")
+        if current and (tags.get(q["id"]) or {}).get("currency") != "current":
+            continue
         if parse_old(old) and (not numeric or looks_numeric(old)) and not q.get("generated") and not q.get("reserved"):
             out.append({"bank": key, "id": q["id"], "image": q.get("image") or q["pages"][0]["image"], "old": old})
     return out
@@ -195,7 +198,7 @@ def cmd_run(args):
     model = (cfg.get("claude_tagging") or {}).get("model", "claude-sonnet-5-5")
     items = []
     for key in ([args.bank] if args.bank else list(BANKS)):
-        items += candidates(key, args.numeric)
+        items += candidates(key, args.numeric, args.current)
     if args.limit:       # an even spread through the bank (every era and level), the same ones every run
         step = len(items) / args.limit
         items = items if args.limit >= len(items) else [items[int(i * step)] for i in range(args.limit)]
@@ -268,6 +271,7 @@ def main():
     r.add_argument("--effort", default="low", choices=["low", "medium", "high"])
     r.add_argument("--max-usd", type=float, default=30.0, help="stop before sending, or part-way, above this")
     r.add_argument("--numeric", action="store_true", help="only questions whose four options are plain numbers (about 240 in 1A)")
+    r.add_argument("--current", action="store_true", help="only questions tagged current (examined under the 2025 guide)")
     r.add_argument("--workers", type=int, default=8)
     r.add_argument("--dry-run", action="store_true")
     r.set_defaults(fn=cmd_run)

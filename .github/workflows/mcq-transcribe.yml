@@ -21,6 +21,11 @@ on:
         type: choice
         options: ["no", "yes"]
         default: "no"
+      current:
+        description: "Only questions still examined under the 2025 guide (tagged current)"
+        type: choice
+        options: ["no", "yes"]
+        default: "no"
       max_usd:
         description: "Spending cap in US dollars (it stops before sending if the estimate is higher, and part-way if the real cost passes it)"
         default: "1.5"
@@ -53,11 +58,12 @@ jobs:
           CLAUDE_API_KEY: ${{ secrets.CLAUDE_API_KEY }}
           LIMIT: ${{ inputs.limit }}
           NUMERIC: ${{ inputs.numeric }}
+          CURRENT: ${{ inputs.current }}
           EFFORT: ${{ inputs.effort }}
           MAX_USD: ${{ inputs.max_usd }}
         run: |
           set -o pipefail
-          python scripts/mcq_transcribe.py run --bank physics-p1a --max-usd "$MAX_USD" --effort "$EFFORT" ${LIMIT:+--limit "$LIMIT"} $([ "$NUMERIC" = yes ] && echo --numeric) | tee run.log
+          python scripts/mcq_transcribe.py run --bank physics-p1a --max-usd "$MAX_USD" --effort "$EFFORT" ${LIMIT:+--limit "$LIMIT"} $([ "$NUMERIC" = yes ] && echo --numeric) $([ "$CURRENT" = yes ] && echo --current) | tee run.log
       - name: Summary
         if: always()
         run: tail -20 run.log >> "$GITHUB_STEP_SUMMARY" || true
