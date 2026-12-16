@@ -12,7 +12,7 @@ on:
     inputs:
       bank:
         description: "Structured bank"
-        default: "physics-p4"
+        default: "physics-p2"
       numbers:
         description: "Questions for the new-numbers test"
         default: "4"

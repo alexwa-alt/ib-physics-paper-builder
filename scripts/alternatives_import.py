@@ -1,5 +1,5 @@
 """Launcher: store valid variants from tests in the real variant bank (see alternatives/importer.py).
-  python scripts/alternatives_import.py --bank physics-p4 --rows pilot-store.json --push
+  python scripts/alternatives_import.py --bank physics-p2 --rows pilot-store.json --push
   python scripts/alternatives_import.py --reports --push        # the full pilot reports already in pilot-reports/
 Needs SITE_PASSWORD (the staff password) in the environment, as workflow 9 does."""
 import argparse
@@ -26,7 +26,7 @@ KNOWN = {
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
-    ap.add_argument("--bank", default="physics-p4")
+    ap.add_argument("--bank", default="physics-p2")
     ap.add_argument("--rows", help="a JSON file of pilot rows")
     ap.add_argument("--reports", action="store_true", help="every full report listed in KNOWN")
     ap.add_argument("--push", action="store_true", help="commit and push (GitHub Actions only)")
