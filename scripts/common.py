@@ -26,6 +26,20 @@ def to_16_grey(img):
     return img.convert("L").point(lambda v: min(255, round(v / 17) * 17))
 
 
+def png_16_grey(png_bytes):
+    """PNG bytes of a picture as 16-shade greyscale (see to_16_grey), or the original bytes when it is already 16 shades, has
+    colour or transparency that 16 greys would lose, or would not get smaller. Width and height never change."""
+    import io
+    from PIL import Image
+    with Image.open(io.BytesIO(png_bytes)) as img:
+        img.load()
+        if classify(img) != "convert":
+            return png_bytes
+        out = io.BytesIO()
+        to_16_grey(img).save(out, format="PNG", optimize=True)
+    return out.getvalue() if out.tell() < len(png_bytes) else png_bytes
+
+
 def load_config():
     with open(ROOT / "config.yaml", encoding="utf-8") as f:
         return yaml.safe_load(f)

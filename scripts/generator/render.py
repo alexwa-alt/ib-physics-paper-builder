@@ -2,6 +2,7 @@
 optional table, then bold A-D options; greyscale, no question number), so the website and its PDF builder need
 no changes to show it."""
 import html
+import re
 import io
 from pathlib import Path
 
@@ -83,6 +84,7 @@ table.part td { vertical-align: top; padding: 0; }
 td.lab { font-weight: bold; width: 42pt; }
 p.dots { margin: 12pt 0 0 0; letter-spacing: 1pt; }
 p.marks { text-align: right; margin: 2pt 0 0 0; }
+div.work { height: 10pt; }
 div.space { border: 0.7pt solid black; height: 170pt; margin: 6pt 0 0 0; }
 p.fig { text-align: center; margin: 6pt 0 2pt 0; }
 """
@@ -116,6 +118,45 @@ def table_html(rows):
             '<p class="cap">Table 1</p>')
 
 
+WORK_PT_PER_MARK = 40     # printed calculation parts leave about 14 mm of working space per mark (a 3-mark part ~42 mm, a 5-mark ~70 mm)
+
+
+def work_html(marks):
+    """Blank working space above a calculation's answer line, in proportion to its marks, so a rewritten question leaves
+    students the room the original did (a 1-mark answer needs only a little)."""
+    pt = WORK_PT_PER_MARK * marks if marks >= 2 else 14
+    return f'<div style="height:{pt}pt"></div>'
+
+
+# A lead-in such as "Underline the two scalar quantities in the list below." / "Choose words from the list:" ends where the
+# list of options starts. Cambridge prints the options on their own line, in bold, under the instruction.
+_LIST_INTRO = re.compile(
+    r"^(?P<lead>.*?\b(?:(?:in|from|using|with) (?:the|this) (?:list|box|words?|options?|terms?)(?: below| above| given)?"
+    r"|(?:the )?following(?: (?:words?|terms?|quantities|quantity|options?|list))?|list below)\s*[.:])\s*(?P<rest>\S.*)$",
+    re.S | re.I)
+
+
+def text_html(text):
+    """A part's text as paragraphs: blank lines and line breaks start new paragraphs, and the options that follow a
+    'from the list below' instruction go on a new line, in bold."""
+    e = html.escape
+    paras = [x.strip() for x in re.split(r"\n+", text or "") if x.strip()] or [""]
+    out = []
+    for i, para in enumerate(paras):
+        m = _LIST_INTRO.match(para) if len(para) > 0 else None
+        if m and i == len(paras) - 1 and m.group("rest").count(" ") >= 1 and "\n" not in m.group("rest"):
+            out.append(f"<p>{e(m.group('lead'))}</p><p><b>{e(m.group('rest'))}</b></p>")
+        elif i > 0 and _LIST_INTRO_END.search(paras[i - 1]) and i == len(paras) - 1:
+            out.append(f"<p><b>{e(para)}</b></p>")
+        else:
+            out.append(f"<p>{e(para)}</p>")
+    return "".join(out)
+
+
+_LIST_INTRO_END = re.compile(
+    r"(?:\b(?:list|box|words?|options?|terms?)(?: below| above| given)?|following(?: \w+)?)\s*[.:]$", re.I)
+
+
 def structured_html(q, figure_names):
     """HTML for a structured question; figure_names[k] is the archive name of Fig. k+1's PNG (with its width)."""
     e = html.escape
@@ -126,7 +167,7 @@ def structured_html(q, figure_names):
     previous = ""
     for p in q["parts"]:
         fig = p.get("figure") or 0
-        body = [f"<p>{e(p['text'])}</p>"]
+        body = [text_html(p["text"])]
         fig_html = ""
         if fig and fig not in shown and fig <= len(figure_names):
             name, w_mm = figure_names[fig - 1]
@@ -134,17 +175,18 @@ def structured_html(q, figure_names):
                         f'<p class="cap">Fig. {fig}</p>')
             shown.add(fig)
         kind = p.get("answer")
-        marks = f"[{p['marks']}]"
+        # a lead-in part (0 marks) carries no mark label, as in the printed papers
+        mk = f'<p class="marks">[{p["marks"]}]</p>' if p.get("marks") else ""
         if kind == "lines":
             n = max(1, min(4, p.get("lines") or 1))
-            body += [f'<p class="dots">{DOTS}</p>'] * n + [f'<p class="marks">{marks}</p>']
+            body += [f'<p class="dots">{DOTS}</p>'] * n + [mk]
         elif kind == "value":
-            body.append(f'<p class="dots">{e(p.get("prefix") or "")} {"." * 40} {e(p.get("unit") or "")}</p>'
-                        f'<p class="marks">{marks}</p>')
+            body.append(work_html(p.get("marks") or 0))
+            body.append(f'<p class="dots">{e(p.get("prefix") or "")} {"." * 40} {e(p.get("unit") or "")}</p>' + mk)
         elif kind == "space":
-            body.append(f'<div class="space"></div><p class="marks">{marks}</p>')
+            body.append(f'<div class="space"></div>' + mk)
         else:
-            body.append(f'<p class="marks">{marks}</p>')
+            body.append(mk)
         # A graph to read from comes before the part; a grid to plot on comes after it, as in the papers.
         if fig_html and kind == "grid":
             body.append(fig_html)
