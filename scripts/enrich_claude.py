@@ -120,7 +120,8 @@ def paper_name(b):
 
 
 def pending(b, variant, retry=False):
-    done = load_json(out_path(b["paths"], variant), {})
+    done = dict(load_json(out_path(b["paths"], ""), {}))                  # a question already read in the full file is not read again
+    done.update(load_json(out_path(b["paths"], variant), {}))
     return [q for q in b["questions"] if q.get("pages")
             and done.get(q["id"], {}).get("status") != "done"
             and (retry or done.get(q["id"], {}).get("status") != "failed")]
@@ -230,6 +231,8 @@ def submit(args):
     requests, in_tokens, n = [], 0, 0
     for b in structured_banks(cfg, args.bank):
         todo = pending(b, variant, args.retry_failed)
+        if args.current:        # only questions still examined under the 2025 guide
+            todo = [q for q in todo if (b["tags"].get(q["id"]) or {}).get("currency") == "current"]
         if args.limit:
             todo = pilot_sample(todo, args.limit)
         print(f"{b['id']}: {len(todo)} questions to read")
@@ -454,6 +457,7 @@ def main():
     s.add_argument("--bank")
     s.add_argument("--effort", choices=["low", "medium", "high"], help="override config.yaml")
     s.add_argument("--limit", type=int, help="a pilot: only this many questions from each bank")
+    s.add_argument("--current", action="store_true", help="only questions tagged current (examined under the 2025 guide)")
     s.add_argument("--variant", help="where to save: enriched_<variant>.json (default: enriched.json, or pilot-<effort> for a pilot)")
     s.add_argument("--max-usd", type=float)
     s.add_argument("--dry-run", action="store_true")

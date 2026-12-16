@@ -111,6 +111,7 @@ def main():
     ap.add_argument("--batch", action="store_true", help="Message Batches API (half price, slower)")
     ap.add_argument("--repairs", type=int, default=1, help="rounds in which a faulty template is sent back with its problems")
     ap.add_argument("--classes", default="A", help="question classes: A no figure, W picture put into words, K picture kept (e.g. A,W,K)")
+    ap.add_argument("--current-only", action="store_true", help="only questions tagged current (examined under the 2025 guide)")
     ap.add_argument("--offset", type=float, default=0.0)
     ap.add_argument("--ids", default="")
     ap.add_argument("--store-out")
@@ -121,6 +122,9 @@ def main():
     ab = cfg["ai_build"]
     subject = SUBJECTS.get(get_bank(cfg, args.bank)["subject"], "Physics")
     cand = candidates(cfg, args.bank, subject, args.classes)
+    if args.current_only:
+        tags = load_json(bank_paths(cfg, args.bank)["tags"], {})
+        cand = [c for c in cand if (tags.get(c[0]) or {}).get("currency") == "current"]
     if args.ids:
         want = {i.strip() for i in args.ids.split(",") if i.strip()}
         chosen = [c for c in cand if c[0] in want]

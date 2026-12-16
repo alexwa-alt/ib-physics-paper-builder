@@ -30,6 +30,11 @@ on:
       bank:
         description: "Only this bank, e.g. biology-p4 (blank = all six Paper 4 and Paper 6 banks)"
         required: false
+      current:
+        description: "Only questions still examined under the 2025 guide (tagged current)"
+        type: choice
+        options: ["no", "yes"]
+        default: "no"
       retry_failed:
         description: "Also send questions whose last answer was unusable"
         type: boolean
@@ -70,9 +75,11 @@ jobs:
           EFFORT: ${{ inputs.effort }}
           PILOT: ${{ inputs.pilot }}
           RETRY: ${{ inputs.retry_failed }}
+          CURRENT: ${{ inputs.current }}
         run: |
           extra=""
           if [ "$RETRY" = "true" ]; then extra="--retry-failed"; fi
+          if [ "$CURRENT" = "yes" ]; then extra="$extra --current"; fi
           python scripts/enrich_claude.py submit --max-usd "${{ inputs.max_usd }}" ${BANK:+--bank "$BANK"} \
             ${EFFORT:+--effort "$EFFORT"} ${PILOT:+--limit "$PILOT"} $extra
       - name: Wait for Claude to finish
