@@ -100,3 +100,20 @@ def test_the_public_index_is_up_to_date():
         if (bank_paths(cfg, bank)["data"] / "enriched.json").exists():     # an empty index is right until the bank has been read into text
             assert have["questions"]
         assert all(len(v) == 12 for v in have["questions"].values())
+
+
+def test_png_16_grey_converts_a_plain_grey_picture():
+    """The variant bank saves encrypted pictures through common.png_16_grey; a missing helper made the first Paper 2 import store nothing."""
+    import io
+
+    from PIL import Image
+
+    from common import png_16_grey
+    img = Image.new("L", (400, 300))
+    img.putdata([(x * 7 + y * 13) % 256 for y in range(300) for x in range(400)])      # many grey levels: must be reduced to 16
+    buf = io.BytesIO()
+    img.save(buf, format="PNG")
+    out = png_16_grey(buf.getvalue())
+    back = Image.open(io.BytesIO(out))
+    assert back.size == (400, 300)
+    assert len(set(back.convert("L").getdata())) <= 16
