@@ -209,6 +209,18 @@ candidates), 1,805 are readable as text in all, and the other 2,372 have diagram
 numbered 13a to 13c because 9a and 9b are already the difficulty jobs here. The Cambridge repo's `physics-p2` was *multiple choice*;
 here `physics-p2` is *structured* and 1A is `physics-p1a`: every default was changed by hand.
 
+### Measured so far (16 December 2026; real spend US$5.70 of 50)
+
+| Run | What | Cost | Result |
+|---|---|---|---|
+| 13a x2 | Read 180 1A questions into checked text | $0.77 | 136 kept (76%); 52 numeric. About $0.0043 a question |
+| 13b | 1A pilot: 20 numbers + 10 context, 2 variants each | $0.26 | numbers 34/35 variants passed; context 10/10; 17/17 and 5/5 questions got a good variant |
+| 2c | Read 100 Paper 2 questions into text (batch) | $1.14 | 32 class A (no figure), 11 B (redrawable), 57 C (shuffle only); 25 with a calculation. About $0.011 a question |
+| 13c trial 1 | Paper 2, class A, 15 questions | $1.36 | 20 of 23 variants passed (87%); 7 variants "uncertain" because the solver lost marks on the original |
+| 13c trial 2 | Paper 2, classes A and B, 15 questions, after fixes | $2.17 | 20 of 20 variants passed; 10 uncertain |
+
+Not yet done: teacher reading of every mark scheme (owner), 1B (left out), the website screens, storing variants (`store` is off).
+
 ## Standing rules for every trial
 
 - One trial at a time. Report written to `pilot-reports/alternatives-<bank>-trial<N>.md` (private repo) before the next trial.
