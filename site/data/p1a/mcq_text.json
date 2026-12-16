@@ -10,6 +10,28 @@
   "model": "claude-sonnet-5-5",
   "updated": "2026-12-16T01:07:13+00:00"
  },
+ "p1a-81": {
+  "stem": "An object of mass 5.0 kg is initially at rest. An impulse of 2.0 N s acts on the object.\n\nWhat is the final kinetic energy of the object?",
+  "options": [
+   "0.40 J",
+   "10 J",
+   "20 J",
+   "40 J"
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:11:46+00:00"
+ },
+ "p1a-103": {
+  "stem": "Charge is moving in a wire that is at right angles to a uniform magnetic field.\n\nThe length of the wire is 0.32 m.\n\nWhen the current in the wire is increased by 5.0 A, the force acting on the wire increases by 4.0 mN.\n\nWhat is the strength of the magnetic field?",
+  "options": [
+   "2.5 mT",
+   "25 mT",
+   "40 T",
+   "40 kT"
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:11:47+00:00"
+ },
  "p1a-120": {
   "stem": "Sphere X falls through a fluid with terminal velocity v. Sphere Y is made of the same material and falls through the same fluid. The radius of sphere Y is double that of sphere X.\n\nWhat is the terminal velocity of sphere Y?",
   "options": [
@@ -31,6 +53,17 @@
   ],
   "model": "claude-sonnet-5-5",
   "updated": "2026-12-16T01:07:13+00:00"
+ },
+ "p1a-290": {
+  "stem": "Monochromatic light of wavelength λ is incident normally on a diffraction grating. The adjacent lines of the diffraction grating are separated by a distance of 2.8 λ. How many diffraction maxima are present in the transmitted light?",
+  "options": [
+   "2",
+   "3",
+   "5",
+   "7"
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:11:46+00:00"
  },
  "p1a-417": {
   "stem": "Patterns in graphs help scientists make predictions. What can be deduced from a graph of neutron number versus proton number for all stable nuclides?",
@@ -54,6 +87,17 @@
   "model": "claude-sonnet-5-5",
   "updated": "2026-12-16T01:07:13+00:00"
  },
+ "p1a-492": {
+  "stem": "The mass defect for deuterium is 4×10^{-30} kg. What is the binding energy of deuterium?",
+  "options": [
+   "4×10^{-7} eV",
+   "8×10^{-2} eV",
+   "2×10^{6} eV",
+   "2×10^{12} eV"
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:11:47+00:00"
+ },
  "p1a-514": {
   "stem": "An object of weight W is falling vertically at a constant speed in a fluid. What is the magnitude of the drag force acting on the object?",
   "options": [
@@ -76,6 +120,28 @@
   "model": "claude-sonnet-5-5",
   "updated": "2026-12-16T01:07:14+00:00"
  },
+ "p1a-590": {
+  "stem": "An ideal gas has a volume of 15 ml, a temperature of 20 °C and a pressure of 100 kPa. The volume of the gas is reduced to 5 ml and the temperature is raised to 40 °C. What is the new pressure of the gas?",
+  "options": [
+   "600 kPa",
+   "320 kPa",
+   "200 kPa",
+   "35 kPa"
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:11:46+00:00"
+ },
+ "p1a-650": {
+  "stem": "The average surface temperature of Mars is approximately 200 K and the average surface temperature of Earth is approximately 300 K. Mars has a radius half that of Earth. Assume that both Mars and Earth act as black bodies. What is (power radiated by Mars)/(power radiated by Earth)?",
+  "options": [
+   "20",
+   "5",
+   "0.2",
+   "0.05"
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:11:48+00:00"
+ },
  "p1a-674": {
   "stem": "Atomic spectra are caused when a certain particle makes transitions between energy levels. What is this particle?",
   "options": [
@@ -86,6 +152,17 @@
   ],
   "model": "claude-sonnet-5-5",
   "updated": "2026-12-16T01:07:14+00:00"
+ },
+ "p1a-752": {
+  "stem": "An object is projected vertically upwards at time t = 0. Air resistance is negligible. The object passes the same point above its starting position at times 2s and 8s. If g = 10 m s^{-2}, what is the initial speed of the object?",
+  "options": [
+   "50",
+   "30",
+   "25",
+   "4"
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:11:47+00:00"
  },
  "p1a-791": {
   "stem": "What is the best estimate for the diameter of a helium nucleus?",
@@ -109,6 +186,17 @@
   "model": "claude-sonnet-5-5",
   "updated": "2026-12-16T01:07:15+00:00"
  },
+ "p1a-891": {
+  "stem": "The length of the side of a cube is 2.0 cm ± 4 %. The mass of the cube is 24.0 g ±8 %. What is the percentage uncertainty of the density of the cube?",
+  "options": [
+   "±2 %",
+   "±8 %",
+   "±12 %",
+   "±20 %"
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:11:47+00:00"
+ },
  "p1a-931": {
   "stem": "What is the unit of power expressed in fundamental SI units?",
   "options": [
@@ -131,6 +219,17 @@
   "model": "claude-sonnet-5-5",
   "updated": "2026-12-16T01:07:16+00:00"
  },
+ "p1a-999": {
+  "stem": "The half-life of a radioactive nuclide is 8.0 s. The initial activity of a pure sample of the nuclide is 10 000 Bq. What is the approximate activity of the sample after 4.0 s?",
+  "options": [
+   "2500 Bq",
+   "5000 Bq",
+   "7100 Bq",
+   "7500 Bq"
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:11:47+00:00"
+ },
  "p1a-1035": {
   "stem": "Three conservation laws in nuclear reactions are\n\nI. conservation of charge\nII. conservation of baryon number\nIII. conservation of lepton number.\n\nThe reaction\n\nn → π^{-} + e^{+} + \\overline{ν}_{e}\n\nis proposed.\n\nWhich conservation laws are violated in the proposed reaction?",
   "options": [
@@ -141,6 +240,17 @@
   ],
   "model": "claude-sonnet-5-5",
   "updated": "2026-12-16T01:07:17+00:00"
+ },
+ "p1a-1074": {
+  "stem": "Two forces of magnitude 12 N and 24 N act at the same point. Which force cannot be the resultant of these forces?",
+  "options": [
+   "10 N",
+   "16 N",
+   "19 N",
+   "36 N"
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:11:48+00:00"
  },
  "p1a-1099": {
   "stem": "Three methods for the production of electrical energy are\nI. wind turbine\nII. photovoltaic cell\nIII. fossil fuel power station.\nWhich methods involve the use of a primary energy source?",
@@ -164,6 +274,17 @@
   "model": "claude-sonnet-5-5",
   "updated": "2026-12-16T01:07:17+00:00"
  },
+ "p1a-1131": {
+  "stem": "The force acting between two point charges is F when the separation of the charges is x. What is the force between the charges when the separation is increased to 3x?",
+  "options": [
+   "F/3",
+   "F/(3x^{2})",
+   "F/9",
+   "F/(9x^{2})"
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:11:48+00:00"
+ },
  "p1a-1177": {
   "stem": "What is not an assumption of the kinetic model of an ideal gas?",
   "options": [
@@ -175,6 +296,17 @@
   "model": "claude-sonnet-5-5",
   "updated": "2026-12-16T01:07:16+00:00"
  },
+ "p1a-1179": {
+  "stem": "Two containers X and Y are maintained at the same temperature. X has volume 4 m^{3} and Y has volume 6 m^{3}. They both hold an ideal gas. The pressure in X is 100 Pa and the pressure in Y is 50 Pa. The containers are then joined by a tube of negligible volume. What is the final pressure in the containers?",
+  "options": [
+   "70 Pa",
+   "75 Pa",
+   "80 Pa",
+   "150 Pa"
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:11:48+00:00"
+ },
  "p1a-1208": {
   "stem": "The diameter of a nucleus of a particular nuclide X is 12 fm. What is the nucleon number of X?",
   "options": [
@@ -185,6 +317,17 @@
   ],
   "model": "claude-sonnet-5-5",
   "updated": "2026-12-16T01:07:17+00:00"
+ },
+ "p1a-1249": {
+  "stem": "When 40 kJ of energy is transferred to a quantity of a liquid substance, its temperature increases by 20 K. When 600 kJ of energy is transferred to the same quantity of the liquid at its boiling temperature, it vaporizes completely at constant temperature. What is (specific latent heat of vaporization)/(specific heat capacity of the liquid) for this substance?",
+  "options": [
+   "15 K^{-1}",
+   "15 K",
+   "300 K^{-1}",
+   "300 K"
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:11:49+00:00"
  },
  "p1a-1258": {
   "stem": "An electron enters the space inside a current-carrying solenoid. The velocity of the electron is parallel to the solenoid’s axis. The electron is",
@@ -207,6 +350,17 @@
   ],
   "model": "claude-sonnet-5-5",
   "updated": "2026-12-16T01:07:18+00:00"
+ },
+ "p1a-1327": {
+  "stem": "Two forces act on an object in different directions. The magnitudes of the forces are 18 N and 27 N. The mass of the object is 9.0 kg. What is a possible value for the acceleration of the object?",
+  "options": [
+   "0 m s^{-2}",
+   "0.5 m s^{-2}",
+   "2.0 m s^{-2}",
+   "6.0 m s^{-2}"
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:11:49+00:00"
  },
  "p1a-1336": {
   "stem": "Three quantities used to describe a light wave are\n\nI. frequency\nII. wavelength\nIII. speed.\n\nWhich quantities increase when the light wave passes from water to air?",
@@ -241,6 +395,17 @@
   "model": "claude-sonnet-5-5",
   "updated": "2026-12-16T01:07:18+00:00"
  },
+ "p1a-1568": {
+  "stem": "An object is pushed from rest by a constant net force of 100 N. When the object has travelled 2.0 m the object has reached a velocity of 10 m s^{-1}.\n\nWhat is the mass of the object?",
+  "options": [
+   "2 kg",
+   "4 kg",
+   "40 kg",
+   "200 kg"
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:11:49+00:00"
+ },
  "p1a-1584": {
   "stem": "Three statements about Newton's law of gravitation are:\n\nI. It can be used to predict the motion of a satellite.\nII. It explains why gravity exists.\nIII. It is used to derive the expression for gravitational potential energy.\n\nWhich combination of statements is correct?",
   "options": [
@@ -251,6 +416,28 @@
   ],
   "model": "claude-sonnet-5-5",
   "updated": "2026-12-16T01:07:18+00:00"
+ },
+ "p1a-1615": {
+  "stem": "Water is to be pumped through a vertical height difference of 12.5 m. The pump is driven by a wind turbine that has an efficiency of 50 % and an area swept by the blades of 100 m^{2}. The average wind speed is 5.0 m s^{-1} and the air density is 1.2 kg m^{-3}.\n\nWhat is the maximum mass of water that can be pumped every second?",
+  "options": [
+   "3 kg",
+   "30 kg",
+   "60 kg",
+   "120 kg"
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:11:50+00:00"
+ },
+ "p1a-1668": {
+  "stem": "The input power of an electric motor is 200 W. It is used to raise a mass of 10 kg at constant speed. If the efficiency of the motor is 40 %, through what height will the mass be raised in 1 second?",
+  "options": [
+   "0.5 m",
+   "0.8 m",
+   "1.2 m",
+   "2.0 m"
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:11:49+00:00"
  },
  "p1a-1726": {
   "stem": "What is not correct about a photovoltaic cell?",
@@ -263,6 +450,17 @@
   "model": "claude-sonnet-5-5",
   "updated": "2026-12-16T01:07:19+00:00"
  },
+ "p1a-1814": {
+  "stem": "The first harmonic of a standing sound wave is established in a tube with one end open and one end closed. When the length of the tube is increased by 0.10 m the next harmonic is formed. What is the wavelength of the sound?",
+  "options": [
+   "0.10 m",
+   "0.13 m",
+   "0.20 m",
+   "0.40 m"
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:11:50+00:00"
+ },
  "p1a-1838": {
   "stem": "In alpha decay, an alpha particle is emitted even though its kinetic energy is smaller than the height of the nuclear potential barrier. What makes alpha decay possible?",
   "options": [
@@ -273,6 +471,17 @@
   ],
   "model": "claude-sonnet-5-5",
   "updated": "2026-12-16T01:07:20+00:00"
+ },
+ "p1a-1967": {
+  "stem": "Light of wavelength 400 nm is incident normally on a diffraction grating. The slit separation of the diffraction grating is 1.0 μm.\n\nWhat is the greatest number of maxima that can be observed ?",
+  "options": [
+   "2",
+   "3",
+   "5",
+   "7"
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:11:50+00:00"
  },
  "p1a-1980": {
   "stem": "Alpha decay occurs when an alpha particle undergoes quantum mechanical tunnelling through the potential barrier of the nucleus.\n\nThree quantities involved in alpha emission from a particular nucleus are:\n\nI. The height of the potential barrier\nII. The radioactive decay constant for alpha emission\nIII. The width of the potential barrier\n\nThe probability of alpha tunnelling is determined by",
@@ -296,6 +505,17 @@
   "model": "claude-sonnet-5-5",
   "updated": "2026-12-16T01:07:20+00:00"
  },
+ "p1a-2029": {
+  "stem": "An object of mass 0.30 kg is travelling in a straight line. An impulse acting on the object changes its velocity from 25 cm s^{-1} to 5.0 cm s^{-1}. What is the magnitude of the impulse?",
+  "options": [
+   "0.06 N s",
+   "0.09 N s",
+   "6.0 N s",
+   "9.0 N s"
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:11:50+00:00"
+ },
  "p1a-2080": {
   "stem": "An engine provides a thrust force F to move a vehicle at constant velocity v. The engine has an efficiency e and consumes fuel with an energy density η.\n\nWhich expression gives the rate at which the volume of fuel is being consumed by the engine?",
   "options": [
@@ -307,6 +527,17 @@
   "model": "claude-sonnet-5-5",
   "updated": "2026-12-16T01:07:20+00:00"
  },
+ "p1a-2108": {
+  "stem": "Monochromatic light of wavelength λ is incident normally on a diffraction grating of slit spacing (9/2)λ. What is the total number of maxima that can be produced using this arrangement?",
+  "options": [
+   "4",
+   "5",
+   "9",
+   "11"
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:11:50+00:00"
+ },
  "p1a-2152": {
   "stem": "The radii of nuclei can be estimated from experiments involving",
   "options": [
@@ -317,6 +548,17 @@
   ],
   "model": "claude-sonnet-5-5",
   "updated": "2026-12-16T01:07:20+00:00"
+ },
+ "p1a-2158": {
+  "stem": "In binary, the decimal number 20 is represented as",
+  "options": [
+   "11101",
+   "11000",
+   "10100",
+   "00010"
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:11:50+00:00"
  },
  "p1a-2177": {
   "stem": "In an electron microscope, high energy electrons are used in order to increase the",
@@ -362,6 +604,17 @@
   "model": "claude-sonnet-5-5",
   "updated": "2026-12-16T01:07:21+00:00"
  },
+ "p1a-2332": {
+  "stem": "The length of each side of a sugar cube is measured as 10 mm with an uncertainty of ± 2 mm. Which of the following is the absolute uncertainty in the volume of the sugar cube?",
+  "options": [
+   "± 6 mm^{3}",
+   "± 8 mm^{3}",
+   "± 400 mm^{3}",
+   "± 600 mm^{3}"
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:11:51+00:00"
+ },
  "p1a-2338": {
   "stem": "Gravitational potential at a point is defined as the work done",
   "options": [
@@ -383,6 +636,17 @@
   ],
   "model": "claude-sonnet-5-5",
   "updated": "2026-12-16T01:07:22+00:00"
+ },
+ "p1a-2408": {
+  "stem": "To retrieve information stored on a CD, light of wavelength 800 nm is used. To retrieve information stored on a DVD, light of wavelength 400 nm is used.\n\nWhich of the following gives the ratio (pit height of the CD)/(pit height of the DVD) ?",
+  "options": [
+   "8",
+   "2",
+   "1",
+   "0.5"
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:11:51+00:00"
  },
  "p1a-2419": {
   "stem": "Two objects are in thermal contact with each other. Which of the following will determine the direction of the transfer of thermal energy between the bodies?",
@@ -417,6 +681,28 @@
   "model": "claude-sonnet-5-5",
   "updated": "2026-12-16T01:07:23+00:00"
  },
+ "p1a-2512": {
+  "stem": "An object falls for a time of 0.25 s. The acceleration of free fall is 9.81 m s^{-2}. The displacement is calculated. Which of the following gives the correct number of significant digits for the calculated value of the displacement of the object?",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:11:51+00:00"
+ },
+ "p1a-2573": {
+  "stem": "The half-life of a radioactive isotope is 10 days. What is the percentage of the sample remaining after 25 days?",
+  "options": [
+   "0%",
+   "18%",
+   "25%",
+   "40%"
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:11:51+00:00"
+ },
  "p1a-2589": {
   "stem": "The energy of the molecules of an ideal gas is",
   "options": [
@@ -450,6 +736,17 @@
   "model": "claude-sonnet-5-5",
   "updated": "2026-12-16T01:07:24+00:00"
  },
+ "p1a-2719": {
+  "stem": "The laser light used in a CD player has a wavelength of 600 nm. The pit depth of the CD is",
+  "options": [
+   "150 nm.",
+   "300 nm.",
+   "450 nm.",
+   "600 nm."
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:11:51+00:00"
+ },
  "p1a-2729": {
   "stem": "An egg dropped on the floor is likely to break. However, when it is wrapped in a cloth it is less likely to break. This is because the cloth",
   "options": [
@@ -460,6 +757,17 @@
   ],
   "model": "claude-sonnet-5-5",
   "updated": "2026-12-16T01:07:24+00:00"
+ },
+ "p1a-2774": {
+  "stem": "The rms voltage of a sinusoidal electricity supply is 110 V. The maximum potential difference during one cycle is",
+  "options": [
+   "220 V.",
+   "156 V.",
+   "110 V.",
+   "55 V."
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:11:52+00:00"
  },
  "p1a-2789": {
   "stem": "Capacitance is defined as",
@@ -494,6 +802,17 @@
   "model": "claude-sonnet-5-5",
   "updated": "2026-12-16T01:07:25+00:00"
  },
+ "p1a-2893": {
+  "stem": "Three coplanar forces of 5 N, 6 N and 7 N act on an object. Which force could not be the resultant of these three forces?",
+  "options": [
+   "0 N",
+   "11 N",
+   "13 N",
+   "19 N"
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:11:52+00:00"
+ },
  "p1a-2898": {
   "stem": "The internal energy of any substance is made up of the",
   "options": [
@@ -505,6 +824,17 @@
   "model": "claude-sonnet-5-5",
   "updated": "2026-12-16T01:07:24+00:00"
  },
+ "p1a-2919": {
+  "stem": "The acceleration of free fall of a mass of 2.0 kg close to the surface of Mars is 3.6 m s^{-2}. What is the gravitational field strength at the surface of Mars in N kg^{-1}?",
+  "options": [
+   "1.8",
+   "3.6",
+   "7.2",
+   "9.8"
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:11:52+00:00"
+ },
  "p1a-2925": {
   "stem": "Velocity selection in a Bainbridge mass spectrometer is achieved by the application of",
   "options": [
@@ -515,6 +845,17 @@
   ],
   "model": "claude-sonnet-5-5",
   "updated": "2026-12-16T01:07:25+00:00"
+ },
+ "p1a-2957": {
+  "stem": "The intensity of radiation from a star at the surface of one of its planets is I. The distance between the star and the planet is d. What is the intensity at the surface of another planet which is a distance d/4 from the star?",
+  "options": [
+   "4I",
+   "8I",
+   "16I",
+   "64I"
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:11:52+00:00"
  },
  "p1a-2963": {
   "stem": "Which of the following is always true for an object moving in a straight line at constant speed?",
@@ -538,6 +879,17 @@
   "model": "claude-sonnet-5-5",
   "updated": "2026-12-16T01:07:25+00:00"
  },
+ "p1a-3003": {
+  "stem": "An object, initially at rest, travels a distance d in a time t at a constant acceleration. What is the time taken for the object to travel 16d from rest at the same acceleration?",
+  "options": [
+   "16t",
+   "8t",
+   "4t",
+   "2t"
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:11:52+00:00"
+ },
  "p1a-3026": {
   "stem": "Which particle is acted on by both the strong nuclear force and the Coulomb force?",
   "options": [
@@ -548,6 +900,17 @@
   ],
   "model": "claude-sonnet-5-5",
   "updated": "2026-12-16T01:07:25+00:00"
+ },
+ "p1a-3071": {
+  "stem": "The length of the side of a cube is 10.0 ±0.3 cm. What is the uncertainty in the volume of the cube?",
+  "options": [
+   "±0.027 cm^{3}",
+   "±2.7 cm^{3}",
+   "±9.0 cm^{3}",
+   "±90 cm^{3}"
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:11:53+00:00"
  },
  "p1a-3080": {
   "stem": "Two ideal gases X and Y are at the same temperature. The mass of the molecules of gas X is twice the mass of the molecules of gas Y.\n\nWhat is the ratio (average speed of molecules of gas X)/(average speed of molecules of gas Y)?",
@@ -637,6 +1000,17 @@
   "model": "claude-sonnet-5-5",
   "updated": "2026-12-16T01:07:28+00:00"
  },
+ "p1a-3426": {
+  "stem": "Equal masses of water at 80 °C and paraffin at 20 °C are mixed in a container of negligible thermal capacity. The specific heat capacity of water is twice that of paraffin. What is the final temperature of the mixture?",
+  "options": [
+   "30 °C",
+   "40 °C",
+   "50 °C",
+   "60 °C"
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:11:53+00:00"
+ },
  "p1a-3472": {
   "stem": "An object performs simple harmonic motion (SHM) about a central point. The object has velocity v and acceleration a when it has displacement x from the point. Which ratio is constant?",
   "options": [
@@ -647,6 +1021,17 @@
   ],
   "model": "claude-sonnet-5-5",
   "updated": "2026-12-16T01:07:28+00:00"
+ },
+ "p1a-3498": {
+  "stem": "Which of the following is equivalent to a temperature of -100 °C?",
+  "options": [
+   "-373 K",
+   "-173 K",
+   "173 K",
+   "373 K"
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:11:53+00:00"
  },
  "p1a-3523": {
   "stem": "Which of the following is proportional to the net external force acting on a body?",
@@ -670,6 +1055,17 @@
   "model": "claude-sonnet-5-5",
   "updated": "2026-12-16T01:07:28+00:00"
  },
+ "p1a-3557": {
+  "stem": "The average surface temperature of Mars is about 200 K. The average surface temperature of Earth is about 300 K. Both can be regarded as black bodies. What is the ratio (energy radiated per second per unit area on Mars)/(energy radiated per second per unit area on Earth)?",
+  "options": [
+   "0.7",
+   "0.4",
+   "0.3",
+   "0.2"
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:11:54+00:00"
+ },
  "p1a-3594": {
   "stem": "Raindrops fall with constant speed during the later stages of their descent because",
   "options": [
@@ -692,6 +1088,28 @@
   "model": "claude-sonnet-5-5",
   "updated": "2026-12-16T01:07:28+00:00"
  },
+ "p1a-3629": {
+  "stem": "When ^{235}_{92}U is bombarded by neutrons, nuclear fission can occur. In one possible fission reaction, the two nuclides ^{141}_{56}Ba and ^{92}_{36}Kr are produced. How many additional neutrons are produced?",
+  "options": [
+   "3",
+   "2",
+   "1",
+   "0"
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:11:54+00:00"
+ },
+ "p1a-3667": {
+  "stem": "In a given time interval 1200 J of energy is extracted from a refrigerator cabinet and 1800 J of energy is ejected to the outside. The coefficient of performance of the refrigerator is",
+  "options": [
+   "0.5",
+   "0.7",
+   "2",
+   "4"
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:11:54+00:00"
+ },
  "p1a-3724": {
   "stem": "The volume V, pressure P, and temperature T, of a fixed number of moles of an ideal gas are related by PV/T = constant. If the relationship between pressure and volume at constant temperature is investigated experimentally, which one of the following plots would produce a linear graph?",
   "options": [
@@ -702,6 +1120,17 @@
   ],
   "model": "claude-sonnet-5-5",
   "updated": "2026-12-16T01:07:30+00:00"
+ },
+ "p1a-3741": {
+  "stem": "Jillian heats up her bath water by adding hot water at 80°C to 9 times that amount of water already in the bath, at 30°C. The best estimate for the final temperature of the water is",
+  "options": [
+   "35°C.",
+   "40°C.",
+   "45°C.",
+   "50°C."
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:11:55+00:00"
  },
  "p1a-3755": {
   "stem": "The volume flow rate U of liquid flowing along a tube is measured as a function of the tube radius r. It is suspected that the relationship between U and r may be of power law form, i.e. U = k r^{n} where k and n are constants. If log U is plotted against log r and a straight line results, the value of the power n",
@@ -724,6 +1153,17 @@
   ],
   "model": "claude-sonnet-5-5",
   "updated": "2026-12-16T01:07:29+00:00"
+ },
+ "p1a-3899": {
+  "stem": "An object accelerates uniformly from rest in a straight line. During the first 10 seconds it travels a total of 25 m. Its velocity at 10 s is",
+  "options": [
+   "5.0 m s^{-1}.",
+   "2.5 m s^{-1}.",
+   "0.5 m s^{-1}.",
+   "0.0 m s^{-1}."
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:11:54+00:00"
  },
  "p1a-3931": {
   "stem": "Different nuclei have different total binding energies. As a general trend, as the atomic number increases, the total binding energy for the nucleus",
@@ -791,6 +1231,17 @@
   "model": "claude-sonnet-5-5",
   "updated": "2026-12-16T01:07:31+00:00"
  },
+ "p1a-4227": {
+  "stem": "The distance between the 0°C and 100°C marks on a mercury-in-glass thermometer is 20 cm. When the thermometer bulb is placed in a mixture of ice and salt, the mercury level is 4 cm below the 0°C mark. The temperature of the mixture is",
+  "options": [
+   "+20°C.",
+   "+5°C.",
+   "-5°C.",
+   "-20°C."
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:11:55+00:00"
+ },
  "p1a-4314": {
   "stem": "The order of magnitude of the weight of an apple is",
   "options": [
@@ -812,6 +1263,17 @@
   ],
   "model": "claude-sonnet-5-5",
   "updated": "2026-12-16T01:07:31+00:00"
+ },
+ "p1a-4357": {
+  "stem": "The radius of a loop is measured to be (10.0±0.5) cm. Which of the following is the best estimate of the uncertainty in the calculated area of the loop?",
+  "options": [
+   "0.25 %",
+   "5 %",
+   "10 %",
+   "25 %"
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:11:55+00:00"
  },
  "p1a-4389": {
   "stem": "The Bohr model of the hydrogen atom predicts",
@@ -890,6 +1352,17 @@
   "model": "claude-sonnet-5-5",
   "updated": "2026-12-16T01:07:33+00:00"
  },
+ "p1a-4666": {
+  "stem": "The period T of oscillation of a mass m attached to the end of a spring is given by T = 2π√(m/k), where k is an accurately known constant. The mass is measured as 0.500 ± 0.045 kg.\n\nWhat is the percentage uncertainty in the calculated value of the period?",
+  "options": [
+   "3.0%",
+   "4.5%",
+   "9.0%",
+   "18%"
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:11:56+00:00"
+ },
  "p1a-4700": {
   "stem": "The process represented by ^{3}_{2}He + ^{3}_{2}He → ^{4}_{2}He + 2^{1}_{1}H would be described as",
   "options": [
@@ -912,6 +1385,17 @@
   "model": "claude-sonnet-5-5",
   "updated": "2026-12-16T01:07:34+00:00"
  },
+ "p1a-4820": {
+  "stem": "An object of weight 50 N is dragged up an inclined plane at constant speed, through a vertical height of 12 m. The total work done is 1500 J.\n\nThe work done against friction is",
+  "options": [
+   "2100 J.",
+   "1500 J.",
+   "900 J.",
+   "50 J."
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:11:56+00:00"
+ },
  "p1a-4876": {
   "stem": "Two satellites, X and Y, move in circular orbits about the Earth. The orbital period of satellite X is eight times that of satellite Y. The ratio (orbital radius of satellite X)/(orbital radius of satellite Y) is",
   "options": [
@@ -922,6 +1406,17 @@
   ],
   "model": "claude-sonnet-5-5",
   "updated": "2026-12-16T01:07:33+00:00"
+ },
+ "p1a-4881": {
+  "stem": "An ideal gas is kept in a container of fixed volume at a temperature of 30 °C and a pressure of 6.0 atm. The gas is heated at constant volume to a temperature of 330 °C. The new pressure of the gas is about",
+  "options": [
+   "0.60 atm.",
+   "3.0 atm.",
+   "12 atm.",
+   "66 atm."
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:11:57+00:00"
  },
  "p1a-4908": {
   "stem": "The mass of a body is measured to be 0.600 kg and its acceleration to be 3 m s^{-2}. The net force on the body, expressed to the correct number of significant figures is",
@@ -966,6 +1461,17 @@
   ],
   "model": "claude-sonnet-5-5",
   "updated": "2026-12-16T01:07:35+00:00"
+ },
+ "p1a-5079": {
+  "stem": "The length of each side of a cube of material is measured as 20 mm with an absolute uncertainty of ±1 mm. The percentage uncertainty in the calculated volume of the cube is",
+  "options": [
+   "1 %.",
+   "3 %.",
+   "5 %.",
+   "15 %."
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:11:56+00:00"
  },
  "p1a-5239": {
   "stem": "Select the one statement which is false. The moment of inertia of a body depends on",
