@@ -27,12 +27,16 @@ def label(v):
     return f"{v:g}"
 
 
-MAX_W_MM = {"circuit": 120, "scale": 100}      # widest these are printed (the page layout scales them down)
-MAX_H_MM = {"circuit": 85, "scale": 80}        # tallest these are printed
+MAX_W_MM = {"circuit": 120, "scale": 100, "keep": 140}      # widest these are printed (the page layout scales them down)
+MAX_H_MM = {"circuit": 85, "scale": 80, "keep": 100}        # tallest these are printed
 
 
 def draw(fig_spec, dpi=200):
-    """PNG bytes and (w_mm, h_mm) for any figure spec: graph, grid, circuit or scale."""
+    """PNG bytes and (w_mm, h_mm) for any figure spec: graph, grid, circuit or scale, or a kept original picture (kind "keep")."""
+    if fig_spec.get("kind") == "keep":
+        from pathlib import Path
+        data = (Path(__file__).resolve().parent.parent.parent / fig_spec["image"]).read_bytes()
+        return data, (float(fig_spec.get("w_mm") or 100), float(fig_spec.get("h_mm") or 70))
     if fig_spec.get("kind") == "circuit":
         import circuits
         return circuits.render(fig_spec, dpi=dpi)
@@ -53,6 +57,9 @@ def preview_svg(fig_spec):
 
 def problems(fig_spec):
     """Reasons a circuit or scale spec can't be drawn (graphs and grids are checked in checks.py)."""
+    if fig_spec.get("kind") == "keep":
+        from pathlib import Path
+        return [] if (Path(__file__).resolve().parent.parent.parent / (fig_spec.get("image") or "x")).is_file() else ["the kept picture is missing"]
     if fig_spec.get("kind") == "circuit":
         import circuits
         return circuits.problems(fig_spec)
@@ -63,7 +70,11 @@ def problems(fig_spec):
 
 def draw_graph(fig_spec, dpi=200):
     """PNG bytes and (w_mm, h_mm) for a graph or grid spec."""
-    graph = fig_spec.get("kind") == "graph"
+    # A grid is blank graph paper, unless its spec gives axis labels and a scale (a question whose printed axes the student only
+    # plots on): then it is drawn with its labelled, numbered axes.
+    graph = fig_spec.get("kind") == "graph" or bool(
+        fig_spec.get("kind") == "grid" and (fig_spec.get("x_label") or "").strip() and (fig_spec.get("y_label") or "").strip()
+        and (fig_spec.get("x_max") or 0) > 0 and (fig_spec.get("y_max") or 0) > 0)
     left, bottom, right, top = (18, 14, 4, 4) if graph else (2, 2, 2, 2)     # margins in mm for axis labels
     w, h = GRID_W_MM + left + right, GRID_H_MM + bottom + top
     fig = plt.figure(figsize=(w * MM, h * MM), dpi=dpi)

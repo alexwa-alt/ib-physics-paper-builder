@@ -1,0 +1,66 @@
+name: 13a. Read 1A multiple-choice questions into checked text (paid, about $0.005 a question)
+
+# Paid. Start it by hand: Actions -> "13a. Read 1A multiple-choice questions into checked text" -> Run workflow.
+#
+# "Make alternatives" cannot edit a picture, so each 1A question first needs an exact text copy. This reads each plain-text
+# 1A question from its picture with Claude and keeps it ONLY if the reading agrees with the older reading already in
+# tags.json (stem nearly, all four options exactly), so a typing mistake cannot reach a printed paper. Questions that need a
+# diagram or table stay pictures. Results: site/data/p1a/mcq_text.json (kept) and mcq_text_rejected.json (so a re-run never
+# pays for them twice). Nothing is printed to the log except counts.
+#
+# Start small: limit = 120 (about US$0.60). The run prints an estimate and stops if it is above "max_usd".
+on:
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: "Only this many questions, spread evenly through the bank (blank = all of them, about 1,800)"
+        required: false
+        default: "120"
+      max_usd:
+        description: "Spending cap in US dollars (it stops before sending if the estimate is higher, and part-way if the real cost passes it)"
+        default: "1.5"
+      effort:
+        description: "How hard Claude thinks"
+        type: choice
+        options: [low, medium, high]
+        default: low
+
+permissions:
+  contents: write
+
+jobs:
+  read:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    environment: claude    # where the Claude key lives
+    concurrency:
+      group: data-writes
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt "anthropic>=2.15,<3"
+      - name: Read the questions
+        env:
+          CLAUDE_API_KEY: ${{ secrets.CLAUDE_API_KEY }}
+          LIMIT: ${{ inputs.limit }}
+          EFFORT: ${{ inputs.effort }}
+          MAX_USD: ${{ inputs.max_usd }}
+        run: |
+          set -o pipefail
+          python scripts/mcq_transcribe.py run --bank physics-p1a --max-usd "$MAX_USD" --effort "$EFFORT" ${LIMIT:+--limit "$LIMIT"} | tee run.log
+      - name: Summary
+        if: always()
+        run: tail -20 run.log >> "$GITHUB_STEP_SUMMARY" || true
+      - name: Commit results
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/data
+          if git diff --staged --quiet; then echo "Nothing new"; exit 0; fi
+          git commit -m "Read 1A questions into checked text"
+          bash scripts/push_retry.sh
