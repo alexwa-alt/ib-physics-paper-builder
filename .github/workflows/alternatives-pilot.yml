@@ -63,6 +63,9 @@ jobs:
     concurrency:
       group: data-writes
       cancel-in-progress: false
+    defaults:
+      run:
+        shell: bash          # bash with pipefail: a failed script must fail the run even when piped through tee
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

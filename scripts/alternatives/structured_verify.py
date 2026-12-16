@@ -56,6 +56,10 @@ RANGE = re.compile(r"([-−]?\d+(?:\.\d+)?)\s*(?:to|-|–)\s*([-−]?\d+(?:\.\d+
 def has_value(value, points, rel=0.05):
     """Does any mark point show `value` (within rounding: `rel`, default 5%, which allows 1435 -> 1400), or a range containing it?
     Unlike the generator's reader this works for tiny and huge values (4.5 x 10^-13) and reads '120 000' as one number."""
+    try:
+        value = float(value)        # an absurd exponent in a template gives a Python int too big for a float: no mark point shows it
+    except (OverflowError, ValueError, TypeError):
+        return False
     for text in plain_points(points):
         t = GROUPS.sub(lambda m: m.group(1) + re.sub(r"\D", "", m.group(2)), str(text))
         for m in RANGE.finditer(t):

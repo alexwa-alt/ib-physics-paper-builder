@@ -48,6 +48,9 @@ on:
         type: choice
         options: ["no", "live", "batch"]
         default: "no"
+      resume_batches:
+        description: "Leave blank. Batch ids (comma-separated, in order) of a run that crashed after paying, to collect instead of paying again"
+        default: ""
       current_only:
         description: "Templates only: only questions tagged current (examined under the 2025 guide)"
         type: choice
@@ -114,6 +117,9 @@ jobs:
     concurrency:
       group: data-writes
       cancel-in-progress: false
+    defaults:
+      run:
+        shell: bash          # bash with pipefail: a failed script must fail the run even when piped through tee
     steps:
       - uses: actions/checkout@v4
         with:
@@ -144,6 +150,7 @@ jobs:
           CLASSES: ${{ inputs.classes }}
           REPAIRS: ${{ inputs.repairs }}
           CURRENT_ONLY: ${{ inputs.current_only }}
+          ALT_BATCH_RESUME: ${{ inputs.resume_batches }}
         run: |
           python -m pytest -q tests/test_alternatives_template.py
           python scripts/alternatives_template_pilot.py --bank "$BANK" --questions "$NUMBERS" --variants "$VARIANTS" --effort "$EFFORT" --max-usd "$MAX_USD" \

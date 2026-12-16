@@ -1,6 +1,7 @@
 """Message Batches API (half price, answers within hours): send many independent requests at once, wait, read the answers.
 Used for bulk filling of the variant bank, where nobody is waiting. Requests are built exactly like Claude.ask() builds them, minus the
 fallback models (not offered for batches); each answer is parsed with the same Pydantic schema."""
+import os
 import time
 
 DISCOUNT = 0.5
@@ -18,6 +19,9 @@ class Batch:
     def __init__(self, engine, prices, poll=45, max_wait_min=300):
         self.engine, self.prices, self.poll, self.max_wait = engine, prices, poll, max_wait_min * 60
         self.usd, self.batches = 0.0, 0
+        # ALT_BATCH_RESUME="msgbatch_a,msgbatch_b": collect these earlier batches (in the order the run sent them) instead of paying
+        # for new ones. For a run that crashed after paying; the same questions and settings must be used, so the same requests come out.
+        self.resume = [x.strip() for x in os.environ.get("ALT_BATCH_RESUME", "").split(",") if x.strip()]
 
     def run(self, jobs):
         """jobs: {custom_id: (contents, schema, effort)} -> {custom_id: parsed object, or None if the request failed}. custom_id: letters,
@@ -26,9 +30,13 @@ class Batch:
             return {}
         c = self.engine.client.beta.messages.batches
         reqs = [{"custom_id": k, "params": build(self.engine, *v)} for k, v in jobs.items()]
-        b = c.create(requests=reqs)
+        if self.resume:
+            b = c.retrieve(self.resume.pop(0))
+            print(f"Batch {b.id}: collected again, not sent.", flush=True)
+        else:
+            b = c.create(requests=reqs)
+            print(f"Batch {b.id}: {len(reqs)} requests sent.", flush=True)
         self.batches += 1
-        print(f"Batch {b.id}: {len(reqs)} requests sent.", flush=True)
         t0 = time.time()
         while b.processing_status != "ended":
             if time.time() - t0 > self.max_wait:

@@ -128,3 +128,47 @@ def test_a_graph_that_loses_the_originals_data_fails_the_round_trip():
 def test_an_unknown_name_in_a_figure_formula_is_a_static_problem():
     t = graph_template(y_max="zz*2")
     assert any("zz" in p for p in tp.static_problems(t))
+
+
+def test_a_huge_computed_value_is_not_found_in_any_mark_point_and_does_not_crash():
+    """Found by the first IB template trial: an absurd exponent gave an int too large for a float and the run crashed after paying."""
+    from alternatives import structured_verify as sv
+    assert sv.has_value(10 ** 400, ["= 4.5 x 10^3 J"]) is False
+    assert sv.has_value(4.5e3, ["= 4.5 x 10^3 J"]) is True
+
+
+def test_batches_can_be_collected_again_instead_of_paid_for_twice(monkeypatch):
+    from alternatives import batch
+
+    class Msg:
+        def __init__(self):
+            self.content, self.usage = [], None
+
+    class FakeBatches:
+        created = 0
+
+        def create(self, requests):
+            FakeBatches.created += 1
+            raise AssertionError("must not send a new batch when resuming")
+
+        def retrieve(self, bid):
+            return type("B", (), {"id": bid, "processing_status": "ended"})()
+
+        def results(self, bid):
+            return []
+
+    class Engine:
+        client = type("C", (), {"beta": type("Beta", (), {"messages": type("M", (), {"batches": FakeBatches()})()})()})()
+
+        def cost(self, prices):
+            return 0.0
+
+        def _count(self, *a):
+            pass
+
+    monkeypatch.setenv("ALT_BATCH_RESUME", "msgbatch_one, msgbatch_two")
+    monkeypatch.setattr(batch, "build", lambda engine, contents, schema, effort: {})
+    runner = batch.Batch(Engine(), {})
+    assert runner.resume == ["msgbatch_one", "msgbatch_two"]
+    out = runner.run({"a": (None, object, "low")})
+    assert out == {"a": None} and FakeBatches.created == 0 and runner.resume == ["msgbatch_two"]
