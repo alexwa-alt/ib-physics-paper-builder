@@ -1,0 +1,992 @@
+{
+ "p1a-76": {
+  "stem": "Instantaneous velocity is defined as...",
+  "options": [
+   "displacement/time taken.",
+   "rate of change of position.",
+   "distance moved/time taken.",
+   "rate of change of distance."
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:07:13+00:00"
+ },
+ "p1a-120": {
+  "stem": "Sphere X falls through a fluid with terminal velocity v. Sphere Y is made of the same material and falls through the same fluid. The radius of sphere Y is double that of sphere X.\n\nWhat is the terminal velocity of sphere Y?",
+  "options": [
+   "v/2",
+   "v",
+   "2v",
+   "4v"
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:07:13+00:00"
+ },
+ "p1a-226": {
+  "stem": "X and Y are two spherical black-body radiators. X has a radius R and emits half the total power of Y. The absolute temperature of X is double that of Y.\n\nWhat is the radius of Y?",
+  "options": [
+   "2√2R",
+   "4R",
+   "4√2R",
+   "16R"
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:07:13+00:00"
+ },
+ "p1a-417": {
+  "stem": "Patterns in graphs help scientists make predictions. What can be deduced from a graph of neutron number versus proton number for all stable nuclides?",
+  "options": [
+   "The short-range nature of the strong nuclear force",
+   "The increase of the binding energy per nucleon with proton number",
+   "The existence of quarks and leptons",
+   "The existence of alpha decay"
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:07:13+00:00"
+ },
+ "p1a-480": {
+  "stem": "The pressure of a fixed mass of an ideal gas in a container is decreased at constant temperature. For the molecules of the gas there will be a decrease in",
+  "options": [
+   "the mean square speed.",
+   "the number striking the container walls every second.",
+   "the force between them.",
+   "their diameter."
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:07:13+00:00"
+ },
+ "p1a-514": {
+  "stem": "An object of weight W is falling vertically at a constant speed in a fluid. What is the magnitude of the drag force acting on the object?",
+  "options": [
+   "0",
+   "W/2",
+   "W",
+   "2W"
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:07:14+00:00"
+ },
+ "p1a-565": {
+  "stem": "The average albedo of glacier ice is 0.25. What is (power absorbed by glacier ice)/(power reflected by glacier ice)?",
+  "options": [
+   "0.25",
+   "0.33",
+   "2.5",
+   "3.0"
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:07:14+00:00"
+ },
+ "p1a-674": {
+  "stem": "Atomic spectra are caused when a certain particle makes transitions between energy levels. What is this particle?",
+  "options": [
+   "Electron",
+   "Proton",
+   "Neutron",
+   "Alpha particle"
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:07:14+00:00"
+ },
+ "p1a-791": {
+  "stem": "What is the best estimate for the diameter of a helium nucleus?",
+  "options": [
+   "10^{-21} m",
+   "10^{-18} m",
+   "10^{-15} m",
+   "10^{-10} m"
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:07:15+00:00"
+ },
+ "p1a-870": {
+  "stem": "Which is a unit of force?",
+  "options": [
+   "J m",
+   "J m^{-1}",
+   "J m s^{-1}",
+   "J m^{-1} s"
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:07:15+00:00"
+ },
+ "p1a-931": {
+  "stem": "What is the unit of power expressed in fundamental SI units?",
+  "options": [
+   "kg m s^{-2}",
+   "kg m^{2} s^{-2}",
+   "kg m s^{-3}",
+   "kg m^{2} s^{-3}"
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:07:16+00:00"
+ },
+ "p1a-985": {
+  "stem": "Most power stations rely on a turbine and a generator to produce electrical energy. Which power station works on a different principle?",
+  "options": [
+   "Nuclear",
+   "Solar",
+   "Fossil fuel",
+   "Wind"
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:07:16+00:00"
+ },
+ "p1a-1035": {
+  "stem": "Three conservation laws in nuclear reactions are\n\nI. conservation of charge\nII. conservation of baryon number\nIII. conservation of lepton number.\n\nThe reaction\n\nn → π^{-} + e^{+} + \\overline{ν}_{e}\n\nis proposed.\n\nWhich conservation laws are violated in the proposed reaction?",
+  "options": [
+   "I and II only",
+   "I and III only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:07:17+00:00"
+ },
+ "p1a-1099": {
+  "stem": "Three methods for the production of electrical energy are\nI. wind turbine\nII. photovoltaic cell\nIII. fossil fuel power station.\nWhich methods involve the use of a primary energy source?",
+  "options": [
+   "I and II only",
+   "I and III only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:07:16+00:00"
+ },
+ "p1a-1130": {
+  "stem": "The gravitational potential is V at a distance R above the surface of a spherical planet of radius R and uniform density. What is the gravitational potential a distance 2R above the surface of the planet?",
+  "options": [
+   "V/4",
+   "4V/9",
+   "V/2",
+   "2V/3"
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:07:17+00:00"
+ },
+ "p1a-1177": {
+  "stem": "What is not an assumption of the kinetic model of an ideal gas?",
+  "options": [
+   "Attractive forces between molecules are negligible.",
+   "Collision duration is negligible compared with time between collisions.",
+   "Molecules suffer negligible momentum change during wall collisions.",
+   "Molecular volume is negligible compared with gas volume."
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:07:16+00:00"
+ },
+ "p1a-1208": {
+  "stem": "The diameter of a nucleus of a particular nuclide X is 12 fm. What is the nucleon number of X?",
+  "options": [
+   "5",
+   "10",
+   "125",
+   "155"
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:07:17+00:00"
+ },
+ "p1a-1258": {
+  "stem": "An electron enters the space inside a current-carrying solenoid. The velocity of the electron is parallel to the solenoid’s axis. The electron is",
+  "options": [
+   "slowed down.",
+   "speeded up.",
+   "undeflected.",
+   "deflected outwards."
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:07:17+00:00"
+ },
+ "p1a-1296": {
+  "stem": "An ion moves in a circle in a uniform magnetic field. Which single change would increase the radius of the circular path?",
+  "options": [
+   "Decreasing the speed of the ion",
+   "Increasing the charge of the ion",
+   "Increasing the mass of the ion",
+   "Increasing the strength of the magnetic field"
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:07:18+00:00"
+ },
+ "p1a-1336": {
+  "stem": "Three quantities used to describe a light wave are\n\nI. frequency\nII. wavelength\nIII. speed.\n\nWhich quantities increase when the light wave passes from water to air?",
+  "options": [
+   "I and II only",
+   "I and III only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:07:18+00:00"
+ },
+ "p1a-1474": {
+  "stem": "P and Q are two moons of equal densities orbiting a planet. The orbital radius of P is twice the orbital radius of Q. The volume of P is half that of Q. The force exerted by the planet on P is F. What is the force exerted by the planet on Q?",
+  "options": [
+   "F",
+   "2F",
+   "4F",
+   "8F"
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:07:18+00:00"
+ },
+ "p1a-1518": {
+  "stem": "The age of the Earth is about 4.5 × 10^{9} years.\n\nWhat area of physics provides experimental evidence for this conclusion?",
+  "options": [
+   "Newtonian mechanics",
+   "Optics",
+   "Radioactivity",
+   "Electromagnetism"
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:07:18+00:00"
+ },
+ "p1a-1584": {
+  "stem": "Three statements about Newton's law of gravitation are:\n\nI. It can be used to predict the motion of a satellite.\nII. It explains why gravity exists.\nIII. It is used to derive the expression for gravitational potential energy.\n\nWhich combination of statements is correct?",
+  "options": [
+   "I and II only",
+   "I and III only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:07:18+00:00"
+ },
+ "p1a-1726": {
+  "stem": "What is not correct about a photovoltaic cell?",
+  "options": [
+   "It has an output power that is related to the surface area of the cell.",
+   "It generates an alternating current.",
+   "It absorbs energy over a range of photon frequencies.",
+   "It can be used to store energy in a secondary cell."
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:07:19+00:00"
+ },
+ "p1a-1838": {
+  "stem": "In alpha decay, an alpha particle is emitted even though its kinetic energy is smaller than the height of the nuclear potential barrier. What makes alpha decay possible?",
+  "options": [
+   "Conservation of energy does not apply to alpha particles.",
+   "The de Broglie wavelength of the alpha particle is larger than the nuclear radius.",
+   "The binding energy of alpha particles is greater than the binding energy of the nucleus.",
+   "The alpha particle wave function extends outside the nucleus."
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:07:20+00:00"
+ },
+ "p1a-1980": {
+  "stem": "Alpha decay occurs when an alpha particle undergoes quantum mechanical tunnelling through the potential barrier of the nucleus.\n\nThree quantities involved in alpha emission from a particular nucleus are:\n\nI. The height of the potential barrier\nII. The radioactive decay constant for alpha emission\nIII. The width of the potential barrier\n\nThe probability of alpha tunnelling is determined by",
+  "options": [
+   "I and II only",
+   "I and III only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:07:20+00:00"
+ },
+ "p1a-2018": {
+  "stem": "The uncertainty in an electron's position is x. What is the uncertainty in the electron's energy?",
+  "options": [
+   "h/(16πxm_{e})",
+   "h/(16πx^{2}m_{e})",
+   "h^{2}/(32π^{2}xm_{e}^{2})",
+   "h^{2}/(32π^{2}x^{2}m_{e})"
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:07:20+00:00"
+ },
+ "p1a-2080": {
+  "stem": "An engine provides a thrust force F to move a vehicle at constant velocity v. The engine has an efficiency e and consumes fuel with an energy density η.\n\nWhich expression gives the rate at which the volume of fuel is being consumed by the engine?",
+  "options": [
+   "Fv/(eη)",
+   "Fvη/e",
+   "eFv/η",
+   "eη/(Fv)"
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:07:20+00:00"
+ },
+ "p1a-2152": {
+  "stem": "The radii of nuclei can be estimated from experiments involving",
+  "options": [
+   "the scattering of charged particles.",
+   "the Bainbridge mass spectrometer.",
+   "emission spectra.",
+   "beta particle spectra."
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:07:20+00:00"
+ },
+ "p1a-2177": {
+  "stem": "In an electron microscope, high energy electrons are used in order to increase the",
+  "options": [
+   "interference effects.",
+   "diffraction effects.",
+   "resolving power of the microscope.",
+   "magnifying power of the microscope."
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:07:21+00:00"
+ },
+ "p1a-2215": {
+  "stem": "What is the best estimate for the refractive index of a medium in which light travels at a speed of 2.7 × 10^{8} m s^{-1}?",
+  "options": [
+   "0.9",
+   "1.0",
+   "1.1",
+   "2.7"
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:07:21+00:00"
+ },
+ "p1a-2257": {
+  "stem": "When sunlight is incident on a solar cell an electric current is produced. This is due to",
+  "options": [
+   "a temperature gradient within the cell.",
+   "very long wavelength infrared radiation.",
+   "very short ultraviolet radiation.",
+   "the photoelectric effect."
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:07:21+00:00"
+ },
+ "p1a-2294": {
+  "stem": "Which of the following energy sources results from the solar energy incident on Earth?",
+  "options": [
+   "Nuclear fission",
+   "Wind energy",
+   "Nuclear fusion",
+   "Geothermal energy"
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:07:21+00:00"
+ },
+ "p1a-2338": {
+  "stem": "Gravitational potential at a point is defined as the work done",
+  "options": [
+   "per unit mass in moving a small mass from infinity to the point.",
+   "in moving a unit mass from infinity to the point.",
+   "in moving a small mass from infinity to the point.",
+   "per unit mass in moving a unit mass from infinity to the point."
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:07:21+00:00"
+ },
+ "p1a-2391": {
+  "stem": "Which of the following is true about gravitational field lines?",
+  "options": [
+   "They are always tangential to equipotential surfaces.",
+   "They are always perpendicular to equipotential surfaces.",
+   "They can be both tangential or perpendicular to equipotential surfaces.",
+   "They can have any angle to the equipotential surfaces."
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:07:22+00:00"
+ },
+ "p1a-2419": {
+  "stem": "Two objects are in thermal contact with each other. Which of the following will determine the direction of the transfer of thermal energy between the bodies?",
+  "options": [
+   "The mass of each body",
+   "The area of contact between the bodies",
+   "The specific heat capacity of each body",
+   "The temperature of each body"
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:07:22+00:00"
+ },
+ "p1a-2471": {
+  "stem": "Which of the following is equivalent to the joule?",
+  "options": [
+   "N m^{2}",
+   "N m^{-2}",
+   "kg m s^{-2}",
+   "kg m^{2} s^{-2}"
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:07:23+00:00"
+ },
+ "p1a-2501": {
+  "stem": "In the photoelectric effect, the following observations may be made.\n\nI. The kinetic energy of the emitted electrons increases with increasing light frequency.\nII. The electrons are emitted without time delay.\n\nWhich of these observations, if any, can be explained in terms of the wave theory of light?",
+  "options": [
+   "Neither I nor II",
+   "I and II",
+   "I only",
+   "II only"
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:07:23+00:00"
+ },
+ "p1a-2589": {
+  "stem": "The energy of the molecules of an ideal gas is",
+  "options": [
+   "thermal only.",
+   "thermal and potential.",
+   "potential and kinetic.",
+   "kinetic only."
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:07:23+00:00"
+ },
+ "p1a-2614": {
+  "stem": "World energy resources include coal, nuclear fuel and geothermal energy. Which of the following lists these resources in order of energy use in the world?",
+  "options": [
+   "nuclear, geothermal, coal",
+   "nuclear, coal, geothermal",
+   "coal, geothermal, nuclear",
+   "coal, nuclear, geothermal"
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:07:23+00:00"
+ },
+ "p1a-2704": {
+  "stem": "The peak value of an alternating sinusoidal potential difference is 100 V. The approximate rms value of the potential difference will be",
+  "options": [
+   "50 V.",
+   "70 V.",
+   "140 V.",
+   "200 V."
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:07:24+00:00"
+ },
+ "p1a-2729": {
+  "stem": "An egg dropped on the floor is likely to break. However, when it is wrapped in a cloth it is less likely to break. This is because the cloth",
+  "options": [
+   "increases the time for which the force of the ground acts on the egg.",
+   "reduces the momentum of the egg.",
+   "reduces the change of momentum of the egg.",
+   "reduces the impulse acting on the egg."
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:07:24+00:00"
+ },
+ "p1a-2789": {
+  "stem": "Capacitance is defined as",
+  "options": [
+   "current / potential difference",
+   "potential difference / current",
+   "charge / potential difference",
+   "potential difference / charge"
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:07:24+00:00"
+ },
+ "p1a-2822": {
+  "stem": "Which of the following is a correct list of particles upon which the strong nuclear force may act?",
+  "options": [
+   "protons and neutrons",
+   "protons and electrons",
+   "neutrons and electrons",
+   "protons, neutrons and electrons"
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:07:24+00:00"
+ },
+ "p1a-2850": {
+  "stem": "The electric field strength between two oppositely charged parallel plates",
+  "options": [
+   "has the same value everywhere between the two plates.",
+   "decreases from the positive plate to the negative plate.",
+   "is larger at the edges than in the centre.",
+   "is smaller at the edges than in the centre."
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:07:25+00:00"
+ },
+ "p1a-2898": {
+  "stem": "The internal energy of any substance is made up of the",
+  "options": [
+   "total random kinetic and potential energy of its molecules.",
+   "total potential energy of its molecules.",
+   "total random kinetic energy of its molecules.",
+   "total vibrational energy of its molecules."
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:07:24+00:00"
+ },
+ "p1a-2925": {
+  "stem": "Velocity selection in a Bainbridge mass spectrometer is achieved by the application of",
+  "options": [
+   "an electric field only.",
+   "a magnetic field only.",
+   "perpendicular electric and magnetic fields.",
+   "parallel electric and magnetic fields."
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:07:25+00:00"
+ },
+ "p1a-2963": {
+  "stem": "Which of the following is always true for an object moving in a straight line at constant speed?",
+  "options": [
+   "No forces act on the object.",
+   "No resultant force acts on the object.",
+   "The momentum of the object is zero.",
+   "No work is being done on the object."
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:07:25+00:00"
+ },
+ "p1a-2999": {
+  "stem": "The playing time of an audio compact disc (CD) in seconds is t. The data are retrieved at a rate of f samples per second. Each sample contains b bits. Which of the following gives the number of bits stored on the CD?",
+  "options": [
+   "t/(fb)",
+   "tf/b",
+   "tb/f",
+   "tfb"
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:07:25+00:00"
+ },
+ "p1a-3026": {
+  "stem": "Which particle is acted on by both the strong nuclear force and the Coulomb force?",
+  "options": [
+   "Antineutrino",
+   "Electron",
+   "Neutron",
+   "Proton"
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:07:25+00:00"
+ },
+ "p1a-3080": {
+  "stem": "Two ideal gases X and Y are at the same temperature. The mass of the molecules of gas X is twice the mass of the molecules of gas Y.\n\nWhat is the ratio (average speed of molecules of gas X)/(average speed of molecules of gas Y)?",
+  "options": [
+   "1/2",
+   "1/√2",
+   "√2",
+   "2"
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:07:26+00:00"
+ },
+ "p1a-3130": {
+  "stem": "In the Heisenberg uncertainty principle, conjugate quantities are pairs of quantities that cannot both be known precisely at the same instant. What unit is used for the product of the conjugate quantities?",
+  "options": [
+   "kg m^{2} s^{-3}",
+   "kg m^{2} s^{-2}",
+   "kg m^{2} s^{-1}",
+   "kg m^{2} s"
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:07:26+00:00"
+ },
+ "p1a-3164": {
+  "stem": "For which quantity can the unit MeV c^{-2} be used?",
+  "options": [
+   "Mass",
+   "Momentum",
+   "Kinetic energy",
+   "Binding energy"
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:07:26+00:00"
+ },
+ "p1a-3232": {
+  "stem": "The gravitational field strength at a point X in a gravitational field is defined as the force",
+  "options": [
+   "per unit mass on a mass placed at X.",
+   "on a mass placed at X.",
+   "per unit mass on a small point mass placed at X.",
+   "on a small point mass placed at X."
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:07:26+00:00"
+ },
+ "p1a-3251": {
+  "stem": "The radius of a sphere is measured with an uncertainty of 2 %. What is the uncertainty in the volume of the sphere?",
+  "options": [
+   "2 %",
+   "4 %",
+   "6 %",
+   "8 %"
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:07:26+00:00"
+ },
+ "p1a-3317": {
+  "stem": "An electrical heating coil of power P is used to transfer thermal energy to a body of mass m. In a time t the body changes temperature by Δθ. What is the thermal capacity of the body?",
+  "options": [
+   "Pt/(mΔθ)",
+   "P/(tmΔθ)",
+   "Pt/Δθ",
+   "P/(tΔθ)"
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:07:26+00:00"
+ },
+ "p1a-3379": {
+  "stem": "What is the unit for surface heat capacity?",
+  "options": [
+   "N m^{-2} K^{-1}",
+   "kg m s^{-2} K^{-1}",
+   "kg s^{-2} K^{-1}",
+   "N m^{-3} K^{-1}"
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:07:27+00:00"
+ },
+ "p1a-3409": {
+  "stem": "Photoelectrons are emitted at a certain rate when monochromatic light is incident on a metal surface. Light of the same intensity but of higher frequency is now used. After this change, the rate of emission of electrons from the surface is",
+  "options": [
+   "zero.",
+   "lower.",
+   "the same.",
+   "higher."
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:07:28+00:00"
+ },
+ "p1a-3472": {
+  "stem": "An object performs simple harmonic motion (SHM) about a central point. The object has velocity v and acceleration a when it has displacement x from the point. Which ratio is constant?",
+  "options": [
+   "x/a",
+   "x/v",
+   "x^{2}/a",
+   "v/a"
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:07:28+00:00"
+ },
+ "p1a-3523": {
+  "stem": "Which of the following is proportional to the net external force acting on a body?",
+  "options": [
+   "Speed",
+   "Velocity",
+   "Rate of change of speed",
+   "Rate of change of velocity"
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:07:28+00:00"
+ },
+ "p1a-3556": {
+  "stem": "Waves are incident on an oscillating water column (OWC) ocean-wave energy converter with an available power P. What is the available power for this converter when the wave amplitude is halved and the wave speed is doubled?",
+  "options": [
+   "P/4",
+   "P/2",
+   "P",
+   "4P"
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:07:28+00:00"
+ },
+ "p1a-3594": {
+  "stem": "Raindrops fall with constant speed during the later stages of their descent because",
+  "options": [
+   "the gravitational force is the same for all drops.",
+   "air resistance just balances the force of gravity.",
+   "the drops all fall from about the same height.",
+   "the force of gravity is negligible for objects as small as raindrops."
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:07:28+00:00"
+ },
+ "p1a-3626": {
+  "stem": "The electron-volt is a unit of",
+  "options": [
+   "charge.",
+   "energy.",
+   "electrical potential difference.",
+   "electric field."
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:07:28+00:00"
+ },
+ "p1a-3724": {
+  "stem": "The volume V, pressure P, and temperature T, of a fixed number of moles of an ideal gas are related by PV/T = constant. If the relationship between pressure and volume at constant temperature is investigated experimentally, which one of the following plots would produce a linear graph?",
+  "options": [
+   "P against V",
+   "1/P against 1/V",
+   "P against 1/V",
+   "No plot can produce a straight line"
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:07:30+00:00"
+ },
+ "p1a-3755": {
+  "stem": "The volume flow rate U of liquid flowing along a tube is measured as a function of the tube radius r. It is suspected that the relationship between U and r may be of power law form, i.e. U = k r^{n} where k and n are constants. If log U is plotted against log r and a straight line results, the value of the power n",
+  "options": [
+   "is equal to the gradient of the graph.",
+   "is equal to the inverse of the gradient.",
+   "can be obtained from the intercept on the log U axis.",
+   "can be obtained from the intercept on the log r axis."
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:07:30+00:00"
+ },
+ "p1a-3822": {
+  "stem": "Thermionic emission is",
+  "options": [
+   "the emission of radiation from a hot object.",
+   "the emission of particles from a radioactive substance.",
+   "the ejection of electrons from a surface by incident radiation.",
+   "the emission of electrons from a hot object."
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:07:29+00:00"
+ },
+ "p1a-3931": {
+  "stem": "Different nuclei have different total binding energies. As a general trend, as the atomic number increases, the total binding energy for the nucleus",
+  "options": [
+   "always increases.",
+   "always decreases.",
+   "increases then decreases.",
+   "decreases then increases."
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:07:29+00:00"
+ },
+ "p1a-3999": {
+  "stem": "X-rays can be produced by the collision of high energy electrons with",
+  "options": [
+   "a metal.",
+   "a gas.",
+   "photons.",
+   "neutrinos."
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:07:29+00:00"
+ },
+ "p1a-4112": {
+  "stem": "The centripetal force that causes a car to go round a bend in the road is provided by",
+  "options": [
+   "the force produced by the car engine acting on the wheels.",
+   "the friction between the tyres and the road.",
+   "the weight of the car.",
+   "the force exerted by the driver on the steering wheel."
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:07:30+00:00"
+ },
+ "p1a-4143": {
+  "stem": "The three classes of observed particles are",
+  "options": [
+   "leptons, hadrons and exchange bosons.",
+   "leptons, quarks and hadrons.",
+   "mesons, leptons and exchange bosons.",
+   "hadrons, mesons and baryons."
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:07:30+00:00"
+ },
+ "p1a-4170": {
+  "stem": "Which one of the following is a fundamental unit?",
+  "options": [
+   "Coulomb",
+   "Ohm",
+   "Volt",
+   "Ampere"
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:07:30+00:00"
+ },
+ "p1a-4217": {
+  "stem": "Which one of the following is a scalar quantity?",
+  "options": [
+   "Pressure",
+   "Impulse",
+   "Magnetic field strength",
+   "Weight"
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:07:31+00:00"
+ },
+ "p1a-4314": {
+  "stem": "The order of magnitude of the weight of an apple is",
+  "options": [
+   "10^{-4} N.",
+   "10^{-2} N.",
+   "1 N.",
+   "10^{2} N."
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:07:31+00:00"
+ },
+ "p1a-4353": {
+  "stem": "The spectrum of energy of β^{-}-particles emitted in radioactive decay is explained on the basis of",
+  "options": [
+   "the emission of neutrinos during the decay process.",
+   "the emission of antineutrinos during the decay process.",
+   "the absorption of neutrinos during the decay process.",
+   "the absorption of antineutrinos during the decay process."
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:07:31+00:00"
+ },
+ "p1a-4389": {
+  "stem": "The Bohr model of the hydrogen atom predicts",
+  "options": [
+   "the line spectra of multi-electron atoms.",
+   "the wavelengths of the principal lines in the spectrum of atomic hydrogen.",
+   "the wavelengths in the spectrum of molecular hydrogen.",
+   "the relative intensities of the spectral lines of atomic hydrogen."
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:07:32+00:00"
+ },
+ "p1a-4448": {
+  "stem": "The element of an electric heater has a resistance R when in operation. What is the resistance of a second heater that has a power output three times as large at the same operating voltage?",
+  "options": [
+   "R/9",
+   "R/3",
+   "3R",
+   "9R"
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:07:31+00:00"
+ },
+ "p1a-4476": {
+  "stem": "The sounds from two sources interfere. The resulting sound has a frequency of 252 Hz with a beat frequency of 4.00 Hz.\n\nThe frequencies of the sources are",
+  "options": [
+   "254 Hz and 250 Hz.",
+   "256 Hz and 248 Hz.",
+   "252 Hz and 248 Hz.",
+   "252 Hz and 256 Hz."
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:07:33+00:00"
+ },
+ "p1a-4504": {
+  "stem": "The velocity of a body of mass m changes by an amount Δv in a time Δt. The impulse given to the body is equal to",
+  "options": [
+   "mΔt.",
+   "Δv/Δt.",
+   "m Δv/Δt.",
+   "mΔv."
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:07:32+00:00"
+ },
+ "p1a-4542": {
+  "stem": "Monochromatic light crosses the boundary between two media. Which of the following quantities is always the same for the light in both media?",
+  "options": [
+   "Amplitude",
+   "Frequency",
+   "Speed",
+   "Wavelength"
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:07:32+00:00"
+ },
+ "p1a-4594": {
+  "stem": "Which one of the following statements about electric potential gradient is correct?",
+  "options": [
+   "Electric potential gradient is numerically equal to the gradient of the electric field.",
+   "Electric potential gradient at a point is numerically equal to the electric field strength at that point.",
+   "When one joule of work is done in moving one coulomb of charge between two points, the electric potential gradient between the points is one volt per metre.",
+   "When one joule of work is done in moving one coulomb of charge to a point, the electric potential gradient at that point is one volt per metre."
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:07:34+00:00"
+ },
+ "p1a-4653": {
+  "stem": "Which one of the following correctly describes wave speed when referring to a standing wave?",
+  "options": [
+   "The difference in speed of the two travelling waves that give rise to the standing wave.",
+   "The speed of one of the travelling waves that gives rise to the standing wave.",
+   "The speed of transfer of energy between neighbouring internodal loops of the standing wave.",
+   "Maximum speed of a particle at an antinode of the standing wave."
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:07:33+00:00"
+ },
+ "p1a-4700": {
+  "stem": "The process represented by ^{3}_{2}He + ^{3}_{2}He → ^{4}_{2}He + 2^{1}_{1}H would be described as",
+  "options": [
+   "alpha decay.",
+   "nuclear fission.",
+   "nuclear fusion.",
+   "scattering of helium by helium."
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:07:33+00:00"
+ },
+ "p1a-4803": {
+  "stem": "The masses of nuclei in a sample of uranium are determined using a mass spectrometer. Measurements suggest that some nuclei in the sample have double the mass of others.\n\nWhich of the following is the most likely explanation for this observation?",
+  "options": [
+   "Uranium nuclei are decaying radioactively.",
+   "Several uranium isotopes are present.",
+   "The uranium ions have different speeds.",
+   "The uranium ions have different charges."
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:07:34+00:00"
+ },
+ "p1a-4876": {
+  "stem": "Two satellites, X and Y, move in circular orbits about the Earth. The orbital period of satellite X is eight times that of satellite Y. The ratio (orbital radius of satellite X)/(orbital radius of satellite Y) is",
+  "options": [
+   "2.",
+   "4.",
+   "8.",
+   "16."
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:07:33+00:00"
+ },
+ "p1a-4908": {
+  "stem": "The mass of a body is measured to be 0.600 kg and its acceleration to be 3 m s^{-2}. The net force on the body, expressed to the correct number of significant figures is",
+  "options": [
+   "1.8 N.",
+   "1.80 N.",
+   "2 N.",
+   "2.0 N."
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:07:34+00:00"
+ },
+ "p1a-4961": {
+  "stem": "Which two conditions are necessary for observable interference between two light beams?",
+  "options": [
+   "meet at a point; constant phase difference",
+   "constant phase difference; similar amplitude",
+   "same frequency; similar amplitude",
+   "similar amplitude; meet at a point"
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:07:35+00:00"
+ },
+ "p1a-5016": {
+  "stem": "Which of the following interactions is responsible for β^{+}-decay?",
+  "options": [
+   "Electromagnetic",
+   "Gravitational",
+   "Strong",
+   "Weak"
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:07:35+00:00"
+ },
+ "p1a-5077": {
+  "stem": "The diameter of a proton is of the order of which of the following?",
+  "options": [
+   "10^{-12} m",
+   "10^{-13} m",
+   "10^{-14} m",
+   "10^{-15} m"
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:07:35+00:00"
+ },
+ "p1a-5239": {
+  "stem": "Select the one statement which is false. The moment of inertia of a body depends on",
+  "options": [
+   "its mass.",
+   "its angular velocity.",
+   "its dimensions.",
+   "the axis of rotation."
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:07:35+00:00"
+ },
+ "p1a-5375": {
+  "stem": "The kinetic energies of two electrons are in the ratio 4:1. Assuming any relativistic mass increase can be ignored, the respective de Broglie wavelengths of the electrons will be in the ratio",
+  "options": [
+   "2:1",
+   "1:2",
+   "4:1",
+   "1:4"
+  ],
+  "model": "claude-sonnet-5-5",
+  "updated": "2026-12-16T01:07:36+00:00"
+ }
+}
