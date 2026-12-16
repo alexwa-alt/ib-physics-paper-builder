@@ -1,0 +1,2120 @@
+{
+ "stats": {
+  "numbers": {
+   "questions": 20,
+   "applicable": 17,
+   "not_applicable": {
+    "Options are not computed from a single expression; the question asks which value": 1,
+    "Options are binary strings, not plain numeric values; the answer is a number-bas": 1,
+    "Options are small integer neutron counts fixed by nuclear conservation laws; cha": 1
+   },
+   "got_enough": 17,
+   "variants_written": 35,
+   "variants_ok": 34,
+   "solver_agree": 34,
+   "solver_uncertain": 0,
+   "control_wrong": 0,
+   "usd": 0.218,
+   "reasons": [
+    [
+     "solver: R0 = 1.2 fm is not given in the question text; it must come from the data booklet. 198 vs 199 is borde",
+     1
+    ]
+   ]
+  },
+  "context": {
+   "questions": 10,
+   "applicable": 5,
+   "not_applicable": {
+    "The question tests recall of a specific physical size (helium nucleus diameter);": 1,
+    "The question tests factual knowledge about energy sources; changing the context ": 1,
+    "The question tests the field of a parallel-plate capacitor, including edge effec": 1,
+    "The question tests a unit for a specific quantity, surface heat capacity; changi": 1,
+    "The question tests specific recall of how X-rays are produced (electrons hitting": 1
+   },
+   "got_enough": 5,
+   "variants_written": 10,
+   "variants_ok": 10,
+   "solver_agree": 10,
+   "solver_uncertain": 0,
+   "control_wrong": 0,
+   "usd": 0.042,
+   "reasons": []
+  }
+ },
+ "rows": [
+  {
+   "kind": "numbers",
+   "id": "p1a-81",
+   "original": {
+    "stem": "An object of mass 5.0 kg is initially at rest. An impulse of 2.0 N s acts on the object.\n\nWhat is the final kinetic energy of the object?",
+    "options": [
+     "0.40 J",
+     "10 J",
+     "20 J",
+     "40 J"
+    ],
+    "answer": "A"
+   },
+   "usd": 0.0138,
+   "applicable": true,
+   "reason": "",
+   "variants": [
+    {
+     "kind": "numbers",
+     "stem": "An object of mass 4.0 kg is initially at rest. An impulse of 6.0 N s acts on the object.\n\nWhat is the final kinetic energy of the object?",
+     "options": [
+      "4.5 J",
+      "24 J",
+      "72 J",
+      "144 J"
+     ],
+     "answer": "A",
+     "setting": "",
+     "quantities": [
+      {
+       "name": "m",
+       "old": 5.0,
+       "new": 4.0,
+       "unit": "kg"
+      },
+      {
+       "name": "J",
+       "old": 2.0,
+       "new": 6.0,
+       "unit": "N s"
+      }
+     ],
+     "expression": "J**2/(2*m)",
+     "base": "53df32c89b23",
+     "prompt_v": 101,
+     "problems": [],
+     "notes": [],
+     "solve": "agree",
+     "ok": true
+    },
+    {
+     "kind": "numbers",
+     "stem": "An object of mass 8.0 kg is initially at rest. An impulse of 12 N s acts on the object.\n\nWhat is the final kinetic energy of the object?",
+     "options": [
+      "9.0 J",
+      "48 J",
+      "72 J",
+      "144 J"
+     ],
+     "answer": "A",
+     "setting": "",
+     "quantities": [
+      {
+       "name": "m",
+       "old": 5.0,
+       "new": 8.0,
+       "unit": "kg"
+      },
+      {
+       "name": "J",
+       "old": 2.0,
+       "new": 12.0,
+       "unit": "N s"
+      }
+     ],
+     "expression": "J**2/(2*m)",
+     "base": "53df32c89b23",
+     "prompt_v": 101,
+     "problems": [],
+     "notes": [],
+     "solve": "agree",
+     "ok": true
+    }
+   ],
+   "control": true,
+   "base": "53df32c89b23",
+   "calls": 1
+  },
+  {
+   "kind": "numbers",
+   "id": "p1a-290",
+   "original": {
+    "stem": "Monochromatic light of wavelength λ is incident normally on a diffraction grating. The adjacent lines of the diffraction grating are separated by a distance of 2.8 λ. How many diffraction maxima are present in the transmitted light?",
+    "options": [
+     "2",
+     "3",
+     "5",
+     "7"
+    ],
+    "answer": "C"
+   },
+   "usd": 0.0067,
+   "applicable": true,
+   "reason": "",
+   "variants": [
+    {
+     "kind": "numbers",
+     "stem": "Monochromatic light of wavelength λ is incident normally on a diffraction grating. The adjacent lines of the diffraction grating are separated by a distance of 3.6 λ. How many diffraction maxima are present in the transmitted light?",
+     "options": [
+      "3",
+      "5",
+      "7",
+      "9"
+     ],
+     "answer": "C",
+     "setting": "",
+     "quantities": [
+      {
+       "name": "r",
+       "old": 2.8,
+       "new": 3.6,
+       "unit": "λ"
+      }
+     ],
+     "expression": "2*floor(r)+1",
+     "base": "2f70e07e2825",
+     "prompt_v": 101,
+     "problems": [],
+     "notes": [],
+     "solve": "agree",
+     "ok": true
+    },
+    {
+     "kind": "numbers",
+     "stem": "Monochromatic light of wavelength λ is incident normally on a diffraction grating. The adjacent lines of the diffraction grating are separated by a distance of 4.5 λ. How many diffraction maxima are present in the transmitted light?",
+     "options": [
+      "4",
+      "7",
+      "9",
+      "11"
+     ],
+     "answer": "C",
+     "setting": "",
+     "quantities": [
+      {
+       "name": "r",
+       "old": 2.8,
+       "new": 4.5,
+       "unit": "λ"
+      }
+     ],
+     "expression": "2*floor(r)+1",
+     "base": "2f70e07e2825",
+     "prompt_v": 101,
+     "problems": [],
+     "notes": [],
+     "solve": "agree",
+     "ok": true
+    }
+   ],
+   "control": true,
+   "base": "2f70e07e2825",
+   "calls": 1
+  },
+  {
+   "kind": "numbers",
+   "id": "p1a-590",
+   "original": {
+    "stem": "An ideal gas has a volume of 15 ml, a temperature of 20 °C and a pressure of 100 kPa. The volume of the gas is reduced to 5 ml and the temperature is raised to 40 °C. What is the new pressure of the gas?",
+    "options": [
+     "600 kPa",
+     "320 kPa",
+     "200 kPa",
+     "35 kPa"
+    ],
+    "answer": "B"
+   },
+   "usd": 0.0096,
+   "applicable": true,
+   "reason": "",
+   "variants": [
+    {
+     "kind": "numbers",
+     "stem": "An ideal gas has a volume of 24 ml, a temperature of 27 °C and a pressure of 120 kPa. The volume of the gas is reduced to 8 ml and the temperature is raised to 57 °C. What is the new pressure of the gas?",
+     "options": [
+      "360 kPa",
+      "400 kPa",
+      "240 kPa",
+      "43 kPa"
+     ],
+     "answer": "B",
+     "setting": "",
+     "quantities": [
+      {
+       "name": "V1",
+       "old": 15.0,
+       "new": 24.0,
+       "unit": "ml"
+      },
+      {
+       "name": "T1",
+       "old": 20.0,
+       "new": 27.0,
+       "unit": "°C"
+      },
+      {
+       "name": "p1",
+       "old": 100.0,
+       "new": 120.0,
+       "unit": "kPa"
+      },
+      {
+       "name": "V2",
+       "old": 5.0,
+       "new": 8.0,
+       "unit": "ml"
+      },
+      {
+       "name": "T2",
+       "old": 40.0,
+       "new": 57.0,
+       "unit": "°C"
+      }
+     ],
+     "expression": "p1*(V1/V2)*(T2+273)/(T1+273)",
+     "base": "a57300c9cf66",
+     "prompt_v": 101,
+     "problems": [],
+     "notes": [
+      "the wording changed a lot, not just the numbers"
+     ],
+     "solve": "agree",
+     "ok": true
+    },
+    {
+     "kind": "numbers",
+     "stem": "An ideal gas has a volume of 18 ml, a temperature of 17 °C and a pressure of 150 kPa. The volume of the gas is reduced to 6 ml and the temperature is raised to 87 °C. What is the new pressure of the gas?",
+     "options": [
+      "450 kPa",
+      "560 kPa",
+      "900 kPa",
+      "36 kPa"
+     ],
+     "answer": "B",
+     "setting": "",
+     "quantities": [
+      {
+       "name": "V1",
+       "old": 15.0,
+       "new": 18.0,
+       "unit": "ml"
+      },
+      {
+       "name": "T1",
+       "old": 20.0,
+       "new": 17.0,
+       "unit": "°C"
+      },
+      {
+       "name": "p1",
+       "old": 100.0,
+       "new": 150.0,
+       "unit": "kPa"
+      },
+      {
+       "name": "V2",
+       "old": 5.0,
+       "new": 6.0,
+       "unit": "ml"
+      },
+      {
+       "name": "T2",
+       "old": 40.0,
+       "new": 87.0,
+       "unit": "°C"
+      }
+     ],
+     "expression": "p1*(V1/V2)*(T2+273)/(T1+273)",
+     "base": "a57300c9cf66",
+     "prompt_v": 101,
+     "problems": [],
+     "notes": [
+      "the wording changed a lot, not just the numbers"
+     ],
+     "solve": "agree",
+     "ok": true
+    }
+   ],
+   "control": true,
+   "base": "a57300c9cf66",
+   "calls": 1
+  },
+  {
+   "kind": "numbers",
+   "id": "p1a-752",
+   "original": {
+    "stem": "An object is projected vertically upwards at time t = 0. Air resistance is negligible. The object passes the same point above its starting position at times 2s and 8s. If g = 10 m s^{-2}, what is the initial speed of the object?",
+    "options": [
+     "50",
+     "30",
+     "25",
+     "4"
+    ],
+    "answer": "A"
+   },
+   "usd": 0.0214,
+   "applicable": true,
+   "reason": "",
+   "variants": [
+    {
+     "kind": "numbers",
+     "stem": "An object is projected vertically upwards at time t = 0. Air resistance is negligible. The object passes the same point above its starting position at times 3s and 11s. If g = 10 m s^{-2}, what is the initial speed of the object?",
+     "options": [
+      "70",
+      "40",
+      "35",
+      "3.7"
+     ],
+     "answer": "A",
+     "setting": "",
+     "quantities": [
+      {
+       "name": "t1",
+       "old": 2.0,
+       "new": 3.0,
+       "unit": "s"
+      },
+      {
+       "name": "t2",
+       "old": 8.0,
+       "new": 11.0,
+       "unit": "s"
+      }
+     ],
+     "expression": "10*(t1+t2)/2",
+     "base": "d190aca93951",
+     "prompt_v": 101,
+     "problems": [],
+     "notes": [
+      "check: corrected after the checks found: the correct answer is (almost) the same number as the original's"
+     ],
+     "solve": "agree",
+     "ok": true
+    },
+    {
+     "kind": "numbers",
+     "stem": "An object is projected vertically upwards at time t = 0. Air resistance is negligible. The object passes the same point above its starting position at times 1s and 5s. If g = 10 m s^{-2}, what is the initial speed of the object?",
+     "options": [
+      "30",
+      "18",
+      "15",
+      "4"
+     ],
+     "answer": "A",
+     "setting": "",
+     "quantities": [
+      {
+       "name": "t1",
+       "old": 2.0,
+       "new": 1.0,
+       "unit": "s"
+      },
+      {
+       "name": "t2",
+       "old": 8.0,
+       "new": 5.0,
+       "unit": "s"
+      }
+     ],
+     "expression": "10*(t1+t2)/2",
+     "base": "d190aca93951",
+     "prompt_v": 101,
+     "problems": [],
+     "notes": [],
+     "solve": "agree",
+     "ok": true
+    }
+   ],
+   "control": true,
+   "base": "d190aca93951",
+   "calls": 1
+  },
+  {
+   "kind": "numbers",
+   "id": "p1a-1074",
+   "original": {
+    "stem": "Two forces of magnitude 12 N and 24 N act at the same point. Which force cannot be the resultant of these forces?",
+    "options": [
+     "10 N",
+     "16 N",
+     "19 N",
+     "36 N"
+    ],
+    "answer": "A"
+   },
+   "usd": 0.001,
+   "applicable": false,
+   "reason": "Options are not computed from a single expression; the question asks which value lies outside a range, so the answer is not a single calculated number.",
+   "variants": [],
+   "control": null,
+   "base": "91bdeea6bd8b"
+  },
+  {
+   "kind": "numbers",
+   "id": "p1a-1208",
+   "original": {
+    "stem": "The diameter of a nucleus of a particular nuclide X is 12 fm. What is the nucleon number of X?",
+    "options": [
+     "5",
+     "10",
+     "125",
+     "155"
+    ],
+    "answer": "C"
+   },
+   "usd": 0.0164,
+   "applicable": true,
+   "reason": "",
+   "variants": [
+    {
+     "kind": "numbers",
+     "stem": "The diameter of a nucleus of a particular nuclide X is 10 fm. What is the nucleon number of X?",
+     "options": [
+      "4",
+      "8",
+      "72",
+      "90"
+     ],
+     "answer": "C",
+     "setting": "",
+     "quantities": [
+      {
+       "name": "d",
+       "old": 12.0,
+       "new": 10.0,
+       "unit": "fm"
+      }
+     ],
+     "expression": "(d/2/1.2)**3",
+     "base": "e03706ae636c",
+     "prompt_v": 101,
+     "problems": [],
+     "notes": [],
+     "solve": "agree",
+     "ok": true
+    },
+    {
+     "kind": "numbers",
+     "stem": "The diameter of a nucleus of a particular nuclide X is 14 fm. What is the nucleon number of X?",
+     "options": [
+      "6",
+      "12",
+      "198",
+      "247"
+     ],
+     "answer": "C",
+     "setting": "",
+     "quantities": [
+      {
+       "name": "d",
+       "old": 12.0,
+       "new": 14.0,
+       "unit": "fm"
+      }
+     ],
+     "expression": "(d/2/1.2)**3",
+     "base": "e03706ae636c",
+     "prompt_v": 101,
+     "problems": [
+      "solver: R0 = 1.2 fm is not given in the question text; it must come from the data booklet. 198 vs 199 is borderline but C is the closest option."
+     ],
+     "notes": [],
+     "solve": "problem",
+     "ok": false
+    },
+    {
+     "kind": "numbers",
+     "stem": "The diameter of a nucleus of a particular nuclide X is 14.4 fm. What is the nucleon number of X?",
+     "options": [
+      "6",
+      "12",
+      "216",
+      "246"
+     ],
+     "answer": "C",
+     "setting": "",
+     "quantities": [
+      {
+       "name": "d",
+       "old": 12.0,
+       "new": 14.4,
+       "unit": "fm"
+      }
+     ],
+     "expression": "(d/(2*1.2))**3",
+     "base": "e03706ae636c",
+     "prompt_v": 101,
+     "problems": [],
+     "notes": [],
+     "solve": "agree",
+     "ok": true
+    },
+    {
+     "kind": "numbers",
+     "stem": "The diameter of a nucleus of a particular nuclide X is 9.6 fm. What is the nucleon number of X?",
+     "options": [
+      "4",
+      "8",
+      "64",
+      "94"
+     ],
+     "answer": "C",
+     "setting": "",
+     "quantities": [
+      {
+       "name": "d",
+       "old": 12.0,
+       "new": 9.6,
+       "unit": "fm"
+      }
+     ],
+     "expression": "(d/(2*1.2))**3",
+     "base": "e03706ae636c",
+     "prompt_v": 101,
+     "problems": [
+      "not needed (enough variants already)"
+     ],
+     "notes": [],
+     "solve": "agree",
+     "ok": false
+    }
+   ],
+   "control": true,
+   "base": "e03706ae636c",
+   "calls": 2
+  },
+  {
+   "kind": "numbers",
+   "id": "p1a-1327",
+   "original": {
+    "stem": "Two forces act on an object in different directions. The magnitudes of the forces are 18 N and 27 N. The mass of the object is 9.0 kg. What is a possible value for the acceleration of the object?",
+    "options": [
+     "0 m s^{-2}",
+     "0.5 m s^{-2}",
+     "2.0 m s^{-2}",
+     "6.0 m s^{-2}"
+    ],
+    "answer": "C"
+   },
+   "usd": 0.0153,
+   "applicable": true,
+   "reason": "",
+   "variants": [
+    {
+     "kind": "numbers",
+     "stem": "Two forces act on an object in different directions. The magnitudes of the forces are 12 N and 20 N. The mass of the object is 4.0 kg. What is a possible value for the acceleration of the object?",
+     "options": [
+      "0 m s^{-2}",
+      "1.0 m s^{-2}",
+      "3.0 m s^{-2}",
+      "10.0 m s^{-2}"
+     ],
+     "answer": "C",
+     "setting": "",
+     "quantities": [
+      {
+       "name": "F1",
+       "old": 18.0,
+       "new": 12.0,
+       "unit": "N"
+      },
+      {
+       "name": "F2",
+       "old": 27.0,
+       "new": 20.0,
+       "unit": "N"
+      },
+      {
+       "name": "m",
+       "old": 9.0,
+       "new": 4.0,
+       "unit": "kg"
+      }
+     ],
+     "expression": "F1/m",
+     "base": "0c131f481c0b",
+     "prompt_v": 101,
+     "problems": [],
+     "notes": [],
+     "solve": "agree",
+     "ok": true
+    },
+    {
+     "kind": "numbers",
+     "stem": "Two forces act on an object in different directions. The magnitudes of the forces are 24 N and 40 N. The mass of the object is 6.0 kg. What is a possible value for the acceleration of the object?",
+     "options": [
+      "0 m s^{-2}",
+      "2.0 m s^{-2}",
+      "4.0 m s^{-2}",
+      "12.0 m s^{-2}"
+     ],
+     "answer": "C",
+     "setting": "",
+     "quantities": [
+      {
+       "name": "F1",
+       "old": 18.0,
+       "new": 24.0,
+       "unit": "N"
+      },
+      {
+       "name": "F2",
+       "old": 27.0,
+       "new": 40.0,
+       "unit": "N"
+      },
+      {
+       "name": "m",
+       "old": 9.0,
+       "new": 6.0,
+       "unit": "kg"
+      }
+     ],
+     "expression": "F1/m",
+     "base": "0c131f481c0b",
+     "prompt_v": 101,
+     "problems": [],
+     "notes": [],
+     "solve": "agree",
+     "ok": true
+    }
+   ],
+   "control": true,
+   "base": "0c131f481c0b",
+   "calls": 1
+  },
+  {
+   "kind": "numbers",
+   "id": "p1a-1668",
+   "original": {
+    "stem": "The input power of an electric motor is 200 W. It is used to raise a mass of 10 kg at constant speed. If the efficiency of the motor is 40 %, through what height will the mass be raised in 1 second?",
+    "options": [
+     "0.5 m",
+     "0.8 m",
+     "1.2 m",
+     "2.0 m"
+    ],
+    "answer": "B"
+   },
+   "usd": 0.0083,
+   "applicable": true,
+   "reason": "",
+   "variants": [
+    {
+     "kind": "numbers",
+     "stem": "The input power of an electric motor is 300 W. It is used to raise a mass of 15 kg at constant speed. If the efficiency of the motor is 60 %, through what height will the mass be raised in 1 second?",
+     "options": [
+      "0.8 m",
+      "1.2 m",
+      "1.8 m",
+      "2.5 m"
+     ],
+     "answer": "B",
+     "setting": "",
+     "quantities": [
+      {
+       "name": "P",
+       "old": 200.0,
+       "new": 300.0,
+       "unit": "W"
+      },
+      {
+       "name": "m",
+       "old": 10.0,
+       "new": 15.0,
+       "unit": "kg"
+      },
+      {
+       "name": "eff",
+       "old": 40.0,
+       "new": 60.0,
+       "unit": "%"
+      }
+     ],
+     "expression": "P*eff/100/(m*10)",
+     "base": "9136601fc5c7",
+     "prompt_v": 101,
+     "problems": [],
+     "notes": [],
+     "solve": "agree",
+     "ok": true
+    },
+    {
+     "kind": "numbers",
+     "stem": "The input power of an electric motor is 500 W. It is used to raise a mass of 20 kg at constant speed. If the efficiency of the motor is 80 %, through what height will the mass be raised in 1 second?",
+     "options": [
+      "1.0 m",
+      "2.0 m",
+      "2.5 m",
+      "3.2 m"
+     ],
+     "answer": "B",
+     "setting": "",
+     "quantities": [
+      {
+       "name": "P",
+       "old": 200.0,
+       "new": 500.0,
+       "unit": "W"
+      },
+      {
+       "name": "m",
+       "old": 10.0,
+       "new": 20.0,
+       "unit": "kg"
+      },
+      {
+       "name": "eff",
+       "old": 40.0,
+       "new": 80.0,
+       "unit": "%"
+      }
+     ],
+     "expression": "P*eff/100/(m*10)",
+     "base": "9136601fc5c7",
+     "prompt_v": 101,
+     "problems": [],
+     "notes": [],
+     "solve": "agree",
+     "ok": true
+    }
+   ],
+   "control": true,
+   "base": "9136601fc5c7",
+   "calls": 1
+  },
+  {
+   "kind": "numbers",
+   "id": "p1a-1967",
+   "original": {
+    "stem": "Light of wavelength 400 nm is incident normally on a diffraction grating. The slit separation of the diffraction grating is 1.0 μm.\n\nWhat is the greatest number of maxima that can be observed ?",
+    "options": [
+     "2",
+     "3",
+     "5",
+     "7"
+    ],
+    "answer": "C"
+   },
+   "usd": 0.036,
+   "applicable": true,
+   "reason": "",
+   "variants": [
+    {
+     "kind": "numbers",
+     "stem": "Light of wavelength 600 nm is incident normally on a diffraction grating. The slit separation of the diffraction grating is 3.3 μm.\n\nWhat is the greatest number of maxima that can be observed ?",
+     "options": [
+      "5",
+      "6",
+      "11",
+      "13"
+     ],
+     "answer": "C",
+     "setting": "",
+     "quantities": [
+      {
+       "name": "lam",
+       "old": 400.0,
+       "new": 600.0,
+       "unit": "nm"
+      },
+      {
+       "name": "d",
+       "old": 1.0,
+       "new": 3.3,
+       "unit": "μm"
+      }
+     ],
+     "expression": "2*d*1000/lam",
+     "base": "42ccea121804",
+     "prompt_v": 101,
+     "problems": [],
+     "notes": [
+      "check: corrected after the checks found: expression: only arithmetic is allowed"
+     ],
+     "solve": "agree",
+     "ok": true
+    },
+    {
+     "kind": "numbers",
+     "stem": "Light of wavelength 600 nm is incident normally on a diffraction grating. The slit separation of the diffraction grating is 2.0 μm.\n\nWhat is the greatest number of maxima that can be observed ?",
+     "options": [
+      "3",
+      "5",
+      "7",
+      "9"
+     ],
+     "answer": "C",
+     "setting": "",
+     "quantities": [
+      {
+       "name": "lam",
+       "old": 400.0,
+       "new": 600.0,
+       "unit": "nm"
+      },
+      {
+       "name": "d",
+       "old": 1.0,
+       "new": 2.0,
+       "unit": "μm"
+      }
+     ],
+     "expression": "2*((d*1000/lam-0.5) - atan(tan(pi*(d*1000/lam-0.5)))/pi)+1",
+     "base": "42ccea121804",
+     "prompt_v": 101,
+     "problems": [],
+     "notes": [
+      "check: corrected after the checks found: expression: only arithmetic is allowed"
+     ],
+     "solve": "agree",
+     "ok": true
+    }
+   ],
+   "control": true,
+   "base": "42ccea121804",
+   "calls": 1
+  },
+  {
+   "kind": "numbers",
+   "id": "p1a-2158",
+   "original": {
+    "stem": "In binary, the decimal number 20 is represented as",
+    "options": [
+     "11101",
+     "11000",
+     "10100",
+     "00010"
+    ],
+    "answer": "C"
+   },
+   "usd": 0.001,
+   "applicable": false,
+   "reason": "Options are binary strings, not plain numeric values; the answer is a number-base conversion, not a physics calculation with arithmetic expression.",
+   "variants": [],
+   "control": null,
+   "base": "ca3a39086ca4"
+  },
+  {
+   "kind": "numbers",
+   "id": "p1a-2408",
+   "original": {
+    "stem": "To retrieve information stored on a CD, light of wavelength 800 nm is used. To retrieve information stored on a DVD, light of wavelength 400 nm is used.\n\nWhich of the following gives the ratio (pit height of the CD)/(pit height of the DVD) ?",
+    "options": [
+     "8",
+     "2",
+     "1",
+     "0.5"
+    ],
+    "answer": "B"
+   },
+   "usd": 0.0083,
+   "applicable": true,
+   "reason": "",
+   "variants": [
+    {
+     "kind": "numbers",
+     "stem": "To retrieve information stored on a CD, light of wavelength 780 nm is used. To retrieve information stored on a DVD, light of wavelength 260 nm is used.\n\nWhich of the following gives the ratio (pit height of the CD)/(pit height of the DVD) ?",
+     "options": [
+      "9",
+      "3",
+      "1",
+      "0.33"
+     ],
+     "answer": "B",
+     "setting": "",
+     "quantities": [
+      {
+       "name": "l1",
+       "old": 800.0,
+       "new": 780.0,
+       "unit": "nm"
+      },
+      {
+       "name": "l2",
+       "old": 400.0,
+       "new": 260.0,
+       "unit": "nm"
+      }
+     ],
+     "expression": "l1/l2",
+     "base": "2c356baeb34b",
+     "prompt_v": 101,
+     "problems": [],
+     "notes": [
+      "check: 260 nm is ultraviolet; real DVD lasers use about 650 nm"
+     ],
+     "solve": "agree",
+     "ok": true
+    },
+    {
+     "kind": "numbers",
+     "stem": "To retrieve information stored on a CD, light of wavelength 900 nm is used. To retrieve information stored on a DVD, light of wavelength 300 nm is used.\n\nWhich of the following gives the ratio (pit height of the CD)/(pit height of the DVD) ?",
+     "options": [
+      "27",
+      "3",
+      "1",
+      "0.33"
+     ],
+     "answer": "B",
+     "setting": "",
+     "quantities": [
+      {
+       "name": "l1",
+       "old": 800.0,
+       "new": 900.0,
+       "unit": "nm"
+      },
+      {
+       "name": "l2",
+       "old": 400.0,
+       "new": 300.0,
+       "unit": "nm"
+      }
+     ],
+     "expression": "l1/l2",
+     "base": "2c356baeb34b",
+     "prompt_v": 101,
+     "problems": [],
+     "notes": [
+      "check: 900 nm and 300 nm are not real CD/DVD laser wavelengths; 300 nm is UV"
+     ],
+     "solve": "agree",
+     "ok": true
+    }
+   ],
+   "control": true,
+   "base": "2c356baeb34b",
+   "calls": 1
+  },
+  {
+   "kind": "numbers",
+   "id": "p1a-2573",
+   "original": {
+    "stem": "The half-life of a radioactive isotope is 10 days. What is the percentage of the sample remaining after 25 days?",
+    "options": [
+     "0%",
+     "18%",
+     "25%",
+     "40%"
+    ],
+    "answer": "B"
+   },
+   "usd": 0.0216,
+   "applicable": true,
+   "reason": "",
+   "variants": [
+    {
+     "kind": "numbers",
+     "stem": "The half-life of a radioactive isotope is 14 days. What is the percentage of the sample remaining after 21 days?",
+     "options": [
+      "0%",
+      "35%",
+      "50%",
+      "65%"
+     ],
+     "answer": "B",
+     "setting": "",
+     "quantities": [
+      {
+       "name": "T",
+       "old": 10.0,
+       "new": 14.0,
+       "unit": "days"
+      },
+      {
+       "name": "t",
+       "old": 25.0,
+       "new": 21.0,
+       "unit": "days"
+      }
+     ],
+     "expression": "100*0.5**(t/T)",
+     "base": "dd77013a57a6",
+     "prompt_v": 101,
+     "problems": [],
+     "notes": [
+      "check: corrected after the checks found: the correct answer is (almost) the same number as the original's"
+     ],
+     "solve": "agree",
+     "ok": true
+    },
+    {
+     "kind": "numbers",
+     "stem": "The half-life of a radioactive isotope is 8 days. What is the percentage of the sample remaining after 28 days?",
+     "options": [
+      "0%",
+      "9%",
+      "13%",
+      "35%"
+     ],
+     "answer": "B",
+     "setting": "",
+     "quantities": [
+      {
+       "name": "T",
+       "old": 10.0,
+       "new": 8.0,
+       "unit": "days"
+      },
+      {
+       "name": "t",
+       "old": 25.0,
+       "new": 28.0,
+       "unit": "days"
+      }
+     ],
+     "expression": "100*0.5**(t/T)",
+     "base": "dd77013a57a6",
+     "prompt_v": 101,
+     "problems": [],
+     "notes": [
+      "check: corrected after the checks found: the correct answer is (almost) the same number as the original's"
+     ],
+     "solve": "agree",
+     "ok": true
+    }
+   ],
+   "control": true,
+   "base": "dd77013a57a6",
+   "calls": 1
+  },
+  {
+   "kind": "numbers",
+   "id": "p1a-2774",
+   "original": {
+    "stem": "The rms voltage of a sinusoidal electricity supply is 110 V. The maximum potential difference during one cycle is",
+    "options": [
+     "220 V.",
+     "156 V.",
+     "110 V.",
+     "55 V."
+    ],
+    "answer": "B"
+   },
+   "usd": 0.0055,
+   "applicable": true,
+   "reason": "",
+   "variants": [
+    {
+     "kind": "numbers",
+     "stem": "The rms voltage of a sinusoidal electricity supply is 230 V. The maximum potential difference during one cycle is",
+     "options": [
+      "460 V.",
+      "325 V.",
+      "230 V.",
+      "115 V."
+     ],
+     "answer": "B",
+     "setting": "",
+     "quantities": [
+      {
+       "name": "V",
+       "old": 110.0,
+       "new": 230.0,
+       "unit": "V"
+      }
+     ],
+     "expression": "V*sqrt(2)",
+     "base": "60fc7257d428",
+     "prompt_v": 101,
+     "problems": [],
+     "notes": [],
+     "solve": "agree",
+     "ok": true
+    },
+    {
+     "kind": "numbers",
+     "stem": "The rms voltage of a sinusoidal electricity supply is 80 V. The maximum potential difference during one cycle is",
+     "options": [
+      "160 V.",
+      "113 V.",
+      "80 V.",
+      "40 V."
+     ],
+     "answer": "B",
+     "setting": "",
+     "quantities": [
+      {
+       "name": "V",
+       "old": 110.0,
+       "new": 80.0,
+       "unit": "V"
+      }
+     ],
+     "expression": "V*sqrt(2)",
+     "base": "60fc7257d428",
+     "prompt_v": 101,
+     "problems": [],
+     "notes": [],
+     "solve": "agree",
+     "ok": true
+    }
+   ],
+   "control": true,
+   "base": "60fc7257d428",
+   "calls": 1
+  },
+  {
+   "kind": "numbers",
+   "id": "p1a-2919",
+   "original": {
+    "stem": "The acceleration of free fall of a mass of 2.0 kg close to the surface of Mars is 3.6 m s^{-2}. What is the gravitational field strength at the surface of Mars in N kg^{-1}?",
+    "options": [
+     "1.8",
+     "3.6",
+     "7.2",
+     "9.8"
+    ],
+    "answer": "B"
+   },
+   "usd": 0.0071,
+   "applicable": true,
+   "reason": "",
+   "variants": [
+    {
+     "kind": "numbers",
+     "stem": "The acceleration of free fall of a mass of 3.5 kg close to the surface of Mars is 3.9 m s^{-2}. What is the gravitational field strength at the surface of Mars in N kg^{-1}?",
+     "options": [
+      "1.1",
+      "3.9",
+      "13.7",
+      "9.8"
+     ],
+     "answer": "B",
+     "setting": "",
+     "quantities": [
+      {
+       "name": "m",
+       "old": 2.0,
+       "new": 3.5,
+       "unit": "kg"
+      },
+      {
+       "name": "a",
+       "old": 3.6,
+       "new": 3.9,
+       "unit": "m s^{-2}"
+      }
+     ],
+     "expression": "a",
+     "base": "c8f1d7cc2bf1",
+     "prompt_v": 101,
+     "problems": [],
+     "notes": [],
+     "solve": "agree",
+     "ok": true
+    },
+    {
+     "kind": "numbers",
+     "stem": "The acceleration of free fall of a mass of 5.0 kg close to the surface of Mars is 3.3 m s^{-2}. What is the gravitational field strength at the surface of Mars in N kg^{-1}?",
+     "options": [
+      "0.66",
+      "3.3",
+      "16.5",
+      "9.8"
+     ],
+     "answer": "B",
+     "setting": "",
+     "quantities": [
+      {
+       "name": "m",
+       "old": 2.0,
+       "new": 5.0,
+       "unit": "kg"
+      },
+      {
+       "name": "a",
+       "old": 3.6,
+       "new": 3.3,
+       "unit": "m s^{-2}"
+      }
+     ],
+     "expression": "a",
+     "base": "c8f1d7cc2bf1",
+     "prompt_v": 101,
+     "problems": [],
+     "notes": [],
+     "solve": "agree",
+     "ok": true
+    }
+   ],
+   "control": true,
+   "base": "c8f1d7cc2bf1",
+   "calls": 1
+  },
+  {
+   "kind": "numbers",
+   "id": "p1a-3071",
+   "original": {
+    "stem": "The length of the side of a cube is 10.0 ±0.3 cm. What is the uncertainty in the volume of the cube?",
+    "options": [
+     "±0.027 cm^{3}",
+     "±2.7 cm^{3}",
+     "±9.0 cm^{3}",
+     "±90 cm^{3}"
+    ],
+    "answer": "D"
+   },
+   "usd": 0.017,
+   "applicable": true,
+   "reason": "",
+   "variants": [
+    {
+     "kind": "numbers",
+     "stem": "The length of the side of a cube is 20.0 ±0.4 cm. What is the uncertainty in the volume of the cube?",
+     "options": [
+      "±0.064 cm^{3}",
+      "±6.4 cm^{3}",
+      "±24 cm^{3}",
+      "±480 cm^{3}"
+     ],
+     "answer": "D",
+     "setting": "",
+     "quantities": [
+      {
+       "name": "L",
+       "old": 10.0,
+       "new": 20.0,
+       "unit": "cm"
+      },
+      {
+       "name": "dL",
+       "old": 0.3,
+       "new": 0.4,
+       "unit": "cm"
+      }
+     ],
+     "expression": "3*dL*L**2",
+     "base": "43e0689044e5",
+     "prompt_v": 101,
+     "problems": [],
+     "notes": [
+      "check: corrected after the checks found: the expression gives 480 for the new values, but the correct option shows 240"
+     ],
+     "solve": "agree",
+     "ok": true
+    },
+    {
+     "kind": "numbers",
+     "stem": "The length of the side of a cube is 5.0 ±0.2 cm. What is the uncertainty in the volume of the cube?",
+     "options": [
+      "±0.008 cm^{3}",
+      "±0.6 cm^{3}",
+      "±3.0 cm^{3}",
+      "±15 cm^{3}"
+     ],
+     "answer": "D",
+     "setting": "",
+     "quantities": [
+      {
+       "name": "L",
+       "old": 10.0,
+       "new": 5.0,
+       "unit": "cm"
+      },
+      {
+       "name": "dL",
+       "old": 0.3,
+       "new": 0.2,
+       "unit": "cm"
+      }
+     ],
+     "expression": "3*dL/L*L**3",
+     "base": "43e0689044e5",
+     "prompt_v": 101,
+     "problems": [],
+     "notes": [],
+     "solve": "agree",
+     "ok": true
+    }
+   ],
+   "control": true,
+   "base": "43e0689044e5",
+   "calls": 1
+  },
+  {
+   "kind": "numbers",
+   "id": "p1a-3498",
+   "original": {
+    "stem": "Which of the following is equivalent to a temperature of -100 °C?",
+    "options": [
+     "-373 K",
+     "-173 K",
+     "173 K",
+     "373 K"
+    ],
+    "answer": "C"
+   },
+   "usd": 0.0047,
+   "applicable": true,
+   "reason": "",
+   "variants": [
+    {
+     "kind": "numbers",
+     "stem": "Which of the following is equivalent to a temperature of -60 °C?",
+     "options": [
+      "-333 K",
+      "-213 K",
+      "213 K",
+      "333 K"
+     ],
+     "answer": "C",
+     "setting": "",
+     "quantities": [
+      {
+       "name": "T",
+       "old": -100.0,
+       "new": -60.0,
+       "unit": "°C"
+      }
+     ],
+     "expression": "T+273",
+     "base": "a0f59a714eff",
+     "prompt_v": 101,
+     "problems": [],
+     "notes": [],
+     "solve": "agree",
+     "ok": true
+    },
+    {
+     "kind": "numbers",
+     "stem": "Which of the following is equivalent to a temperature of -150 °C?",
+     "options": [
+      "-423 K",
+      "-123 K",
+      "123 K",
+      "423 K"
+     ],
+     "answer": "C",
+     "setting": "",
+     "quantities": [
+      {
+       "name": "T",
+       "old": -100.0,
+       "new": -150.0,
+       "unit": "°C"
+      }
+     ],
+     "expression": "T+273",
+     "base": "a0f59a714eff",
+     "prompt_v": 101,
+     "problems": [],
+     "notes": [],
+     "solve": "agree",
+     "ok": true
+    }
+   ],
+   "control": true,
+   "base": "a0f59a714eff",
+   "calls": 1
+  },
+  {
+   "kind": "numbers",
+   "id": "p1a-3629",
+   "original": {
+    "stem": "When ^{235}_{92}U is bombarded by neutrons, nuclear fission can occur. In one possible fission reaction, the two nuclides ^{141}_{56}Ba and ^{92}_{36}Kr are produced. How many additional neutrons are produced?",
+    "options": [
+     "3",
+     "2",
+     "1",
+     "0"
+    ],
+    "answer": "B"
+   },
+   "usd": 0.0013,
+   "applicable": false,
+   "reason": "Options are small integer neutron counts fixed by nuclear conservation laws; changing nuclides would yield a different, not purely numeric-variant, problem with limited distinct options.",
+   "variants": [],
+   "control": null,
+   "base": "d9d444d271a3"
+  },
+  {
+   "kind": "numbers",
+   "id": "p1a-3899",
+   "original": {
+    "stem": "An object accelerates uniformly from rest in a straight line. During the first 10 seconds it travels a total of 25 m. Its velocity at 10 s is",
+    "options": [
+     "5.0 m s^{-1}.",
+     "2.5 m s^{-1}.",
+     "0.5 m s^{-1}.",
+     "0.0 m s^{-1}."
+    ],
+    "answer": "A"
+   },
+   "usd": 0.0073,
+   "applicable": true,
+   "reason": "",
+   "variants": [
+    {
+     "kind": "numbers",
+     "stem": "An object accelerates uniformly from rest in a straight line. During the first 8.0 seconds it travels a total of 36 m. Its velocity at 8.0 s is",
+     "options": [
+      "9.0 m s^{-1}.",
+      "4.5 m s^{-1}.",
+      "0.5 m s^{-1}.",
+      "0.0 m s^{-1}."
+     ],
+     "answer": "A",
+     "setting": "",
+     "quantities": [
+      {
+       "name": "t",
+       "old": 10.0,
+       "new": 8.0,
+       "unit": "s"
+      },
+      {
+       "name": "s",
+       "old": 25.0,
+       "new": 36.0,
+       "unit": "m"
+      }
+     ],
+     "expression": "2*s/t",
+     "base": "beced085ff98",
+     "prompt_v": 101,
+     "problems": [],
+     "notes": [],
+     "solve": "agree",
+     "ok": true
+    },
+    {
+     "kind": "numbers",
+     "stem": "An object accelerates uniformly from rest in a straight line. During the first 6.0 seconds it travels a total of 21 m. Its velocity at 6.0 s is",
+     "options": [
+      "7.0 m s^{-1}.",
+      "3.5 m s^{-1}.",
+      "0.3 m s^{-1}.",
+      "0.0 m s^{-1}."
+     ],
+     "answer": "A",
+     "setting": "",
+     "quantities": [
+      {
+       "name": "t",
+       "old": 10.0,
+       "new": 6.0,
+       "unit": "s"
+      },
+      {
+       "name": "s",
+       "old": 25.0,
+       "new": 21.0,
+       "unit": "m"
+      }
+     ],
+     "expression": "2*s/t",
+     "base": "beced085ff98",
+     "prompt_v": 101,
+     "problems": [],
+     "notes": [],
+     "solve": "agree",
+     "ok": true
+    }
+   ],
+   "control": true,
+   "base": "beced085ff98",
+   "calls": 1
+  },
+  {
+   "kind": "numbers",
+   "id": "p1a-4357",
+   "original": {
+    "stem": "The radius of a loop is measured to be (10.0±0.5) cm. Which of the following is the best estimate of the uncertainty in the calculated area of the loop?",
+    "options": [
+     "0.25 %",
+     "5 %",
+     "10 %",
+     "25 %"
+    ],
+    "answer": "C"
+   },
+   "usd": 0.0072,
+   "applicable": true,
+   "reason": "",
+   "variants": [
+    {
+     "kind": "numbers",
+     "stem": "The radius of a loop is measured to be (20.0±0.8) cm. Which of the following is the best estimate of the uncertainty in the calculated area of the loop?",
+     "options": [
+      "0.16 %",
+      "4 %",
+      "8 %",
+      "16 %"
+     ],
+     "answer": "C",
+     "setting": "",
+     "quantities": [
+      {
+       "name": "r",
+       "old": 10.0,
+       "new": 20.0,
+       "unit": "cm"
+      },
+      {
+       "name": "dr",
+       "old": 0.5,
+       "new": 0.8,
+       "unit": "cm"
+      }
+     ],
+     "expression": "2*dr/r*100",
+     "base": "05eeb274d7ff",
+     "prompt_v": 101,
+     "problems": [],
+     "notes": [],
+     "solve": "agree",
+     "ok": true
+    },
+    {
+     "kind": "numbers",
+     "stem": "The radius of a loop is measured to be (8.0±0.6) cm. Which of the following is the best estimate of the uncertainty in the calculated area of the loop?",
+     "options": [
+      "0.56 %",
+      "7.5 %",
+      "15 %",
+      "56 %"
+     ],
+     "answer": "C",
+     "setting": "",
+     "quantities": [
+      {
+       "name": "r",
+       "old": 10.0,
+       "new": 8.0,
+       "unit": "cm"
+      },
+      {
+       "name": "dr",
+       "old": 0.5,
+       "new": 0.6,
+       "unit": "cm"
+      }
+     ],
+     "expression": "2*dr/r*100",
+     "base": "05eeb274d7ff",
+     "prompt_v": 101,
+     "problems": [],
+     "notes": [],
+     "solve": "agree",
+     "ok": true
+    }
+   ],
+   "control": true,
+   "base": "05eeb274d7ff",
+   "calls": 1
+  },
+  {
+   "kind": "numbers",
+   "id": "p1a-4881",
+   "original": {
+    "stem": "An ideal gas is kept in a container of fixed volume at a temperature of 30 °C and a pressure of 6.0 atm. The gas is heated at constant volume to a temperature of 330 °C. The new pressure of the gas is about",
+    "options": [
+     "0.60 atm.",
+     "3.0 atm.",
+     "12 atm.",
+     "66 atm."
+    ],
+    "answer": "C"
+   },
+   "usd": 0.0086,
+   "applicable": true,
+   "reason": "",
+   "variants": [
+    {
+     "kind": "numbers",
+     "stem": "An ideal gas is kept in a container of fixed volume at a temperature of 20 °C and a pressure of 4.0 atm. The gas is heated at constant volume to a temperature of 440 °C. The new pressure of the gas is about",
+     "options": [
+      "0.19 atm.",
+      "2.0 atm.",
+      "9.8 atm.",
+      "88 atm."
+     ],
+     "answer": "C",
+     "setting": "",
+     "quantities": [
+      {
+       "name": "T1",
+       "old": 30.0,
+       "new": 20.0,
+       "unit": "°C"
+      },
+      {
+       "name": "P1",
+       "old": 6.0,
+       "new": 4.0,
+       "unit": "atm"
+      },
+      {
+       "name": "T2",
+       "old": 330.0,
+       "new": 440.0,
+       "unit": "°C"
+      }
+     ],
+     "expression": "P1*(T2+273)/(T1+273)",
+     "base": "ad0ebc9f61ad",
+     "prompt_v": 101,
+     "problems": [],
+     "notes": [],
+     "solve": "agree",
+     "ok": true
+    },
+    {
+     "kind": "numbers",
+     "stem": "An ideal gas is kept in a container of fixed volume at a temperature of 50 °C and a pressure of 3.0 atm. The gas is heated at constant volume to a temperature of 250 °C. The new pressure of the gas is about",
+     "options": [
+      "0.65 atm.",
+      "1.9 atm.",
+      "4.8 atm.",
+      "15 atm."
+     ],
+     "answer": "C",
+     "setting": "",
+     "quantities": [
+      {
+       "name": "T1",
+       "old": 30.0,
+       "new": 50.0,
+       "unit": "°C"
+      },
+      {
+       "name": "P1",
+       "old": 6.0,
+       "new": 3.0,
+       "unit": "atm"
+      },
+      {
+       "name": "T2",
+       "old": 330.0,
+       "new": 250.0,
+       "unit": "°C"
+      }
+     ],
+     "expression": "P1*(T2+273)/(T1+273)",
+     "base": "ad0ebc9f61ad",
+     "prompt_v": 101,
+     "problems": [],
+     "notes": [],
+     "solve": "agree",
+     "ok": true
+    }
+   ],
+   "control": true,
+   "base": "ad0ebc9f61ad",
+   "calls": 1
+  },
+  {
+   "kind": "context",
+   "id": "p1a-103",
+   "original": {
+    "stem": "Charge is moving in a wire that is at right angles to a uniform magnetic field.\n\nThe length of the wire is 0.32 m.\n\nWhen the current in the wire is increased by 5.0 A, the force acting on the wire increases by 4.0 mN.\n\nWhat is the strength of the magnetic field?",
+    "options": [
+     "2.5 mT",
+     "25 mT",
+     "40 T",
+     "40 kT"
+    ],
+    "answer": "A"
+   },
+   "usd": 0.0115,
+   "applicable": true,
+   "reason": "",
+   "variants": [
+    {
+     "kind": "context",
+     "stem": "A straight copper rod in a laboratory demonstration carries a current and is placed at right angles to a uniform magnetic field between the poles of a large magnet.\n\nThe length of the rod in the field is 0.32 m.\n\nWhen the current in the rod is increased by 5.0 A, the magnetic force on the rod increases by 4.0 mN.\n\nWhat is the strength of the magnetic field?",
+     "options": [
+      "2.5 mT",
+      "25 mT",
+      "40 T",
+      "40 kT"
+     ],
+     "answer": "A",
+     "setting": "Copper rod between magnet poles in a lab",
+     "quantities": [],
+     "expression": "",
+     "base": "4cca0cc4ee38",
+     "prompt_v": 101,
+     "problems": [],
+     "notes": [],
+     "solve": "agree",
+     "ok": true
+    },
+    {
+     "kind": "context",
+     "stem": "A straight section of cable inside a model electric train track system carries current at right angles to a uniform magnetic field produced by a long row of magnets.\n\nThe length of the cable section in the field is 0.32 m.\n\nThe current in the cable is raised by 5.0 A, and the force on this section of cable increases by 4.0 mN.\n\nWhat is the strength of the magnetic field?",
+     "options": [
+      "2.5 mT",
+      "25 mT",
+      "40 T",
+      "40 kT"
+     ],
+     "answer": "A",
+     "setting": "Cable section near magnets in a model train",
+     "quantities": [],
+     "expression": "",
+     "base": "4cca0cc4ee38",
+     "prompt_v": 101,
+     "problems": [],
+     "notes": [],
+     "solve": "agree",
+     "ok": true
+    }
+   ],
+   "control": true,
+   "base": "4cca0cc4ee38",
+   "calls": 1
+  },
+  {
+   "kind": "context",
+   "id": "p1a-2158",
+   "original": {
+    "stem": "In binary, the decimal number 20 is represented as",
+    "options": [
+     "11101",
+     "11000",
+     "10100",
+     "00010"
+    ],
+    "answer": "C"
+   },
+   "usd": 0.0042,
+   "applicable": true,
+   "reason": "",
+   "variants": [
+    {
+     "kind": "context",
+     "stem": "A school locker system stores the number of a locker in binary. The decimal locker number 20 is stored as",
+     "options": [
+      "11101",
+      "11000",
+      "10100",
+      "00010"
+     ],
+     "answer": "C",
+     "setting": "School locker numbering in binary",
+     "quantities": [],
+     "expression": "",
+     "base": "ca3a39086ca4",
+     "prompt_v": 101,
+     "problems": [],
+     "notes": [],
+     "solve": "agree",
+     "ok": true
+    },
+    {
+     "kind": "context",
+     "stem": "A digital scoreboard at a basketball game sends the score to its display as a binary code. When the team has 20 points, the code sent is",
+     "options": [
+      "11101",
+      "11000",
+      "10100",
+      "00010"
+     ],
+     "answer": "C",
+     "setting": "Basketball scoreboard binary code",
+     "quantities": [],
+     "expression": "",
+     "base": "ca3a39086ca4",
+     "prompt_v": 101,
+     "problems": [],
+     "notes": [],
+     "solve": "agree",
+     "ok": true
+    }
+   ],
+   "control": true,
+   "base": "ca3a39086ca4",
+   "calls": 1
+  },
+  {
+   "kind": "context",
+   "id": "p1a-4227",
+   "original": {
+    "stem": "The distance between the 0°C and 100°C marks on a mercury-in-glass thermometer is 20 cm. When the thermometer bulb is placed in a mixture of ice and salt, the mercury level is 4 cm below the 0°C mark. The temperature of the mixture is",
+    "options": [
+     "+20°C.",
+     "+5°C.",
+     "-5°C.",
+     "-20°C."
+    ],
+    "answer": "D"
+   },
+   "usd": 0.007,
+   "applicable": true,
+   "reason": "",
+   "variants": [
+    {
+     "kind": "context",
+     "stem": "The distance between the 0°C and 100°C marks on an alcohol-in-glass thermometer is 20 cm. The thermometer bulb is placed in a freezer compartment, and the alcohol level is 4 cm below the 0°C mark. The temperature inside the freezer is",
+     "options": [
+      "+20°C.",
+      "+5°C.",
+      "-5°C.",
+      "-20°C."
+     ],
+     "answer": "D",
+     "setting": "Alcohol thermometer in a freezer",
+     "quantities": [],
+     "expression": "",
+     "base": "0cdf91a85b55",
+     "prompt_v": 101,
+     "problems": [],
+     "notes": [],
+     "solve": "agree",
+     "ok": true
+    },
+    {
+     "kind": "context",
+     "stem": "A student marks the 0°C and 100°C points on a homemade liquid thermometer and finds they are 20 cm apart. The scale is evenly spaced. The student places the bulb in a bucket of snow mixed with road salt, and the liquid level falls to 4 cm below the 0°C mark. The temperature of the snow and salt mixture is",
+     "options": [
+      "+20°C.",
+      "+5°C.",
+      "-5°C.",
+      "-20°C."
+     ],
+     "answer": "D",
+     "setting": "Homemade thermometer in salted snow",
+     "quantities": [],
+     "expression": "",
+     "base": "0cdf91a85b55",
+     "prompt_v": 101,
+     "problems": [],
+     "notes": [],
+     "solve": "agree",
+     "ok": true
+    }
+   ],
+   "control": true,
+   "base": "0cdf91a85b55",
+   "calls": 1
+  },
+  {
+   "kind": "context",
+   "id": "p1a-791",
+   "original": {
+    "stem": "What is the best estimate for the diameter of a helium nucleus?",
+    "options": [
+     "10^{-21} m",
+     "10^{-18} m",
+     "10^{-15} m",
+     "10^{-10} m"
+    ],
+    "answer": "C"
+   },
+   "usd": 0.0009,
+   "applicable": false,
+   "reason": "The question tests recall of a specific physical size (helium nucleus diameter); changing the object would change the physics and the answer.",
+   "variants": [],
+   "control": null,
+   "base": "60df2327bdcb"
+  },
+  {
+   "kind": "context",
+   "id": "p1a-1474",
+   "original": {
+    "stem": "P and Q are two moons of equal densities orbiting a planet. The orbital radius of P is twice the orbital radius of Q. The volume of P is half that of Q. The force exerted by the planet on P is F. What is the force exerted by the planet on Q?",
+    "options": [
+     "F",
+     "2F",
+     "4F",
+     "8F"
+    ],
+    "answer": "D"
+   },
+   "usd": 0.0082,
+   "applicable": true,
+   "reason": "",
+   "variants": [
+    {
+     "kind": "context",
+     "stem": "X and Y are two asteroids of equal densities orbiting a star. The orbital radius of X is twice the orbital radius of Y. The volume of X is half that of Y. The force exerted by the star on X is F. What is the force exerted by the star on Y?",
+     "options": [
+      "F",
+      "2F",
+      "4F",
+      "8F"
+     ],
+     "answer": "D",
+     "setting": "Asteroids orbiting a star",
+     "quantities": [],
+     "expression": "",
+     "base": "f9ca6d5a0697",
+     "prompt_v": 101,
+     "problems": [],
+     "notes": [
+      "check: Asteroids with volumes this large relative to a star's orbit is fine; none unrealistic."
+     ],
+     "solve": "agree",
+     "ok": true
+    },
+    {
+     "kind": "context",
+     "stem": "Two artificial satellites, M and N, are made of the same material so their densities are equal. They orbit the same Earth-like planet. The orbital radius of M is twice the orbital radius of N, and the volume of M is half the volume of N. The gravitational force exerted by the planet on M is F. What is the gravitational force exerted by the planet on N?",
+     "options": [
+      "F",
+      "2F",
+      "4F",
+      "8F"
+     ],
+     "answer": "D",
+     "setting": "Satellites of equal density orbiting a planet",
+     "quantities": [],
+     "expression": "",
+     "base": "f9ca6d5a0697",
+     "prompt_v": 101,
+     "problems": [],
+     "notes": [
+      "check: M being twice the orbital radius with the same-material satellite is fine; nothing unrealistic."
+     ],
+     "solve": "agree",
+     "ok": true
+    }
+   ],
+   "control": true,
+   "base": "f9ca6d5a0697",
+   "calls": 1
+  },
+  {
+   "kind": "context",
+   "id": "p1a-2294",
+   "original": {
+    "stem": "Which of the following energy sources results from the solar energy incident on Earth?",
+    "options": [
+     "Nuclear fission",
+     "Wind energy",
+     "Nuclear fusion",
+     "Geothermal energy"
+    ],
+    "answer": "B"
+   },
+   "usd": 0.0009,
+   "applicable": false,
+   "reason": "The question tests factual knowledge about energy sources; changing the context would not preserve the physics being tested.",
+   "variants": [],
+   "control": null,
+   "base": "c04582fcb4f4"
+  },
+  {
+   "kind": "context",
+   "id": "p1a-2850",
+   "original": {
+    "stem": "The electric field strength between two oppositely charged parallel plates",
+    "options": [
+     "has the same value everywhere between the two plates.",
+     "decreases from the positive plate to the negative plate.",
+     "is larger at the edges than in the centre.",
+     "is smaller at the edges than in the centre."
+    ],
+    "answer": "D"
+   },
+   "usd": 0.0011,
+   "applicable": false,
+   "reason": "The question tests the field of a parallel-plate capacitor, including edge effects; any new context would still be the same plates, so only a trivial rewording is possible.",
+   "variants": [],
+   "control": null,
+   "base": "1a0e8227408d"
+  },
+  {
+   "kind": "context",
+   "id": "p1a-3379",
+   "original": {
+    "stem": "What is the unit for surface heat capacity?",
+    "options": [
+     "N m^{-2} K^{-1}",
+     "kg m s^{-2} K^{-1}",
+     "kg s^{-2} K^{-1}",
+     "N m^{-3} K^{-1}"
+    ],
+    "answer": "C"
+   },
+   "usd": 0.001,
+   "applicable": false,
+   "reason": "The question tests a unit for a specific quantity, surface heat capacity; changing the context would not change the physics, but there is no scenario to vary.",
+   "variants": [],
+   "control": null,
+   "base": "964a8b0fb5af"
+  },
+  {
+   "kind": "context",
+   "id": "p1a-3999",
+   "original": {
+    "stem": "X-rays can be produced by the collision of high energy electrons with",
+    "options": [
+     "a metal.",
+     "a gas.",
+     "photons.",
+     "neutrinos."
+    ],
+    "answer": "A"
+   },
+   "usd": 0.0009,
+   "applicable": false,
+   "reason": "The question tests specific recall of how X-rays are produced (electrons hitting a metal target); a different context would change the physics.",
+   "variants": [],
+   "control": null,
+   "base": "d689ad06a57d"
+  },
+  {
+   "kind": "context",
+   "id": "p1a-4542",
+   "original": {
+    "stem": "Monochromatic light crosses the boundary between two media. Which of the following quantities is always the same for the light in both media?",
+    "options": [
+     "Amplitude",
+     "Frequency",
+     "Speed",
+     "Wavelength"
+    ],
+    "answer": "B"
+   },
+   "usd": 0.0062,
+   "applicable": true,
+   "reason": "",
+   "variants": [
+    {
+     "kind": "context",
+     "stem": "A sound wave of a single pure note travels from air into a swimming pool of water. Which of the following quantities is always the same for the wave in both media?",
+     "options": [
+      "Amplitude",
+      "Frequency",
+      "Speed",
+      "Wavelength"
+     ],
+     "answer": "B",
+     "setting": "Pure sound note passing from air into water",
+     "quantities": [],
+     "expression": "",
+     "base": "e8288c14dae3",
+     "prompt_v": 101,
+     "problems": [],
+     "notes": [],
+     "solve": "agree",
+     "ok": true
+    },
+    {
+     "kind": "context",
+     "stem": "A series of water waves of one steady frequency moves from deep water onto a shallow sandbank in a bay. Which of the following quantities is always the same for the waves in the deep and shallow regions?",
+     "options": [
+      "Height of the wave crests",
+      "Number of waves passing a fixed point each second",
+      "Speed of the waves",
+      "Distance between neighbouring crests"
+     ],
+     "answer": "B",
+     "setting": "Water waves moving from deep to shallow water",
+     "quantities": [],
+     "expression": "",
+     "base": "e8288c14dae3",
+     "prompt_v": 101,
+     "problems": [],
+     "notes": [],
+     "solve": "agree",
+     "ok": true
+    }
+   ],
+   "control": true,
+   "base": "e8288c14dae3",
+   "calls": 1
+  }
+ ],
+ "usd": 0.2603
+}
