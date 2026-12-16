@@ -19,9 +19,8 @@ from common import load_config  # noqa: E402
 REPORTS = HERE.parent / "pilot-reports"
 # the full (not compact) pilot reports that hold variant text, and the bank each one was made for
 KNOWN = {
-    "physics-p4": ["alternatives-structured-pilot2.json", "alternatives-structured-pilot3.json", "alternatives-figures-pilot.json",
-                   "alternatives-figures-pilot2.json", "alternatives-figures-pilot3.json", "alternatives-figures-pilot4.json"],
-    "physics-p2": ["alternatives-pilot2.json", "alternatives-pilot3.json", "alternatives-smoke.json"],
+    "physics-p2": ["alternatives-p2-trial1.json", "alternatives-p2-trial2.json"],
+    "physics-p1a": ["alternatives-pilot.json"],
 }
 
 
