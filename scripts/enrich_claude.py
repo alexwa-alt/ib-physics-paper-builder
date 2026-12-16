@@ -34,7 +34,7 @@ from tag_claude import (SEP, gh_output, image_block, image_tokens, make_client, 
 SECTION = "enrich"
 FIELDS = ("context", "tables", "figures", "parts", "mark_scheme", "concepts")
 
-PROMPT = """You are making an exact text copy of one Cambridge IGCSE {subject} ({code}) {paper} question and its mark scheme from page images, \
+PROMPT = """You are making an exact text copy of one IB Diploma {subject} ({code}) {paper} question (it may be set at SL, HL or both) and its mark scheme from page images, \
 so that a program can read it without seeing the pictures. Accuracy matters more than style: copy, never improve, summarise \
 or correct. The images are first the QUESTION pages (in order), then the MARK SCHEME pages (if any).
 
@@ -59,8 +59,13 @@ the words printed beside its own label, even if it reads as an unfinished senten
 - Figures: describe only what you can see. Read values carefully; if you cannot read one, write "unclear" rather than guess. \
 Never invent data. Photographs of apparatus: say what is shown and any labels. Tables are copied in "tables", not described again here.
 - Words that were typed into answer spaces (dotted lines, boxes) are not part of the question: leave them out.
-- Mark scheme: one entry per part. Keep a separate list item for each mark point; a line with several alternative \
-answers is one item. If there are no mark scheme images, use [].
+- Mark scheme (IB layout: columns Question / Answers / Notes / Total). One entry per part, with "marks" the part's Total. \
+Write one list item for EACH MARK, so a part worth 3 marks has exactly 3 items: a row that says "Award [2] for ..." and lists two \
+separate creditable points gives two items; one idea carrying [2] (a calculation) is split into its stages (the method or \
+substitution, then the answer). Copy each point as printed, followed by its notes: accept / ignore, "ECF" (error carried \
+forward), "OWTTE" (or words to that effect), "Allow ...", "Do not allow ...", alternative answers separated by "OR". Several \
+alternative answers for one mark are ONE item. Keep bracketed "[1]" marks out of the wording. If there are no mark scheme \
+images, use [].
 - Use plain text. Write chemical formulae, powers and units as they read (e.g. H2O, 10^3, m/s^2). Do not use LaTeX.
 - Ignore running headers and footers, barcodes, copyright lines and page numbers.
 
@@ -111,7 +116,7 @@ def structured_banks(cfg, only=None):
 
 
 def paper_name(b):
-    return "Paper 4 (Theory)" if b["cfg"].get("focus") == "theory" else "Paper 6 (Alternative to Practical)"
+    return f"Paper {b['cfg'].get('label', '?')} ({b['cfg'].get('long', 'structured questions')})"   # e.g. Paper 2 (Structured questions)
 
 
 def pending(b, variant, retry=False):
