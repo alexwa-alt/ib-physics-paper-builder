@@ -95,12 +95,6 @@ on:
         type: choice
         options: ["no", "yes"]
         default: "no"
-      bench:
-        description: "Speed test of the real job: questions written with 1 worker and then with N (0 = skip)"
-        default: "0"
-      parallel:
-        description: "Workers for the speed test"
-        default: "4"
       name:
         description: "Report file name (without extension)"
         default: "alternatives-structured-pilot"
@@ -170,13 +164,13 @@ jobs:
           E2E: ${{ inputs.e2e }}
           FIGURES: ${{ inputs.figures }}
           CHAINS: ${{ inputs.chains }}
-          BENCH: ${{ inputs.bench }}
+          BENCH: "0"
           WORKERS: ${{ inputs.workers }}
           OFFSET: ${{ inputs.offset }}
           IDS: ${{ inputs.ids }}
           STORE: ${{ inputs.store }}
           COMPACT: ${{ inputs.compact }}
-          PARALLEL: ${{ inputs.parallel }}
+          PARALLEL: "4"
           NAME: ${{ inputs.name }}
         run: |
           python scripts/alternatives_structured_pilot.py --bank "$BANK" --both "$BOTH" --numbers "$NUMBERS" --context "$CONTEXT" --variants "$VARIANTS" \
