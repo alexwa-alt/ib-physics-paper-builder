@@ -216,11 +216,17 @@ def main():
         cv = control_values(row["prep"])
         c_ok = compare(cv, ctrl.answers) if ctrl else {}
         bad, checked = [], 0
+        row["solver_log"] = {"original_markscheme_values": {k: v for k, v in cv.items()},
+                             "original_solver": ({sv.lab(a.label): str(a.answer)[:300] for a in ctrl.answers} if ctrl else None),
+                             "original_solver_matched_markscheme": c_ok, "variants": []}
         for k, (var, _, _) in enumerate(row["variants"][:args.solve]):
             s = answers.get(f"{safe(qid)}_v{k}")
             if s is None:
                 continue
-            res = compare(part_values(var), s.answers)
+            pv = part_values(var)
+            res = compare(pv, s.answers)
+            row["solver_log"]["variants"].append({"variant": k, "computed": pv, "solver": {sv.lab(a.label): str(a.answer)[:300] for a in s.answers},
+                                                  "matched": res, "working": {sv.lab(p_["label"]): (p_.get("working") or "")[:300] for p_ in var["parts"]}})
             for lab, okp in res.items():
                 checked += 1
                 if not okp and c_ok.get(lab, True):          # the solver got the original's part right but not this one
@@ -277,7 +283,7 @@ def report(args, rows, runner, engine, prices, secs):
     (OUT / f"{args.name}.md").write_text("\n".join(md) + "\n", encoding="utf-8")
     js = {"stats": {"questions": n, "valid": len(valid), "variants": nv, "usd": round(usd, 3), "batch": batched, "outcomes": dict(tried)},
           "rows": [{"id": r["id"], "status": r["status"], "rounds": r["rounds"], "variants": len(r["variants"]), "problems": r["problems"][:4],
-                    "params": len(r["tpl"].params) if r["tpl"] else 0} for r in rows.values()]}
+                    "params": len(r["tpl"].params) if r["tpl"] else 0, "solver_log": r.get("solver_log")} for r in rows.values()]}
     (OUT / f"{args.name}.json").write_text(json.dumps(js, indent=1) + "\n", encoding="utf-8")
     print("\n".join(md[:12]))
     print(f"Report: pilot-reports/{args.name}.md")
