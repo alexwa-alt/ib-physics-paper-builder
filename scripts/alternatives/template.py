@@ -94,7 +94,7 @@ class Template(BaseModel):
     parts: list[TPart]
 
 
-RULES = """You turn one Cambridge IGCSE {subject} structured question (with its mark scheme) into a PARAMETRIC TEMPLATE: the question as text with \
+RULES = """You turn one IB Diploma {subject} (SL and HL) structured question (with its mark scheme) into a PARAMETRIC TEMPLATE: the question as text with \
 placeholders, so that code can print it with many different sets of input values. You are given the original question and mark scheme.
 
 How to write the template:
@@ -113,7 +113,7 @@ How to write the template:
   can contradict another value. In the opening text too: it must contain exactly the original's numbers when the original's values are filled in. Words that name a number ("double", "half") are not parameters; leave them as they are, but only if they stay true \
   for every allowed value (otherwise make the multiple a formula).
 - Keep EVERY part, with the original's labels (written exactly), order and marks, and the original's wording except where a number is. \
-  `marks` equals the number of `mark_points`: one entry per mark in Cambridge style (C1, M1, A1, B1; 'accept'/'ignore'). Where the mark scheme shows \
+  `marks` equals the number of `mark_points`: one entry per mark in IB style (the creditable point, then its notes: 'OR', 'ECF', 'OWTTE', 'Allow', 'Do not allow'; never C1, M1, A1, B1). Where the mark scheme shows \
   working such as '0.45 x 9.8 = 4.4', write it with placeholders so every value in it is the variant's own.
 - A part that is a calculation has `working`: ONE arithmetic expression over placeholders that gives the final value (for example '{{m}} * 9.8 * {{h}}'); \
   where it uses an earlier answer write that answer's placeholder. In `working` use only + - * / ** brackets, sqrt and pi: put any other function \

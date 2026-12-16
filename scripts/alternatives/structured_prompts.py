@@ -1,7 +1,7 @@
 """Instructions for rewriting structured questions. The fixed rules come first so they can be cached (see generate.fixed)."""
 import json
 
-COMMON = """You rewrite Cambridge IGCSE {subject} structured (written) questions and their mark schemes so that students who \
+COMMON = """You rewrite IB Diploma {subject} (SL and HL) structured (written) questions and their mark schemes so that students who \
 sit the same test on different days cannot pass answers on. You are given one question as text, with its mark scheme.
 
 The rewritten question must be a complete, ready-to-print question and mark scheme:
@@ -11,8 +11,11 @@ The rewritten question must be a complete, ready-to-print question and mark sche
   '(a)(i)' and '(a)(ii)'): keep them, with 0 marks and no mark points. Do not merge, drop or add parts.
   A part that is recall or explanation stays as it is unless the new setting forces a rewording.
 - `marks` equals the number of `mark_points` for each part, exactly: if a part is worth 3 marks write exactly 3 entries (split a \
-  point worth two marks into two entries). One entry per mark, in Cambridge mark scheme style (C1 for a \
-  method mark, M1, A1, B1; 'OR' for alternatives; 'ecf' when an error carried forward is allowed; 'accept' / 'ignore').
+  point worth two marks into two entries). One entry per mark, in IB mark scheme style: the creditable \
+  point as the scheme's Answers column would print it, with its Notes after it ('OR' between alternative answers; 'ECF' when an error \
+  carried forward is allowed; 'OWTTE' when words to that effect are accepted; 'Allow ...' / 'Do not allow ...'). Do NOT use the \
+  Cambridge labels C1, M1, A1, B1. A calculation worth [2] or [3] is split into its stages (the method or substitution, then the \
+  answer), one entry each.
 - For every part that is a calculation, put in `working` ONE plain arithmetic expression (numbers, + - * / ^ and brackets, \
   sqrt, pi) that gives the correct final value, in the unit the mark scheme uses. It is only an expression: no '=' sign, no \
   units, no words, no second step. Write powers of ten as 1.6e-19 or 3e8. The mark scheme must contain that value.
@@ -29,6 +32,11 @@ The rewritten question must be a complete, ready-to-print question and mark sche
 sentence that introduces the list, then put the options on a NEW LINE under it (a line break in `text`), separated by spaces. \
 They are printed in bold.
 - Write complete text. Never abbreviate with '...'. Use powers and subscripts with braces: m/s^{{2}}, 10^{{3}}, H_{{2}}O. No LaTeX.
+- LEVEL: the question keeps its level. An SL question must stay within SL content; never bring in an HL-only idea, quantity or method \
+  (for example rotational dynamics, relativistic transformations, induction calculations, fusion binding-energy curves) that the original does not use.
+- UNCERTAINTIES AND SIGNIFICANT DIGITS: where the original gives a value with an uncertainty (± or a percentage) keep the same form and the same \
+  number of significant digits, and recompute every propagated or percentage uncertainty from the new values.
+- IB DATA BOOKLET: the IB physics data booklet is available to students in the exam. Its values (g = 9.81 m s^{{-2}} unless the original uses 9.8 or 10, c, h, e, G, k_B, N_A, R, the particle masses, the permittivity and Coulomb constants, the nuclear radius constant R_{{0}} = 1.2 fm and so on) are CONSTANTS: never change them, never count them as inputs, and a student may use them even when the question does not print them.
 - `changed`: list each value or setting you changed, for the teacher.
 - First decide `applicable`: false if the task below cannot be done without breaking the physics/chemistry/biology or the marks. \
   Say why in `reason`.
@@ -63,17 +71,17 @@ BOTH = """
 
 TASK: DIFFERENT NUMBERS AND A DIFFERENT CONTEXT. Do both of the following, together.""" + NUMBERS.split("TASK: DIFFERENT NUMBERS, same situation.", 1)[1] + "\n\nAnd also:\n" + CONTEXT.split("TASK: DIFFERENT CONTEXT, same science.", 1)[1]
 
-SOLVE_RULES = """You are an able Cambridge IGCSE {subject} student. Answer the question below part by part, showing working for \
+SOLVE_RULES = """You are an able IB Diploma {subject} (SL and HL) student. Answer the question below part by part, showing working for \
 calculations, as you would in the exam. You will not be given a mark scheme. If the question is ambiguous, inconsistent, lacks \
 information, or has an unrealistic value, say so in `problem` (and still answer it). Reply only in the requested structure."""
 
-MARK_RULES = """You are a careful Cambridge IGCSE {subject} examiner. You are given several question sheets. For each sheet you \
+MARK_RULES = """You are a careful IB Diploma {subject} (SL and HL) examiner. You are given several question sheets. For each sheet you \
 get the question, its mark scheme and one student's answers. Mark each part strictly against ITS OWN mark scheme: award the \
 number of marks that the mark points support (allow error carried forward where the scheme says ecf). Do not use outside \
 knowledge to add or remove marks. If a mark scheme is wrong (it contradicts the question, its arithmetic is wrong, or it cannot \
 be applied), put that in `problem` and mark as best you can. Reply only in the requested structure."""
 
-AUDIT_RULES = """You compare rewritten versions of a Cambridge IGCSE {subject} structured question with the original. For each \
+AUDIT_RULES = """You compare rewritten versions of a IB Diploma {subject} (SL and HL) structured question with the original. For each \
 variant judge whether every part tests the same skills with the same command words and the same number of steps, and whether \
 the whole question is as hard as the original. Report real differences only; `note` is for the teacher. Separately, check each \
 variant's mark scheme against that variant's own question, redoing the arithmetic of every worked answer and every accepted \
@@ -82,9 +90,9 @@ specific wrong value, unit or step: then quote the wrong item and say what it sh
 only in the requested structure."""
 
 
-FIX_RULES = """You correct the MARK SCHEME of a Cambridge IGCSE {subject} structured question. The question text is fixed and must not \
+FIX_RULES = """You correct the MARK SCHEME of a IB Diploma {subject} (SL and HL) structured question. The question text is fixed and must not \
 change. You are told which parts of the scheme are wrong. For each affected part give corrected mark points (one entry per mark, \
-Cambridge style, accept/ignore/ecf notes inside the entry), recalculating every value, accepted alternative and unit from the numbers \
+IB style, with ECF, OWTTE and Allow / Do not allow notes inside the entry), recalculating every value, accepted alternative and unit from the numbers \
 in the question. Return only the parts that needed changing. Reply only in the requested structure."""
 
 
@@ -93,7 +101,7 @@ def fix_prompt(q, fault, hints=()):
             + (("\n\nVALUES COMPUTED BY CODE (use these, do not recompute them by eye)\n- " + "\n- ".join(hints)) if hints else ""))
 
 
-ARBITER_RULES = """You are the final checker of the MARK SCHEME of a rewritten Cambridge IGCSE {subject} structured question. A reviewer reported a fault, but \
+ARBITER_RULES = """You are the final checker of the MARK SCHEME of a rewritten IB Diploma {subject} (SL and HL) structured question. A reviewer reported a fault, but \
 reviewers often raise false alarms (they list items that are correct, make arithmetic slips of their own, or demand more precision than a school \
 mark scheme has). Recompute EVERY value in the flagged parts yourself, step by step, from the question's own numbers (means, differences, \
 interpolations, gradients, unit conversions, ratios). Accepted ranges only need to contain every sensible reading.
@@ -243,7 +251,7 @@ CHEMISTRY. Keep the chemistry correct and the same level:
   so relative formula masses, relative atomic masses, molar ratios and equations stay as in the original; change only measured or given \
   quantities (masses, volumes, concentrations, times, temperatures, currents). Atomic masses come from the Periodic Table, not the text.
 - Write formulas and equations with subscripts and charges as in the original (H_{{2}}SO_{{4}}, Cu^{{2+}}); balance every equation you write \
-  and keep the state symbols the original has. Never invent a reaction, a colour change or a test result that is not standard IGCSE chemistry.
+  and keep the state symbols the original has. Never invent a reaction, a colour change or a test result that is not standard school chemistry.
 - Moles, masses and volumes must be consistent: recompute each step of every mole calculation, including limiting reagents and percentage yield. \
   A gas volume uses 24 dm^{{3}} per mole at room temperature and pressure (22.4 at s.t.p.) as the original does.
 - Keep concentrations, volumes and masses to the precision of the original (the same significant figures) and realistic for a school laboratory."""
