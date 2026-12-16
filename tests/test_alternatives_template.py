@@ -172,3 +172,8 @@ def test_batches_can_be_collected_again_instead_of_paid_for_twice(monkeypatch):
     assert runner.resume == ["msgbatch_one", "msgbatch_two"]
     out = runner.run({"a": (None, object, "low")})
     assert out == {"a": None} and FakeBatches.created == 0 and runner.resume == ["msgbatch_two"]
+
+
+def test_numbers_in_skips_an_absurd_exponent_instead_of_crashing():
+    from alternatives import verify
+    assert verify.numbers_in("so 3.0 x 10^600 J or 2.5 x 10^3 J") == [2.5e3]

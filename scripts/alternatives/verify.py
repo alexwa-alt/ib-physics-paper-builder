@@ -120,7 +120,10 @@ def numbers_in(text):
     t = str(text)
     out = []
     for m in _SCI.finditer(t):
-        out.append(_f(m.group(1)) * 10 ** int(m.group(2).replace("−", "-")))
+        try:
+            out.append(_f(m.group(1)) * 10.0 ** int(m.group(2).replace("−", "-")))
+        except OverflowError:       # "10^600" in an AI answer: not a number a float can hold, and never a value we compare with
+            continue
     rest = _SCI.sub(" ", t)
     out += [_f(x) for x in _NUM.findall(_strip_units(rest))]
     return out
