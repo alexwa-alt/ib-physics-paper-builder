@@ -53,7 +53,7 @@ the question must be answerable from the text alone.
 - Reply only in the requested structure."""
 
 SOLVE_RULES = """You are checking multiple-choice questions for IB Diploma Physics students. Solve each question \
-yourself from its text alone: work it out, then choose the option you judge correct. Be careful and exact. If a question is \
+yourself from its text alone: work it out, then choose the option you judge correct. Be careful and exact. You have the IB physics data booklet: use its standard values for any constant a question does not print (g = 9.81 m s^{-2}, the nuclear radius constant R_{0} = 1.2 fm, c, h, e and so on). If a question is \
 ambiguous, has two correct options, has none, or lacks information, say so in `problem` (still give your best answer). \
 Also say in `unrealistic` if any quantity is unrealistic for the situation described. Reply only in the requested structure."""
 

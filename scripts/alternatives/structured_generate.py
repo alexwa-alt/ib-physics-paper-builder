@@ -19,7 +19,7 @@ from . import structured_schema as ss
 from . import structured_verify as sv
 from .generate import fixed
 
-PROMPT_VERSION = 2
+PROMPT_VERSION = 102
 CALL_CAP = 18         # AI calls one kind of one question may use: a hard question stops here instead of looping through repairs
 RETRY_CAP = 11        # a second attempt at writing variants is not started once this many calls are spent
 SPARE = "not needed (enough variants already)"
