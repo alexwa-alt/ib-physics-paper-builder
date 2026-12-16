@@ -13,6 +13,7 @@ import pytest
 TESTS = Path(__file__).parent
 
 
+@pytest.mark.skipif(not (TESTS / "alternatives_check.mjs").exists(), reason="the website screen (site/alternatives.js) is not ported to this repo yet")
 @pytest.mark.skipif(not shutil.which("node"), reason="Node.js is not installed")
 @pytest.mark.skipif(not (TESTS / "node_modules" / "jspdf").exists(),
                     reason="run `npm ci --prefix tests` to install the docx and jsPDF libraries")
