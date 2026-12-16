@@ -1,0 +1,4733 @@
+{
+ "stats": {
+  "numbers": {
+   "questions": 8,
+   "applicable": 6,
+   "not_applicable": {
+    "the original has no numbers to change": 2
+   },
+   "got_enough": 6,
+   "variants": 12,
+   "ok": 12,
+   "agree": 4,
+   "uncertain": 5,
+   "control_wrong": 3,
+   "usd": 2.303,
+   "calls": 65,
+   "repaired": 6,
+   "reasons": []
+  },
+  "context": {
+   "questions": 3,
+   "applicable": 1,
+   "not_applicable": {
+    "The question is pure recall about asteroids and the asteroid belt, so the setting is the p": 1,
+    "The question depends on a diagram of a rod sliding on vertical rails above a long current-": 1
+   },
+   "got_enough": 1,
+   "variants": 2,
+   "ok": 2,
+   "agree": 2,
+   "uncertain": 0,
+   "control_wrong": 0,
+   "usd": 0.529,
+   "calls": 19,
+   "repaired": 1,
+   "reasons": []
+  },
+  "both": {
+   "questions": 4,
+   "applicable": 3,
+   "not_applicable": {},
+   "got_enough": 3,
+   "variants": 6,
+   "ok": 6,
+   "agree": 1,
+   "uncertain": 4,
+   "control_wrong": 2,
+   "usd": 1.5,
+   "calls": 25,
+   "repaired": 0,
+   "reasons": []
+  }
+ },
+ "rows": [
+  {
+   "kind": "numbers",
+   "id": "p2-98",
+   "prep": {
+    "context": "An ohmic conductor is connected to an ideal ammeter and to a power supply of output voltage V.",
+    "tables": [],
+    "figures": [
+     "Circuit diagram: a rectangular cuboid conductor connected in series with an ammeter (A) and a cell/power supply labelled V. Three dots with arrows inside the conductor show electrons moving along its length; one arrow is labelled 'drift speed'."
+    ],
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "text": "Calculate the resistance of the conductor."
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "text": "Calculate the drift speed v of the electrons in the conductor in cm s^-1. State your answer to an appropriate number of significant figures."
+     }
+    ],
+    "scheme": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "points": [
+       "1.7×10^-8 × 0.10 / (0.02×10^-2)^2",
+       "0.043 «Ω»"
+      ]
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "points": [
+       "v «= I/(neA)» = 2 / (8.5×10^22 × 1.60×10^-19 × 0.02^2)",
+       "0.368 «cm s^-1»",
+       "0.37 «cm s^-1». Award [2 max] if answer is not expressed to 2 sf."
+      ]
+     }
+    ],
+    "class": "B",
+    "_src": {
+     "qid": "p2-98",
+     "dir": "site/data/p2",
+     "pages": [
+      {
+       "image": "images/p2/98_1.png",
+       "w_mm": 152.3,
+       "h_mm": 188.0
+      }
+     ]
+    },
+    "subject": "Physics"
+   },
+   "usd": 0.0,
+   "applicable": false,
+   "reason": "the original has no numbers to change",
+   "variants": [],
+   "control": null,
+   "base": "39d82a78eccd",
+   "calls": 0,
+   "repaired": 0
+  },
+  {
+   "kind": "numbers",
+   "id": "p2-688",
+   "prep": {
+    "context": "This question is in two parts. Part 1 is about energy sources and the greenhouse effect. Part 2 is about gravitational potential.\n\nPart 1 Energy sources and the greenhouse effect",
+    "tables": [],
+    "figures": [
+     "Graph of gravitational potential V / 10^6 J kg^-1 (vertical axis, from -0.5 at top to -2.0 at bottom, ticks at -0.5, -1.0, -1.5, -2.0) against R / 10^8 m (horizontal axis along top, from 2.0 to 5.0, labelled 2.0, 2.5, 3.0, 3.5, 4.0, 4.5, 5.0) with a fine grid. A smooth curve rises with decreasing steepness from about -1.85 at R = 2.0 to about -0.65 at R = 5.0 (about -1.0 at R = 3.5 and about -0.85 at R = 4.0)."
+    ],
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 0,
+      "text": "Nuclear fuels, unlike fossil fuels, produce no greenhouse gases."
+     },
+     {
+      "label": "(a)(i)",
+      "marks": 1,
+      "text": "Identify two greenhouse gases."
+     },
+     {
+      "label": "(a)(ii)",
+      "marks": 4,
+      "text": "Discuss, with reference to the mechanism of infrared absorption, why the temperature of the Earth's surface would be lower if there were no greenhouse gases present in the atmosphere."
+     },
+     {
+      "label": "(a)(iii)",
+      "marks": 1,
+      "text": "State one advantage of power production using fossil fuels compared to using nuclear fuels."
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "text": "Outline the reason why fuel enrichment is necessary for the fuel used in a commercial nuclear reactor."
+     },
+     {
+      "label": "(c)",
+      "marks": 0,
+      "text": "A domestic water tank contains 620 kg of water. You are asked to compare raising the temperature of the water by 25 K using the energy available from nuclear fission and the energy available from the Sun. The following data are available.\n\nEnergy density of uranium-235 = 2.0×10^13 J kg^-1\nArea of solar panels used = 23 m^2\nAverage solar power during daylight = 0.74 kW m^-2\nSpecific heat capacity of water = 4.2×10^3 J kg^-1 K^-1\n\nDetermine the"
+     },
+     {
+      "label": "(c)(i)",
+      "marks": 2,
+      "text": "mass of uranium-235 that is needed to raise the temperature of the water by 25 K."
+     },
+     {
+      "label": "(c)(ii)",
+      "marks": 2,
+      "text": "time in hours required to raise the temperature of the water by 25 K using the solar panels."
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "text": "The solar energy in (c) is used to heat the water directly, whereas the nuclear energy must first be converted into electrical energy in the nuclear power station. Outline the energy transformations that take place within the nuclear power station in the production of electrical power."
+     },
+     {
+      "label": "(e)",
+      "marks": 3,
+      "text": "Define gravitational potential at a point in a gravitational field."
+     },
+     {
+      "label": "(f)",
+      "marks": 0,
+      "text": "The graph shows how the gravitational potential V of Earth varies with distance R from the centre of Earth in the range R = 2.0×10^8 m to R = 5.0×10^8 m.\n\nThe Moon is at a distance of 4.0×10^8 m from the centre of Earth. At some time in the past it was at a distance of 2.7×10^8 m from the centre of Earth.\n\nUse the graph opposite to determine"
+     },
+     {
+      "label": "(f)(i)",
+      "marks": 4,
+      "text": "the present day magnitude of the acceleration of the Moon."
+     },
+     {
+      "label": "(f)(ii)",
+      "marks": 2,
+      "text": "by how much the potential energy of the Moon has changed as a result of moving from R = 2.7×10^8 m to R = 4.0×10^8 m. The mass of the Moon is 7.4×10^22 kg."
+     },
+     {
+      "label": "(g)",
+      "marks": 1,
+      "text": "State why the change of potential energy in (f)(ii) is an increase."
+     }
+    ],
+    "scheme": [
+     {
+      "label": "(a)(i)",
+      "marks": 1,
+      "points": [
+       "methane/CH4, water vapour/H2O, carbon dioxide/CO2, nitrous oxide/N2O; Award [1] for two of the above."
+      ]
+     },
+     {
+      "label": "(a)(ii)",
+      "marks": 4,
+      "points": [
+       "Mechanism: mention of resonance; natural frequency of (resonating) greenhouse gas molecules is same as that of infrared radiation from Earth; OR mention of energy level differences; differences between energy levels of greenhouse gas molecules matches energy of infrared radiation from Earth;",
+       "Mechanism [2] as above (second mark point of the mechanism pair)",
+       "Explanation: less infrared trapped if absorption is reduced; so more infrared is transmitted through atmosphere; OR more infrared is trapped if absorption is increased; so more infrared is re-radiated back to Earth;",
+       "Explanation [2] as above (second mark point of the explanation pair). Allow only one variant for each alternative. [4 max]"
+      ]
+     },
+     {
+      "label": "(a)(iii)",
+      "marks": 1,
+      "points": [
+       "no radioactive waste; no radiation risks to users; lower expense of decommissioning / easier to decommission / easier to install / lower set-up cost; transportation and storage less hazardous/safer; simpler technology; cannot be used for military purposes; fossil fuels can be extracted/found more easily; no chance of catastrophic accident/meltdown/Chernobyl; [1 max]"
+      ]
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "points": [
+       "U-235 is (much) more fissionable that U-238 / U-238 is a good absorber of neutrons / U-238 removes neutrons from the reaction / U-238 cannot produce a chain/sustainable reaction;",
+       "(naturally occurring) uranium (ore) contains more U-238 (atoms) than U-235 (atoms) / very little U-235 in ore;",
+       "in fuel enrichment, U-238 is removed / the percentage of U-235 is increased / the ratio of U-235 to U-238 is increased / amount of U-235 increases;"
+      ]
+     },
+     {
+      "label": "(c)(i)",
+      "marks": 2,
+      "points": [
+       "energy required = (620×25×4.2×10^3 =) 6.51×10^7 J;",
+       "mass of U-235 required = (6.51×10^7 / 2.0×10^13 =) 3.3×10^-6 kg;"
+      ]
+     },
+     {
+      "label": "(c)(ii)",
+      "marks": 2,
+      "points": [
+       "energy supplied = 23×740×3600×time;",
+       "time = (6.51×10^7 / (23×740×3600) =) 1.1 hr / 1 hour 4 minutes; Award [1 max] for correct answer expressed in seconds (3825 s)."
+      ]
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "points": [
+       "kinetic energy of fission fragments into thermal energy / nuclear energy into thermal energy of the coolant/water/steam;",
+       "thermal energy into kinetic energy of (rotating) magnets/coils/turbines/generators (then to electrical energy); Do not accept \"heat energy\" or \"mechanical energy\"."
+      ]
+     },
+     {
+      "label": "(e)",
+      "marks": 3,
+      "points": [
+       "work done per unit mass;",
+       "in bringing (test) mass from infinity to point;",
+       "reference to small/point (test) mass;"
+      ]
+     },
+     {
+      "label": "(f)(i)",
+      "marks": 4,
+      "points": [
+       "tangent construction attempted at R = 4.0×10^8 m;",
+       "triangle/pair of coordinates used in calculation;",
+       "attempt to calculate gradient;",
+       "2.5×10^-3 m s^-2; (accept answers in the range of 2.2 to 2.7) Award [1 max] for V/R to give (-)2.1×10^-3."
+      ]
+     },
+     {
+      "label": "(f)(ii)",
+      "marks": 2,
+      "points": [
+       "change in V = 0.45×10^6 - 0.50×10^6 J kg^-1;",
+       "change in PE = (0.5×10^6 × 7.4×10^22 =) 3.3-3.7×10^28 J;"
+      ]
+     },
+     {
+      "label": "(g)",
+      "marks": 1,
+      "points": [
+       "work is done against the gravitational field of Earth / Moon is now closer to infinity/further from Earth / -GMm/R means that as R increases potential increases/becomes less negative;"
+      ]
+     }
+    ],
+    "class": "B",
+    "_src": {
+     "qid": "p2-688",
+     "dir": "site/data/p2",
+     "pages": [
+      {
+       "image": "images/p2/688_1.png",
+       "w_mm": 151.3,
+       "h_mm": 170.4
+      },
+      {
+       "image": "images/p2/688_2.png",
+       "w_mm": 151.3,
+       "h_mm": 133.1
+      },
+      {
+       "image": "images/p2/688_3.png",
+       "w_mm": 151.3,
+       "h_mm": 175.9
+      },
+      {
+       "image": "images/p2/688_4.png",
+       "w_mm": 151.3,
+       "h_mm": 88.6
+      },
+      {
+       "image": "images/p2/688_5.png",
+       "w_mm": 151.3,
+       "h_mm": 178.1
+      },
+      {
+       "image": "images/p2/688_6.png",
+       "w_mm": 151.3,
+       "h_mm": 181.9
+      }
+     ]
+    },
+    "subject": "Physics",
+    "_control": {
+     "base": "62f849b5d4a9",
+     "answers": [
+      {
+       "label": "(a)(i)",
+       "answer": "Any two of: carbon dioxide, methane, water vapour, nitrous oxide (dinitrogen monoxide)."
+      },
+      {
+       "label": "(a)(ii)",
+       "answer": "The Earth's surface absorbs short-wavelength radiation from the Sun and re-emits it as longer-wavelength infrared. Greenhouse gas molecules absorb this infrared because its frequency matches their natural (resonant) frequency of vibration. They then re-emit the radiation in all directions, so some of it returns to the surface. This extra energy raises the surface temperature until the energy radiated out equals the energy absorbed (equilibrium). Without greenhouse gases, the infrared would escape directly to space and less energy would return to the surface. The equilibrium temperature would therefore be lower."
+      },
+      {
+       "label": "(a)(iii)",
+       "answer": "Fossil fuel power stations are cheaper or quicker to build. They can also respond quickly to changes in demand. There is no long-lived radioactive waste and no risk of a nuclear accident. Any one of these is acceptable."
+      },
+      {
+       "label": "(b)",
+       "answer": "Natural uranium is only about 0.7% U-235; most of it is U-238. U-238 absorbs neutrons without undergoing fission, so it removes neutrons from the reactor. With so little U-235, too few neutrons would cause further fissions for a sustained chain reaction. Enrichment raises the proportion of U-235 (to about 3-5%) so that, on average, at least one neutron per fission causes another fission and a sustained, controlled chain reaction is possible."
+      },
+      {
+       "label": "(c)(i)",
+       "answer": "Energy needed Q = mcΔT = 620 × 4.2×10^3 × 25 = 6.51×10^7 J. Mass of U-235 = Q / energy density = 6.51×10^7 / 2.0×10^13 = 3.3×10^-6 kg."
+      },
+      {
+       "label": "(c)(ii)",
+       "answer": "Solar power = 0.74×10^3 × 23 = 1.70×10^4 W. Time = Q/P = 6.51×10^7 / 1.70×10^4 = 3.83×10^3 s. In hours: 3.83×10^3 / 3600 ≈ 1.1 h."
+      },
+      {
+       "label": "(d)",
+       "answer": "Nuclear (binding) energy is released in fission and becomes the kinetic energy of the fission products, which is then transferred as thermal energy. The thermal energy heats water to produce steam. The steam's thermal energy becomes the kinetic energy of the turbine. The turbine drives the generator, which transforms this into electrical energy."
+      },
+      {
+       "label": "(e)",
+       "answer": "The gravitational potential at a point is the work done per unit mass in bringing a small test mass from infinity to that point. The mass is moved at constant speed, with no other changes in energy. V = W/m, measured in J kg^-1. It is negative because gravity is attractive."
+      },
+      {
+       "label": "(f)(i)",
+       "answer": "The field strength is g = -ΔV/ΔR, the magnitude of the gradient of the V–R graph at R = 4.0×10^8 m. Draw a tangent at R = 4.0×10^8 m. Reading the graph, V changes from about -1.0×10^6 J kg^-1 at 3.5×10^8 m to about -0.75×10^6 J kg^-1 at 4.5×10^8 m. Gradient ≈ 0.25×10^6 / 1.0×10^8 = 2.5×10^-3. So the magnitude of the Moon's acceleration is about 2.5×10^-3 m s^-2 (accept about 2-3 ×10^-3)."
+      },
+      {
+       "label": "(f)(ii)",
+       "answer": "From the graph, V at 2.7×10^8 m ≈ -1.4×10^6 J kg^-1 and V at 4.0×10^8 m ≈ -0.85×10^6 J kg^-1. ΔV ≈ +0.55×10^6 J kg^-1. ΔEp = mΔV = 7.4×10^22 × 0.55×10^6 ≈ 4×10^28 J, an increase (about 4.1×10^28 J)."
+      },
+      {
+       "label": "(g)",
+       "answer": "The Moon has moved further from Earth, to a higher (less negative) gravitational potential. Work has to be done against the attractive gravitational force, so its potential energy increases."
+      }
+     ],
+     "problem": ""
+    }
+   },
+   "usd": 0.7433,
+   "applicable": true,
+   "reason": "",
+   "variants": [
+    {
+     "kind": "numbers",
+     "variant": {
+      "context": "This question is in two parts. Part 1 is about energy sources and the greenhouse effect. Part 2 is about gravitational potential.",
+      "table": [],
+      "figures": [
+       {
+        "kind": "graph",
+        "x_label": "R / 10^{8} m",
+        "y_label": "-V / 10^{6} J kg^{-1}",
+        "x_max": 6.0,
+        "y_max": 2.0,
+        "points": [
+         [
+          2.4,
+          1.667
+         ],
+         [
+          3.0,
+          1.333
+         ],
+         [
+          3.6,
+          1.111
+         ],
+         [
+          4.2,
+          0.952
+         ],
+         [
+          4.8,
+          0.833
+         ],
+         [
+          5.4,
+          0.741
+         ],
+         [
+          6.0,
+          0.667
+         ]
+        ],
+        "line": "curve",
+        "supply": "none",
+        "series": [],
+        "parallel": [],
+        "voltmeters": [],
+        "instrument": "none",
+        "scale_min": 0.0,
+        "scale_max": 0.0,
+        "major_step": 0.0,
+        "minor_per_major": 0,
+        "reading": 0.0,
+        "unit": ""
+       }
+      ],
+      "parts": [
+       {
+        "label": "(a)",
+        "text": "Nuclear fuels, unlike fossil fuels, produce no greenhouse gases.",
+        "marks": 0,
+        "answer": "none",
+        "lines": 0,
+        "prefix": "",
+        "unit": "",
+        "figure": 0,
+        "working": "",
+        "mark_points": []
+       },
+       {
+        "label": "(a)(i)",
+        "text": "Identify two greenhouse gases.",
+        "marks": 1,
+        "answer": "lines",
+        "lines": 1,
+        "prefix": "",
+        "unit": "",
+        "figure": 0,
+        "working": "",
+        "mark_points": [
+         "Two of: methane/CH4, water vapour/H2O, carbon dioxide/CO2, nitrous oxide/N2O; Award [1] for two correct gases."
+        ]
+       },
+       {
+        "label": "(a)(ii)",
+        "text": "Discuss, with reference to the mechanism of infrared absorption, why the temperature of the Earth's surface would be lower if there were no greenhouse gases present in the atmosphere.",
+        "marks": 4,
+        "answer": "lines",
+        "lines": 4,
+        "prefix": "",
+        "unit": "",
+        "figure": 0,
+        "working": "",
+        "mark_points": [
+         "Mechanism: mention of resonance OR mention of energy level differences;",
+         "natural frequency of (resonating) greenhouse gas molecules is the same as that of infrared radiation from Earth OR differences between energy levels of greenhouse gas molecules match the energy of infrared radiation from Earth;",
+         "Explanation: less infrared is trapped/absorbed if there are no greenhouse gases OR more infrared is trapped if absorption is increased;",
+         "so more infrared is transmitted through the atmosphere (out to space) OR more infrared is re-radiated back to Earth. Allow only one variant for each alternative."
+        ]
+       },
+       {
+        "label": "(a)(iii)",
+        "text": "State one advantage of power production using fossil fuels compared to using nuclear fuels.",
+        "marks": 1,
+        "answer": "lines",
+        "lines": 1,
+        "prefix": "",
+        "unit": "",
+        "figure": 0,
+        "working": "",
+        "mark_points": [
+         "Any one of: no radioactive waste; no radiation risks to users; lower decommissioning/set-up cost; easier to decommission/install; transportation and storage less hazardous; simpler technology; cannot be used for military purposes; fossil fuels are more easily extracted/found; no chance of catastrophic accident/meltdown."
+        ]
+       },
+       {
+        "label": "(b)",
+        "text": "Outline the reason why fuel enrichment is necessary for the fuel used in a commercial nuclear reactor.",
+        "marks": 3,
+        "answer": "lines",
+        "lines": 3,
+        "prefix": "",
+        "unit": "",
+        "figure": 0,
+        "working": "",
+        "mark_points": [
+         "U-235 is (much) more fissionable than U-238 OR U-238 is a good absorber of neutrons/removes neutrons OR U-238 cannot produce a chain/sustainable reaction;",
+         "(naturally occurring) uranium ore contains much more U-238 than U-235 / very little U-235 in ore;",
+         "in enrichment the percentage/ratio of U-235 is increased OR U-238 is removed."
+        ]
+       },
+       {
+        "label": "(c)",
+        "text": "A domestic water tank contains 781 kg of water. You are asked to compare raising the temperature of the water by 19 K using the energy available from nuclear fission and the energy available from the Sun. The following data are available.\n\nEnergy density of uranium-235 = 9.7×10^{12} J kg^{-1}\nArea of solar panels used = 19 m^{2}\nAverage solar power during daylight = 0.42 kW m^{-2}\nSpecific heat capacity of water = 4.2×10^{3} J kg^{-1} K^{-1}\n\nDetermine the",
+        "marks": 0,
+        "answer": "none",
+        "lines": 0,
+        "prefix": "",
+        "unit": "",
+        "figure": 0,
+        "working": "",
+        "mark_points": []
+       },
+       {
+        "label": "(c)(i)",
+        "text": "mass of uranium-235 that is needed to raise the temperature of the water by 19 K.",
+        "marks": 2,
+        "answer": "value",
+        "lines": 0,
+        "prefix": "m =",
+        "unit": "kg",
+        "figure": 0,
+        "working": "781*19*4.2e3/9.7e12",
+        "mark_points": [
+         "energy required = 781 × 19 × 4.2×10^{3} = 6.2×10^{7} J;",
+         "mass of U-235 required = 6.2×10^{7} / 9.7×10^{12} = 6.4×10^{-6} kg."
+        ]
+       },
+       {
+        "label": "(c)(ii)",
+        "text": "time in hours required to raise the temperature of the water by 19 K using the solar panels.",
+        "marks": 2,
+        "answer": "value",
+        "lines": 0,
+        "prefix": "t =",
+        "unit": "h",
+        "figure": 0,
+        "working": "781*19*4.2e3/(19*420*3600)",
+        "mark_points": [
+         "energy supplied = 19 × 420 × 3600 × time (time in hours);",
+         "time = 6.2×10^{7} / (19 × 420 × 3600) = 2.2 h. Award [1 max] for a correct answer expressed in seconds (7.8×10^{3} s)."
+        ]
+       },
+       {
+        "label": "(d)",
+        "text": "The solar energy in (c) is used to heat the water directly, whereas the nuclear energy must first be converted into electrical energy in the nuclear power station. Outline the energy transformations that take place within the nuclear power station in the production of electrical power.",
+        "marks": 2,
+        "answer": "lines",
+        "lines": 2,
+        "prefix": "",
+        "unit": "",
+        "figure": 0,
+        "working": "",
+        "mark_points": [
+         "kinetic energy of fission fragments into thermal energy OR nuclear energy into thermal energy of the coolant/water/steam;",
+         "thermal energy into kinetic energy of (rotating) turbines/generator/coils (then to electrical energy). Do not allow 'heat energy' or 'mechanical energy'."
+        ]
+       },
+       {
+        "label": "(e)",
+        "text": "Define gravitational potential at a point in a gravitational field.",
+        "marks": 3,
+        "answer": "lines",
+        "lines": 3,
+        "prefix": "",
+        "unit": "",
+        "figure": 0,
+        "working": "",
+        "mark_points": [
+         "work done per unit mass;",
+         "in bringing a mass from infinity to the point;",
+         "reference to a small/point test mass."
+        ]
+       },
+       {
+        "label": "(f)",
+        "text": "Fig. 1 shows how the magnitude of the gravitational potential, -V, of Earth varies with distance R from the centre of Earth in the range R = 2.4×10^{8} m to R = 6.0×10^{8} m. The potential V itself is negative.\n\nThe Moon is at a distance of 4.8×10^{8} m from the centre of Earth. At some time in the past it was at a distance of 3.2×10^{8} m from the centre of Earth.\n\nUse Fig. 1 to determine",
+        "marks": 0,
+        "answer": "none",
+        "lines": 0,
+        "prefix": "",
+        "unit": "",
+        "figure": 1,
+        "working": "",
+        "mark_points": []
+       },
+       {
+        "label": "(f)(i)",
+        "text": "the present day magnitude of the acceleration of the Moon.",
+        "marks": 4,
+        "answer": "value",
+        "lines": 0,
+        "prefix": "a =",
+        "unit": "m s^{-2}",
+        "figure": 1,
+        "working": "4.0/4.8^2*1e-2",
+        "mark_points": [
+         "tangent construction attempted at R = 4.8×10^{8} m;",
+         "triangle/pair of coordinates used in the calculation;",
+         "attempt to calculate the gradient (change in V / change in R);",
+         "a = 1.7×10^{-3} m s^{-2} (allow 1.6×10^{-3} to 1.9×10^{-3})."
+        ]
+       },
+       {
+        "label": "(f)(ii)",
+        "text": "by how much the potential energy of the Moon has changed as a result of moving from R = 3.2×10^{8} m to R = 4.8×10^{8} m. The mass of the Moon is 1.1×10^{23} kg.",
+        "marks": 2,
+        "answer": "value",
+        "lines": 0,
+        "prefix": "change in potential energy =",
+        "unit": "J",
+        "figure": 1,
+        "working": "(4.0/3.2-4.0/4.8)*1e6*1.1e23",
+        "mark_points": [
+         "change in V = 1.25×10^{6} - 0.83×10^{6} = 0.42×10^{6} J kg^{-1};",
+         "change in PE = 0.42×10^{6} × 1.1×10^{23} = 4.6×10^{28} J (allow 4.4×10^{28} to 4.8×10^{28})."
+        ]
+       },
+       {
+        "label": "(g)",
+        "text": "State why the change of potential energy in (f)(ii) is an increase.",
+        "marks": 1,
+        "answer": "lines",
+        "lines": 1,
+        "prefix": "",
+        "unit": "",
+        "figure": 0,
+        "working": "",
+        "mark_points": [
+         "Work is done against the gravitational field of Earth OR the Moon is now further from Earth/closer to infinity OR potential becomes less negative as R increases."
+        ]
+       }
+      ],
+      "setting": "",
+      "changed": [
+       "mass of water 620 kg -> 781 kg",
+       "temperature rise 25 K -> 19 K",
+       "energy density of U-235 2.0×10^13 -> 9.7×10^12 J kg^-1",
+       "solar panel area 23 -> 19 m^2",
+       "solar power 0.74 -> 0.42 kW m^-2",
+       "graph range 2.0-5.0 -> 2.4-6.0 (×10^8 m)",
+       "graph redrawn as -V = 4.0/R, plotted as magnitude",
+       "present Moon distance 4.0×10^8 -> 4.8×10^8 m",
+       "past Moon distance 2.7×10^8 -> 3.2×10^8 m",
+       "Moon mass 7.4×10^22 -> 1.1×10^23 kg",
+       "answers: 6.4×10^-6 kg, 2.2 h, 1.7×10^-3 m s^-2, 4.6×10^28 J"
+      ]
+     },
+     "base": "62f849b5d4a9",
+     "prompt_v": 102,
+     "setting": "",
+     "problems": [],
+     "notes": [
+      "check: The graph is now given as -V (magnitude) with a note that V is negative, and the axis starts at 0. This is a small presentational change only."
+     ],
+     "solve": "agree",
+     "score": [
+      25,
+      25
+     ],
+     "ok": true,
+     "images": [
+      "alternatives-p2-trial2-images/physics-p2-p2-688-numbers-1-q1.png",
+      "alternatives-p2-trial2-images/physics-p2-p2-688-numbers-1-q2.png",
+      "alternatives-p2-trial2-images/physics-p2-p2-688-numbers-1-q3.png",
+      "alternatives-p2-trial2-images/physics-p2-p2-688-numbers-1-q4.png",
+      "alternatives-p2-trial2-images/physics-p2-p2-688-numbers-1-ms1.png",
+      "alternatives-p2-trial2-images/physics-p2-p2-688-numbers-1-ms2.png"
+     ]
+    },
+    {
+     "kind": "numbers",
+     "variant": {
+      "context": "This question is in two parts. Part 1 is about energy sources and the greenhouse effect. Part 2 is about gravitational potential.",
+      "table": [],
+      "figures": [
+       {
+        "kind": "graph",
+        "x_label": "R / 10^{8} m",
+        "y_label": "-V / 10^{6} J kg^{-1}",
+        "x_max": 5.0,
+        "y_max": 3.0,
+        "points": [
+         [
+          1.5,
+          2.8
+         ],
+         [
+          2.0,
+          2.2
+         ],
+         [
+          2.5,
+          1.84
+         ],
+         [
+          3.0,
+          1.6
+         ],
+         [
+          3.6,
+          1.4
+         ],
+         [
+          4.0,
+          1.3
+         ],
+         [
+          4.5,
+          1.2
+         ]
+        ],
+        "line": "curve",
+        "supply": "none",
+        "series": [],
+        "parallel": [],
+        "voltmeters": [],
+        "instrument": "none",
+        "scale_min": 0.0,
+        "scale_max": 0.0,
+        "major_step": 0.0,
+        "minor_per_major": 0,
+        "reading": 0.0,
+        "unit": ""
+       }
+      ],
+      "parts": [
+       {
+        "label": "(a)",
+        "text": "Nuclear fuels, unlike fossil fuels, produce no greenhouse gases.",
+        "marks": 0,
+        "answer": "none",
+        "lines": 0,
+        "prefix": "",
+        "unit": "",
+        "figure": 0,
+        "working": "",
+        "mark_points": []
+       },
+       {
+        "label": "(a)(i)",
+        "text": "Identify two greenhouse gases.",
+        "marks": 1,
+        "answer": "lines",
+        "lines": 1,
+        "prefix": "",
+        "unit": "",
+        "figure": 0,
+        "working": "",
+        "mark_points": [
+         "Two of: methane/CH4, water vapour/H2O, carbon dioxide/CO2, nitrous oxide/N2O; Award [1] for two correct gases."
+        ]
+       },
+       {
+        "label": "(a)(ii)",
+        "text": "Discuss, with reference to the mechanism of infrared absorption, why the temperature of the Earth's surface would be lower if there were no greenhouse gases present in the atmosphere.",
+        "marks": 4,
+        "answer": "lines",
+        "lines": 4,
+        "prefix": "",
+        "unit": "",
+        "figure": 0,
+        "working": "",
+        "mark_points": [
+         "Mechanism: mention of resonance OR mention of energy level differences;",
+         "natural frequency of (resonating) greenhouse gas molecules is the same as that of infrared radiation from Earth OR differences between energy levels of greenhouse gas molecules match the energy of infrared radiation from Earth;",
+         "Explanation: less infrared is trapped/absorbed if there are no greenhouse gases OR more infrared is trapped if absorption is increased;",
+         "so more infrared is transmitted through the atmosphere (out to space) OR more infrared is re-radiated back to Earth. Allow only one variant for each alternative."
+        ]
+       },
+       {
+        "label": "(a)(iii)",
+        "text": "State one advantage of power production using fossil fuels compared to using nuclear fuels.",
+        "marks": 1,
+        "answer": "lines",
+        "lines": 1,
+        "prefix": "",
+        "unit": "",
+        "figure": 0,
+        "working": "",
+        "mark_points": [
+         "Any one of: no radioactive waste; no radiation risks to users; lower decommissioning/set-up cost; easier to decommission/install; transportation and storage less hazardous; simpler technology; cannot be used for military purposes; fossil fuels are more easily extracted/found; no chance of catastrophic accident/meltdown."
+        ]
+       },
+       {
+        "label": "(b)",
+        "text": "Outline the reason why fuel enrichment is necessary for the fuel used in a commercial nuclear reactor.",
+        "marks": 3,
+        "answer": "lines",
+        "lines": 3,
+        "prefix": "",
+        "unit": "",
+        "figure": 0,
+        "working": "",
+        "mark_points": [
+         "U-235 is (much) more fissionable than U-238 OR U-238 is a good absorber of neutrons/removes neutrons OR U-238 cannot produce a chain/sustainable reaction;",
+         "(naturally occurring) uranium ore contains much more U-238 than U-235 / very little U-235 in ore;",
+         "in enrichment the percentage/ratio of U-235 is increased OR U-238 is removed."
+        ]
+       },
+       {
+        "label": "(c)",
+        "text": "A domestic water tank contains 888 kg of water. You are asked to compare raising the temperature of the water by 16 K using the energy available from nuclear fission and the energy available from the Sun. The following data are available.\n\nEnergy density of uranium-235 = 1.4×10^{13} J kg^{-1}\nArea of solar panels used = 9 m^{2}\nAverage solar power during daylight = 1.05 kW m^{-2}\nSpecific heat capacity of water = 4.2×10^{3} J kg^{-1} K^{-1}\n\nDetermine the",
+        "marks": 0,
+        "answer": "none",
+        "lines": 0,
+        "prefix": "",
+        "unit": "",
+        "figure": 0,
+        "working": "",
+        "mark_points": []
+       },
+       {
+        "label": "(c)(i)",
+        "text": "mass of uranium-235 that is needed to raise the temperature of the water by 16 K.",
+        "marks": 2,
+        "answer": "value",
+        "lines": 0,
+        "prefix": "m =",
+        "unit": "kg",
+        "figure": 0,
+        "working": "888*16*4.2e3/1.4e13",
+        "mark_points": [
+         "energy required = 888 × 16 × 4.2×10^{3} = 5.97×10^{7} J;",
+         "mass of U-235 required = 5.97×10^{7} / 1.4×10^{13} = 4.3×10^{-6} kg."
+        ]
+       },
+       {
+        "label": "(c)(ii)",
+        "text": "time in hours required to raise the temperature of the water by 16 K using the solar panels.",
+        "marks": 2,
+        "answer": "value",
+        "lines": 0,
+        "prefix": "t =",
+        "unit": "h",
+        "figure": 0,
+        "working": "888*16*4.2e3/(9*1050*3600)",
+        "mark_points": [
+         "energy supplied = 9 × 1050 × 3600 × time (time in hours);",
+         "time = 5.97×10^{7} / (9 × 1050 × 3600) = 1.8 h. Award [1 max] for a correct answer expressed in seconds (6.3×10^{3} s)."
+        ]
+       },
+       {
+        "label": "(d)",
+        "text": "The solar energy in (c) is used to heat the water directly, whereas the nuclear energy must first be converted into electrical energy in the nuclear power station. Outline the energy transformations that take place within the nuclear power station in the production of electrical power.",
+        "marks": 2,
+        "answer": "lines",
+        "lines": 2,
+        "prefix": "",
+        "unit": "",
+        "figure": 0,
+        "working": "",
+        "mark_points": [
+         "kinetic energy of fission fragments into thermal energy OR nuclear energy into thermal energy of the coolant/water/steam;",
+         "thermal energy into kinetic energy of (rotating) turbines/generator/coils (then to electrical energy). Do not allow 'heat energy' or 'mechanical energy'."
+        ]
+       },
+       {
+        "label": "(e)",
+        "text": "Define gravitational potential at a point in a gravitational field.",
+        "marks": 3,
+        "answer": "lines",
+        "lines": 3,
+        "prefix": "",
+        "unit": "",
+        "figure": 0,
+        "working": "",
+        "mark_points": [
+         "work done per unit mass;",
+         "in bringing a mass from infinity to the point;",
+         "reference to a small/point test mass."
+        ]
+       },
+       {
+        "label": "(f)",
+        "text": "Fig. 1 shows how the magnitude of the gravitational potential, -V, of Earth varies with distance R from the centre of Earth in the range R = 1.5×10^{8} m to R = 4.5×10^{8} m. The potential V itself is negative.\n\nThe Moon is at a distance of 3.6×10^{8} m from the centre of Earth. At some time in the past it was at a distance of 2.0×10^{8} m from the centre of Earth.\n\nUse Fig. 1 to determine",
+        "marks": 0,
+        "answer": "none",
+        "lines": 0,
+        "prefix": "",
+        "unit": "",
+        "figure": 1,
+        "working": "",
+        "mark_points": []
+       },
+       {
+        "label": "(f)(i)",
+        "text": "the present day magnitude of the acceleration of the Moon.",
+        "marks": 4,
+        "answer": "value",
+        "lines": 0,
+        "prefix": "a =",
+        "unit": "m s^{-2}",
+        "figure": 1,
+        "working": "(1.6e6 - 1.3e6)/(4.0e8 - 3.0e8)",
+        "mark_points": [
+         "Tangent to the curve drawn at R = 3.6×10^{8} m (OWTTE); Allow a gradient taken between points close to either side of R = 3.6×10^{8} m, e.g. (3, 1.6) and (4, 1.3).",
+         "Suitable triangle or pair of coordinates used for the gradient, i.e. change in V and change in R read from the graph with correct powers of ten (10^{6} J kg^{-1} and 10^{8} m).",
+         "Magnitude of acceleration = gradient of V against R = ΔV/ΔR, i.e. g = -dV/dR (not V/R); e.g. 0.3×10^{6} / 1×10^{8}.",
+         "a = 2.8×10^{-3} m s^{-2}; Allow any value in the range 2.5×10^{-3} to 3.1×10^{-3} m s^{-2} (e.g. 3.0×10^{-3} from the neighbouring points); Do not allow V/R = 1.4×10^{6}/3.6×10^{8} = 3.9×10^{-3} m s^{-2} (no tangent), which scores at most [1] in total for the attempt at the gradient/using V/R."
+        ]
+       },
+       {
+        "label": "(f)(ii)",
+        "text": "by how much the potential energy of the Moon has changed as a result of moving from R = 2.0×10^{8} m to R = 3.6×10^{8} m. The mass of the Moon is 9.7×10^{22} kg.",
+        "marks": 2,
+        "answer": "value",
+        "lines": 0,
+        "prefix": "change in potential energy =",
+        "unit": "J",
+        "figure": 1,
+        "working": "(3.6/2.0-3.6/3.6)*1e6*9.7e22",
+        "mark_points": [
+         "change in V = 2.20×10^{6} - 1.40×10^{6} = 0.80×10^{6} J kg^{-1};",
+         "change in PE = 0.80×10^{6} × 9.7×10^{22} = 7.8×10^{28} J (allow 7.5×10^{28} to 8.0×10^{28})."
+        ]
+       },
+       {
+        "label": "(g)",
+        "text": "State why the change of potential energy in (f)(ii) is an increase.",
+        "marks": 1,
+        "answer": "lines",
+        "lines": 1,
+        "prefix": "",
+        "unit": "",
+        "figure": 0,
+        "working": "",
+        "mark_points": [
+         "Work is done against the gravitational field of Earth OR the Moon is now further from Earth/closer to infinity OR potential becomes less negative as R increases."
+        ]
+       }
+      ],
+      "setting": "",
+      "changed": [
+       "mass of water 620 kg -> 888 kg",
+       "temperature rise 25 K -> 16 K",
+       "energy density of U-235 2.0×10^13 -> 1.4×10^13 J kg^-1",
+       "solar panel area 23 -> 9 m^2",
+       "solar power 0.74 -> 1.05 kW m^-2",
+       "graph range 2.0-5.0 -> 1.5-4.5 (×10^8 m)",
+       "graph redrawn as -V = 3.6/R + 0.4 (units 10^6 J kg^-1, 10^8 m) so that the gradient differs from V/R and a tangent must be drawn",
+       "present Moon distance 4.0×10^8 -> 3.6×10^8 m",
+       "past Moon distance 2.7×10^8 -> 2.0×10^8 m",
+       "Moon mass 7.4×10^22 -> 9.7×10^22 kg",
+       "answers: 4.3×10^-6 kg, 1.8 h, 2.8×10^-3 m s^-2, 7.8×10^28 J"
+      ]
+     },
+     "base": "62f849b5d4a9",
+     "prompt_v": 102,
+     "setting": "",
+     "problems": [],
+     "notes": [
+      "check: corrected after the checks found: the blind solver lost marks on calculation part (f)(i) ((f)(i): No tangent or gradient triangle from the graph is shown; the answer relies on V/R, so the...",
+      "check: the solver also lost marks on part (c)(i), (f)(ii), (f)(i), (c)(ii) of the ORIGINAL, so this is not held against the variant: please check that part",
+      "check: The graph is given as -V with a stated negative sign. The values are different but the steps are the same.",
+      "check: the mark scheme was corrected after review ((f)(i) The scheme's answer a = 2.8e-3 m s^-2 does not match the plotted data. The gradient near R=3.6 from the...)"
+     ],
+     "solve": "uncertain",
+     "score": [
+      0,
+      25
+     ],
+     "ok": true,
+     "images": [
+      "alternatives-p2-trial2-images/physics-p2-p2-688-numbers-2-q1.png",
+      "alternatives-p2-trial2-images/physics-p2-p2-688-numbers-2-q2.png",
+      "alternatives-p2-trial2-images/physics-p2-p2-688-numbers-2-q3.png",
+      "alternatives-p2-trial2-images/physics-p2-p2-688-numbers-2-q4.png",
+      "alternatives-p2-trial2-images/physics-p2-p2-688-numbers-2-ms1.png",
+      "alternatives-p2-trial2-images/physics-p2-p2-688-numbers-2-ms2.png"
+     ]
+    }
+   ],
+   "control": false,
+   "base": "62f849b5d4a9",
+   "calls": 11,
+   "repaired": 1
+  },
+  {
+   "kind": "numbers",
+   "id": "p2-787",
+   "prep": {
+    "context": "One of the postulates of special relativity states that the laws of physics are the same in all inertial frames of reference.",
+    "tables": [],
+    "figures": [],
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "text": "State what is meant by inertial in this context."
+     },
+     {
+      "label": "(b)",
+      "marks": 0,
+      "text": "An observer is travelling at velocity v towards a light source. Determine the value the observer would measure for the speed of light emitted by the source according to"
+     },
+     {
+      "label": "(b)(i)",
+      "marks": 1,
+      "text": "Maxwell’s theory."
+     },
+     {
+      "label": "(b)(ii)",
+      "marks": 1,
+      "text": "Galilean transformation."
+     }
+    ],
+    "scheme": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "points": [
+       "not being accelerated OR not subject to an unbalanced force OR where Newton’s laws apply"
+      ]
+     },
+     {
+      "label": "(b)(i)",
+      "marks": 1,
+      "points": [
+       "c"
+      ]
+     },
+     {
+      "label": "(b)(ii)",
+      "marks": 1,
+      "points": [
+       "c+v"
+      ]
+     }
+    ],
+    "class": "A",
+    "_src": {
+     "qid": "p2-787",
+     "dir": "site/data/p2",
+     "pages": [
+      {
+       "image": "images/p2/787_1.png",
+       "w_mm": 152.3,
+       "h_mm": 132.9
+      },
+      {
+       "image": "images/p2/787_2.png",
+       "w_mm": 152.3,
+       "h_mm": 9.0
+      }
+     ]
+    },
+    "subject": "Physics"
+   },
+   "usd": 0.0,
+   "applicable": false,
+   "reason": "the original has no numbers to change",
+   "variants": [],
+   "control": null,
+   "base": "4c73f97806d0",
+   "calls": 0,
+   "repaired": 0
+  },
+  {
+   "kind": "numbers",
+   "id": "p2-1015",
+   "prep": {
+    "context": "The graph shows the variation with distance from the Earth of the recessional velocities of distant galaxies.",
+    "tables": [],
+    "figures": [
+     "Line graph with grid. Vertical axis: recessional velocity / × 10^4 km s^-1, scale 0 to 6 in steps of 1. Horizontal axis: distance from Earth / Mpc, scale 0 to 800 with labels at 0, 100, 200, 300, 400, 500, 600, 700, 800. A straight line passes through the origin and rises to about 5.2 (×10^4 km s^-1) at about 780 Mpc."
+    ],
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "text": "Outline how Hubble measured the recessional velocities of galaxies."
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "text": "Using the graph, determine in s, the age of the universe."
+     }
+    ],
+    "scheme": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "points": [
+       "measured redshift «z» of star",
+       "use of Doppler formula OR z~v/c OR v = cΔλ/λ to find v"
+      ]
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "points": [
+       "use of gradient or any point on the line to obtain any expression for either H = v/d or t = d/v",
+       "correct conversion of d to m and v to m/s",
+       "= 4.6×10^17 «s»"
+      ]
+     }
+    ],
+    "class": "B",
+    "_src": {
+     "qid": "p2-1015",
+     "dir": "site/data/p2",
+     "pages": [
+      {
+       "image": "images/p2/1015_1.png",
+       "w_mm": 152.3,
+       "h_mm": 198.2
+      }
+     ]
+    },
+    "subject": "Physics",
+    "_control": {
+     "base": "bd8d41ab83d3",
+     "answers": [
+      {
+       "label": "(a)",
+       "answer": "Hubble measured the spectrum of light from each galaxy and identified known absorption lines (e.g. hydrogen). He compared their observed wavelengths with the laboratory wavelengths and found they were shifted to longer wavelengths (red-shifted). He then used the Doppler relation v = c·Δλ/λ to get the recessional velocity from the fractional shift."
+      },
+      {
+       "label": "(b)",
+       "answer": "The line is straight through the origin, so v = H0·d and the age is T ≈ 1/H0 = d/v. Read a point from the graph: v = 4.0×10^4 km/s = 4.0×10^7 m/s at d = 600 Mpc. Convert the distance: 1 Mpc = 3.09×10^22 m, so d = 600×3.09×10^22 = 1.85×10^25 m. Then T = d/v = 1.85×10^25 / 4.0×10^7 = 4.6×10^17 s. Check: H0 = 4×10^4/600 = 66.7 km/s/Mpc, and 1/H0 gives the same value, about 4.6×10^17 s."
+      }
+     ],
+     "problem": ""
+    }
+   },
+   "usd": 0.3801,
+   "applicable": true,
+   "reason": "",
+   "variants": [
+    {
+     "kind": "numbers",
+     "variant": {
+      "context": "The graph shows the variation with distance from the Earth of the recessional velocities of distant galaxies.",
+      "table": [],
+      "figures": [
+       {
+        "kind": "graph",
+        "x_label": "distance from Earth / Mpc",
+        "y_label": "recessional velocity / 10^{4} km s^{-1}",
+        "x_max": 850.0,
+        "y_max": 5.0,
+        "points": [
+         [
+          150.0,
+          0.9
+         ],
+         [
+          250.0,
+          1.5
+         ],
+         [
+          350.0,
+          2.1
+         ],
+         [
+          450.0,
+          2.7
+         ],
+         [
+          550.0,
+          3.3
+         ],
+         [
+          650.0,
+          3.9
+         ],
+         [
+          750.0,
+          4.5
+         ]
+        ],
+        "line": "straight",
+        "supply": "none",
+        "series": [],
+        "parallel": [],
+        "voltmeters": [],
+        "instrument": "none",
+        "scale_min": 0.0,
+        "scale_max": 0.0,
+        "major_step": 0.0,
+        "minor_per_major": 0,
+        "reading": 0.0,
+        "unit": ""
+       }
+      ],
+      "parts": [
+       {
+        "label": "(a)",
+        "text": "Outline how Hubble measured the recessional velocities of galaxies.",
+        "marks": 2,
+        "answer": "lines",
+        "lines": 2,
+        "prefix": "",
+        "unit": "",
+        "figure": 0,
+        "working": "",
+        "mark_points": [
+         "Measured the redshift «z» of the light from the galaxy / star",
+         "Used the Doppler formula OR z ≈ v/c OR v = cΔλ/λ to find v"
+        ]
+       },
+       {
+        "label": "(b)",
+        "text": "Using the graph, determine in s, the age of the universe.",
+        "marks": 3,
+        "answer": "value",
+        "lines": 0,
+        "prefix": "t =",
+        "unit": "s",
+        "figure": 1,
+        "working": "(450*3.09e22)/(2.7e4*1e3)",
+        "mark_points": [
+         "Reads a point on the straight line (or uses the gradient) to get H = v/d or t = d/v, e.g. v = 2.7×10^4 km s^-1 at d = 450 Mpc, so H = 60 km s^-1 Mpc^-1. Allow any other point read correctly from the line.",
+         "Converts to SI units: d = 450 × 3.09×10^22 = 1.39×10^25 m and v = 2.7×10^4 × 10^3 = 2.7×10^7 m s^-1 (OWTTE). Allow ECF from the first mark. Allow 1 Mpc = 3.09×10^22 m, or equivalently H = 60 / 3.09×10^19 = 1.94×10^-18 s^-1.",
+         "t = d/v = 1.39×10^25 / 2.7×10^7 = 5.2×10^17 s (5.15×10^17 s unrounded). Allow answers in the range 5.0×10^17 to 5.3×10^17 s. Do not allow an answer without the correct unit conversions."
+        ]
+       }
+      ],
+      "setting": "",
+      "changed": [
+       "gradient of line 66.7 -> 60 km s^{-1} Mpc^{-1} (2.7×10^{4} km s^{-1} at 450 Mpc)",
+       "graph points changed to 150, 250, 350, 450, 550, 650, 750 Mpc with velocities 0.9 to 4.5 ×10^{4} km s^{-1}, all exactly on the new line",
+       "axes ranges changed: x_max 800 -> 850 Mpc, y_max 6 -> 5",
+       "age 4.6×10^{17} s -> 5.15×10^{17} s"
+      ]
+     },
+     "base": "bd8d41ab83d3",
+     "prompt_v": 102,
+     "setting": "",
+     "problems": [],
+     "notes": [
+      "check: corrected after the checks found: most of the original's numbers are still there (4, 6, 10, 100, 200): change the inputs",
+      "check: the solver also lost marks on part (b) of the ORIGINAL, so this is not held against the variant: please check that part",
+      "check: Variant uses discrete data points with a best-fit line instead of a plain line, but the skills and steps are the same.",
+      "check: the mark scheme was corrected after review (The final answer is wrong: t = d/v = 450×3.09×10^22 / 2.7×10^7 = 5.15×10^17 s is correct, so no error in that value....)",
+      "check: the mark scheme was corrected after review (Gradient is 2.7×10^4/450 = 60 km s^-1 Mpc^-1, which is correct. d = 450×3.09×10^22 = 1.39×10^25 m is correct. v =...)",
+      "check: a reviewer's concern about the mark scheme was re-checked and judged a false alarm (The scheme is internally consistent: 2.7×10^4/450 = 60 km s^-1 Mpc^-1, 450×3.09×10^22 = 1.39×10^25 m, and 1.39×10^25/2.7×10^7 = 5.15×10^17...)"
+     ],
+     "solve": "uncertain",
+     "score": [
+      0,
+      5
+     ],
+     "ok": true,
+     "images": [
+      "alternatives-p2-trial2-images/physics-p2-p2-1015-numbers-1-q1.png",
+      "alternatives-p2-trial2-images/physics-p2-p2-1015-numbers-1-ms1.png"
+     ]
+    },
+    {
+     "kind": "numbers",
+     "variant": {
+      "context": "The graph shows the variation with distance from the Earth of the recessional velocities of distant galaxies.",
+      "table": [],
+      "figures": [
+       {
+        "kind": "graph",
+        "x_label": "distance from Earth / Mpc",
+        "y_label": "recessional velocity / 10^{4} km s^{-1}",
+        "x_max": 1000.0,
+        "y_max": 5.0,
+        "points": [
+         [
+          150.0,
+          0.75
+         ],
+         [
+          300.0,
+          1.5
+         ],
+         [
+          450.0,
+          2.25
+         ],
+         [
+          600.0,
+          3.0
+         ],
+         [
+          750.0,
+          3.75
+         ],
+         [
+          900.0,
+          4.5
+         ]
+        ],
+        "line": "straight",
+        "supply": "none",
+        "series": [],
+        "parallel": [],
+        "voltmeters": [],
+        "instrument": "none",
+        "scale_min": 0.0,
+        "scale_max": 0.0,
+        "major_step": 0.0,
+        "minor_per_major": 0,
+        "reading": 0.0,
+        "unit": ""
+       }
+      ],
+      "parts": [
+       {
+        "label": "(a)",
+        "text": "Outline how Hubble measured the recessional velocities of galaxies.",
+        "marks": 2,
+        "answer": "lines",
+        "lines": 2,
+        "prefix": "",
+        "unit": "",
+        "figure": 0,
+        "working": "",
+        "mark_points": [
+         "Measured the redshift «z» of the light from the galaxy / star",
+         "Used the Doppler formula OR z ≈ v/c OR v = cΔλ/λ to find v"
+        ]
+       },
+       {
+        "label": "(b)",
+        "text": "Using the graph, determine in s, the age of the universe.",
+        "marks": 3,
+        "answer": "value",
+        "lines": 0,
+        "prefix": "t =",
+        "unit": "s",
+        "figure": 1,
+        "working": "750*3.09e22/3.75e7",
+        "mark_points": [
+         "Use of gradient or any point on the line to obtain any expression for either H = v/d or t = d/v, e.g. 3.75×10^{4} km s^{-1} at 750 Mpc",
+         "Correct conversion of d to m and v to m s^{-1}, e.g. d = 750×3.09×10^{22} m and v = 3.75×10^{7} m s^{-1}",
+         "t = 6.2×10^{17} «s» (6.18×10^{17}); allow answers from 6.0×10^{17} to 6.4×10^{17}"
+        ]
+       }
+      ],
+      "setting": "",
+      "changed": [
+       "gradient of line 66.7 -> 50 km s^{-1} Mpc^{-1} (3.75×10^{4} km s^{-1} at 750 Mpc)",
+       "graph points moved to 150, 300, 450, 600, 750, 900 Mpc and recalculated on the new line",
+       "axes changed: x_max 800 -> 1000 Mpc, y_max 6 -> 5 (×10^{4} km s^{-1})",
+       "age 4.6×10^{17} s -> 6.2×10^{17} s"
+      ]
+     },
+     "base": "bd8d41ab83d3",
+     "prompt_v": 102,
+     "setting": "",
+     "problems": [],
+     "notes": [
+      "check: corrected after the checks found: most of the original's numbers are still there (4, 6, 10, 100, 200): change the inputs",
+      "check: the solver also lost marks on part (b) of the ORIGINAL, so this is not held against the variant: please check that part",
+      "check: Same skills; data given as crosses on a straight line rather than a line read from a graph."
+     ],
+     "solve": "uncertain",
+     "score": [
+      0,
+      5
+     ],
+     "ok": true,
+     "images": [
+      "alternatives-p2-trial2-images/physics-p2-p2-1015-numbers-2-q1.png",
+      "alternatives-p2-trial2-images/physics-p2-p2-1015-numbers-2-ms1.png"
+     ]
+    }
+   ],
+   "control": false,
+   "base": "bd8d41ab83d3",
+   "calls": 14,
+   "repaired": 2
+  },
+  {
+   "kind": "numbers",
+   "id": "p2-1953",
+   "prep": {
+    "context": "This question is about frequency modulation.",
+    "tables": [
+     [
+      [
+       "",
+       "Frequency of wave / Hz",
+       "Wave amplitude / V"
+      ],
+      [
+       "Carrier wave",
+       "9.4×10^7",
+       "9.0"
+      ],
+      [
+       "Signal wave",
+       "6.0×10^3",
+       "1.5"
+      ]
+     ]
+    ],
+    "figures": [],
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "text": "State what is meant by modulation."
+     },
+     {
+      "label": "(b)",
+      "marks": 0,
+      "text": "A sinusoidal carrier wave is frequency modulated by a signal wave in a radio transmitter. The table gives data about the two waves. The frequency of the carrier wave is changed by 12 kHz when the amplitude of the signal wave changes by 1.0 V. For the modulated carrier wave,"
+     },
+     {
+      "label": "(b)(i)",
+      "marks": 1,
+      "text": "state how the amplitude varies with time."
+     },
+     {
+      "label": "(b)(ii)",
+      "marks": 3,
+      "text": "determine how the frequency varies with time."
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "text": "Calculate the bandwidth of the transmitted signal in (b)."
+     }
+    ],
+    "scheme": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "points": [
+       "carrier wave is changed by a signal wave",
+       "to allow the carrier to transfer information"
+      ]
+     },
+     {
+      "label": "(b)(i)",
+      "marks": 1,
+      "points": [
+       "amplitude is constant"
+      ]
+     },
+     {
+      "label": "(b)(ii)",
+      "marks": 3,
+      "points": [
+       "frequency changes by ±1.5×12 (kHz) (18 kHz)",
+       "so from 93.982 (MHz) to 94.018 (MHz)",
+       "6000 times every second. If second marking point is awarded, award first marking point also, even if it is not explicit."
+      ]
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "points": [
+       "(2×18) = 36 (kHz) OR (2×[18+6]) = 48 (kHz). Allow ECF from (b)(ii)."
+      ]
+     }
+    ],
+    "class": "A",
+    "_src": {
+     "qid": "p2-1953",
+     "dir": "site/data/p2",
+     "pages": [
+      {
+       "image": "images/p2/1953_1.png",
+       "w_mm": 151.3,
+       "h_mm": 128.1
+      },
+      {
+       "image": "images/p2/1953_2.png",
+       "w_mm": 151.3,
+       "h_mm": 173.5
+      },
+      {
+       "image": "images/p2/1953_3.png",
+       "w_mm": 33.2,
+       "h_mm": 9.2
+      }
+     ]
+    },
+    "subject": "Physics",
+    "_control": {
+     "base": "d36c84d0fb90",
+     "answers": [
+      {
+       "label": "(a)",
+       "answer": "Modulation is the process of varying a property of a carrier wave (its amplitude, frequency or phase) in step with the instantaneous displacement (amplitude) of the signal wave, so that the carrier transmits the information in the signal. For frequency modulation, the carrier frequency varies in step with the signal's displacement."
+      },
+      {
+       "label": "(b)(i)",
+       "answer": "The amplitude of the modulated carrier is constant at 9.0 V. It does not vary with time, because only the frequency is modulated."
+      },
+      {
+       "label": "(b)(ii)",
+       "answer": "The frequency deviation is 12 kHz per V, so for a signal amplitude of 1.5 V the deviation is 12 kHz × 1.5 = 18 kHz. The carrier frequency therefore varies sinusoidally about 9.4×10^7 Hz, between 9.4×10^7 − 1.8×10^4 = 9.3982×10^7 Hz and 9.4×10^7 + 1.8×10^4 = 9.4018×10^7 Hz. This variation repeats at the signal frequency of 6.0 kHz, which is a period of 1/6000 = 1.7×10^-4 s."
+      },
+      {
+       "label": "(c)",
+       "answer": "Bandwidth is the range of frequencies transmitted, so bandwidth = 2 × 18 kHz = 36 kHz (3.6×10^4 Hz), which is the difference between 9.4018×10^7 Hz and 9.3982×10^7 Hz."
+      }
+     ],
+     "problem": ""
+    }
+   },
+   "usd": 0.4002,
+   "applicable": true,
+   "reason": "",
+   "variants": [
+    {
+     "kind": "numbers",
+     "variant": {
+      "context": "This question is about frequency modulation.",
+      "table": [
+       [
+        "",
+        "Frequency of wave / Hz",
+        "Wave amplitude / V"
+       ],
+       [
+        "Carrier wave",
+        "1.16×10^{8}",
+        "13"
+       ],
+       [
+        "Signal wave",
+        "4.0×10^{3}",
+        "0.9"
+       ]
+      ],
+      "figures": [],
+      "parts": [
+       {
+        "label": "(a)",
+        "text": "State what is meant by modulation.",
+        "marks": 2,
+        "answer": "lines",
+        "lines": 2,
+        "prefix": "",
+        "unit": "",
+        "figure": 0,
+        "working": "",
+        "mark_points": [
+         "Carrier wave is changed by a signal wave",
+         "To allow the carrier to transfer information OWTTE"
+        ]
+       },
+       {
+        "label": "(b)",
+        "text": "A sinusoidal carrier wave is frequency modulated by a signal wave in a radio transmitter. Table 1 gives data about the two waves. The frequency of the carrier wave is changed by 18 kHz when the amplitude of the signal wave changes by 1.0 V. For the modulated carrier wave,",
+        "marks": 0,
+        "answer": "none",
+        "lines": 0,
+        "prefix": "",
+        "unit": "",
+        "figure": 0,
+        "working": "",
+        "mark_points": []
+       },
+       {
+        "label": "(b)(i)",
+        "text": "state how the amplitude varies with time.",
+        "marks": 1,
+        "answer": "lines",
+        "lines": 1,
+        "prefix": "",
+        "unit": "",
+        "figure": 0,
+        "working": "",
+        "mark_points": [
+         "Amplitude is constant"
+        ]
+       },
+       {
+        "label": "(b)(ii)",
+        "text": "determine how the frequency varies with time.",
+        "marks": 3,
+        "answer": "lines",
+        "lines": 4,
+        "prefix": "",
+        "unit": "",
+        "figure": 0,
+        "working": "",
+        "mark_points": [
+         "Frequency changes by ±0.9×18 (kHz) (16.2 kHz)",
+         "So the frequency varies from 115.984 (MHz) to 116.016 (MHz)",
+         "This variation happens 4000 times every second. If the second marking point is awarded, award the first marking point also, even if it is not explicit."
+        ]
+       },
+       {
+        "label": "(c)",
+        "text": "Calculate the bandwidth of the frequency modulated signal transmitted in (b), using the frequency change found in (b)(ii).",
+        "marks": 1,
+        "answer": "value",
+        "lines": 0,
+        "prefix": "bandwidth =",
+        "unit": "kHz",
+        "figure": 0,
+        "working": "2*16.2",
+        "mark_points": [
+         "Bandwidth = 2 × frequency deviation = 2 × 16.2 = 32.4 kHz (3.24×10^4 Hz). Allow ECF from (b)(ii). Allow 32 kHz (2 s.f.). Do not allow 2×4.0 = 8 kHz (this uses the signal frequency, not the frequency change from (b)(ii))."
+        ]
+       }
+      ],
+      "setting": "",
+      "changed": [
+       "carrier frequency 9.4×10^7 Hz -> 1.16×10^8 Hz",
+       "signal frequency 6.0×10^3 Hz -> 4.0×10^3 Hz",
+       "carrier amplitude 9.0 V -> 13 V",
+       "signal amplitude 1.5 V -> 0.9 V",
+       "frequency change per volt 12 kHz -> 18 kHz",
+       "answers: deviation 18 kHz -> 16.2 kHz; 6000 per second -> 4000 per second; bandwidth 36/48 kHz -> 32.4/40.4 kHz",
+       "part (c) wording clarified (frequency modulated signal, use frequency change from (b)(ii)) and mark scheme now lists 40.4 kHz first and rejects 8 kHz"
+      ]
+     },
+     "base": "d36c84d0fb90",
+     "prompt_v": 102,
+     "setting": "",
+     "problems": [],
+     "notes": [
+      "check: corrected after the checks found: the blind solver lost marks on calculation part (c) ((c): 8 kHz does not match 32.4 kHz or 40.4 kHz; the method 2 x signal frequency is not in the scheme.)",
+      "check: Part (c) is reworded to say 'using the frequency change found in (b)(ii)', which slightly guides students, but the skills and steps are unchanged. The scheme keeps both bandwidth options, which...",
+      "check: the mark scheme was corrected after review (The scheme is internally inconsistent in (c): the question says to use the frequency change from (b)(ii), yet the first...)",
+      "check: the mark scheme was corrected after review (Part (c): the 'Do not allow 40.4 kHz' item is wrong. Carson's rule would give 2×(16.2+4.0) = 40.4 kHz, so the number is...)",
+      "check: a reviewer's concern about the mark scheme was re-checked and judged a false alarm (All values check out: 0.9×18 = 16.2 kHz, 116 MHz ± 16.2 kHz gives 115.984 to 116.016 MHz, and 2×16.2 = 32.4 kHz. The extra note in (c) and...)"
+     ],
+     "solve": "agree",
+     "score": [
+      7,
+      7
+     ],
+     "ok": true,
+     "images": [
+      "alternatives-p2-trial2-images/physics-p2-p2-1953-numbers-1-q1.png",
+      "alternatives-p2-trial2-images/physics-p2-p2-1953-numbers-1-ms1.png"
+     ]
+    },
+    {
+     "kind": "numbers",
+     "variant": {
+      "context": "This question is about frequency modulation.",
+      "table": [
+       [
+        "",
+        "Frequency of wave / Hz",
+        "Wave amplitude / V"
+       ],
+       [
+        "Carrier wave",
+        "6.5×10^{7}",
+        "14"
+       ],
+       [
+        "Signal wave",
+        "4.7×10^{3}",
+        "2.0"
+       ]
+      ],
+      "figures": [],
+      "parts": [
+       {
+        "label": "(a)",
+        "text": "State what is meant by modulation.",
+        "marks": 2,
+        "answer": "lines",
+        "lines": 2,
+        "prefix": "",
+        "unit": "",
+        "figure": 0,
+        "working": "",
+        "mark_points": [
+         "Carrier wave is changed by a signal wave",
+         "To allow the carrier to transfer information OWTTE"
+        ]
+       },
+       {
+        "label": "(b)",
+        "text": "A sinusoidal carrier wave is frequency modulated by a signal wave in a radio transmitter. Table 1 gives data about the two waves. The frequency of the carrier wave is changed by 16 kHz when the amplitude of the signal wave changes by 1.0 V. For the modulated carrier wave,",
+        "marks": 0,
+        "answer": "none",
+        "lines": 0,
+        "prefix": "",
+        "unit": "",
+        "figure": 0,
+        "working": "",
+        "mark_points": []
+       },
+       {
+        "label": "(b)(i)",
+        "text": "state how the amplitude varies with time.",
+        "marks": 1,
+        "answer": "lines",
+        "lines": 1,
+        "prefix": "",
+        "unit": "",
+        "figure": 0,
+        "working": "",
+        "mark_points": [
+         "Amplitude is constant"
+        ]
+       },
+       {
+        "label": "(b)(ii)",
+        "text": "determine how the frequency varies with time.",
+        "marks": 3,
+        "answer": "lines",
+        "lines": 4,
+        "prefix": "",
+        "unit": "",
+        "figure": 0,
+        "working": "",
+        "mark_points": [
+         "Frequency changes by ±2.0×16 (kHz) (32 kHz)",
+         "So the frequency varies from 64.968 (MHz) to 65.032 (MHz)",
+         "This variation happens 4700 times every second. If the second marking point is awarded, award the first marking point also, even if it is not explicit."
+        ]
+       },
+       {
+        "label": "(c)",
+        "text": "Calculate the bandwidth of the transmitted frequency-modulated signal in (b), taking the bandwidth to be twice the maximum frequency deviation found in (b)(ii).",
+        "marks": 1,
+        "answer": "value",
+        "lines": 0,
+        "prefix": "bandwidth =",
+        "unit": "kHz",
+        "figure": 0,
+        "working": "2*32",
+        "mark_points": [
+         "(2×32) = 64 (kHz). Allow ECF from (b)(ii)."
+        ]
+       }
+      ],
+      "setting": "",
+      "changed": [
+       "carrier frequency 9.4×10^7 Hz -> 6.5×10^7 Hz",
+       "signal frequency 6.0×10^3 Hz -> 4.7×10^3 Hz",
+       "carrier amplitude 9.0 V -> 14 V",
+       "signal amplitude 1.5 V -> 2.0 V",
+       "frequency change per volt 12 kHz -> 16 kHz",
+       "part (c) now states that bandwidth is twice the maximum frequency deviation, so there is a single answer",
+       "answers: deviation 18 kHz -> 32 kHz; 6000 per second -> 4700 per second; bandwidth 36 kHz -> 64 kHz"
+      ]
+     },
+     "base": "d36c84d0fb90",
+     "prompt_v": 102,
+     "setting": "",
+     "problems": [],
+     "notes": [
+      "check: corrected after the checks found: the blind solver lost marks on calculation part (c) ((c): 9.4 kHz does not match 64 kHz or 73.4 kHz; the final answer given is 2 x signal frequency, not the...)",
+      "check: Part (c) now states that bandwidth is twice the maximum deviation, so the original's alternative of 2(Δf+fs) is removed. This makes (c) a little more explicit and slightly easier, while the scheme..."
+     ],
+     "solve": "agree",
+     "score": [
+      7,
+      7
+     ],
+     "ok": true,
+     "images": [
+      "alternatives-p2-trial2-images/physics-p2-p2-1953-numbers-2-q1.png",
+      "alternatives-p2-trial2-images/physics-p2-p2-1953-numbers-2-ms1.png"
+     ]
+    }
+   ],
+   "control": true,
+   "base": "d36c84d0fb90",
+   "calls": 16,
+   "repaired": 2
+  },
+  {
+   "kind": "numbers",
+   "id": "p2-2571",
+   "prep": {
+    "context": "This question is about a heat engine.\n\nA certain heat engine uses a fixed mass of an ideal gas as a working substance. The graph below shows the changes in pressure and volume of the gas during one cycle ABCA of operation of the engine.",
+    "tables": [],
+    "figures": [
+     "Graph of pressure / 10^5 Pa (vertical axis, 0 to 6.0, gridlines every 1.0) against volume / m^3 (horizontal axis, 0 to 0.60, gridlines every 0.10). Three points: A at (0.50, 1.0), B at (0.10, 1.0), C at (0.10, 5.0). A straight horizontal line from A to B with arrow pointing towards B. A vertical straight line from B to C with arrow pointing up towards C. A curve from C down to A, concave up, passing through about (0.27, 3.0), with arrow pointing towards A. The cycle is ABCA."
+    ],
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 0,
+      "text": "For the part A → B of the cycle, explain whether"
+     },
+     {
+      "label": "(a)(i)",
+      "marks": 1,
+      "text": "work is done by the gas or work is done on the gas."
+     },
+     {
+      "label": "(a)(ii)",
+      "marks": 1,
+      "text": "thermal energy (heat) is absorbed by the gas or is ejected from the gas to the surrounding."
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "text": "Calculate the work done during the change A→ B."
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "text": "Use the graph to estimate the total work done during one cycle."
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "text": "The total thermal energy supplied to the gas during one cycle is 120 kJ. Estimate the efficiency of this heat engine."
+     }
+    ],
+    "scheme": [
+     {
+      "label": "(a)(i)",
+      "marks": 1,
+      "points": [
+       "on — gas is compressed. Correct answer and correct explanation."
+      ]
+     },
+     {
+      "label": "(a)(ii)",
+      "marks": 1,
+      "points": [
+       "ejected — pressure remains constant, volume reduced so temperature must go down. Correct answer and correct explanation."
+      ]
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "points": [
+       "work done = pΔV;",
+       "= −1.0×10^5 × 0.4 = −0.40×10^5 J (40 kJ); Sign should be consistent with (a)(i) above - work \"by\" and + work here would get zero for (a)(i) but [2] marks here."
+      ]
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "points": [
+       "area enclosed;",
+       "≈ 0.6 (±0.2)×10^5 J (60 kJ ± 20 kJ);"
+      ]
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "points": [
+       "efficiency = work out/heat in;",
+       "unclear (answer line partly cut off; ≈ 60/120 = 0.5 expected)"
+      ]
+     }
+    ],
+    "class": "B",
+    "_src": {
+     "qid": "p2-2571",
+     "dir": "site/data/p2",
+     "pages": [
+      {
+       "image": "images/p2/2571_1.png",
+       "w_mm": 158.4,
+       "h_mm": 194.7
+      },
+      {
+       "image": "images/p2/2571_2.png",
+       "w_mm": 158.5,
+       "h_mm": 43.0
+      }
+     ]
+    },
+    "subject": "Physics",
+    "_control": {
+     "base": "369a62b73e89",
+     "answers": [
+      {
+       "label": "(a)(i)",
+       "answer": "Work is done ON the gas. In A→B the volume decreases (0.50 to 0.10 m^3), so the gas is compressed and the surroundings do work on it."
+      },
+      {
+       "label": "(a)(ii)",
+       "answer": "Thermal energy is EJECTED from the gas. At constant pressure, pV = nRT shows that T falls as V falls, so the internal energy decreases (ΔU < 0). Work is done on the gas (W > 0). By the first law, Q = ΔU − W_on, which is negative, so heat leaves the gas."
+      },
+      {
+       "label": "(b)",
+       "answer": "W = pΔV = 1.0×10^5 × (0.50 − 0.10) = 4.0×10^4 J = 40 kJ. This work is done on the gas."
+      },
+      {
+       "label": "(c)",
+       "answer": "The net work equals the area enclosed by the loop. One grid square is 1.0×10^5 Pa × 0.10 m^3 = 1.0×10^4 J. The area under the curve C→A (V = 0.10 to 0.50) is about 11 squares, which is about 1.1×10^5 J (trapezium estimate using p ≈ 5.0, 3.8, 2.6, 1.7, 1.0 ×10^5 Pa at V = 0.1, 0.2, 0.3, 0.4, 0.5 m^3). Subtract the 40 kJ of work done on the gas in A→B, since B→C does no work. Net work done by the gas ≈ 110 − 40 ≈ 70 kJ (about 7×10^4 J). As a check, the triangle ABC has area 80 kJ and the curve lies below its hypotenuse, so the area is slightly less than 80 kJ."
+      },
+      {
+       "label": "(d)",
+       "answer": "Efficiency = useful work out / energy in = 70 kJ / 120 kJ ≈ 0.58, so about 58% (about 60%)."
+      }
+     ],
+     "problem": ""
+    }
+   },
+   "usd": 0.2991,
+   "applicable": true,
+   "reason": "",
+   "variants": [
+    {
+     "kind": "numbers",
+     "variant": {
+      "context": "This question is about a heat engine. A certain heat engine uses a fixed mass of an ideal gas as a working substance. Fig. 1 shows the changes in pressure and volume of the gas during one cycle ABCA of operation of the engine. A is at (0.70 m^{3}, 2.0 x 10^{5} Pa), B is at (0.20 m^{3}, 2.0 x 10^{5} Pa) and C is at (0.20 m^{3}, 5.0 x 10^{5} Pa). A to B is a horizontal straight line, B to C is a vertical straight line and C to A is a curve that passes through the plotted points.",
+      "table": [],
+      "figures": [
+       {
+        "kind": "graph",
+        "x_label": "volume / m^{3}",
+        "y_label": "pressure / 10^{5} Pa",
+        "x_max": 0.8,
+        "y_max": 6.0,
+        "points": [
+         [
+          0.7,
+          2.0
+         ],
+         [
+          0.2,
+          2.0
+         ],
+         [
+          0.2,
+          5.0
+         ],
+         [
+          0.3,
+          3.8
+         ],
+         [
+          0.4,
+          3.0
+         ],
+         [
+          0.5,
+          2.5
+         ],
+         [
+          0.6,
+          2.2
+         ]
+        ],
+        "line": "none",
+        "supply": "none",
+        "series": [],
+        "parallel": [],
+        "voltmeters": [],
+        "instrument": "none",
+        "scale_min": 0.0,
+        "scale_max": 0.0,
+        "major_step": 0.0,
+        "minor_per_major": 0,
+        "reading": 0.0,
+        "unit": ""
+       }
+      ],
+      "parts": [
+       {
+        "label": "(a)",
+        "text": "For the part A → B of the cycle, explain whether",
+        "marks": 0,
+        "answer": "none",
+        "lines": 0,
+        "prefix": "",
+        "unit": "",
+        "figure": 1,
+        "working": "",
+        "mark_points": []
+       },
+       {
+        "label": "(a)(i)",
+        "text": "work is done by the gas or work is done on the gas.",
+        "marks": 1,
+        "answer": "lines",
+        "lines": 1,
+        "prefix": "",
+        "unit": "",
+        "figure": 1,
+        "working": "",
+        "mark_points": [
+         "Work is done on the gas because the gas is compressed (volume decreases). Correct answer and correct explanation required."
+        ]
+       },
+       {
+        "label": "(a)(ii)",
+        "text": "thermal energy (heat) is absorbed by the gas or is ejected from the gas to the surroundings.",
+        "marks": 1,
+        "answer": "lines",
+        "lines": 1,
+        "prefix": "",
+        "unit": "",
+        "figure": 1,
+        "working": "",
+        "mark_points": [
+         "Thermal energy is ejected because the pressure is constant and the volume decreases, so the temperature falls. Correct answer and correct explanation required."
+        ]
+       },
+       {
+        "label": "(b)",
+        "text": "Calculate the work done during the change A → B.",
+        "marks": 2,
+        "answer": "value",
+        "lines": 0,
+        "prefix": "W =",
+        "unit": "J",
+        "figure": 1,
+        "working": "2.0e5 * 0.50",
+        "mark_points": [
+         "Uses W = pΔV with p = 2.0 × 10^5 Pa and |ΔV| = 0.70 − 0.20 = 0.50 m^3 (i.e. 2.0 × 10^5 × 0.50)",
+         "W = 1.0 × 10^5 J (100 kJ). Sign must be consistent with (a)(i): allow +1.0 × 10^5 J done on the gas OR −1.0 × 10^5 J done by the gas. Do not allow a magnitude of 1.0 × 10^5 J with an inconsistent sign or direction."
+        ]
+       },
+       {
+        "label": "(c)",
+        "text": "Use Fig. 1 to estimate the total work done during one cycle.",
+        "marks": 2,
+        "answer": "value",
+        "lines": 0,
+        "prefix": "W =",
+        "unit": "J",
+        "figure": 1,
+        "working": "1.5e5 - 1.0e5",
+        "mark_points": [
+         "Net work = area enclosed by the cycle OR area under CA (≈ 1.5 × 10^5 J, by counting squares or trapezoids between V = 0.2 and 0.7 m^3) minus area under AB (1.0 × 10^5 J). Allow area under CA in the range 1.4–1.6 × 10^5 J.",
+         "Net work done by the gas ≈ 0.50 × 10^5 J (50 kJ). Allow 40–60 kJ (OWTTE). ECF from (b) if the area under AB is used."
+        ]
+       },
+       {
+        "label": "(d)",
+        "text": "The total thermal energy supplied to the gas during one cycle is 130 kJ. Estimate the efficiency of this heat engine.",
+        "marks": 2,
+        "answer": "value",
+        "lines": 0,
+        "prefix": "efficiency =",
+        "unit": "",
+        "figure": 0,
+        "working": "50/130",
+        "mark_points": [
+         "Efficiency = useful work out / thermal energy supplied, i.e. 50 / 130 (ECF from (c))",
+         "Efficiency ≈ 0.38 (38%). Allow 0.39 (39%) since 50/130 = 0.385. ECF from (c): e.g. 40 kJ gives 0.31 and 60 kJ gives 0.46. Do not allow a value greater than 1."
+        ]
+       }
+      ],
+      "setting": "",
+      "changed": [
+       "volume at A 0.50 m^3 -> 0.70 m^3",
+       "volume at B and C 0.10 m^3 -> 0.20 m^3",
+       "pressure at A and B 1.0 x 10^5 Pa -> 2.0 x 10^5 Pa",
+       "pressure at C 5.0 x 10^5 Pa -> 5.0 x 10^5 Pa (kept, but C is now at 0.20 m^3)",
+       "curve points changed",
+       "thermal energy supplied 120 kJ -> 130 kJ (51 kJ would give efficiency above 1)",
+       "work A to B 40 kJ -> 100 kJ",
+       "cycle work 60 kJ -> 50 kJ",
+       "efficiency 0.5 -> 0.38"
+      ]
+     },
+     "base": "369a62b73e89",
+     "prompt_v": 102,
+     "setting": "",
+     "problems": [],
+     "notes": [
+      "check: the mark scheme was corrected after review ((b) 2.0x10^5 x 0.50 = 1.0x10^5 J (100 kJ) is correct. (c) The estimated area is wrong: the area under CA between V=0.2...)"
+     ],
+     "solve": "uncertain",
+     "score": [
+      8,
+      8
+     ],
+     "ok": true
+    },
+    {
+     "kind": "numbers",
+     "variant": {
+      "context": "This question is about a heat engine. A certain heat engine uses a fixed mass of an ideal gas as a working substance. Fig. 1 shows the changes in pressure and volume of the gas during one cycle ABCA of operation of the engine. A is at (0.50 m^{3}, 1.5 x 10^{5} Pa), B is at (0.20 m^{3}, 1.5 x 10^{5} Pa) and C is at (0.20 m^{3}, 4.5 x 10^{5} Pa). A to B is a horizontal straight line, B to C is a vertical straight line and C to A is a curve that passes through the plotted points.",
+      "table": [],
+      "figures": [
+       {
+        "kind": "graph",
+        "x_label": "volume / m^{3}",
+        "y_label": "pressure / 10^{5} Pa",
+        "x_max": 0.6,
+        "y_max": 6.0,
+        "points": [
+         [
+          0.5,
+          1.5
+         ],
+         [
+          0.2,
+          1.5
+         ],
+         [
+          0.2,
+          4.5
+         ],
+         [
+          0.3,
+          3.0
+         ],
+         [
+          0.4,
+          2.1
+         ]
+        ],
+        "line": "none",
+        "supply": "none",
+        "series": [],
+        "parallel": [],
+        "voltmeters": [],
+        "instrument": "none",
+        "scale_min": 0.0,
+        "scale_max": 0.0,
+        "major_step": 0.0,
+        "minor_per_major": 0,
+        "reading": 0.0,
+        "unit": ""
+       }
+      ],
+      "parts": [
+       {
+        "label": "(a)",
+        "text": "For the part A → B of the cycle, explain whether",
+        "marks": 0,
+        "answer": "none",
+        "lines": 0,
+        "prefix": "",
+        "unit": "",
+        "figure": 1,
+        "working": "",
+        "mark_points": []
+       },
+       {
+        "label": "(a)(i)",
+        "text": "work is done by the gas or work is done on the gas.",
+        "marks": 1,
+        "answer": "lines",
+        "lines": 1,
+        "prefix": "",
+        "unit": "",
+        "figure": 1,
+        "working": "",
+        "mark_points": [
+         "Work is done on the gas because the gas is compressed (volume decreases). Correct answer and correct explanation required."
+        ]
+       },
+       {
+        "label": "(a)(ii)",
+        "text": "thermal energy (heat) is absorbed by the gas or is ejected from the gas to the surroundings.",
+        "marks": 1,
+        "answer": "lines",
+        "lines": 1,
+        "prefix": "",
+        "unit": "",
+        "figure": 1,
+        "working": "",
+        "mark_points": [
+         "Thermal energy is ejected because the pressure is constant and the volume decreases, so the temperature falls. Correct answer and correct explanation required."
+        ]
+       },
+       {
+        "label": "(b)",
+        "text": "Calculate the work done during the change A → B.",
+        "marks": 2,
+        "answer": "value",
+        "lines": 0,
+        "prefix": "W =",
+        "unit": "J",
+        "figure": 1,
+        "working": "1.5e5*0.3",
+        "mark_points": [
+         "Work done = pΔV OR 1.5 x 10^{5} x 0.30",
+         "Work done = -0.45 x 10^{5} J (45 kJ). Sign must be consistent with (a)(i); allow 0.45 x 10^{5} J described as done on the gas."
+        ]
+       },
+       {
+        "label": "(c)",
+        "text": "Use Fig. 1 to estimate the total work done during one cycle.",
+        "marks": 2,
+        "answer": "value",
+        "lines": 0,
+        "prefix": "W =",
+        "unit": "J",
+        "figure": 1,
+        "working": "(0.1*(4.5+3)/2 + 0.1*(3+2.1)/2 + 0.1*(2.1+1.5)/2 - 1.5*0.3) * 1e5",
+        "mark_points": [
+         "Net work done = area enclosed by the cycle (area under CA minus area under AB). Area under CA from V = 0.2 to 0.5 m^3 estimated by trapezoids or by counting squares: 0.375 + 0.255 + 0.18 = 0.81 x 10^5 J (81 kJ). Allow ECF for a different but valid area estimate. Allow area under CA of about 0.75-0.85 x 10^5 J.",
+         "Subtract area under AB (1.5 x 10^5 x 0.30 = 0.45 x 10^5 J) to get net work = 0.36 x 10^5 J = 36 kJ. Allow answers in the range 28-44 kJ (about +/-8 kJ) because this is an estimate. Do not allow a negative sign: net work is done by the gas on a clockwise cycle. Do not allow the answer if the area under AB was not subtracted (81 kJ)."
+        ]
+       },
+       {
+        "label": "(d)",
+        "text": "The total thermal energy supplied to the gas during one cycle is 144 kJ. Estimate the efficiency of this heat engine.",
+        "marks": 2,
+        "answer": "value",
+        "lines": 0,
+        "prefix": "efficiency =",
+        "unit": "",
+        "figure": 0,
+        "working": "36/144",
+        "mark_points": [
+         "Efficiency = work out / heat in OR 36/144",
+         "Efficiency = 0.25 (25%). ECF from (c)."
+        ]
+       }
+      ],
+      "setting": "",
+      "changed": [
+       "volume at A 0.50 m^3 (kept as 0.50 m^3 but pressure changed)",
+       "volume at B and C 0.10 m^3 -> 0.20 m^3",
+       "pressure at A and B 1.0 x 10^5 Pa -> 1.5 x 10^5 Pa",
+       "pressure at C 5.0 x 10^5 Pa -> 4.5 x 10^5 Pa",
+       "curve points changed",
+       "thermal energy supplied 120 kJ -> 144 kJ",
+       "work A to B 40 kJ -> 45 kJ",
+       "cycle work 60 kJ -> 36 kJ",
+       "efficiency 0.5 -> 0.25"
+      ]
+     },
+     "base": "369a62b73e89",
+     "prompt_v": 102,
+     "setting": "",
+     "problems": [],
+     "notes": [
+      "check: the mark scheme was corrected after review ((c) The scheme's 36 kJ does not match the plotted points. Trapezoid area under CA from V=0.2 to 0.5: 0.1x(4.5+3)/2 +...)"
+     ],
+     "solve": "uncertain",
+     "score": [
+      8,
+      8
+     ],
+     "ok": true
+    }
+   ],
+   "control": false,
+   "base": "369a62b73e89",
+   "calls": 9,
+   "repaired": 0
+  },
+  {
+   "kind": "numbers",
+   "id": "p2-2822",
+   "prep": {
+    "context": "This question is about linear motion.\n\nA police car P is stationary by the side of a road. A car S, exceeding the speed limit, passes the police car P at a constant speed of 18 m s^-1. The police car P sets off to catch car S just as car S passes the police car P. Car P accelerates at 4.5 m s^-2 for a time of 6.0 s and then continues at constant speed. Car P takes a time t seconds to draw level with car S.",
+    "tables": [],
+    "figures": [],
+    "parts": [
+     {
+      "label": "(a)(i)",
+      "marks": 1,
+      "text": "State an expression, in terms of t, for the distance car S travels in t seconds."
+     },
+     {
+      "label": "(a)(ii)",
+      "marks": 1,
+      "text": "Calculate the distance travelled by the police car P during the first 6.0 seconds of its motion."
+     },
+     {
+      "label": "(a)(iii)",
+      "marks": 1,
+      "text": "Calculate the speed of the police car P after it has completed its acceleration."
+     },
+     {
+      "label": "(a)(iv)",
+      "marks": 1,
+      "text": "State an expression, in terms of t, for the distance travelled by the police car P during the time that it is travelling at constant speed."
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "text": "Using your answers to (a), determine the total time t taken for the police car P to draw level with car S."
+     }
+    ],
+    "scheme": [
+     {
+      "label": "(a)(i)",
+      "marks": 1,
+      "points": [
+       "18t"
+      ]
+     },
+     {
+      "label": "(a)(ii)",
+      "marks": 1,
+      "points": [
+       "s = 1/2 × 4.5 × 6^2 = 81 m"
+      ]
+     },
+     {
+      "label": "(a)(iii)",
+      "marks": 1,
+      "points": [
+       "v = at = 6 × 4.5 = 27 m s^-1"
+      ]
+     },
+     {
+      "label": "(a)(iv)",
+      "marks": 1,
+      "points": [
+       "27(t – 6)"
+      ]
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "points": [
+       "idea of (a)(i) = (a)(ii) + (a)(iv); 18t = 81 + 27(t – 6)",
+       "t = 9.0 s"
+      ]
+     }
+    ],
+    "class": "A",
+    "_src": {
+     "qid": "p2-2822",
+     "dir": "site/data/p2",
+     "pages": [
+      {
+       "image": "images/p2/2822_1.png",
+       "w_mm": 151.0,
+       "h_mm": 152.9
+      }
+     ]
+    },
+    "subject": "Physics",
+    "_control": {
+     "base": "36084afa00b0",
+     "answers": [
+      {
+       "label": "(a)(i)",
+       "answer": "Car S moves at constant speed, so distance = vt = 18t (metres)."
+      },
+      {
+       "label": "(a)(ii)",
+       "answer": "s = ut + ½at² = 0 + ½ × 4.5 × 6.0² = 81 m"
+      },
+      {
+       "label": "(a)(iii)",
+       "answer": "v = u + at = 0 + 4.5 × 6.0 = 27 m s^-1"
+      },
+      {
+       "label": "(a)(iv)",
+       "answer": "P travels at constant speed for (t − 6.0) s, so distance = 27(t − 6.0) (metres)."
+      },
+      {
+       "label": "(b)",
+       "answer": "P draws level when the distances are equal: 18t = 81 + 27(t − 6.0). So 18t = 81 + 27t − 162, so 18t = 27t − 81, so 9t = 81, so t = 9.0 s. Check: S travels 18 × 9 = 162 m; P travels 81 + 27 × 3 = 162 m, which agrees."
+      }
+     ],
+     "problem": ""
+    }
+   },
+   "usd": 0.2045,
+   "applicable": true,
+   "reason": "",
+   "variants": [
+    {
+     "kind": "numbers",
+     "variant": {
+      "context": "This question is about linear motion.\n\nA police car P is stationary by the side of a road. A car S, exceeding the speed limit, passes the police car P at a constant speed of 21 m s^{-1}. The police car P sets off to catch car S just as car S passes the police car P. Car P accelerates at 5.6 m s^{-2} for a time of 4.0 s and then continues at constant speed. Car P takes a time t seconds to draw level with car S.",
+      "table": [],
+      "figures": [],
+      "parts": [
+       {
+        "label": "(a)(i)",
+        "text": "State an expression, in terms of t, for the distance car S travels in t seconds.",
+        "marks": 1,
+        "answer": "lines",
+        "lines": 1,
+        "prefix": "",
+        "unit": "",
+        "figure": 0,
+        "working": "",
+        "mark_points": [
+         "21t"
+        ]
+       },
+       {
+        "label": "(a)(ii)",
+        "text": "Calculate the distance travelled by the police car P during the first 4.0 seconds of its motion.",
+        "marks": 1,
+        "answer": "value",
+        "lines": 0,
+        "prefix": "s =",
+        "unit": "m",
+        "figure": 0,
+        "working": "0.5*5.6*4^2",
+        "mark_points": [
+         "s = 1/2 × 5.6 × 4.0^2 = 44.8 m (45 m)"
+        ]
+       },
+       {
+        "label": "(a)(iii)",
+        "text": "Calculate the speed of the police car P after it has completed its acceleration.",
+        "marks": 1,
+        "answer": "value",
+        "lines": 0,
+        "prefix": "v =",
+        "unit": "m s^{-1}",
+        "figure": 0,
+        "working": "5.6*4",
+        "mark_points": [
+         "v = at = 5.6 × 4.0 = 22.4 m s^{-1}"
+        ]
+       },
+       {
+        "label": "(a)(iv)",
+        "text": "State an expression, in terms of t, for the distance travelled by the police car P during the time that it is travelling at constant speed.",
+        "marks": 1,
+        "answer": "lines",
+        "lines": 1,
+        "prefix": "",
+        "unit": "",
+        "figure": 0,
+        "working": "",
+        "mark_points": [
+         "22.4(t – 4) Allow 22.4(t – 4.0). ECF from (a)(iii)"
+        ]
+       },
+       {
+        "label": "(b)",
+        "text": "Using your answers to (a), determine the total time t taken for the police car P to draw level with car S.",
+        "marks": 2,
+        "answer": "value",
+        "lines": 0,
+        "prefix": "t =",
+        "unit": "s",
+        "figure": 0,
+        "working": "44.8/1.4",
+        "mark_points": [
+         "Equates the distances: distance of S = distance of P, i.e. 21t = 44.8 + 22.4(t – 4). Allow ECF from (a)(i), (a)(ii) and (a)(iv).",
+         "Solves correctly: 21t = 22.4t – 44.8, so 1.4t = 44.8 and t = 32 s. Allow 32.0 s. Allow ECF from earlier values. Do not allow a bare answer with no unit."
+        ]
+       }
+      ],
+      "setting": "",
+      "changed": [
+       "speed of S 18 -> 21 m s^-1 (corrected from 24 so that P's final speed of 22.4 m s^-1 exceeds the speed of S and P can catch S)",
+       "acceleration 4.5 -> 5.6 m s^-2",
+       "acceleration time 6.0 -> 4.0 s"
+      ]
+     },
+     "base": "36084afa00b0",
+     "prompt_v": 102,
+     "setting": "",
+     "problems": [],
+     "notes": [
+      "check: corrected after the checks found: part (b): the working gives -28, which no mark point shows: check the science and the arithmetic",
+      "check: the mark scheme was corrected after review ((b) t = 32 s is wrong for the equation given: 21t = 44.8 + 22.4(t – 4) gives 21t = 22.4t – 44.8, so 1.4t = 44.8 and t =...)"
+     ],
+     "solve": "agree",
+     "score": [
+      6,
+      6
+     ],
+     "ok": true
+    },
+    {
+     "kind": "numbers",
+     "variant": {
+      "context": "This question is about linear motion.\n\nA police car P is stationary by the side of a road. A car S, exceeding the speed limit, passes the police car P at a constant speed of 12 m s^{-1}. The police car P sets off to catch car S just as car S passes the police car P. Car P accelerates at 6.8 m s^{-2} for a time of 8.0 s and then continues at constant speed. Car P takes a time t seconds to draw level with car S.",
+      "table": [],
+      "figures": [],
+      "parts": [
+       {
+        "label": "(a)(i)",
+        "text": "State an expression, in terms of t, for the distance car S travels in t seconds.",
+        "marks": 1,
+        "answer": "lines",
+        "lines": 1,
+        "prefix": "",
+        "unit": "",
+        "figure": 0,
+        "working": "",
+        "mark_points": [
+         "12t"
+        ]
+       },
+       {
+        "label": "(a)(ii)",
+        "text": "Calculate the distance travelled by the police car P during the first 8.0 seconds of its motion.",
+        "marks": 1,
+        "answer": "value",
+        "lines": 0,
+        "prefix": "s =",
+        "unit": "m",
+        "figure": 0,
+        "working": "0.5*6.8*8^2",
+        "mark_points": [
+         "s = 1/2 × 6.8 × 8^2 = 217.6 m (220 m)"
+        ]
+       },
+       {
+        "label": "(a)(iii)",
+        "text": "Calculate the speed of the police car P after it has completed its acceleration.",
+        "marks": 1,
+        "answer": "value",
+        "lines": 0,
+        "prefix": "v =",
+        "unit": "m s^{-1}",
+        "figure": 0,
+        "working": "6.8*8",
+        "mark_points": [
+         "v = at = 6.8 × 8 = 54.4 m s^{-1}"
+        ]
+       },
+       {
+        "label": "(a)(iv)",
+        "text": "State an expression, in terms of t, for the distance travelled by the police car P during the time that it is travelling at constant speed.",
+        "marks": 1,
+        "answer": "lines",
+        "lines": 1,
+        "prefix": "",
+        "unit": "",
+        "figure": 0,
+        "working": "",
+        "mark_points": [
+         "54.4(t – 8) Allow 54.4(t – 8.0). ECF from (a)(iii)"
+        ]
+       },
+       {
+        "label": "(b)",
+        "text": "Using your answers to (a), determine the total time t taken for the police car P to draw level with car S.",
+        "marks": 2,
+        "answer": "value",
+        "lines": 0,
+        "prefix": "t =",
+        "unit": "s",
+        "figure": 0,
+        "working": "(217.6-54.4*8)/(12-54.4)",
+        "mark_points": [
+         "idea of (a)(i) = (a)(ii) + (a)(iv); 12t = 217.6 + 54.4(t – 8)",
+         "t = 5.1 s"
+        ]
+       }
+      ],
+      "setting": "",
+      "changed": [
+       "speed of S 18 -> 12 m s^-1",
+       "acceleration 4.5 -> 6.8 m s^-2",
+       "acceleration time 6.0 -> 8.0 s"
+      ]
+     },
+     "base": "36084afa00b0",
+     "prompt_v": 102,
+     "setting": "",
+     "problems": [],
+     "notes": [
+      "check: the solver raised a concern: The data are inconsistent with the question's setup: P overtakes S at about 3.5 s, during its acceleration phase, before the 8.0 s acceleration ends, so the constant-speed method gives an invalid t...",
+      "check: Variant 2 gives a t that is less than the 8.0 s acceleration time, so the police car would not yet be at constant speed. The model of the motion fails and the answer is physically inconsistent."
+     ],
+     "solve": "concern",
+     "score": [
+      6,
+      6
+     ],
+     "ok": true
+    }
+   ],
+   "control": true,
+   "base": "36084afa00b0",
+   "calls": 9,
+   "repaired": 1
+  },
+  {
+   "kind": "numbers",
+   "id": "p2-3375",
+   "prep": {
+    "context": "This question is about determining the surface area of the star Wolf-359.",
+    "tables": [],
+    "figures": [],
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "text": "Distinguish between apparent brightness and apparent magnitude.\nApparent brightness:\nApparent magnitude:"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "text": "Outline how the surface temperature of a star is determined."
+     },
+     {
+      "label": "(c)",
+      "marks": 0,
+      "text": "The following data are available for the star Wolf-359 and the Sun.\nApparent brightness of Wolf-359 = 1.97×10^-12 W m^-2\nDistance of Wolf-359 from Earth = 4.93×10^5 AU\nSurface temperature of Wolf-359 = 4.00×10^3 K\nSurface temperature of Sun = 6.00×10^3 K\n\nFor Wolf-359, use the data to,"
+     },
+     {
+      "label": "(c)(i)",
+      "marks": 2,
+      "text": "suggest which method is used to measure its distance from Earth."
+     },
+     {
+      "label": "(c)(ii)",
+      "marks": 2,
+      "text": "explain whether its apparent magnitude is greater or less than the apparent magnitude of the Sun."
+     },
+     {
+      "label": "(c)(iii)",
+      "marks": 3,
+      "text": "deduce that its luminosity is 1.35×10^23 W."
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "text": "Determine the surface area of Wolf-359."
+     }
+    ],
+    "scheme": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "points": [
+       "apparent brightness: power incident per square metre of surface of Earth;",
+       "apparent magnitude: a measure of how bright a star appears (to the eye) viewed from Earth;"
+      ]
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "points": [
+       "measure the blackbody spectrum (of the star) / analysis of intensity-wavelength graph;",
+       "to find the wavelength at which the emitted energy is a maximum; Accept statements in terms of peak wavelength.",
+       "use Wien's displacement law or λmax = 2.90×10^-3 / T to find temperature;"
+      ]
+     },
+     {
+      "label": "(c)(i)",
+      "marks": 2,
+      "points": [
+       "4.93×10^5 AU = 2.39 pc or distance less than 100 pc;",
+       "(which is easily) measured by (stellar) parallax;"
+      ]
+     },
+     {
+      "label": "(c)(ii)",
+      "marks": 2,
+      "points": [
+       "lower temperature than the Sun and further away from the Sun;",
+       "therefore less bright so apparent magnitude is greater;"
+      ]
+     },
+     {
+      "label": "(c)(iii)",
+      "marks": 3,
+      "points": [
+       "L = 4πd^2 b;",
+       "d = (4.93×10^5 ×1.50×10^11) = 7.40×10^16 m;",
+       "L = 4×3.14×7.40^2 ×10^32 ×1.97×10^-12 = 1.35×10^23 W. Carefully verify the correct use of numerical values to reach the answer."
+      ]
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "points": [
+       "A = L/(σT^4);",
+       "= 1.35×10^23 / (5.67×10^-8 ×(4.00×10^3)^4) = 9.30×10^15 m^2;"
+      ]
+     }
+    ],
+    "class": "A",
+    "_src": {
+     "qid": "p2-3375",
+     "dir": "site/data/p2",
+     "pages": [
+      {
+       "image": "images/p2/3375_1.png",
+       "w_mm": 151.3,
+       "h_mm": 94.5
+      },
+      {
+       "image": "images/p2/3375_2.png",
+       "w_mm": 151.3,
+       "h_mm": 204.3
+      }
+     ]
+    },
+    "subject": "Physics",
+    "_control": {
+     "base": "0734ee3d46ab",
+     "answers": [
+      {
+       "label": "(a)",
+       "answer": "Apparent brightness is the power (energy per unit time) received from the star per unit area at the observer, measured in W m^-2. It is a physical quantity. Apparent magnitude is a logarithmic scale that ranks how bright the star appears from Earth. It is a number with no units, and a brighter star has a smaller (lower) magnitude."
+      },
+      {
+       "label": "(b)",
+       "answer": "Measure the spectrum of the star's light and plot intensity against wavelength. Find the wavelength at which the intensity is a maximum, λmax. Treat the star as a black body and apply Wien's law, λmax T = 2.9×10^-3 m K, so T = 2.9×10^-3 / λmax."
+      },
+      {
+       "label": "(c)(i)",
+       "answer": "Stellar parallax. The distance is 4.93×10^5 AU, which is about 2.4 pc or 7.9 ly. This is a very small distance on the astronomical scale, so the star is near enough for its apparent shift against distant background stars over six months to be measurable. The parallax angle is about 0.42 arcsec, and d (pc) = 1/p (arcsec)."
+      },
+      {
+       "label": "(c)(ii)",
+       "answer": "The apparent brightness of Wolf-359 is 1.97×10^-12 W m^-2. This is far smaller than the Sun's apparent brightness of about 1.4×10^3 W m^-2 (the Sun's value is not given in the data, so I used the known solar constant). Wolf-359 therefore appears much dimmer. Dimmer stars have larger apparent magnitudes, so its apparent magnitude is greater than the Sun's."
+      },
+      {
+       "label": "(c)(iii)",
+       "answer": "d = 4.93×10^5 × 1.50×10^11 = 7.39×10^16 m (1.496×10^11 m gives 7.38×10^16 m). L = 4πd²b = 4π × (7.38×10^16)² × 1.97×10^-12. d² = 5.44×10^33, and 4π × 5.44×10^33 = 6.84×10^34. L = 6.84×10^34 × 1.97×10^-12 = 1.35×10^23 W, as required."
+      },
+      {
+       "label": "(d)",
+       "answer": "Use L = σAT^4, so A = L/(σT^4). A = 1.35×10^23 / (5.67×10^-8 × (4.00×10^3)^4). The denominator is 5.67×10^-8 × 2.56×10^14 = 1.45×10^7 W m^-2. A = 1.35×10^23 / 1.45×10^7 ≈ 9.3×10^15 m²."
+      }
+     ],
+     "problem": ""
+    }
+   },
+   "usd": 0.2762,
+   "applicable": true,
+   "reason": "",
+   "variants": [
+    {
+     "kind": "numbers",
+     "variant": {
+      "context": "This question is about determining the surface area of the star Wolf-359.",
+      "table": [],
+      "figures": [],
+      "parts": [
+       {
+        "label": "(a)",
+        "text": "Distinguish between apparent brightness and apparent magnitude.\nApparent brightness:\nApparent magnitude:",
+        "marks": 2,
+        "answer": "lines",
+        "lines": 2,
+        "prefix": "",
+        "unit": "",
+        "figure": 0,
+        "working": "",
+        "mark_points": [
+         "apparent brightness: power incident per square metre of surface of Earth;",
+         "apparent magnitude: a measure of how bright a star appears (to the eye) viewed from Earth;"
+        ]
+       },
+       {
+        "label": "(b)",
+        "text": "Outline how the surface temperature of a star is determined.",
+        "marks": 3,
+        "answer": "lines",
+        "lines": 3,
+        "prefix": "",
+        "unit": "",
+        "figure": 0,
+        "working": "",
+        "mark_points": [
+         "measure the blackbody spectrum (of the star) OR analysis of intensity-wavelength graph;",
+         "to find the wavelength at which the emitted energy is a maximum; Allow statements in terms of peak wavelength.",
+         "use Wien's displacement law OR λ_{max} = 2.90×10^{-3} / T to find temperature;"
+        ]
+       },
+       {
+        "label": "(c)",
+        "text": "The following data are available for the star Wolf-359 and the Sun.\nApparent brightness of Wolf-359 = 7.40×10^{-12} W m^{-2}\nDistance of Wolf-359 from Earth = 3.06×10^{5} AU\nSurface temperature of Wolf-359 = 5.24×10^{3} K\nSurface temperature of Sun = 7.10×10^{3} K\nFor Wolf-359, use the data to,",
+        "marks": 0,
+        "answer": "none",
+        "lines": 0,
+        "prefix": "",
+        "unit": "",
+        "figure": 0,
+        "working": "",
+        "mark_points": []
+       },
+       {
+        "label": "(c)(i)",
+        "text": "suggest which method is used to measure its distance from Earth.",
+        "marks": 2,
+        "answer": "lines",
+        "lines": 2,
+        "prefix": "",
+        "unit": "",
+        "figure": 0,
+        "working": "",
+        "mark_points": [
+         "3.06×10^{5} AU = 1.48 pc OR distance less than 100 pc;",
+         "(which is easily) measured by (stellar) parallax;"
+        ]
+       },
+       {
+        "label": "(c)(ii)",
+        "text": "explain whether its apparent magnitude is greater or less than the apparent magnitude of the Sun.",
+        "marks": 2,
+        "answer": "lines",
+        "lines": 3,
+        "prefix": "",
+        "unit": "",
+        "figure": 0,
+        "working": "",
+        "mark_points": [
+         "lower temperature than the Sun and further away from the Sun;",
+         "therefore less bright so apparent magnitude is greater;"
+        ]
+       },
+       {
+        "label": "(c)(iii)",
+        "text": "deduce that its luminosity is 1.96×10^{23} W.",
+        "marks": 3,
+        "answer": "lines",
+        "lines": 4,
+        "prefix": "",
+        "unit": "",
+        "figure": 0,
+        "working": "4*pi*(3.06e5*1.50e11)^2*7.40e-12",
+        "mark_points": [
+         "L = 4πd^{2}b;",
+         "d = (3.06×10^{5} × 1.50×10^{11}) = 4.59×10^{16} m;",
+         "L = 4π × (4.59×10^{16})^{2} × 7.40×10^{-12} = 1.96×10^{23} W; Carefully verify the correct use of numerical values to reach the answer."
+        ]
+       },
+       {
+        "label": "(d)",
+        "text": "Determine the surface area of Wolf-359.",
+        "marks": 2,
+        "answer": "value",
+        "lines": 0,
+        "prefix": "A =",
+        "unit": "m^{2}",
+        "figure": 0,
+        "working": "4*pi*(3.06e5*1.50e11)^2*7.40e-12/(5.67e-8*5240^4)",
+        "mark_points": [
+         "A = L / (σT^{4});",
+         "= 1.96×10^{23} / (5.67×10^{-8} × (5.24×10^{3})^{4}) = 4.58×10^{15} m^{2}; Allow 4.59×10^{15} m^{2} if rounded values are used."
+        ]
+       }
+      ],
+      "setting": "",
+      "changed": [
+       "apparent brightness 1.97×10^-12 -> 7.40×10^-12 W m^-2",
+       "distance 4.93×10^5 AU -> 3.06×10^5 AU",
+       "Wolf-359 temperature 4.00×10^3 K -> 5.24×10^3 K",
+       "Sun temperature 6.00×10^3 K -> 7.10×10^3 K",
+       "luminosity 1.35×10^23 W -> 1.96×10^23 W",
+       "distance in metres 7.40×10^16 m -> 4.59×10^16 m",
+       "distance in parsec 2.39 pc -> 1.48 pc",
+       "surface area 9.30×10^15 m^2 -> 4.58×10^15 m^2"
+      ]
+     },
+     "base": "0734ee3d46ab",
+     "prompt_v": 102,
+     "setting": "",
+     "problems": [],
+     "notes": [
+      "check: the solver raised a concern: The Sun's surface temperature of 7.10×10^3 K is unrealistic (the actual value is about 5800 K). It is not needed for the calculations. The given Wolf-359 temperature of 5.24×10^3 K is also much..."
+     ],
+     "solve": "concern",
+     "score": [
+      13,
+      14
+     ],
+     "ok": true
+    },
+    {
+     "kind": "numbers",
+     "variant": {
+      "context": "This question is about determining the surface area of the star Wolf-359.",
+      "table": [],
+      "figures": [],
+      "parts": [
+       {
+        "label": "(a)",
+        "text": "Distinguish between apparent brightness and apparent magnitude.\nApparent brightness:\nApparent magnitude:",
+        "marks": 2,
+        "answer": "lines",
+        "lines": 2,
+        "prefix": "",
+        "unit": "",
+        "figure": 0,
+        "working": "",
+        "mark_points": [
+         "apparent brightness: power incident per square metre of surface of Earth;",
+         "apparent magnitude: a measure of how bright a star appears (to the eye) viewed from Earth;"
+        ]
+       },
+       {
+        "label": "(b)",
+        "text": "Outline how the surface temperature of a star is determined.",
+        "marks": 3,
+        "answer": "lines",
+        "lines": 3,
+        "prefix": "",
+        "unit": "",
+        "figure": 0,
+        "working": "",
+        "mark_points": [
+         "measure the blackbody spectrum (of the star) OR analysis of intensity-wavelength graph;",
+         "to find the wavelength at which the emitted energy is a maximum; Allow statements in terms of peak wavelength.",
+         "use Wien's displacement law OR λ_{max} = 2.90×10^{-3} / T to find temperature;"
+        ]
+       },
+       {
+        "label": "(c)",
+        "text": "The following data are available for the star Wolf-359 and the Sun.\nApparent brightness of Wolf-359 = 8.35×10^{-13} W m^{-2}\nDistance of Wolf-359 from Earth = 6.94×10^{5} AU\nSurface temperature of Wolf-359 = 3.20×10^{3} K\nSurface temperature of Sun = 6.70×10^{3} K\nFor Wolf-359, use the data to,",
+        "marks": 0,
+        "answer": "none",
+        "lines": 0,
+        "prefix": "",
+        "unit": "",
+        "figure": 0,
+        "working": "",
+        "mark_points": []
+       },
+       {
+        "label": "(c)(i)",
+        "text": "suggest which method is used to measure its distance from Earth.",
+        "marks": 2,
+        "answer": "lines",
+        "lines": 2,
+        "prefix": "",
+        "unit": "",
+        "figure": 0,
+        "working": "",
+        "mark_points": [
+         "6.94×10^{5} AU = 3.36 pc OR distance less than 100 pc;",
+         "(which is easily) measured by (stellar) parallax;"
+        ]
+       },
+       {
+        "label": "(c)(ii)",
+        "text": "explain whether its apparent magnitude is greater or less than the apparent magnitude of the Sun.",
+        "marks": 2,
+        "answer": "lines",
+        "lines": 3,
+        "prefix": "",
+        "unit": "",
+        "figure": 0,
+        "working": "",
+        "mark_points": [
+         "lower temperature than the Sun and further away from the Sun;",
+         "therefore less bright so apparent magnitude is greater;"
+        ]
+       },
+       {
+        "label": "(c)(iii)",
+        "text": "deduce that its luminosity is 1.14×10^{23} W.",
+        "marks": 3,
+        "answer": "lines",
+        "lines": 4,
+        "prefix": "",
+        "unit": "",
+        "figure": 0,
+        "working": "4*pi*(6.94e5*1.50e11)^2*8.35e-13",
+        "mark_points": [
+         "L = 4πd^{2}b;",
+         "d = (6.94×10^{5} × 1.50×10^{11}) = 1.04×10^{17} m;",
+         "L = 4π × (1.041×10^{17})^{2} × 8.35×10^{-13} = 1.14×10^{23} W; Carefully verify the correct use of numerical values to reach the answer."
+        ]
+       },
+       {
+        "label": "(d)",
+        "text": "Determine the surface area of Wolf-359.",
+        "marks": 2,
+        "answer": "value",
+        "lines": 0,
+        "prefix": "A =",
+        "unit": "m^{2}",
+        "figure": 0,
+        "working": "4*pi*(6.94e5*1.50e11)^2*8.35e-13/(5.67e-8*3200^4)",
+        "mark_points": [
+         "A = L / (σT^{4});",
+         "= 1.14×10^{23} / (5.67×10^{-8} × (3.20×10^{3})^{4}) = 1.91×10^{16} m^{2}; Allow 1.92×10^{16} m^{2} if rounded values are used."
+        ]
+       }
+      ],
+      "setting": "",
+      "changed": [
+       "apparent brightness 1.97×10^-12 -> 8.35×10^-13 W m^-2",
+       "distance 4.93×10^5 AU -> 6.94×10^5 AU",
+       "Wolf-359 temperature 4.00×10^3 K -> 3.20×10^3 K",
+       "Sun temperature 6.00×10^3 K -> 6.70×10^3 K",
+       "luminosity 1.35×10^23 W -> 1.14×10^23 W",
+       "distance in metres 7.40×10^16 m -> 1.04×10^17 m",
+       "distance in parsec 2.39 pc -> 3.36 pc",
+       "surface area 9.30×10^15 m^2 -> 1.91×10^16 m^2"
+      ]
+     },
+     "base": "0734ee3d46ab",
+     "prompt_v": 102,
+     "setting": "",
+     "problems": [],
+     "notes": [
+      "check: the solver raised a concern: The Sun's apparent brightness is not given in the data, so part (c)(ii) needs a known value (about 1.4×10^3 W m^-2 at 1 AU) from outside the question. The Sun's temperature of 6.70×10^3 K is also..."
+     ],
+     "solve": "concern",
+     "score": [
+      13,
+      14
+     ],
+     "ok": true
+    }
+   ],
+   "control": true,
+   "base": "0734ee3d46ab",
+   "calls": 6,
+   "repaired": 0
+  },
+  {
+   "kind": "context",
+   "id": "p2-1826",
+   "prep": {
+    "context": "This question is about asteroids.",
+    "tables": [],
+    "figures": [],
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "text": "State the nature of an asteroid."
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "text": "State the position of the asteroid belt in the solar system."
+     }
+    ],
+    "scheme": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "points": [
+       "minor planet / rocky/icy/metallic body;"
+      ]
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "points": [
+       "situated between (orbits of) Mars and Jupiter; Allow answers in terms of near-Earth asteroids or Trojan asteroids."
+      ]
+     }
+    ],
+    "class": "A",
+    "_src": {
+     "qid": "p2-1826",
+     "dir": "site/data/p2",
+     "pages": [
+      {
+       "image": "images/p2/1826_1.png",
+       "w_mm": 151.2,
+       "h_mm": 71.5
+      }
+     ]
+    },
+    "subject": "Physics"
+   },
+   "usd": 0.0137,
+   "applicable": false,
+   "reason": "The question is pure recall about asteroids and the asteroid belt, so the setting is the point of the question and cannot be changed without altering the science being tested.",
+   "variants": [],
+   "control": null,
+   "base": "228023d90e1c",
+   "calls": 1,
+   "repaired": 0
+  },
+  {
+   "kind": "context",
+   "id": "p2-2889",
+   "prep": {
+    "context": "This question is about wind energy.\n\nIt is required to design wind turbines for a wind farm for which the following information is available.\n\nTotal required annual electrical energy output from the wind farm = 120 TJ\nMaximum number of turbines for which there is space on the farm = 20\nAverage annual wind speed at the site = 9.0 m s^-1",
+    "tables": [],
+    "figures": [],
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "text": "Deduce that the average power output required from one turbine is 0.19 MW."
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "text": "Estimate the blade radius of the wind turbine that will give a power output of 0.19 MW. (Density of air = 1.2 kg m^-3)"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "text": "State one reason why your answer to (b) is only an estimate."
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "text": "Discuss briefly one disadvantage of generating power from wind energy."
+     }
+    ],
+    "scheme": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "points": [
+       "power = energy/time = 120×10^12 / (60×60×24×365)",
+       "= 3.8×10^6 W",
+       "therefore, for one turbine = 0.19 MW"
+      ]
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "points": [
+       "using p = 1/2 ρAv^3, A = 2p/(ρv^3)",
+       "therefore, A = (2×1.9×10^5)/(1.2×9.0^3) = 4.3×10^2 m^2",
+       "use A = πr^2 to give r = 12 m"
+      ]
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "points": [
+       "the wind speed varies over the year / not all the wind energy will be transferred into mechanical power / energy loss due to friction in the turbine / energy loss in converting to electrical energy / density of air varies with temperature. Do not accept something like \"turbines are not 100 % efficient\"."
+      ]
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "points": [
+       "take up so much room; that not possible to produce enough energy to meet a country's requirements; OR noisy; and this could have an effect on local fauna; OWTTE",
+       "Award [1] for statement of disadvantage and [1] for some justification of statement."
+      ]
+     }
+    ],
+    "class": "A",
+    "_src": {
+     "qid": "p2-2889",
+     "dir": "site/data/p2",
+     "pages": [
+      {
+       "image": "images/p2/2889_1.png",
+       "w_mm": 151.0,
+       "h_mm": 172.0
+      }
+     ]
+    },
+    "subject": "Physics",
+    "_control": {
+     "base": "91ebf88fe5d3",
+     "answers": [
+      {
+       "label": "(a)",
+       "answer": "Seconds in a year = 365 × 24 × 3600 = 3.15 × 10^7 s. Total average power of the farm = energy / time = 120 × 10^12 J / 3.15 × 10^7 s = 3.8 × 10^6 W. With the maximum of 20 turbines, the power per turbine = 3.8 × 10^6 / 20 = 1.9 × 10^5 W = 0.19 MW."
+      },
+      {
+       "label": "(b)",
+       "answer": "Take the power available from the wind as P = ½ρAv³ = ½ρπr²v³, assuming all the kinetic energy of the wind is converted to electrical energy. Then r² = 2P/(ρπv³) = 2 × 1.9 × 10^5 / (1.2 × π × 9.0³) = 3.8 × 10^5 / (1.2 × π × 729) = 3.8 × 10^5 / 2748 = 138 m², so r ≈ 11.8 m, or about 12 m."
+      },
+      {
+       "label": "(c)",
+       "answer": "The calculation assumes 100% efficiency, i.e. that all the wind's kinetic energy is converted to electrical energy. In reality the wind speed varies, and the average of v³ is not the same as the cube of the average speed. The air also does not stop after passing the blades, so the turbine cannot extract all the kinetic energy."
+      },
+      {
+       "label": "(d)",
+       "answer": "Wind power is intermittent and unreliable. Output depends on wind speed, and it falls to zero when the wind is calm or too weak. Backup generation or energy storage is therefore needed, which increases cost and means the farm cannot guarantee a steady supply. Other possible disadvantages are noise, visual impact, and harm to birds."
+      }
+     ],
+     "problem": ""
+    }
+   },
+   "usd": 0.4955,
+   "applicable": true,
+   "reason": "",
+   "variants": [
+    {
+     "kind": "context",
+     "variant": {
+      "context": "This question is about tidal stream energy.\n\nIt is required to design underwater turbines for a tidal stream farm for which the following information is available.\n\nTotal required annual electrical energy output from the farm = 120 TJ\nMaximum number of turbines for which there is space on the sea bed = 20\nAverage speed of the tidal current at the site = 2.0 m s^{-1}\n\nAssume that the turbine blades sweep out a circle and that the power available to a turbine is the kinetic energy per second of the water passing through that circle, P = 1/2 ρAv^{3}. The density of sea water is 1030 kg m^{-3}.",
+      "table": [],
+      "figures": [],
+      "parts": [
+       {
+        "label": "(a)",
+        "text": "Deduce that the average power output required from one turbine is 0.19 MW.",
+        "marks": 3,
+        "answer": "lines",
+        "lines": 3,
+        "prefix": "",
+        "unit": "",
+        "figure": 0,
+        "working": "120e12/(365*24*3600)/20/1e6",
+        "mark_points": [
+         "power = energy / time = 120×10^{12} / (60×60×24×365)",
+         "= 3.8×10^{6} W for the whole farm",
+         "for one turbine 3.8×10^{6} / 20 = 1.9×10^{5} W = 0.19 MW"
+        ]
+       },
+       {
+        "label": "(b)",
+        "text": "Estimate the blade radius of the tidal turbine that will give a power output of 0.19 MW. State the area swept by the blades in your working.",
+        "marks": 3,
+        "answer": "value",
+        "lines": 0,
+        "prefix": "r =",
+        "unit": "m",
+        "figure": 0,
+        "working": "2*1.9*10^5/(1030*2.0^3)",
+        "mark_points": [
+         "Rearranges P = 1/2 ρAv^3 to A = 2P/(ρv^3), OR substitutes A = (2 × 1.9×10^5)/(1030 × 2.0^3). Allow ECF from the value of P in (a).",
+         "States the swept area A ≈ 46 m^2 (accept 46.1 m^2, allow 46.1 to 46.2 m^2). Allow ECF. Do not penalise if the area appears only as part of the working, e.g. via r^2 ≈ 14.7 m^2 (14.68 m^2).",
+         "Uses A = πr^2 to give r = √(46.1/π) = 3.8 m (allow 3.83 to 3.84 m). Allow ECF from the value of A. Do not allow a radius without a unit (e.g. 3.8 on its own) or if no area is stated or implied in the working."
+        ]
+       },
+       {
+        "label": "(c)",
+        "text": "State one reason why your answer to (b) is only an estimate.",
+        "marks": 1,
+        "answer": "lines",
+        "lines": 1,
+        "prefix": "",
+        "unit": "",
+        "figure": 0,
+        "working": "",
+        "mark_points": [
+         "the speed of the current varies with the tide / over the year OR not all the kinetic energy of the water is transferred into mechanical power OR energy loss due to friction in the turbine OR energy loss in converting to electrical energy OR density of sea water varies with temperature / salinity. Do not allow 'turbines are not 100 % efficient'."
+        ]
+       },
+       {
+        "label": "(d)",
+        "text": "Discuss briefly one disadvantage of generating power from tidal stream energy.",
+        "marks": 2,
+        "answer": "lines",
+        "lines": 2,
+        "prefix": "",
+        "unit": "",
+        "figure": 0,
+        "working": "",
+        "mark_points": [
+         "a valid disadvantage is stated, e.g. the turbines may harm marine life OR the structures obstruct shipping OR the installation is costly / hard to maintain in sea water",
+         "some justification, e.g. rotating blades can injure fish / the farm cannot be placed in some shipping lanes / corrosion damages equipment. OWTTE"
+        ]
+       }
+      ],
+      "setting": "Underwater tidal stream turbines",
+      "changed": [
+       "setting: wind farm -> tidal stream farm",
+       "fluid: air (1.2 kg m^-3) -> sea water (1030 kg m^-3)",
+       "average speed 9.0 m s^-1 -> 2.0 m s^-1 (realistic for water)",
+       "blade radius answer 12 m -> 3.8 m",
+       "context now states P = 1/2 ρAv^3 and part (b) asks for the swept area in the working, with mark points allowing ECF and the r^2 route",
+       "disadvantage and reason in (c),(d) reworded for tidal setting"
+      ]
+     },
+     "base": "91ebf88fe5d3",
+     "prompt_v": 102,
+     "setting": "Underwater tidal stream turbines",
+     "problems": [],
+     "notes": [
+      "check: corrected after the checks found: the blind solver lost marks on calculation part (b) ((b): Area 46 m^2 was never stated; the student's r^2 = 14.7 is correct but the working was not the 'A =...",
+      "check: skills or steps differ from the original (The question now gives the power formula and asks students to state the swept area in their working, so the recall of P = 1/2 ρAv^3 is no...)",
+      "check: the mark scheme was corrected after review ((b) A = 2×1.9×10^5/(1030×2.0^3) = 3.8×10^5/8240 = 46.1 m^2, which is correct, but the scheme says r^2 = 14.7 m^2 and r...)",
+      "check: the mark scheme was corrected after review ((b) says r^2 ≈ 14.7 m^2 (14.68 m^2) and r = 3.83 to 3.84 m. These are correct: 2×1.9e5/(1030×8)=46.12 m^2...)",
+      "check: a reviewer's concern about the mark scheme was re-checked and judged a false alarm (The reviewer found no actual error: A = 2(1.9×10^5)/(1030×8) = 46.1 m^2, r^2 = 14.68 m^2 and r = 3.83 m ≈ 3.8 m, so the scheme's values are...)"
+     ],
+     "solve": "agree",
+     "score": [
+      9,
+      9
+     ],
+     "ok": true
+    },
+    {
+     "kind": "context",
+     "variant": {
+      "context": "This question is about river energy.\n\nIt is required to design floating turbines that are anchored in a fast-flowing river for a hydrokinetic power scheme. The following information is available.\n\nTotal required annual electrical energy output from the scheme = 120 TJ\nMaximum number of turbines for which there is space along the river = 20\nAverage speed of the river water at the site = 2.4 m s^{-1}\n\nAssume that the turbine blades sweep out a circle and that the kinetic energy of the water passing through that circle is the energy available. The density of river water is 1000 kg m^{-3}.",
+      "table": [],
+      "figures": [],
+      "parts": [
+       {
+        "label": "(a)",
+        "text": "Deduce that the average power output required from one turbine is 0.19 MW.",
+        "marks": 3,
+        "answer": "lines",
+        "lines": 3,
+        "prefix": "",
+        "unit": "",
+        "figure": 0,
+        "working": "120e12/(365*24*3600)/20/1e6",
+        "mark_points": [
+         "power = energy / time = 120×10^{12} / (60×60×24×365)",
+         "= 3.8×10^{6} W for the whole scheme",
+         "for one turbine 3.8×10^{6} / 20 = 1.9×10^{5} W = 0.19 MW"
+        ]
+       },
+       {
+        "label": "(b)",
+        "text": "Estimate the blade radius of the river turbine that will give a power output of 0.19 MW.",
+        "marks": 3,
+        "answer": "value",
+        "lines": 0,
+        "prefix": "r =",
+        "unit": "m",
+        "figure": 0,
+        "working": "sqrt(2*1.9e5/(pi*1000*2.4^3))",
+        "mark_points": [
+         "Uses the kinetic energy flow rate P = 1/2 ρAv^3 with A = πr^2 for the swept circle, i.e. P = 1/2 ρπr^2 v^3 (or A = 2P/(ρv^3)).",
+         "Substitutes correctly: A = 2×1.9×10^5 / (1000 × 2.4^3) = 3.8×10^5 / 13824 = 27.5 m^2 (or r^2 = 8.75 m^2). Allow 27 or 28 m^2 from rounding.",
+         "Solves for r = sqrt(27.5/π) = 2.96 m, i.e. about 3.0 m. Allow 2.9 to 3.0 m (28 m^2 gives 2.98 m). Allow ECF from the area. Do not allow an answer with a wrong or missing unit."
+        ]
+       },
+       {
+        "label": "(c)",
+        "text": "State one reason why your answer to (b) is only an estimate.",
+        "marks": 1,
+        "answer": "lines",
+        "lines": 1,
+        "prefix": "",
+        "unit": "",
+        "figure": 0,
+        "working": "",
+        "mark_points": [
+         "the speed of the river varies with the season / rainfall OR not all the kinetic energy of the water is transferred into mechanical power OR energy loss due to friction in the turbine OR energy loss in converting to electrical energy OR density of water varies with temperature. Do not allow 'turbines are not 100 % efficient'."
+        ]
+       },
+       {
+        "label": "(d)",
+        "text": "Discuss briefly one disadvantage of generating power from river energy.",
+        "marks": 2,
+        "answer": "lines",
+        "lines": 2,
+        "prefix": "",
+        "unit": "",
+        "figure": 0,
+        "working": "",
+        "mark_points": [
+         "a valid disadvantage is stated, e.g. the turbines obstruct boats OR may harm fish OR output depends on rainfall / drought",
+         "some justification, e.g. the river cannot then be used safely for navigation / blades can injure fish / output falls to near zero when the river flow is low. OWTTE"
+        ]
+       }
+      ],
+      "setting": "Floating river hydrokinetic turbines",
+      "changed": [
+       "setting: wind farm -> river turbine scheme",
+       "fluid: air (1.2 kg m^-3) -> river water (1000 kg m^-3)",
+       "average speed 9.0 m s^-1 -> 2.4 m s^-1 (realistic for a fast river)",
+       "blade radius answer 12 m -> 3.0 m",
+       "disadvantage and reason in (c),(d) reworded for river setting"
+      ]
+     },
+     "base": "91ebf88fe5d3",
+     "prompt_v": 102,
+     "setting": "Floating river hydrokinetic turbines",
+     "problems": [],
+     "notes": [
+      "check: The formula is not given, but the question describes the kinetic energy of the water through the circle, which matches the original. Part (d) is now about river energy and is more open.",
+      "check: the mark scheme was corrected after review ((b) A = 3.8×10^5/(1000×13.824) = 27.5 m^2, which rounds to 27 or 28 m^2. With A = 28 m^2, r = sqrt(28/π) = 2.98 m...)",
+      "check: the mark scheme was corrected after review ((b) A = 3.8×10^5/13824 = 27.49 m^2, which is fine. However r = sqrt(27.5/π) = sqrt(8.75) = 2.96 m, which is fine. The...)",
+      "check: a reviewer's concern about the mark scheme was re-checked and judged a false alarm (The scheme's values all recompute correctly: A = 3.8×10^5/13824 = 27.5 m^2, r^2 = 8.75 m^2, r = 2.96 m (about 3.0 m), and 28 m^2 gives 2.98...)"
+     ],
+     "solve": "agree",
+     "score": [
+      9,
+      9
+     ],
+     "ok": true
+    }
+   ],
+   "control": true,
+   "base": "91ebf88fe5d3",
+   "calls": 17,
+   "repaired": 1
+  },
+  {
+   "kind": "context",
+   "id": "p2-2334",
+   "prep": {
+    "context": "The diagram shows a section AB of a long conductor carrying a current I. Above AB a conducting rod CD can slide up and down on two vertical metal rods while making electrical contact with them as shown. There is a small amount of friction as CD slides.",
+    "tables": [],
+    "figures": [
+     "Circuit diagram: two vertical metal rods joined at the top by a wire containing a cell (battery) and a switch S. A horizontal conducting rod CD, with C on the left rod and D on the right rod, slides on rings around the vertical rods. Below, a long horizontal conductor AB (A at left, B at right) carries current I, with an arrow pointing from A towards B. The vertical rods rest on small blocks on AB."
+    ],
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 0,
+      "text": "When switch S is closed, so that current flows in CD, CD moves upwards and eventually comes to rest at a certain height above AB. Explain:"
+     },
+     {
+      "label": "(a)(i)",
+      "marks": 1,
+      "text": "why CD initially starts to move upwards."
+     },
+     {
+      "label": "(a)(ii)",
+      "marks": 2,
+      "text": "why CD eventually comes to rest at a certain height above AB."
+     },
+     {
+      "label": "(b)",
+      "marks": 5,
+      "text": "Given the following data, determine the height h to which CD rises.\n\nMass of CD: 10 g\nLength of CD: 30 cm\nCurrent in AB: 1000 A\nCurrent in CD: 80 A"
+     },
+     {
+      "label": "(c)",
+      "marks": 0,
+      "text": "If there were no friction on CD, it would not actually come to rest at this position, but would oscillate up and down about the position."
+     },
+     {
+      "label": "(c)(i)",
+      "marks": 2,
+      "text": "Explain this behaviour."
+     },
+     {
+      "label": "(c)(ii)",
+      "marks": 2,
+      "text": "Would this oscillation be simple harmonic in nature? Explain."
+     },
+     {
+      "label": "(d)",
+      "marks": 3,
+      "text": "The switch S is opened, so that the current does not flow in CD, and CD falls.\nExplain why a potential difference arises between the ends of CD as it falls."
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "text": "As CD falls lower, the potential difference between its ends increases. Give two reasons why it increases."
+     }
+    ],
+    "scheme": [
+     {
+      "label": "(a)(i)",
+      "marks": 1,
+      "points": [
+       "When CD is near AB the magnetic force on CD (in the magnetic field of AB) is greater than CD's weight"
+      ]
+     },
+     {
+      "label": "(a)(ii)",
+      "marks": 2,
+      "points": [
+       "As CD gets further away, the magnetic force diminishes",
+       "When it is equal to CD's weight the net force on CD is zero and CD can remain in equilibrium"
+      ]
+     },
+     {
+      "label": "(b)",
+      "marks": 5,
+      "points": [
+       "F/L = (mu0/2pi)(I1 I2/d)",
+       "At equilibrium F = mg, i.e. L x (mu0/2pi)(I1 I2/d) = mg",
+       "thus d = L x (mu0/2pi)(I1 I2/(mg))",
+       "d = 0.3 x (4pi x 10^-7/2pi) x 1000 x 80 / ((10 x 10^-3) x 10)",
+       "= 4.8 x 10^-2 m = 4.8 cm"
+      ]
+     },
+     {
+      "label": "(c)(i)",
+      "marks": 2,
+      "points": [
+       "Rod is moving as it reaches the equilibrium position of zero force, so it continues upwards, decelerating, stops higher up,",
+       "then comes back down, going past the equilibrium position again, etc."
+      ]
+     },
+     {
+      "label": "(c)(ii)",
+      "marks": 2,
+      "points": [
+       "Oscillation would not be simple harmonic",
+       "because the net force is not proportional to the displacement from equilibrium position"
+      ]
+     },
+     {
+      "label": "(d)",
+      "marks": 3,
+      "points": [
+       "Conductor is moving perpendicular to a magnetic field, so emf arises (force on electrons) (or express in terms of changing flux through circuit)",
+       "Charge separation means ends become charged",
+       "resulting in PD between ends of rod"
+      ]
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "points": [
+       "it falls faster",
+       "the magnetic field of AB gets greater as CD gets closer"
+      ]
+     }
+    ],
+    "class": "B",
+    "_src": {
+     "qid": "p2-2334",
+     "dir": "site/data/p2",
+     "pages": [
+      {
+       "image": "images/p2/2334_1.png",
+       "w_mm": 158.7,
+       "h_mm": 188.8
+      },
+      {
+       "image": "images/p2/2334_2.png",
+       "w_mm": 158.7,
+       "h_mm": 196.7
+      },
+      {
+       "image": "images/p2/2334_3.png",
+       "w_mm": 158.6,
+       "h_mm": 110.7
+      }
+     ]
+    },
+    "subject": "Physics"
+   },
+   "usd": 0.0202,
+   "applicable": false,
+   "reason": "The question depends on a diagram of a rod sliding on vertical rails above a long current-carrying conductor, and the available figure kinds (graph, grid, circuit, scale) cannot draw that geometry.",
+   "variants": [],
+   "control": null,
+   "base": "7065eaf874f6",
+   "calls": 1,
+   "repaired": 0
+  },
+  {
+   "kind": "both",
+   "id": "p2-688",
+   "prep": {
+    "context": "This question is in two parts. Part 1 is about energy sources and the greenhouse effect. Part 2 is about gravitational potential.\n\nPart 1 Energy sources and the greenhouse effect",
+    "tables": [],
+    "figures": [
+     "Graph of gravitational potential V / 10^6 J kg^-1 (vertical axis, from -0.5 at top to -2.0 at bottom, ticks at -0.5, -1.0, -1.5, -2.0) against R / 10^8 m (horizontal axis along top, from 2.0 to 5.0, labelled 2.0, 2.5, 3.0, 3.5, 4.0, 4.5, 5.0) with a fine grid. A smooth curve rises with decreasing steepness from about -1.85 at R = 2.0 to about -0.65 at R = 5.0 (about -1.0 at R = 3.5 and about -0.85 at R = 4.0)."
+    ],
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 0,
+      "text": "Nuclear fuels, unlike fossil fuels, produce no greenhouse gases."
+     },
+     {
+      "label": "(a)(i)",
+      "marks": 1,
+      "text": "Identify two greenhouse gases."
+     },
+     {
+      "label": "(a)(ii)",
+      "marks": 4,
+      "text": "Discuss, with reference to the mechanism of infrared absorption, why the temperature of the Earth's surface would be lower if there were no greenhouse gases present in the atmosphere."
+     },
+     {
+      "label": "(a)(iii)",
+      "marks": 1,
+      "text": "State one advantage of power production using fossil fuels compared to using nuclear fuels."
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "text": "Outline the reason why fuel enrichment is necessary for the fuel used in a commercial nuclear reactor."
+     },
+     {
+      "label": "(c)",
+      "marks": 0,
+      "text": "A domestic water tank contains 620 kg of water. You are asked to compare raising the temperature of the water by 25 K using the energy available from nuclear fission and the energy available from the Sun. The following data are available.\n\nEnergy density of uranium-235 = 2.0×10^13 J kg^-1\nArea of solar panels used = 23 m^2\nAverage solar power during daylight = 0.74 kW m^-2\nSpecific heat capacity of water = 4.2×10^3 J kg^-1 K^-1\n\nDetermine the"
+     },
+     {
+      "label": "(c)(i)",
+      "marks": 2,
+      "text": "mass of uranium-235 that is needed to raise the temperature of the water by 25 K."
+     },
+     {
+      "label": "(c)(ii)",
+      "marks": 2,
+      "text": "time in hours required to raise the temperature of the water by 25 K using the solar panels."
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "text": "The solar energy in (c) is used to heat the water directly, whereas the nuclear energy must first be converted into electrical energy in the nuclear power station. Outline the energy transformations that take place within the nuclear power station in the production of electrical power."
+     },
+     {
+      "label": "(e)",
+      "marks": 3,
+      "text": "Define gravitational potential at a point in a gravitational field."
+     },
+     {
+      "label": "(f)",
+      "marks": 0,
+      "text": "The graph shows how the gravitational potential V of Earth varies with distance R from the centre of Earth in the range R = 2.0×10^8 m to R = 5.0×10^8 m.\n\nThe Moon is at a distance of 4.0×10^8 m from the centre of Earth. At some time in the past it was at a distance of 2.7×10^8 m from the centre of Earth.\n\nUse the graph opposite to determine"
+     },
+     {
+      "label": "(f)(i)",
+      "marks": 4,
+      "text": "the present day magnitude of the acceleration of the Moon."
+     },
+     {
+      "label": "(f)(ii)",
+      "marks": 2,
+      "text": "by how much the potential energy of the Moon has changed as a result of moving from R = 2.7×10^8 m to R = 4.0×10^8 m. The mass of the Moon is 7.4×10^22 kg."
+     },
+     {
+      "label": "(g)",
+      "marks": 1,
+      "text": "State why the change of potential energy in (f)(ii) is an increase."
+     }
+    ],
+    "scheme": [
+     {
+      "label": "(a)(i)",
+      "marks": 1,
+      "points": [
+       "methane/CH4, water vapour/H2O, carbon dioxide/CO2, nitrous oxide/N2O; Award [1] for two of the above."
+      ]
+     },
+     {
+      "label": "(a)(ii)",
+      "marks": 4,
+      "points": [
+       "Mechanism: mention of resonance; natural frequency of (resonating) greenhouse gas molecules is same as that of infrared radiation from Earth; OR mention of energy level differences; differences between energy levels of greenhouse gas molecules matches energy of infrared radiation from Earth;",
+       "Mechanism [2] as above (second mark point of the mechanism pair)",
+       "Explanation: less infrared trapped if absorption is reduced; so more infrared is transmitted through atmosphere; OR more infrared is trapped if absorption is increased; so more infrared is re-radiated back to Earth;",
+       "Explanation [2] as above (second mark point of the explanation pair). Allow only one variant for each alternative. [4 max]"
+      ]
+     },
+     {
+      "label": "(a)(iii)",
+      "marks": 1,
+      "points": [
+       "no radioactive waste; no radiation risks to users; lower expense of decommissioning / easier to decommission / easier to install / lower set-up cost; transportation and storage less hazardous/safer; simpler technology; cannot be used for military purposes; fossil fuels can be extracted/found more easily; no chance of catastrophic accident/meltdown/Chernobyl; [1 max]"
+      ]
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "points": [
+       "U-235 is (much) more fissionable that U-238 / U-238 is a good absorber of neutrons / U-238 removes neutrons from the reaction / U-238 cannot produce a chain/sustainable reaction;",
+       "(naturally occurring) uranium (ore) contains more U-238 (atoms) than U-235 (atoms) / very little U-235 in ore;",
+       "in fuel enrichment, U-238 is removed / the percentage of U-235 is increased / the ratio of U-235 to U-238 is increased / amount of U-235 increases;"
+      ]
+     },
+     {
+      "label": "(c)(i)",
+      "marks": 2,
+      "points": [
+       "energy required = (620×25×4.2×10^3 =) 6.51×10^7 J;",
+       "mass of U-235 required = (6.51×10^7 / 2.0×10^13 =) 3.3×10^-6 kg;"
+      ]
+     },
+     {
+      "label": "(c)(ii)",
+      "marks": 2,
+      "points": [
+       "energy supplied = 23×740×3600×time;",
+       "time = (6.51×10^7 / (23×740×3600) =) 1.1 hr / 1 hour 4 minutes; Award [1 max] for correct answer expressed in seconds (3825 s)."
+      ]
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "points": [
+       "kinetic energy of fission fragments into thermal energy / nuclear energy into thermal energy of the coolant/water/steam;",
+       "thermal energy into kinetic energy of (rotating) magnets/coils/turbines/generators (then to electrical energy); Do not accept \"heat energy\" or \"mechanical energy\"."
+      ]
+     },
+     {
+      "label": "(e)",
+      "marks": 3,
+      "points": [
+       "work done per unit mass;",
+       "in bringing (test) mass from infinity to point;",
+       "reference to small/point (test) mass;"
+      ]
+     },
+     {
+      "label": "(f)(i)",
+      "marks": 4,
+      "points": [
+       "tangent construction attempted at R = 4.0×10^8 m;",
+       "triangle/pair of coordinates used in calculation;",
+       "attempt to calculate gradient;",
+       "2.5×10^-3 m s^-2; (accept answers in the range of 2.2 to 2.7) Award [1 max] for V/R to give (-)2.1×10^-3."
+      ]
+     },
+     {
+      "label": "(f)(ii)",
+      "marks": 2,
+      "points": [
+       "change in V = 0.45×10^6 - 0.50×10^6 J kg^-1;",
+       "change in PE = (0.5×10^6 × 7.4×10^22 =) 3.3-3.7×10^28 J;"
+      ]
+     },
+     {
+      "label": "(g)",
+      "marks": 1,
+      "points": [
+       "work is done against the gravitational field of Earth / Moon is now closer to infinity/further from Earth / -GMm/R means that as R increases potential increases/becomes less negative;"
+      ]
+     }
+    ],
+    "class": "B",
+    "_src": {
+     "qid": "p2-688",
+     "dir": "site/data/p2",
+     "pages": [
+      {
+       "image": "images/p2/688_1.png",
+       "w_mm": 151.3,
+       "h_mm": 170.4
+      },
+      {
+       "image": "images/p2/688_2.png",
+       "w_mm": 151.3,
+       "h_mm": 133.1
+      },
+      {
+       "image": "images/p2/688_3.png",
+       "w_mm": 151.3,
+       "h_mm": 175.9
+      },
+      {
+       "image": "images/p2/688_4.png",
+       "w_mm": 151.3,
+       "h_mm": 88.6
+      },
+      {
+       "image": "images/p2/688_5.png",
+       "w_mm": 151.3,
+       "h_mm": 178.1
+      },
+      {
+       "image": "images/p2/688_6.png",
+       "w_mm": 151.3,
+       "h_mm": 181.9
+      }
+     ]
+    },
+    "subject": "Physics",
+    "_control": {
+     "base": "62f849b5d4a9",
+     "answers": [
+      {
+       "label": "(a)(i)",
+       "answer": "Any two of: carbon dioxide, methane, water vapour, nitrous oxide (dinitrogen monoxide)."
+      },
+      {
+       "label": "(a)(ii)",
+       "answer": "The Earth's surface absorbs short-wavelength radiation from the Sun and re-emits it as longer-wavelength infrared. Greenhouse gas molecules absorb this infrared because its frequency matches their natural (resonant) frequency of vibration. They then re-emit the radiation in all directions, so some of it returns to the surface. This extra energy raises the surface temperature until the energy radiated out equals the energy absorbed (equilibrium). Without greenhouse gases, the infrared would escape directly to space and less energy would return to the surface. The equilibrium temperature would therefore be lower."
+      },
+      {
+       "label": "(a)(iii)",
+       "answer": "Fossil fuel power stations are cheaper or quicker to build. They can also respond quickly to changes in demand. There is no long-lived radioactive waste and no risk of a nuclear accident. Any one of these is acceptable."
+      },
+      {
+       "label": "(b)",
+       "answer": "Natural uranium is only about 0.7% U-235; most of it is U-238. U-238 absorbs neutrons without undergoing fission, so it removes neutrons from the reactor. With so little U-235, too few neutrons would cause further fissions for a sustained chain reaction. Enrichment raises the proportion of U-235 (to about 3-5%) so that, on average, at least one neutron per fission causes another fission and a sustained, controlled chain reaction is possible."
+      },
+      {
+       "label": "(c)(i)",
+       "answer": "Energy needed Q = mcΔT = 620 × 4.2×10^3 × 25 = 6.51×10^7 J. Mass of U-235 = Q / energy density = 6.51×10^7 / 2.0×10^13 = 3.3×10^-6 kg."
+      },
+      {
+       "label": "(c)(ii)",
+       "answer": "Solar power = 0.74×10^3 × 23 = 1.70×10^4 W. Time = Q/P = 6.51×10^7 / 1.70×10^4 = 3.83×10^3 s. In hours: 3.83×10^3 / 3600 ≈ 1.1 h."
+      },
+      {
+       "label": "(d)",
+       "answer": "Nuclear (binding) energy is released in fission and becomes the kinetic energy of the fission products, which is then transferred as thermal energy. The thermal energy heats water to produce steam. The steam's thermal energy becomes the kinetic energy of the turbine. The turbine drives the generator, which transforms this into electrical energy."
+      },
+      {
+       "label": "(e)",
+       "answer": "The gravitational potential at a point is the work done per unit mass in bringing a small test mass from infinity to that point. The mass is moved at constant speed, with no other changes in energy. V = W/m, measured in J kg^-1. It is negative because gravity is attractive."
+      },
+      {
+       "label": "(f)(i)",
+       "answer": "The field strength is g = -ΔV/ΔR, the magnitude of the gradient of the V–R graph at R = 4.0×10^8 m. Draw a tangent at R = 4.0×10^8 m. Reading the graph, V changes from about -1.0×10^6 J kg^-1 at 3.5×10^8 m to about -0.75×10^6 J kg^-1 at 4.5×10^8 m. Gradient ≈ 0.25×10^6 / 1.0×10^8 = 2.5×10^-3. So the magnitude of the Moon's acceleration is about 2.5×10^-3 m s^-2 (accept about 2-3 ×10^-3)."
+      },
+      {
+       "label": "(f)(ii)",
+       "answer": "From the graph, V at 2.7×10^8 m ≈ -1.4×10^6 J kg^-1 and V at 4.0×10^8 m ≈ -0.85×10^6 J kg^-1. ΔV ≈ +0.55×10^6 J kg^-1. ΔEp = mΔV = 7.4×10^22 × 0.55×10^6 ≈ 4×10^28 J, an increase (about 4.1×10^28 J)."
+      },
+      {
+       "label": "(g)",
+       "answer": "The Moon has moved further from Earth, to a higher (less negative) gravitational potential. Work has to be done against the attractive gravitational force, so its potential energy increases."
+      }
+     ],
+     "problem": ""
+    }
+   },
+   "usd": 0.8852,
+   "applicable": null,
+   "reason": "error: ValidationError: 1 validation error for SBatch\n  Invalid JSON: EOF while parsing a string at line 1 column 13084 [type=json_invalid, input_value='{\"applicable\":true,\"r",
+   "variants": [],
+   "control": null,
+   "calls": 0
+  },
+  {
+   "kind": "both",
+   "id": "p2-1015",
+   "prep": {
+    "context": "The graph shows the variation with distance from the Earth of the recessional velocities of distant galaxies.",
+    "tables": [],
+    "figures": [
+     "Line graph with grid. Vertical axis: recessional velocity / × 10^4 km s^-1, scale 0 to 6 in steps of 1. Horizontal axis: distance from Earth / Mpc, scale 0 to 800 with labels at 0, 100, 200, 300, 400, 500, 600, 700, 800. A straight line passes through the origin and rises to about 5.2 (×10^4 km s^-1) at about 780 Mpc."
+    ],
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "text": "Outline how Hubble measured the recessional velocities of galaxies."
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "text": "Using the graph, determine in s, the age of the universe."
+     }
+    ],
+    "scheme": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "points": [
+       "measured redshift «z» of star",
+       "use of Doppler formula OR z~v/c OR v = cΔλ/λ to find v"
+      ]
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "points": [
+       "use of gradient or any point on the line to obtain any expression for either H = v/d or t = d/v",
+       "correct conversion of d to m and v to m/s",
+       "= 4.6×10^17 «s»"
+      ]
+     }
+    ],
+    "class": "B",
+    "_src": {
+     "qid": "p2-1015",
+     "dir": "site/data/p2",
+     "pages": [
+      {
+       "image": "images/p2/1015_1.png",
+       "w_mm": 152.3,
+       "h_mm": 198.2
+      }
+     ]
+    },
+    "subject": "Physics",
+    "_control": {
+     "base": "bd8d41ab83d3",
+     "answers": [
+      {
+       "label": "(a)",
+       "answer": "Hubble measured the spectrum of light from each galaxy and identified known absorption lines (e.g. hydrogen). He compared their observed wavelengths with the laboratory wavelengths and found they were shifted to longer wavelengths (red-shifted). He then used the Doppler relation v = c·Δλ/λ to get the recessional velocity from the fractional shift."
+      },
+      {
+       "label": "(b)",
+       "answer": "The line is straight through the origin, so v = H0·d and the age is T ≈ 1/H0 = d/v. Read a point from the graph: v = 4.0×10^4 km/s = 4.0×10^7 m/s at d = 600 Mpc. Convert the distance: 1 Mpc = 3.09×10^22 m, so d = 600×3.09×10^22 = 1.85×10^25 m. Then T = d/v = 1.85×10^25 / 4.0×10^7 = 4.6×10^17 s. Check: H0 = 4×10^4/600 = 66.7 km/s/Mpc, and 1/H0 gives the same value, about 4.6×10^17 s."
+      }
+     ],
+     "problem": ""
+    }
+   },
+   "usd": 0.1173,
+   "applicable": true,
+   "reason": "",
+   "variants": [
+    {
+     "kind": "both",
+     "variant": {
+      "context": "A survey telescope measures the light from distant galaxy clusters. Fig. 1 shows the variation with distance from the Earth of the recessional velocities of the clusters. Assume the clusters have always moved at their present speed.",
+      "table": [],
+      "figures": [
+       {
+        "kind": "graph",
+        "x_label": "distance from Earth / Mpc",
+        "y_label": "recessional velocity / 10^{4} km s^{-1}",
+        "x_max": 800.0,
+        "y_max": 8.0,
+        "points": [
+         [
+          100.0,
+          1.0
+         ],
+         [
+          200.0,
+          2.0
+         ],
+         [
+          400.0,
+          4.0
+         ],
+         [
+          600.0,
+          6.0
+         ],
+         [
+          800.0,
+          8.0
+         ]
+        ],
+        "line": "straight",
+        "supply": "none",
+        "series": [],
+        "parallel": [],
+        "voltmeters": [],
+        "instrument": "none",
+        "scale_min": 0.0,
+        "scale_max": 0.0,
+        "major_step": 0.0,
+        "minor_per_major": 0,
+        "reading": 0.0,
+        "unit": ""
+       }
+      ],
+      "parts": [
+       {
+        "label": "(a)",
+        "text": "Outline how astronomers determine the recessional velocity of a galaxy cluster from the light received from it.",
+        "marks": 2,
+        "answer": "lines",
+        "lines": 2,
+        "prefix": "",
+        "unit": "",
+        "figure": 0,
+        "working": "",
+        "mark_points": [
+         "Measures the redshift z (the shift in wavelength of spectral lines) of the light from the cluster",
+         "Uses the Doppler formula OR z ≈ v/c OR v = cΔλ/λ to find v"
+        ]
+       },
+       {
+        "label": "(b)",
+        "text": "Using Fig. 1, determine, in s, the age of the universe.",
+        "marks": 3,
+        "answer": "value",
+        "lines": 0,
+        "prefix": "t =",
+        "unit": "s",
+        "figure": 1,
+        "working": "(600*3.09e22)/(6.0e7)",
+        "mark_points": [
+         "Uses the gradient OR any point on the line to obtain an expression for H = v/d OR t = d/v",
+         "Correct conversion of d to m (1 Mpc = 3.09×10^{22} m) and v to m s^{-1}",
+         "t = 3.1×10^{17} s (accept 3.09×10^{17} s)"
+        ]
+       }
+      ],
+      "setting": "Survey telescope observing galaxy clusters",
+      "changed": [
+       "Hubble constant about 67 km s^{-1} Mpc^{-1} -> 100 km s^{-1} Mpc^{-1}",
+       "Graph points: line now rises to 8×10^{4} km s^{-1} at 800 Mpc (6.0×10^{4} km s^{-1} at 600 Mpc)",
+       "Vertical axis maximum 6 -> 8",
+       "Age answer 4.6×10^{17} s -> 3.09×10^{17} s",
+       "Setting: galaxies -> galaxy clusters seen by a survey telescope; wording changed"
+      ]
+     },
+     "base": "bd8d41ab83d3",
+     "prompt_v": 102,
+     "setting": "Survey telescope observing galaxy clusters",
+     "problems": [],
+     "notes": [
+      "check: The line has gradient 1×10^4 km/s per 100 Mpc (a clean value), so the numbers are slightly easier to read than the original's ~5.2 at 780 Mpc. Adds an explicit assumption of constant speed."
+     ],
+     "solve": "agree",
+     "score": [
+      5,
+      5
+     ],
+     "ok": true
+    },
+    {
+     "kind": "both",
+     "variant": {
+      "context": "Astronomers record the light from Type Ia supernovae in distant host galaxies. Fig. 1 shows the variation of the recessional velocity of the host galaxies with their distance from the Earth. Assume the galaxies have always moved at their present speed.",
+      "table": [],
+      "figures": [
+       {
+        "kind": "graph",
+        "x_label": "distance from Earth / Mpc",
+        "y_label": "recessional velocity / 10^{4} km s^{-1}",
+        "x_max": 800.0,
+        "y_max": 5.0,
+        "points": [
+         [
+          200.0,
+          1.0
+         ],
+         [
+          400.0,
+          2.0
+         ],
+         [
+          600.0,
+          3.0
+         ],
+         [
+          800.0,
+          4.0
+         ]
+        ],
+        "line": "straight",
+        "supply": "none",
+        "series": [],
+        "parallel": [],
+        "voltmeters": [],
+        "instrument": "none",
+        "scale_min": 0.0,
+        "scale_max": 0.0,
+        "major_step": 0.0,
+        "minor_per_major": 0,
+        "reading": 0.0,
+        "unit": ""
+       }
+      ],
+      "parts": [
+       {
+        "label": "(a)",
+        "text": "Describe how the recessional velocity of a host galaxy is found from the spectrum of the light that astronomers receive from it.",
+        "marks": 2,
+        "answer": "lines",
+        "lines": 2,
+        "prefix": "",
+        "unit": "",
+        "figure": 0,
+        "working": "",
+        "mark_points": [
+         "Measures the redshift z (the shift in wavelength of spectral lines) of the light from the galaxy",
+         "Uses the Doppler formula OR z ≈ v/c OR v = cΔλ/λ to find v"
+        ]
+       },
+       {
+        "label": "(b)",
+        "text": "Use Fig. 1 to calculate, in s, the age of the universe.",
+        "marks": 3,
+        "answer": "value",
+        "lines": 0,
+        "prefix": "t =",
+        "unit": "s",
+        "figure": 1,
+        "working": "(800*3.09e22)/(4.0e7)",
+        "mark_points": [
+         "Uses the gradient OR any point on the line to obtain an expression for H = v/d OR t = d/v",
+         "Correct conversion of d to m (1 Mpc = 3.09×10^{22} m) and v to m s^{-1}",
+         "t = 6.2×10^{17} s (accept 6.18×10^{17} s)"
+        ]
+       }
+      ],
+      "setting": "Supernova host galaxies observed by astronomers",
+      "changed": [
+       "Hubble constant about 67 km s^{-1} Mpc^{-1} -> 50 km s^{-1} Mpc^{-1}",
+       "Graph points: line now rises to 4.0×10^{4} km s^{-1} at 800 Mpc",
+       "Vertical axis maximum 6 -> 5",
+       "Age answer 4.6×10^{17} s -> 6.18×10^{17} s",
+       "Setting: galaxies -> Type Ia supernova host galaxies; wording changed"
+      ]
+     },
+     "base": "bd8d41ab83d3",
+     "prompt_v": 102,
+     "setting": "Supernova host galaxies observed by astronomers",
+     "problems": [],
+     "notes": [
+      "check: the solver raised a concern: The question mentions Type Ia supernovae but the plotted data (v = 50 km/s/Mpc) is fine; however the Mpc-to-km conversion is not given so it must be recalled (1 Mpc = 3.09×10^19 km). Otherwise no...",
+      "check: skills or steps differ from the original (Command word in (a) changes from 'Outline' to 'Describe', and (b) from 'determine' to 'calculate'. These are close but not identical....)"
+     ],
+     "solve": "concern",
+     "score": [
+      5,
+      5
+     ],
+     "ok": true
+    }
+   ],
+   "control": true,
+   "base": "bd8d41ab83d3",
+   "calls": 5,
+   "repaired": 0
+  },
+  {
+   "kind": "both",
+   "id": "p2-2501",
+   "prep": {
+    "context": "This question is about the relativistic motion of particles called pions.",
+    "tables": [],
+    "figures": [],
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 0,
+      "text": "One of the two postulates of Einstein's theory of Special Relativity can be stated as all inertial observers will measure the same value for the free space velocity of light."
+     },
+     {
+      "label": "(a)(i)",
+      "marks": 1,
+      "text": "Explain what is meant by the term inertial observer."
+     },
+     {
+      "label": "(a)(ii)",
+      "marks": 1,
+      "text": "State the other postulate of Special Relativity."
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "text": "The accelerator at the Brookhaven National Laboratory produces a beam of pions. The pions are unstable and last on average 2.55×10^-8 s before decaying. This time is a proper time. Explain what is meant by the term proper time in this context."
+     },
+     {
+      "label": "(c)",
+      "marks": 0,
+      "text": "After pions are produced they travel along a tube with a speed of 0.98c as measured in the laboratory frame of reference.\n\nDetermine, as measured in the laboratory frame of reference,"
+     },
+     {
+      "label": "(c)(i)",
+      "marks": 3,
+      "text": "the average time that the pions last before decaying."
+     },
+     {
+      "label": "(c)(ii)",
+      "marks": 2,
+      "text": "the average distance the pions travel along the tube before decaying."
+     },
+     {
+      "label": "(d)",
+      "marks": 5,
+      "text": "From the pions' point of view they are stationary and it is the tube that is moving past them. Confirm by calculation, using appropriate values of distance and time, that the speed of the tube relative to the pions is the same as the speed of the pions relative to the laboratory reference frame."
+     }
+    ],
+    "scheme": [
+     {
+      "label": "(a)(i)",
+      "marks": 1,
+      "points": [
+       "an observer at rest or moving with constant velocity (accept just constant velocity)"
+      ]
+     },
+     {
+      "label": "(a)(ii)",
+      "marks": 1,
+      "points": [
+       "the laws of physics are the same for all inertial observers"
+      ]
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "points": [
+       "the time as measured in the pion's reference frame"
+      ]
+     },
+     {
+      "label": "(c)(i)",
+      "marks": 3,
+      "points": [
+       "calculation of γ = 5",
+       "t = γt0",
+       "= 5×2.55×10^-8 = 1.28×10^-7 s"
+      ]
+     },
+     {
+      "label": "(c)(ii)",
+      "marks": 2,
+      "points": [
+       "s = vt",
+       "= 0.98×3×10^8×1.28×10^-7 = 37.6 m"
+      ]
+     },
+     {
+      "label": "(d)",
+      "marks": 5,
+      "points": [
+       "length of tube that passed a pion before it decays L0 = L/γ",
+       "= 37.6/5 = 7.52 m (choosing length of tube = distance travelled before pions decay – no need for answers to state this, they could use other lengths)",
+       "speed of tube v = d/t = 7.52/2.55×10^-8",
+       "= 2.95×10^8 m s^-1",
+       "= 0.98c"
+      ]
+     }
+    ],
+    "class": "A",
+    "_src": {
+     "qid": "p2-2501",
+     "dir": "site/data/p2",
+     "pages": [
+      {
+       "image": "images/p2/2501_1.png",
+       "w_mm": 158.7,
+       "h_mm": 115.9
+      },
+      {
+       "image": "images/p2/2501_2.png",
+       "w_mm": 158.5,
+       "h_mm": 166.8
+      }
+     ]
+    },
+    "subject": "Physics",
+    "_control": {
+     "base": "5c49c0580088",
+     "answers": [
+      {
+       "label": "(a)(i)",
+       "answer": "An inertial observer is an observer (or frame of reference) that is not accelerating, i.e. moving at constant velocity (zero resultant force acts on it)."
+      },
+      {
+       "label": "(a)(ii)",
+       "answer": "The laws of physics are the same (have the same form) in all inertial frames of reference."
+      },
+      {
+       "label": "(b)",
+       "answer": "Proper time is the time interval between two events (production and decay of the pion) as measured in the frame in which both events occur at the same position, i.e. the pion's own rest frame, so it is measured by a single clock moving with the pion."
+      },
+      {
+       "label": "(c)(i)",
+       "answer": "γ = 1/√(1 − v²/c²) = 1/√(1 − 0.98²) = 1/√0.0396 = 5.025. Dilated time t = γt₀ = 5.025 × 2.55×10^-8 = 1.28×10^-7 s."
+      },
+      {
+       "label": "(c)(ii)",
+       "answer": "d = vt = 0.98 × 3.00×10^8 × 1.281×10^-7 = 37.7 m ≈ 38 m."
+      },
+      {
+       "label": "(d)",
+       "answer": "In the pion frame the tube length is contracted: L = d/γ = 37.7/5.025 = 7.50 m. The time the pion lasts in its own frame is the proper time, t₀ = 2.55×10^-8 s. Speed of tube relative to pion = L/t₀ = 7.50/(2.55×10^-8) = 2.94×10^8 m s^-1 = 0.98c. This is the same as the speed of the pions relative to the laboratory (0.98c), as required."
+      }
+     ],
+     "problem": ""
+    }
+   },
+   "usd": 0.4429,
+   "applicable": true,
+   "reason": "",
+   "variants": [
+    {
+     "kind": "both",
+     "variant": {
+      "context": "This question is about the relativistic motion of unstable particles called kaons.\n\nKaons are produced when a proton beam hits a target at a particle physics facility. They then travel along an evacuated beam line. The kaons are unstable and last on average 1.24×10^{-8} s, measured in their own frame of reference, before decaying. In the laboratory frame of reference the kaons travel along the beam line with a speed of 0.80c.",
+      "table": [],
+      "figures": [],
+      "parts": [
+       {
+        "label": "(a)",
+        "text": "One of the two postulates of Einstein's theory of Special Relativity can be stated as: all inertial observers will measure the same value for the free space velocity of light.",
+        "marks": 0,
+        "answer": "none",
+        "lines": 0,
+        "prefix": "",
+        "unit": "",
+        "figure": 0,
+        "working": "",
+        "mark_points": []
+       },
+       {
+        "label": "(a)(i)",
+        "text": "Explain what is meant by the term inertial observer.",
+        "marks": 1,
+        "answer": "lines",
+        "lines": 1,
+        "prefix": "",
+        "unit": "",
+        "figure": 0,
+        "working": "",
+        "mark_points": [
+         "an observer at rest or moving with constant velocity OR an observer who is not accelerating. Allow just 'constant velocity'."
+        ]
+       },
+       {
+        "label": "(a)(ii)",
+        "text": "State the other postulate of Special Relativity.",
+        "marks": 1,
+        "answer": "lines",
+        "lines": 1,
+        "prefix": "",
+        "unit": "",
+        "figure": 0,
+        "working": "",
+        "mark_points": [
+         "the laws of physics are the same for all inertial observers OWTTE"
+        ]
+       },
+       {
+        "label": "(b)",
+        "text": "The lifetime of 1.24×10^{-8} s of the kaons is a proper time. Explain what is meant by the term proper time in this context.",
+        "marks": 1,
+        "answer": "lines",
+        "lines": 2,
+        "prefix": "",
+        "unit": "",
+        "figure": 0,
+        "working": "",
+        "mark_points": [
+         "the time interval between creation and decay as measured in the kaon's own (rest) frame of reference OWTTE"
+        ]
+       },
+       {
+        "label": "(c)",
+        "text": "Determine, as measured in the laboratory frame of reference,",
+        "marks": 0,
+        "answer": "none",
+        "lines": 0,
+        "prefix": "",
+        "unit": "",
+        "figure": 0,
+        "working": "",
+        "mark_points": []
+       },
+       {
+        "label": "(c)(i)",
+        "text": "the average time that the kaons last before decaying.",
+        "marks": 3,
+        "answer": "value",
+        "lines": 0,
+        "prefix": "t =",
+        "unit": "s",
+        "figure": 0,
+        "working": "1.667*1.24e-8",
+        "mark_points": [
+         "Use of the time dilation relation t = γt0 with γ = 1/sqrt(1 - v^2/c^2)",
+         "γ = 1/sqrt(1 - 0.80^2) = 1/0.60 = 1.67 (allow 1.666 )",
+         "t = 1.67×1.24×10^-8 = 2.07×10^-8 s (allow 2.06×10^-8 to 2.07×10^-8 s; 2.067×10^-8 s if unrounded)"
+        ]
+       },
+       {
+        "label": "(c)(ii)",
+        "text": "the average distance the kaons travel along the beam line before decaying.",
+        "marks": 2,
+        "answer": "value",
+        "lines": 0,
+        "prefix": "s =",
+        "unit": "m",
+        "figure": 0,
+        "working": "0.80*3e8*2.067e-8",
+        "mark_points": [
+         "Use of s = vt with v = 0.80×3.00×10^8 m s^-1 and the laboratory time from (c)(i) (ECF)",
+         "s = 0.80×3.00×10^8×2.07×10^-8 = 4.97 m (allow 4.96 m if unrounded 2.067×10^-8 s is used; allow 4.9 to 5.0 m; ECF from (c)(i))"
+        ]
+       },
+       {
+        "label": "(d)",
+        "text": "From the kaons' point of view they are stationary and it is the beam line that is moving past them. Confirm by calculation, using appropriate values of distance and time, that the speed of the beam line relative to the kaons is the same as the speed of the kaons relative to the laboratory reference frame.",
+        "marks": 5,
+        "answer": "value",
+        "lines": 0,
+        "prefix": "v =",
+        "unit": "m s^{-1}",
+        "figure": 0,
+        "working": "(4.96/1.667)/1.24e-8",
+        "mark_points": [
+         "Recognises that in the kaon frame the time before decay is the proper time, t0 = 1.24×10^-8 s, and that the beam line distance is length contracted (OWTTE)",
+         "Use of length contraction L = L0/γ, where L0 = 4.96 m (the lab-frame distance, i.e. the proper length of the beam line) and γ = 1.67 (ECF from (c)). Do not allow the contracted length to be labelled as L0",
+         "L = 4.96/1.67 = 2.98 m (allow 2.97 to 2.98 m; ECF from (c)(ii))",
+         "v = d/t = 2.98/1.24×10^-8 = 2.4×10^8 m s^-1 (2.40×10^8 m s^-1; ECF)",
+         "v = 2.4×10^8/3.0×10^8 = 0.80c, which is the same as the kaon speed in the laboratory frame (ECF). Allow the equivalent route using lab length 4.96 m and lab time 2.07×10^-8 s to give 2.4×10^8 m s^-1 = 0.80c"
+        ]
+       }
+      ],
+      "setting": "kaons in a particle accelerator beam line",
+      "changed": [
+       "particle pion -> kaon",
+       "proper lifetime 2.55×10^-8 s -> 1.24×10^-8 s",
+       "speed 0.98c -> 0.80c (1.19 is not a possible fraction of c)",
+       "γ 5 -> 1.67",
+       "lab time 1.28×10^-7 s -> 2.07×10^-8 s",
+       "distance 37.6 m -> 4.96 m",
+       "contracted length 7.52 m -> 2.98 m",
+       "speed of tube 0.98c -> 0.80c",
+       "beam line made of evacuated tube"
+      ]
+     },
+     "base": "5c49c0580088",
+     "prompt_v": 102,
+     "setting": "kaons in a particle accelerator beam line",
+     "problems": [],
+     "notes": [
+      "check: the solver also lost marks on part (d), (c)(i), (c)(ii) of the ORIGINAL, so this is not held against the variant: please check that part",
+      "check: the mark scheme was corrected after review ((d) 2.98/1.24×10^-8 = 2.4×10^8 m/s is correct only to 2 s.f.; the value is 2.40×10^8, which is fine. No error.)",
+      "check: the mark scheme was corrected after review (In (d), the 'v = d/t = 2.98/1.24×10^-8' gives 2.40×10^8 m s^-1, which is correct. In (c)(ii), 4.96 m is slightly...)",
+      "check: a reviewer's concern about the mark scheme was re-checked and judged a false alarm (The values are consistent: unrounded γ=1.667 gives s=4.96 m (4.97 m with rounded 2.07×10^-8 s, and both are allowed in (c)(ii)), and...)"
+     ],
+     "solve": "uncertain",
+     "score": [
+      0,
+      13
+     ],
+     "ok": true
+    },
+    {
+     "kind": "both",
+     "variant": {
+      "context": "This question is about the relativistic motion of unstable particles called muons.\n\nMuons are created high in the Earth's atmosphere when cosmic rays collide with air molecules. The muons are unstable and last on average 2.20×10^{-6} s, measured in their own frame of reference, before decaying. They move vertically downwards towards the ground with a speed of 0.96c as measured in the Earth frame of reference.",
+      "table": [],
+      "figures": [],
+      "parts": [
+       {
+        "label": "(a)",
+        "text": "One of the two postulates of Einstein's theory of Special Relativity can be stated as: all inertial observers will measure the same value for the free space velocity of light.",
+        "marks": 0,
+        "answer": "none",
+        "lines": 0,
+        "prefix": "",
+        "unit": "",
+        "figure": 0,
+        "working": "",
+        "mark_points": []
+       },
+       {
+        "label": "(a)(i)",
+        "text": "Explain what is meant by the term inertial observer.",
+        "marks": 1,
+        "answer": "lines",
+        "lines": 1,
+        "prefix": "",
+        "unit": "",
+        "figure": 0,
+        "working": "",
+        "mark_points": [
+         "an observer at rest or moving with constant velocity OR an observer who is not accelerating. Allow just 'constant velocity'."
+        ]
+       },
+       {
+        "label": "(a)(ii)",
+        "text": "State the other postulate of Special Relativity.",
+        "marks": 1,
+        "answer": "lines",
+        "lines": 1,
+        "prefix": "",
+        "unit": "",
+        "figure": 0,
+        "working": "",
+        "mark_points": [
+         "the laws of physics are the same for all inertial observers OWTTE"
+        ]
+       },
+       {
+        "label": "(b)",
+        "text": "The lifetime of 2.20×10^{-6} s of the muons is a proper time. Explain what is meant by the term proper time in this context.",
+        "marks": 1,
+        "answer": "lines",
+        "lines": 2,
+        "prefix": "",
+        "unit": "",
+        "figure": 0,
+        "working": "",
+        "mark_points": [
+         "the time interval between creation and decay as measured in the muon's own (rest) frame of reference OWTTE"
+        ]
+       },
+       {
+        "label": "(c)",
+        "text": "Determine, as measured in the Earth frame of reference,",
+        "marks": 0,
+        "answer": "none",
+        "lines": 0,
+        "prefix": "",
+        "unit": "",
+        "figure": 0,
+        "working": "",
+        "mark_points": []
+       },
+       {
+        "label": "(c)(i)",
+        "text": "the average time that the muons last before decaying.",
+        "marks": 3,
+        "answer": "value",
+        "lines": 0,
+        "prefix": "t =",
+        "unit": "s",
+        "figure": 0,
+        "working": "(1/sqrt(1-0.96^2))*2.2e-6",
+        "mark_points": [
+         "use of γ = 1/sqrt(1 - v^{2}/c^{2})",
+         "γ = 3.57",
+         "t = γt_{0} = 3.57×2.20×10^{-6} = 7.86×10^{-6} s"
+        ]
+       },
+       {
+        "label": "(c)(ii)",
+        "text": "the average distance the muons travel through the atmosphere before decaying.",
+        "marks": 2,
+        "answer": "value",
+        "lines": 0,
+        "prefix": "s =",
+        "unit": "m",
+        "figure": 0,
+        "working": "0.96*3e8*(1/sqrt(1-0.96^2))*2.2e-6",
+        "mark_points": [
+         "s = vt = 0.96×3×10^{8}×7.86×10^{-6}",
+         "s = 2.26×10^{3} m. Allow 2.2×10^{3} to 2.3×10^{3} m."
+        ]
+       },
+       {
+        "label": "(d)",
+        "text": "From the muons' point of view they are stationary and it is the atmosphere that is moving past them. Confirm by calculation, using appropriate values of distance and time, that the speed of the atmosphere relative to the muons is the same as the speed of the muons relative to the Earth reference frame.",
+        "marks": 5,
+        "answer": "value",
+        "lines": 0,
+        "prefix": "v =",
+        "unit": "m s^{-1}",
+        "figure": 0,
+        "working": "(2.26e3/3.571)/2.20e-6",
+        "mark_points": [
+         "Identifies the Earth-frame distance travelled by the muons (2.26×10^3 m from (c)(ii)) as the proper length L0 of the atmosphere, because it is at rest in the Earth frame. In the muon frame this length is contracted. Allow other valid choices of length and time that are used consistently.",
+         "Use of length contraction L = L0/γ with L0 = 2.26×10^3 m and γ = 3.57 (do not allow L0 = L/γ). ECF from (c).",
+         "L = 2.26×10^3/3.57 = 634 m (633.6 m; allow 630 to 640 m).",
+         "Uses the muons' proper lifetime t0 = 2.20×10^-6 s (the time in the muon frame) with the contracted length: v = L/t0 = 634/2.20×10^-6.",
+         "v = 2.88×10^8 m s^-1 (≈ 2.9×10^8 m s^-1), which is 0.96c, the same as the muons' speed relative to the Earth. A final statement of agreement is needed."
+        ]
+       }
+      ],
+      "setting": "cosmic-ray muons crossing the atmosphere",
+      "changed": [
+       "particle pion -> muon",
+       "proper lifetime 2.55×10^-8 s -> 2.20×10^-6 s",
+       "speed 0.98c -> 0.96c (1.37 is not a possible fraction of c)",
+       "γ 5 -> 3.57",
+       "Earth-frame time 1.28×10^-7 s -> 7.86×10^-6 s",
+       "distance 37.6 m -> 2.26×10^3 m",
+       "contracted length 7.52 m -> 634 m",
+       "relative speed 0.98c -> 0.96c",
+       "tube -> atmosphere"
+      ]
+     },
+     "base": "5c49c0580088",
+     "prompt_v": 102,
+     "setting": "cosmic-ray muons crossing the atmosphere",
+     "problems": [],
+     "notes": [
+      "check: the solver also lost marks on part (d), (c)(i), (c)(ii) of the ORIGINAL, so this is not held against the variant: please check that part",
+      "check: the mark scheme was corrected after review ((c)(ii) 0.96×3×10^8×7.86×10^-6 = 2.26×10^3 m is correct, but (d) 634/2.20×10^-6 = 2.88×10^8 is correct too; no error.)",
+      "check: the mark scheme was corrected after review (γ for v = 0.96c is 1/sqrt(1-0.9216) = 3.571, so that is fine; but (c)(ii) s = 0.96×3×10^8×7.86×10^-6 = 2.26×10^3 m is...)",
+      "check: a reviewer's concern about the mark scheme was re-checked and judged a false alarm (Recomputing gives γ = 3.571, t = 7.86×10^-6 s, s ≈ 2.26×10^3 m, L = 2263/3.571 ≈ 634 m and v = 634/2.20×10^-6 ≈ 2.88×10^8 m/s = 0.96c, so...)"
+     ],
+     "solve": "uncertain",
+     "score": [
+      0,
+      13
+     ],
+     "ok": true
+    }
+   ],
+   "control": false,
+   "base": "5c49c0580088",
+   "calls": 14,
+   "repaired": 0
+  },
+  {
+   "kind": "both",
+   "id": "p2-3273",
+   "prep": {
+    "context": "This question is about metabolic rate.",
+    "tables": [],
+    "figures": [],
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "text": "Distinguish between metabolic rate and basal metabolic rate."
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "text": "Whilst asleep, Esmeralda breathes in oxygen at the rate 4.0×10^-6 m^3 s^-1. Whilst running, her metabolic rate is 620 W and her rate of oxygen intake is 3.1×10^-5 m^3 s^-1. Assuming that the power generated by the body is proportional to the rate of oxygen intake, determine Esmeralda's basic metabolic rate and the extra power she needs for running."
+     }
+    ],
+    "scheme": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "points": [
+       "metabolic rate is the total rate at which the body uses/produces energy / OWTTE",
+       "bmr is the rate of energy consumption needed by the body when inactive/to maintain operation of basic functions e.g. breathing / OWTTE"
+      ]
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "points": [
+       "oxygen consumption per W = 5.0×10^-8",
+       "therefore bmr = 4.0×10^-6 / 5.0×10^-8 = 80 W",
+       "energy required for running = (620 - 80) = 540 W"
+      ]
+     }
+    ],
+    "class": "A",
+    "_src": {
+     "qid": "p2-3273",
+     "dir": "site/data/p2",
+     "pages": [
+      {
+       "image": "images/p2/3273_1.png",
+       "w_mm": 151.3,
+       "h_mm": 100.3
+      }
+     ]
+    },
+    "subject": "Physics",
+    "_control": {
+     "base": "19a05dcbc2ff",
+     "answers": [
+      {
+       "label": "(a)",
+       "answer": "Metabolic rate is the rate at which the body converts chemical energy into other forms (the total power used by the body) at any given time, including during activity, digestion and so on. Basal metabolic rate (BMR) is the minimum metabolic rate needed to keep the body alive. It is measured at complete rest (awake, relaxed), after fasting and at a comfortable temperature, so it covers only vital functions such as breathing, circulation and cell maintenance."
+      },
+      {
+       "label": "(b)",
+       "answer": "Power is proportional to the rate of oxygen intake, so P/(rate of O2 intake) is constant. Running: 620 W / 3.1×10^-5 m^3 s^-1 = 2.0×10^7 W per (m^3 s^-1). Taking the sleeping oxygen intake as the basal value, BMR = 2.0×10^7 × 4.0×10^-6 = 80 W. Extra power for running = 620 − 80 = 540 W (about 5.4×10^2 W)."
+      }
+     ],
+     "problem": ""
+    }
+   },
+   "usd": 0.0548,
+   "applicable": true,
+   "reason": "",
+   "variants": [
+    {
+     "kind": "both",
+     "variant": {
+      "context": "This question is about metabolic rate in a dog.",
+      "table": [],
+      "figures": [],
+      "parts": [
+       {
+        "label": "(a)",
+        "text": "Distinguish between metabolic rate and basal metabolic rate.",
+        "marks": 2,
+        "answer": "lines",
+        "lines": 3,
+        "prefix": "",
+        "unit": "",
+        "figure": 0,
+        "working": "",
+        "mark_points": [
+         "Metabolic rate is the total rate at which the body uses/produces energy OWTTE",
+         "Basal metabolic rate is the rate of energy consumption needed by the body when at rest/inactive, to maintain basic functions e.g. breathing OWTTE"
+        ]
+       },
+       {
+        "label": "(b)",
+        "text": "While asleep, a husky called Bruno takes in oxygen at the rate 6.0×10^{-6} m^{3} s^{-1}. While pulling a sled, his metabolic rate is 799 W and his rate of oxygen intake is 4.7×10^{-5} m^{3} s^{-1}. Assume that the power generated by the body is proportional to the rate of oxygen intake. Determine Bruno's basal metabolic rate and the extra power he needs for pulling the sled.",
+        "marks": 3,
+        "answer": "lines",
+        "lines": 4,
+        "prefix": "",
+        "unit": "",
+        "figure": 0,
+        "working": "799-6.0e-6*799/4.7e-5",
+        "mark_points": [
+         "Oxygen intake per watt = 4.7×10^{-5} / 799 = 5.9×10^{-8} m^{3} J^{-1} (or use of proportionality)",
+         "Basal metabolic rate = 6.0×10^{-6} × 799 / 4.7×10^{-5} = 102 W",
+         "Extra power = 799 - 102 = 697 W (ECF from the basal metabolic rate)"
+        ]
+       }
+      ],
+      "setting": "Sled dog pulling a sled",
+      "changed": [
+       "sleeping oxygen intake 4.0×10^-6 -> 6.0×10^-6 m^3 s^-1",
+       "running oxygen intake 3.1×10^-5 -> 4.7×10^-5 m^3 s^-1",
+       "metabolic rate while active 620 W -> 799 W",
+       "Esmeralda running -> husky pulling a sled",
+       "answers: BMR 80 W -> 102 W; extra power 540 W -> 697 W"
+      ]
+     },
+     "base": "19a05dcbc2ff",
+     "prompt_v": 102,
+     "setting": "Sled dog pulling a sled",
+     "problems": [],
+     "notes": [
+      "check: the solver raised a concern: Sleeping is taken as equal to basal metabolic rate, which is an approximation since BMR is defined for a resting, awake, fasting state; otherwise the question is consistent.",
+      "check: the solver also lost marks on part (b) of the ORIGINAL, so this is not held against the variant: please check that part",
+      "check: The oxygen rate per watt is not a round number here, so rounding gives a slightly different answer depending on the route (102 W vs about 101.7 W). The scheme's 102 W is fine."
+     ],
+     "solve": "uncertain",
+     "score": [
+      0,
+      5
+     ],
+     "ok": true
+    },
+    {
+     "kind": "both",
+     "variant": {
+      "context": "This question is about metabolic rate in a cyclist.",
+      "table": [],
+      "figures": [],
+      "parts": [
+       {
+        "label": "(a)",
+        "text": "Explain the difference between metabolic rate and basal metabolic rate.",
+        "marks": 2,
+        "answer": "lines",
+        "lines": 3,
+        "prefix": "",
+        "unit": "",
+        "figure": 0,
+        "working": "",
+        "mark_points": [
+         "Metabolic rate is the total rate at which the body uses/produces energy OWTTE",
+         "Basal metabolic rate is the rate of energy consumption needed by the body when at rest/inactive, to maintain basic functions e.g. breathing OWTTE"
+        ]
+       },
+       {
+        "label": "(b)",
+        "text": "While resting in a chair, a cyclist called Tomas takes in oxygen at the rate 5.0×10^{-6} m^{3} s^{-1}. During a race, his metabolic rate is 872 W and his rate of oxygen intake is 4.36×10^{-5} m^{3} s^{-1}. Assume that the power generated by the body is proportional to the rate of oxygen intake. Calculate Tomas's basal metabolic rate and the extra power he needs for racing.",
+        "marks": 3,
+        "answer": "lines",
+        "lines": 4,
+        "prefix": "",
+        "unit": "",
+        "figure": 0,
+        "working": "872-5.0e-6*872/4.36e-5",
+        "mark_points": [
+         "Oxygen intake per watt = 4.36×10^{-5} / 872 = 5.0×10^{-8} m^{3} J^{-1} (or use of proportionality)",
+         "Basal metabolic rate = 5.0×10^{-6} / 5.0×10^{-8} = 100 W",
+         "Extra power = 872 - 100 = 772 W (ECF from the basal metabolic rate)"
+        ]
+       }
+      ],
+      "setting": "Racing cyclist",
+      "changed": [
+       "resting oxygen intake 4.0×10^-6 -> 5.0×10^-6 m^3 s^-1",
+       "active oxygen intake 3.1×10^-5 -> 4.36×10^-5 m^3 s^-1",
+       "metabolic rate while active 620 W -> 872 W",
+       "Esmeralda running -> cyclist racing",
+       "answers: BMR 80 W -> 100 W; extra power 540 W -> 772 W"
+      ]
+     },
+     "base": "19a05dcbc2ff",
+     "prompt_v": 102,
+     "setting": "Racing cyclist",
+     "problems": [],
+     "notes": [
+      "check: the solver also lost marks on part (b) of the ORIGINAL, so this is not held against the variant: please check that part",
+      "check: skills or steps differ from the original (Command words changed from 'Distinguish between' to 'Explain the difference between' in (a) and from 'determine' to 'calculate' in (b). The...)"
+     ],
+     "solve": "uncertain",
+     "score": [
+      0,
+      5
+     ],
+     "ok": true
+    }
+   ],
+   "control": false,
+   "base": "19a05dcbc2ff",
+   "calls": 6,
+   "repaired": 0
+  }
+ ],
+ "usd": 2.1665
+}

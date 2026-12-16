@@ -215,7 +215,7 @@ def clean_working(w, mark_points):
     an expression is wanted. Read × ÷ − as * / -, join digit groups ('16 000'), drop a trailing unit or %, and if there are '=' signs take the
     first piece that is an expression whose value a mark point shows. floor/ceil/round are worked out here (the answer is then a plain number)."""
     norm = lambda s: THOUSANDS.sub("", s.replace("×", "*").replace("÷", "/").replace("−", "-").replace("–", "-").replace("—", "-").replace("·", "*").replace(",", "").strip())
-    w = norm(w)
+    w = re.sub(r"\^\s*\{\s*([-+]?\d+(?:\.\d+)?)\s*\}", r"^(\1)", norm(w))      # 10^{-8} (the question's own markup) -> 10^(-8)
 
     def read(seg):
         got = _eval_piece(seg)

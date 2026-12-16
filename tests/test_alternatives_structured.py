@@ -691,3 +691,11 @@ def test_calculation_parts_leave_working_space_in_proportion_to_their_marks():
         {"label": "(b)", "text": "t", "answer": "value", "prefix": "y =", "unit": "J", "marks": 5}]}
     heights = [float(h) for h in re.findall(r'height:([\d.]+)pt', grender.structured_html(q, []))]
     assert heights == [120.0, 200.0]
+
+
+def test_working_with_braced_powers_is_read():
+    """Found by the first IB Paper 2 pilot: '(7.2/(5/3))/(1.80×10^{-8})' was rejected as 'not a plain arithmetic expression'."""
+    from alternatives import structured_verify as sv
+    val, expr = sv.clean_working("(7.2/(5/3))/(1.80×10^{-8})", ["= 2.4×10^8"])
+    assert abs(val - 2.4e8) / 2.4e8 < 1e-9
+    assert sv.clean_working("3.0*10^{8}", [])[0] == 3.0e8
